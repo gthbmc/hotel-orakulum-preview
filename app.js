@@ -90,7 +90,7 @@
       meta.content = tr('description');
     }
     const manifest = $('#manifest');
-    if (manifest) manifest.href = language === 'en' ? 'manifest-en.webmanifest' : 'manifest.webmanifest';
+    if (manifest) manifest.href = language === 'sk' ? 'manifest.webmanifest' : `manifest-${language}.webmanifest`;
     for (const el of [$('#storage'), $('#backup')]) {
       if (el.dataset.message) el.textContent = tr(el.dataset.message);
     }
