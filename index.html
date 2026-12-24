@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="sk">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="no-referrer">
+    <title>Hotel Orákulum</title>
+    <meta name="description" content="149 pojmov z bezpečnosti AI v jednom hoteli. Spoznaj komorníka Elemíra a rozsvieť všetky okná.">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="theme-color" content="#0d4655">
+    <link rel="manifest" href="manifest.webmanifest" id="manifest">
+    <link rel="icon" href="icons/icon-192.png" type="image/png">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Orákulum">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Hotel Orákulum">
+    <meta property="og:description" content="149 pojmov z bezpečnosti AI v jednom hoteli. Spoznaj komorníka Elemíra a rozsvieť všetky okná.">
+    <meta property="og:image" content="icons/og.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main id="home">
+      <section class="top">
+        <svg class="stars" aria-hidden="true" preserveAspectRatio="xMidYMin slice" viewBox="0 0 400 200">
+          <g fill="#fff5e6">
+            <circle cx="30" cy="14" r="1.2"/>
+            <circle cx="210" cy="22" r="1"/>
+            <circle cx="252" cy="96" r="1.4"/>
+            <circle cx="372" cy="120" r="1"/>
+            <circle cx="286" cy="16" r="1.3"/>
+            <circle cx="340" cy="150" r="1.2"/>
+            <circle cx="12" cy="120" r="1"/>
+          </g>
+        </svg>
+        <span class="moon"></span>
+        <div class="scene">
+          <div class="language-home" id="languages"></div>
+          <div>
+            <h1>Hotel Orákulum</h1>
+            <p class="sub">149 okien, 149 pojmov z bezpečnosti AI. Za každý zvládnutý pojem sa v hoteli rozsvieti jedno okno.</p>
+          </div>
+          <div class="house" id="house"></div>
+        </div>
+      </section>
+      <div class="gobar">
+        <button class="cta" id="go"></button>
+      </div>
+
+      <section class="street">
+        <div>
+          <p id="storage" class="save-warning" role="alert" hidden></p>
+          <div class="tempo">
+            <span id="tempo-label" data-text="tempo">Koľko nových pojmov chceš za jednu zmenu?</span>
+            <div id="tempo" role="group" aria-labelledby="tempo-label"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band rules light">
+        <div class="in">
+          <div class="who">
+            <svg viewBox="-8 12 165 182" id="who" aria-hidden="true"></svg>
+            <div>
+              <h2 data-text="hello">Zoznám sa s Elemírom</h2>
+              <p class="intro">
+                <span data-text="intro">Pýtali sme si veľký jazykový model (LLM). Z personálneho nám poslali komorníka.</span><br>
+                <span data-text="badgeLabel">Na menovke má</span> <span class="name-badge" translate="no" dir="ltr">e<b>LL</b>e<b>M</b>ír</span>.<br>
+                <span data-text="greeting">„Stačí Elemír, prosím.“</span>
+              </p>
+            </div>
+          </div>
+          <div class="key">
+            <div>
+              <h3 data-text="trust">Verí každému papieriku.</h3>
+              <p data-text="trustStory">Riaditeľka mu prikázala, aby nikomu neukázal zoznam hostí. Potom prišiel e-mail, v ktorom ho niekto požiadal, aby mu ho poslal. Elemír poslúchol. Ako je to možné?</p>
+            </div>
+            <div>
+              <h3 data-text="keys">Čo nemá, to nepokazí.</h3>
+              <p data-text="keysStory">Ak má Elemír iba roznášať poštu, načo by mu bol kľúč od trezoru?</p>
+            </div>
+            <div>
+              <h3 data-text="lock">Zámok patrí na dvere, nie do jeho hlavy.</h3>
+              <p data-text="lockStory">Elemír vie, že nemá otvárať trezor. Pre istotu sme ho aj zamkli.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band modes">
+        <div class="in">
+          <h2 data-text="rooms">Tri miestnosti na precvičenie</h2>
+          <ul>
+            <li>
+              <button data-go="duels">
+                <strong data-text="duels">Dvojičky</strong>
+                <span data-text="duelsIntro">Ktorý z dvoch podobných pojmov lepšie vystihuje situáciu? Po každej odpovedi sa dozvieš prečo.</span>
+                <em id="m1"></em>
+              </button>
+            </li>
+            <li>
+              <button data-go="meeting">
+                <strong data-text="meeting">Porada</strong>
+                <span data-text="meetingIntro">Kolega niečo vyhlási. Použil pojem správne, alebo ho treba opraviť?</span>
+                <em id="m2"></em>
+              </button>
+            </li>
+            <li>
+              <button data-go="defence">
+                <strong data-text="defence">Obhajoba</strong>
+                <span data-text="defenceIntro">Vysvetli pojem vlastnými slovami a porovnaj svoju odpoveď so vzorovou. Ak chceš, môžeš o hodnotenie požiadať aj svojho AI asistenta.</span>
+                <em id="m3"></em>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="band dict light">
+        <div class="in">
+          <h2 data-text="dictionary">Slovník</h2>
+          <input id="q" type="search" placeholder="Hľadaj po slovensky alebo po anglicky" aria-label="Hľadať v slovníku" autocomplete="off">
+          <div id="list"></div>
+        </div>
+      </section>
+
+      <footer class="band foot">
+        <div class="in">
+          <div class="row">
+            <button id="install" hidden data-text="install">Nainštalovať aplikáciu</button>
+            <button id="export" data-text="export">Stiahnuť zálohu pokroku</button>
+            <input id="import" type="file" accept=".json,application/json">
+            <label for="import" data-text="import">Nahrať zálohu</label>
+            <span id="reset"></span>
+          </div>
+          <p id="backup" role="status"></p>
+          <p id="ios" hidden data-text="ios">Na iPhone otvor stránku v Safari. Ťukni na Zdieľať a potom na Pridať na plochu.</p>
+          <p data-text="privacy">Hotel ukladá tvoj pokrok v tomto prehliadači. Tvoje odpovede nikam neposiela. Ak ich vložíš do inej služby, tá ich spracuje podľa svojich pravidiel. Aplikácia nepoužíva cookies, nevyžaduje účet a nesleduje návštevnosť. GitHub Pages pri návšteve stránky zaznamenáva IP adresu.</p>
+          <p class="row" style="gap:0 24px">
+            <span>© 2026 <a href="https://www.linkedin.com/in/tomas-mico/" target="_blank" rel="noopener noreferrer" aria-label="Tomáš Mičo (LinkedIn, otvorí sa na novej karte)" style="display:inline-block;padding-block:11px;color:var(--lemon);text-underline-offset:3px">Tomáš Mičo (LinkedIn) <span aria-hidden="true">↗</span></a></span>
+            <span data-text="licence">Hotel Orákulum 1.1 · Licencia MIT</span>
+          </p>
+          <p data-text="legalDate">Informácie o akte o AI sú aktuálne k 24. decembru 2026.</p>
+        </div>
+      </footer>
+    </main>
+
+    <section id="view" class="light" role="dialog" aria-modal="true" aria-label="Cvičenie" tabindex="-1" hidden></section>
+    <div id="toast" role="status" hidden>
+      <span data-text="update">V hoteli je nová verzia.</span>
+      <button id="update" data-text="reload">Obnoviť</button>
+    </div>
+    <noscript>
+      <p style="padding:20px;color:#fff5e6">Hotel potrebuje zapnutý JavaScript. <span lang="en">Please enable JavaScript to play.</span></p>
+    </noscript>
+    <script src="catalogue.js"></script>
+    <script src="sk.js"></script>
+    <script src="en.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
