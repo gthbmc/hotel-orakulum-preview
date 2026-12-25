@@ -1,0 +1,27 @@
+@font-face {
+  font-family:Jost; font-weight:100 900; font-display:swap;
+  src:url(../fonts/jost-latin-wght-normal.woff2) format('woff2');
+}
+@font-face {
+  font-family:Jost; font-weight:100 900; font-display:swap;
+  src:url(../fonts/jost-latin-ext-wght-normal.woff2) format('woff2');
+  unicode-range:U+0100-02BA,U+02BD-02C5,U+02D0-02FF,U+1E00-1E9F,U+1EF2-1EFF;
+}
+* { box-sizing:border-box; min-width:0 }
+body {
+  margin:0; min-height:100vh; min-height:100svh; display:grid; place-items:center;
+  padding:clamp(12px,4vw,36px); background:#f7f1e7; color:#0a3b45;
+  font:400 clamp(18px,2.4vw,23px)/1.4 Jost,system-ui,sans-serif;
+}
+main { width:min(100%,800px) }
+h1 { margin:0; background:#0b3f4a; box-shadow:0 6px 24px #29172620 }
+img { display:block; width:100%; height:auto; color:#fff6e8; font-size:18px }
+div { padding-top:clamp(20px,4vw,32px); text-align:center }
+p { max-width:56ch; margin:0 auto 1em; text-wrap:balance; overflow-wrap:anywhere }
+a {
+  display:inline-flex; align-items:center; justify-content:center; gap:1em; max-width:100%;
+  color:#2b0f1d; background:#ffe27a; padding:.7em 1.4em; border-radius:12px;
+  font-weight:600; text-decoration:none; overflow-wrap:anywhere; line-height:1.28;
+}
+a:hover { background:#ffda50 }
+a:focus-visible { outline:3px solid #0b3f4a; outline-offset:3px }

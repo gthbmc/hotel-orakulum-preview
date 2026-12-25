@@ -63,7 +63,7 @@
 .aw-panel button { border-radius:8px; padding:9px 14px }
 .aw-panel button:disabled { opacity:.53; cursor:default }
 .aw-panel :where(button:hover:not(:disabled):not([aria-pressed=true]),summary:hover) { background:#e9e1d3 }
-.aw-tabs, .aw-keys, .aw-meta, .aw-actions, .aw-person, .aw-url, .aw-check {
+.aw-tabs, .aw-keys, .aw-meta, .aw-actions, .aw-person, .aw-url {
   display:flex; align-items:center; gap:9px;
 }
 .aw-tabs {
@@ -135,8 +135,6 @@
   background:#fffcf5;
 }
 .aw-person { margin-top:13px; flex-wrap:wrap; gap:7px 15px }
-.aw-check { min-height:44px; cursor:pointer }
-.aw-check input { accent-color:var(--ink); width:19px; height:19px; margin:0 }
 #aw-name {
   background:var(--light);
   color:var(--ink);
@@ -144,7 +142,7 @@
   font-size:17px;
   min-height:45px;
   padding:8px 13px;
-  flex:1 1 210px;
+  flex:1 1 290px;
   border-radius:8px;
   width:100%;
 }
@@ -154,15 +152,24 @@
 .aw-actions button { padding:12px; min-height:48px; flex:1 1 120px }
 .aw-actions [data-save] { border:1px solid #8a9e9c; background:var(--light) }
 .aw-actions button[data-share]:hover:not(:disabled) { background:#175d69 }
-.aw-url { justify-content:space-between; margin-top:5px; gap:0 7px; flex-wrap:wrap; font-size:14px }
-.aw-url span { color:#4c6163; padding-block:6px }
-.aw-url:has([data-share-pdf]:not([hidden])) span { order:1; width:100%; text-align:center; padding-top:0 }
-.aw-url button { padding:6px 0; gap:6px; min-height:44px }
+.aw-url { justify-content:center; margin-top:4px; gap:0 8px; flex-wrap:wrap; font-size:15px }
+.aw-url button { flex:1 1 125px; padding:6px 3px; gap:6px; min-height:44px }
 .aw-url svg { width:16px }
-.aw-fallback { background:var(--light); margin-top:12px; padding:14px; border-left:3px solid #b4813c }
-.aw-fallback button { padding:6px 0 }
-.aw-fallback span, .aw-status { font-size:15px; color:#634818 }
-.aw-fallback p { white-space:pre-line; margin-top:6px; user-select:text }
+.aw-choices { margin-top:10px; padding:8px 14px; background:var(--light); border:1px solid var(--line); border-radius:9px }
+.aw-choice { display:flex; flex-wrap:wrap; align-items:center; gap:0 10px; padding:4px 0 }
+.aw-choice:not([hidden]) + .aw-choice { border-top:1px solid var(--line) }
+.aw-choice strong { flex:1 0 165px; font-size:15px; font-weight:500; color:#506567 }
+.aw-choice button,.aw-choice a { padding:7px; gap:5px; min-height:44px; font-size:15px; color:var(--ink) }
+.aw-choice a { display:inline-flex; align-items:center; text-underline-offset:3px; font-weight:500 }
+.aw-choice a svg { width:14px; height:14px }
+.aw-choices small { display:block; font-size:14px; padding:0 0 6px; color:#4e6061 }
+.aw-status { font-size:15px; color:#634818; text-align:center }
+.aw-fallback p { background:var(--light); padding:10px; margin:0 0 6px; user-select:all }
+@media (max-width:620px) {
+  .aw-choice { justify-content:space-around; gap:0 4px }
+  .aw-choice strong { flex-basis:100% }
+  .aw-choice button,.aw-choice a { padding-inline:4px; font-size:14px; flex:1 1 112px; justify-content:center }
+}
 .aw-status:not(:empty) { padding-bottom:7px }
 .aw-locked, .aw-index { padding:var(--space); background:var(--light) }
 .aw-locked { margin:0 var(--space); border:1px solid var(--line); border-radius:9px }

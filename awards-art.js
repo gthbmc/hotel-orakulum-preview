@@ -5,7 +5,7 @@ window.HotelArt = (() => {
   const sans = 'Jost, system-ui, sans-serif', serif = 'Georgia, "Times New Roman", serif';
   const cream = '#fff6e8', gold = '#ebd19d';
   const roman = ['I', 'II', 'III', 'IV', 'V'];
-  const W = 1200, paper = 297 / 210;
+  const W = 1200, H = 630;
   const fonts = document.fonts && Promise.all([
     document.fonts.load('400 47px Limelight', 'Hotel Orákulum'),
     document.fonts.load('400 44px Jost', 'Abc ŽŤ'),
@@ -19,7 +19,7 @@ window.HotelArt = (() => {
 
   // Balance short headings. Reduce type for long translations and wrap even an
   // unbroken name without dropping any of its characters.
-  function fit(c, text, width, maxSize, maxLines, family = sans, weight = 400, tracking = 0) {
+  function fit(c, text, width, maxSize, maxLines, family = sans, weight = 400, tracking = 0, leading = 1.22) {
     const words = text.trim().split(/\s+/u);
     const measure = t => c.measureText(t).width;
     function wrap(limit) {
@@ -61,12 +61,12 @@ window.HotelArt = (() => {
       }
     }
     return {
-      height: size * (1 + 1.22 * (lines.length - 1)),
+      height: size * (1 + leading * (lines.length - 1)),
       paint(x, top, color, align = 'left') {
         face(c, size, family, weight, tracking);
         c.textAlign = align;
         c.fillStyle = color;
-        lines.forEach((s, i) => c.fillText(s, x, top + size * (.81 + 1.22 * i), width));
+        lines.forEach((s, i) => c.fillText(s, x, top + size * (.81 + leading * i), width));
       }
     };
   }
@@ -113,8 +113,7 @@ window.HotelArt = (() => {
         path.ellipse(+at('cx'), +at('cy'), +(at('r') || at('rx')), +(at('r') || at('ry')), 0, 0, 2 * Math.PI);
       }
       if (at('fill') !== 'none') {
-        c.fillStyle = kind === 'cert' && node.localName === 'ellipse'
-          ? (at('cy') === '136' ? '#eee4d3' : '#a69680') : at('fill') || '#000';
+        c.fillStyle = at('fill') || '#000';
         c.fill(path);
       }
       if (at('stroke')) {
@@ -129,68 +128,21 @@ window.HotelArt = (() => {
   }
 
   function heading(c, o) {
-    const cert = o.kind === 'cert', margin = cert ? 80 : 72, top = cert ? 62 : 58;
+    const margin = 72, top = 58;
     logo(c, margin, top, cream, 47);
     if (o.demo) fit(c, o.ui.demo.toLocaleUpperCase(o.lang), 360, 24, 1, sans, 500, .1)
       .paint(600, top + 8, gold, 'center');
     fit(c, roman[o.stage - 1] + ' / V', 180, 32, 1, serif, 400, .065)
       .paint(W - margin, top + 5, gold, 'right');
-    return fit(c, o.ui.cert.toLocaleUpperCase(o.lang), cert ? 1000 : 930, 23, 1, sans, 500, .155);
+    return fit(c, o.ui.cert.toLocaleUpperCase(o.lang), 930, 23, 1, sans, 500, .155);
   }
 
   function certificate(c, o, h) {
-    // The top edge of the paper echoes the arch of a hotel window.
-    const sky = c.createLinearGradient(0, 0, 0, 325);
-    sky.addColorStop(0, '#0b3d46');
-    sky.addColorStop(.52, '#105457');
-    sky.addColorStop(1, '#3c8884');
-    c.fillStyle = sky;
-    c.fillRect(0, 0, W, h);
-    const paper = c.createLinearGradient(0, 196, 0, 350);
-    paper.addColorStop(0, '#eff6f1');
-    paper.addColorStop(1, '#fffefa');
-    c.fillStyle = paper;
-    c.beginPath();
-    c.moveTo(0, h);
-    c.lineTo(0, 322);
-    c.bezierCurveTo(266, 146, 934, 146, W, 322);
-    c.lineTo(W, h);
-    c.fill();
-    c.strokeStyle = '#e2c289';
-    c.lineWidth = 1.7;
-    c.stroke(new Path2D('M0 306C266 135 934 135 1200 306'));
-
-    c.strokeStyle = '#c9a76e';
-    c.lineWidth = 1.5;
-    c.strokeRect(26, 26, W - 52, h - 52);
-    const caption = heading(c, o);
-    const name = o.name || '··················';
-    let who = fit(c, name, 1000, 88, 2, serif, 400, -.025);
-    if (who.height > 76 * 2.22) who = fit(c, name, 1000, 76, 2, serif, 400, -.025);
-    const title = fit(c, o.title, 890, 44, 2, sans, 450);
-    // Keep multi-line names and course titles on the light part of the page.
-    const spacing = Math.min(108, 360 - caption.height - who.height - title.height);
-    const start = 455 - (caption.height + spacing + who.height + title.height) / 2;
-    caption.paint(600, start, '#805727', 'center');
-    const y = start + caption.height + spacing * .43;
-    who.paint(600, y, '#0b4046', 'center');
-    c.save();
-    c.translate(600, y + who.height + spacing * .27);
-    c.lineWidth = 1.8;
-    c.strokeStyle = '#b29054';
-    c.stroke(new Path2D('M-80 4H-35V0H-19V-4H19V0H35V4H80'));
-    c.restore();
-    title.paint(600, y + who.height + spacing * .57, '#10494c', 'center');
-    fit(c, o.ui.date + ' · ' + o.date, 815, 26, 1).paint(80, h - 105, '#465f60');
-    attendant(c, o, 954, h - 27, 164);
-  }
-
-  function card(c, o, h) {
     c.fillStyle = '#0b3f4a';
     c.fillRect(0, 0, W, h);
     const caption = heading(c, o);
     const course = fit(c, o.title, 966, 68, 2, serif, 400, -.022);
-    const signature = o.name && fit(c, o.name, 805, 41, 2, sans, 450);
+    const signature = o.name && fit(c, o.name, 805, 41, 2, sans, 450, 0, 1.32);
     const height = caption.height + 26 + course.height + (signature ? 23 + signature.height : 0);
     const y = 327 - height / 2;
     caption.paint(72, y, '#edd099');
@@ -198,7 +150,7 @@ window.HotelArt = (() => {
     if (signature) signature.paint(72, y + height - signature.height, '#f6e5c4');
     c.fillStyle = '#e0c58f80';
     c.fillRect(72, 507, 792, 1.5);
-    fit(c, o.date, 377, 26, 1).paint(72, 542, '#e3e5df');
+    fit(c, o.date || o.key, 380, 26, 1).paint(72, 542, '#e3e5df');
     fit(c, o.brand, 390, 26, 1).paint(864, 542, '#e3e5df', 'right');
     attendant(c, o, 945, h, 196);
   }
@@ -284,20 +236,19 @@ window.HotelArt = (() => {
     await fonts;
     if (latest.get(canvas) !== options) return;
     latest.delete(canvas);
-    const cert = options.kind === 'cert';
-    const height = cert ? W / paper : 630, scale = cert ? 2 : 1.5;
+    const scale = options.cover ? 1 : options.kind === 'cert' ? 2 : 1.5;
     canvas.width = W * scale;
-    canvas.height = Math.round(height * scale);
+    canvas.height = H * scale;
     const c = canvas.getContext('2d', { alpha: false });
-    c.scale(scale, canvas.height / height);
-    if (cert) certificate(c, options, height);
-    else if (options.kind === 'card') card(c, options, height);
-    else game(c, options, height);
+    c.scale(scale, scale);
+    if (options.kind === 'cert') certificate(c, options, H);
+    else game(c, options, H);
   }
 
-  // One A4 page with a full-bleed JPEG. The page uses the browser's actual
+  // Match the PDF page to the certificate without stretching or cropping it. The page uses the browser's actual
   // typography, including fallback scripts and accented names, also offline.
   function pdf(image, width, height) {
+    const pageWidth = 841.89, pageHeight = (pageWidth * height / width).toFixed(2);
     const chunks = [], offsets = [0];
     let length = 0;
     function write(part) {
@@ -317,9 +268,9 @@ window.HotelArt = (() => {
     write('%PDF-1.4\n');
     object(1, '/Type /Catalog /Pages 2 0 R');
     object(2, '/Type /Pages /Kids [3 0 R] /Count 1');
-    object(3, '/Type /Page /Parent 2 0 R /MediaBox [0 0 841.89 595.28] ' +
+    object(3, '/Type /Page /Parent 2 0 R /MediaBox [0 0 ' + pageWidth + ' ' + pageHeight + '] ' +
       '/Resources << /XObject << /Art 5 0 R >> >> /Contents 4 0 R');
-    const paint = 'q 841.89 0 0 595.28 0 0 cm /Art Do Q';
+    const paint = 'q ' + pageWidth + ' 0 0 ' + pageHeight + ' 0 0 cm /Art Do Q';
     object(4, '/Length ' + paint.length, paint);
     object(5, '/Type /XObject /Subtype /Image /ColorSpace /DeviceRGB /BitsPerComponent 8 ' +
       '/Width ' + width + ' /Height ' + height + ' /Filter /DCTDecode /Length ' + image.size, image);
