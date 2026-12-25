@@ -2,7 +2,9 @@ window.HotelAwards = function createAwards({view, show, elemir, litOnce, escapeH
   const brand = 'moderndpo.eu/hotel';
   const previewRoot = 'https://gthbmc.github.io/hotel-orakulum-preview/';
   const preview = location.href.startsWith(previewRoot) || ['localhost','127.0.0.1','[::1]'].includes(location.hostname);
-  const shareRoot = preview ? previewRoot + 'share/' : 'https://' + brand + '/';
+  // Keep the game and its share pages together, even under a project subpath.
+  // The host check above only controls access to the demo certificates.
+  const shareRoot = new URL('share/', location.protocol === 'file:' ? previewRoot : location.href);
   const stages = [[1,2], [3,4], [5,6,7], [8,9], [10,11]];
   const groups = stages.map(group => group.flatMap(n => HOTEL.floors[n - 1].ids));
   const metals = ['#ca8959','#9cabb8','#d59f2a','#b0cdd1','#f0c66c'];
@@ -125,7 +127,7 @@ window.HotelAwards = function createAwards({view, show, elemir, litOnce, escapeH
 
   // This action never receives the certificate, the player's name or their progress.
   function bindGameLink(u) {
-    const url = shareRoot + context().language + '/game/';
+    const url = new URL(context().language + '/', shareRoot).href;
     const link = $('.aw-link'), status = $('.aw-status');
     $('[data-share-game]').onclick = async () => {
       link.hidden = true;
