@@ -1,5 +1,4 @@
-// The same canvas is displayed, downloaded and shared. No name or artwork leaves
-// the browser when a preview is rendered.
+// The image is rendered and saved locally. Only the game URL can be shared.
 window.HotelArt = (() => {
   'use strict';
   const sans = 'Jost, system-ui, sans-serif', serif = 'Georgia, "Times New Roman", serif';
@@ -80,7 +79,7 @@ window.HotelArt = (() => {
   }
 
   // Reuse the game's Elemír vector primitives directly. This keeps fine lines
-  // sharp in the PDF and avoids any SVG image decode or external requests.
+  // sharp in the saved image and avoids external requests.
   function attendant(c, { character, color, kind }, x, bottom, width) {
     if (!character) return;
     const figure = new DOMParser().parseFromString(
@@ -245,49 +244,5 @@ window.HotelArt = (() => {
     else game(c, options, H);
   }
 
-  // Match the PDF page to the certificate without stretching or cropping it. The page uses the browser's actual
-  // typography, including fallback scripts and accented names, also offline.
-  function pdf(image, width, height) {
-    const pageWidth = 841.89, pageHeight = (pageWidth * height / width).toFixed(2);
-    const chunks = [], offsets = [0];
-    let length = 0;
-    function write(part) {
-      chunks.push(part);
-      length += typeof part === 'string' ? part.length : part.size; // All syntax is ASCII.
-    }
-    function object(id, content, stream) {
-      offsets[id] = length;
-      write(id + ' 0 obj\n<< ' + content + ' >>\n');
-      if (stream) {
-        write('stream\n');
-        write(stream);
-        write('\nendstream\n');
-      }
-      write('endobj\n');
-    }
-    write('%PDF-1.4\n');
-    object(1, '/Type /Catalog /Pages 2 0 R');
-    object(2, '/Type /Pages /Kids [3 0 R] /Count 1');
-    object(3, '/Type /Page /Parent 2 0 R /MediaBox [0 0 ' + pageWidth + ' ' + pageHeight + '] ' +
-      '/Resources << /XObject << /Art 5 0 R >> >> /Contents 4 0 R');
-    const paint = 'q ' + pageWidth + ' 0 0 ' + pageHeight + ' 0 0 cm /Art Do Q';
-    object(4, '/Length ' + paint.length, paint);
-    object(5, '/Type /XObject /Subtype /Image /ColorSpace /DeviceRGB /BitsPerComponent 8 ' +
-      '/Width ' + width + ' /Height ' + height + ' /Filter /DCTDecode /Length ' + image.size, image);
-    const start = length;
-    write('xref\n0 6\n0000000000 65535 f \n');
-    for (const offset of offsets.slice(1)) write(String(offset).padStart(10, '0') + ' 00000 n \n');
-    write('trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n' + start + '\n%%EOF\n');
-    return new Blob(chunks, { type: 'application/pdf' });
-  }
-
-  async function file(canvas, kind, filename) {
-    const cert = kind === 'cert', { width, height } = canvas;
-    const image = await new Promise(resolve => canvas.toBlob(resolve, cert ? 'image/jpeg' : 'image/png', .97));
-    if (!image || (cert && image.type !== 'image/jpeg')) throw Error('export');
-    const blob = cert ? pdf(image, width, height) : image;
-    return new File([blob], filename + (cert ? '.pdf' : '.png'), { type: blob.type });
-  }
-
-  return { draw, file };
+  return { draw };
 })();

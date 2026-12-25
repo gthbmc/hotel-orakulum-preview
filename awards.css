@@ -63,19 +63,18 @@
 .aw-panel button { border-radius:8px; padding:9px 14px }
 .aw-panel button:disabled { opacity:.53; cursor:default }
 .aw-panel :where(button:hover:not(:disabled):not([aria-pressed=true]),summary:hover) { background:#e9e1d3 }
-.aw-tabs, .aw-keys, .aw-meta, .aw-actions, .aw-person, .aw-url {
+.aw-keys, .aw-meta, .aw-actions, .aw-person {
   display:flex; align-items:center; gap:9px;
 }
 .aw-tabs {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
   background:var(--paper);
   padding:6px 9px;
   gap:4px;
-  justify-content:center;
-  flex-wrap:wrap;
 }
-.aw-tabs button { overflow-wrap:normal; flex-shrink:0; max-width:100% }
-.aw-panel .aw-tabs [aria-pressed=true], .aw-panel button[data-share],
-.aw-panel .aw-meta [aria-pressed=true] {
+.aw-panel .aw-tabs [aria-pressed=true],
+.aw-panel .aw-meta [aria-pressed=true], .aw-actions button[data-save] {
   background:var(--sky);
   color:var(--paper);
 }
@@ -150,27 +149,12 @@
 #aw-privacy { flex:1 1 240px; color:#4e6061; font-size:14px }
 .aw-actions { margin-top:14px; align-items:stretch; flex-wrap:wrap }
 .aw-actions button { padding:12px; min-height:48px; flex:1 1 120px }
-.aw-actions [data-save] { border:1px solid #8a9e9c; background:var(--light) }
-.aw-actions button[data-share]:hover:not(:disabled) { background:#175d69 }
-.aw-url { justify-content:center; margin-top:4px; gap:0 8px; flex-wrap:wrap; font-size:15px }
-.aw-url button { flex:1 1 125px; padding:6px 3px; gap:6px; min-height:44px }
-.aw-url svg { width:16px }
-.aw-choices { margin-top:10px; padding:8px 14px; background:var(--light); border:1px solid var(--line); border-radius:9px }
-.aw-choice { display:flex; flex-wrap:wrap; align-items:center; gap:0 10px; padding:4px 0 }
-.aw-choice:not([hidden]) + .aw-choice { border-top:1px solid var(--line) }
-.aw-choice strong { flex:1 0 165px; font-size:15px; font-weight:500; color:#506567 }
-.aw-choice button,.aw-choice a { padding:7px; gap:5px; min-height:44px; font-size:15px; color:var(--ink) }
-.aw-choice a { display:inline-flex; align-items:center; text-underline-offset:3px; font-weight:500 }
-.aw-choice a svg { width:14px; height:14px }
-.aw-choices small { display:block; font-size:14px; padding:0 0 6px; color:#4e6061 }
+.aw-actions button[data-save]:hover:not(:disabled) { background:#175d69 }
+.aw-actions button[data-share-game] { border:1px solid #8a9e9c; background:var(--light) }
+.aw-actions button[data-share-game]:hover { background:#e9e1d3 }
 .aw-status { font-size:15px; color:#634818; text-align:center }
-.aw-fallback p { background:var(--light); padding:10px; margin:0 0 6px; user-select:all }
-@media (max-width:620px) {
-  .aw-choice { justify-content:space-around; gap:0 4px }
-  .aw-choice strong { flex-basis:100% }
-  .aw-choice button,.aw-choice a { padding-inline:4px; font-size:14px; flex:1 1 112px; justify-content:center }
-}
-.aw-status:not(:empty) { padding-bottom:7px }
+.aw-status:not(:empty) { margin-top:9px }
+.aw-link { background:var(--light); padding:10px; text-align:center; user-select:all; margin:9px 0 0 }
 .aw-locked, .aw-index { padding:var(--space); background:var(--light) }
 .aw-locked { margin:0 var(--space); border:1px solid var(--line); border-radius:9px }
 .aw-locked > div:first-child, .aw-count { display:flex; align-items:center; gap:9px; color:#705022; font-size:15px }
@@ -193,25 +177,23 @@
 .aw-index li span { flex:1 1 204px }
 .aw-index li span + span { font-size:15px; color:#506567 }
 @media (max-width:660px) {
+  .aw-tabs button { padding:7px 5px; font-size:15px }
   .aw-keys b { display:block }
   .aw-keys .aw-key { height:35px; width:19px }
   .aw-keys button { font-size:14px; padding-block:10px 7px }
   .aw-keys span { display:none }
   .aw-keys svg:last-child { width:12px; height:12px; right:6%; top:8px }
-  .aw-tabs button { padding:7px 9px; font-size:15px }
 }
 @media (max-width:395px) {
-  .aw-tabs button { padding-inline:5px; font-size:14px }
+  .aw-tabs button { font-size:14px }
   .aw-meta { font-size:14px }
   .aw-meta button { padding-inline:9px; gap:5px }
   .aw-actions button { padding-inline:8px; font-size:15px }
   #award-entry button { padding-inline:12px; font-size:14px }
 }
-@media (max-width:350px) {
-  .aw-actions button { flex-basis:100% }
-}
-@media (max-width:470px) {
-  .aw-tabs [data-kind=game] { flex:0 1 auto; min-width:min-content }
+@media (max-width:360px) {
+  .aw-actions button { padding-inline:5px; gap:5px }
+  .aw-actions svg { display:none }
 }
 @media (min-width:820px) {
   .aw-panel { padding-top:18px }
