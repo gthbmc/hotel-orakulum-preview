@@ -129,8 +129,6 @@ window.HotelArt = (() => {
   function heading(c, o) {
     const margin = 72, top = 58;
     logo(c, margin, top, cream, 47);
-    if (o.demo) fit(c, o.ui.demo.toLocaleUpperCase(o.lang), 360, 24, 1, sans, 500, .1)
-      .paint(600, top + 8, gold, 'center');
     fit(c, roman[o.stage - 1] + ' / V', 180, 32, 1, serif, 400, .065)
       .paint(W - margin, top + 5, gold, 'right');
     return fit(c, o.ui.cert.toLocaleUpperCase(o.lang), 930, 23, 1, sans, 500, .155);

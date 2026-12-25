@@ -164,8 +164,9 @@ window.HotelAwards = function createAwards({view, show, elemir, litOnce, escapeH
     const status = $('.aw-status'), retry = $('[data-retry]');
     const title = game ? 'Hotel Orákulum' : u.t[i];
     const date = new Intl.DateTimeFormat(pack.locale, {day:'numeric', month:'long', year:'numeric'}).format(s.date);
-    const filename = ['hotel-orakulum', game ? '' : s.demo ? 'demo' : '', game ? '' : i === 5 ? 'I-V' : roman[i], lang, game ? '' : 'cert'].filter(Boolean).join('-') + '.png';
-    const options = {kind, title, stage: j + 1, date, ui:u, lang, brand, demo:s.demo && !game,
+    const filename = game ? `hotel-orakulum-${lang}.png` :
+      `hotel-orakulum-${i === 5 ? 'I-V' : roman[i]}-${lang}-cert.png`;
+    const options = {kind, title, stage: j + 1, date, ui:u, lang, brand,
       color:metals[j], character: elemir('key', game ? 'ok' : undefined)};
     let revision = 0, timer, image;
     function prepare(delay = 0) {
