@@ -67,8 +67,9 @@
       history.replaceState(history.state, '', url.href);
     } catch {}
   }
+  const languageList = Object.entries(languages).sort((a, b) => a[1].name.localeCompare(b[1].name, 'en'));
   function languageMenu() {
-    const options = Object.entries(languages).map(([code, lang]) =>
+    const options = languageList.map(([code, lang]) =>
       `<option lang="${code}" value="${code}"${code === language ? ' selected' : ''}>${lang.name}</option>`
     ).join('');
     return `<label class="language-switch">
@@ -324,13 +325,16 @@
 
   const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
     .replace(/ł/g, 'l').replace(/ß/g, 'ss').replace(/ς/g, 'σ').replace(/œ/g, 'oe')
+    .replace(/ø/g, 'o').replace(/æ/g, 'ae').replace(/đ/g, 'd').replace(/ħ/g, 'h')
     .replace(/[’‘ʼ]/g, "'").replace(/[-‑–\s]+/g, ' ').trim();
 
   const index = termIds.map(id => {
     const texts = Object.values(languages).map(lang => lang.terms[id]);
+    const names = [HOTEL.terms[id].en, ...texts.map(t => t.label).filter(Boolean)];
     return {
       id,
-      names: [HOTEL.terms[id].en, ...texts.map(t => t.label).filter(Boolean)].map(normalize),
+      names: names.map(normalize),
+      abbreviations: new Set(names.join(' ').match(/\p{Lu}{2,}/gu)),
       aliases: Object.values(languages).map(l => normalize(l.aliases[id] || '')),
       definitions: texts.map(t => normalize(t.d)),
       examples: texts.map(t => normalize([t.c, t.u, t.s].join(' ')))
@@ -340,11 +344,20 @@
   function showDictionary() {
     const q = normalize($('#q').value);
     if (q) {
-      const acronym = ['ai', 'ia', 'ki', 'mi', 'si', 'τν', 'ml', 'api', 'llm', 'rag', 'dp', 'mcp', 'a2a'].includes(q);
+      const acronym = ['ai', 'ia', 'ki', 'mi', 'si', 'τν', 'ии', 'ui', 'di', 'is', 'ti', 'ml', 'api', 'llm', 'rag', 'dp', 'mcp', 'a2a'].includes(q);
       const word = acronym && new RegExp(`(?:^|[^\\p{L}\\p{N}])${q}(?![\\p{L}\\p{N}])`, 'u');
       const contains = s => word ? word.test(s) : s.includes(q);
-      const score = row => row.names.includes(q) ? 5 : row.names.some(contains) ? 4 :
-        row.aliases.some(contains) ? 3 : row.definitions.some(contains) ? 2 : row.examples.some(contains) ? 1 : 0;
+      const score = row => {
+        if (row.names.includes(q)) return 5;
+        if (acronym && q.length === 2) {
+          if (row.id === q || row.abbreviations.has(q.toUpperCase())) return 4;
+          return row.aliases.some(contains) ? 3 : 0;
+        }
+        if (row.names.some(contains)) return 4;
+        if (row.aliases.some(contains)) return 3;
+        if (row.definitions.some(contains)) return 2;
+        return row.examples.some(contains) ? 1 : 0;
+      };
       const matches = index.map(row => ({ id: row.id, n: score(row) })).filter(r => r.n).sort((a, b) => b.n - a.n);
       $('#list').innerHTML = matches.length
         ? matches.map(row => termDetails(terms[row.id])).join('')

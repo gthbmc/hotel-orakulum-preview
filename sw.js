@@ -1,10 +1,17 @@
-const VERSION = 'orakulum-1.1.3';
+const VERSION = 'orakulum-1.1.4';
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'catalogue.js', 'sk.js', 'en.js', 'cs.js',
   'de.js', 'pl.js', 'fr.js', 'es.js', 'hu.js', 'it.js', 'el.js',
+  'bg.js', 'da.js', 'et.js', 'fi.js', 'hr.js', 'ga.js', 'lt.js',
+  'lv.js', 'mt.js', 'nl.js', 'pt.js', 'ro.js', 'sl.js', 'sv.js',
   'manifest.webmanifest', 'manifest-en.webmanifest', 'manifest-cs.webmanifest',
   'manifest-de.webmanifest', 'manifest-pl.webmanifest', 'manifest-fr.webmanifest',
   'manifest-es.webmanifest', 'manifest-hu.webmanifest', 'manifest-it.webmanifest',
   'manifest-el.webmanifest',
+  'manifest-bg.webmanifest', 'manifest-da.webmanifest', 'manifest-et.webmanifest',
+  'manifest-fi.webmanifest', 'manifest-hr.webmanifest', 'manifest-ga.webmanifest',
+  'manifest-lt.webmanifest', 'manifest-lv.webmanifest', 'manifest-mt.webmanifest',
+  'manifest-nl.webmanifest', 'manifest-pt.webmanifest', 'manifest-ro.webmanifest',
+  'manifest-sl.webmanifest', 'manifest-sv.webmanifest',
   'fonts/jost-latin-wght-normal.woff2', 'fonts/jost-latin-ext-wght-normal.woff2',
   'fonts/limelight-latin-400-normal.woff2', 'fonts/limelight-latin-ext-400-normal.woff2',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png'];

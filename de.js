@@ -26,7 +26,7 @@ window.HOTEL.languages.de = {
     "defence": "Selbst erklären",
     "defenceIntro": "Erkläre einen Begriff mit eigenen Worten und vergleiche deine Antwort mit einem Beispiel. Du kannst auch deinen KI-Assistenten um Feedback bitten.",
     "dictionary": "Glossar",
-    "search": "In 10 Sprachen suchen",
+    "search": "In 24 Sprachen suchen",
     "searchLabel": "Glossar durchsuchen",
     "install": "App installieren",
     "export": "Fortschritt sichern",

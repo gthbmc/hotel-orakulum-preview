@@ -26,7 +26,7 @@ window.HOTEL.languages.hu = {
     "defence": "Magyarázd el!",
     "defenceIntro": "Fogalmazd meg a saját szavaiddal, mit jelent egy fogalom, majd vesd össze a mintaválasszal. A saját MI-asszisztensed véleményét is kikérheted.",
     "dictionary": "Fogalomtár",
-    "search": "Keresés 10 nyelven",
+    "search": "Keresés 24 nyelven",
     "searchLabel": "Keresés a fogalomtárban",
     "install": "Az alkalmazás telepítése",
     "export": "Biztonsági mentés készítése",

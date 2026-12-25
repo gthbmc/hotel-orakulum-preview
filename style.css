@@ -991,15 +991,15 @@ textarea {
   hyphens: auto;
 }
 
-html[lang="el"] body, html[lang="el"] h2 {
+html:is([lang="el"], [lang="bg"]) body, html:is([lang="el"], [lang="bg"]) h2 {
   font-family: system-ui, sans-serif;
 }
 
-html[lang="el"] h2 {
+html:is([lang="el"], [lang="bg"]) h2 {
   font-weight: 700;
 }
 
-html[lang="el"] .name-badge, html[lang="el"] [lang="en"] {
+html:is([lang="el"], [lang="bg"]) .name-badge, html:is([lang="el"], [lang="bg"]) [lang="en"] {
   font-family: Jost, system-ui, sans-serif;
 }
 

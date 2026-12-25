@@ -1,0 +1,35 @@
+{
+  "id": "./",
+  "name": "Hotel Orákulum",
+  "short_name": "Orákulum",
+  "description": "Descobre 149 conceitos de segurança da IA com o Elemír, o mordomo do hotel. Quantas janelas consegues iluminar?",
+  "lang": "pt",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d4655",
+  "theme_color": "#0d4655",
+  "categories": [
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
