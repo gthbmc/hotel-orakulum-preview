@@ -129,7 +129,7 @@ window.HotelArt = (() => {
   }
 
   function heading(c, o) {
-    const cert = o.kind === 'cert', margin = cert ? 80 : 72, top = cert ? 77 : 58;
+    const cert = o.kind === 'cert', margin = cert ? 80 : 72, top = cert ? 62 : 58;
     logo(c, margin, top, cream, 47);
     if (o.demo) fit(c, o.ui.demo.toLocaleUpperCase(o.lang), 360, 24, 1, sans, 500, .1)
       .paint(600, top + 8, gold, 'center');
@@ -139,42 +139,50 @@ window.HotelArt = (() => {
   }
 
   function certificate(c, o, h) {
-    // The stepped lines borrow their proportions from the hotel's roof.
-    const wall = c.createLinearGradient(0, 0, 0, h);
-    wall.addColorStop(0, '#0a3e45');
-    wall.addColorStop(.55, '#10514f');
-    wall.addColorStop(1, '#083a40');
-    c.fillStyle = wall;
+    // The top edge of the paper echoes the arch of a hotel window.
+    const sky = c.createLinearGradient(0, 0, 0, 325);
+    sky.addColorStop(0, '#0b3d46');
+    sky.addColorStop(.52, '#105457');
+    sky.addColorStop(1, '#3c8884');
+    c.fillStyle = sky;
     c.fillRect(0, 0, W, h);
-    c.strokeStyle = '#d8ba80';
+    const paper = c.createLinearGradient(0, 196, 0, 350);
+    paper.addColorStop(0, '#eff6f1');
+    paper.addColorStop(1, '#fffefa');
+    c.fillStyle = paper;
+    c.beginPath();
+    c.moveTo(0, h);
+    c.lineTo(0, 322);
+    c.bezierCurveTo(266, 146, 934, 146, W, 322);
+    c.lineTo(W, h);
+    c.fill();
+    c.strokeStyle = '#e2c289';
     c.lineWidth = 1.7;
-    c.strokeRect(29, 29, W - 58, h - 58);
-    c.lineWidth = 1.25;
-    c.strokeStyle = '#d8ba8099';
-    for (const x of [0, W]) for (const y of [0, h]) {
-      c.save();
-      c.translate(x, y);
-      c.scale(x ? -1 : 1, y ? -1 : 1);
-      c.stroke(new Path2D('M29 96H42V61H61V42H96V29'));
-      c.restore();
-    }
+    c.stroke(new Path2D('M0 306C266 135 934 135 1200 306'));
 
+    c.strokeStyle = '#c9a76e';
+    c.lineWidth = 1.5;
+    c.strokeRect(26, 26, W - 52, h - 52);
     const caption = heading(c, o);
-    const who = fit(c, o.name || '··················', 1000, 90, 2, serif, 400, -.025);
-    const title = fit(c, o.title, 900, 45, 2, sans, 450);
-    const start = 412 - (caption.height + 48 + who.height + 61 + title.height) / 2;
-    caption.paint(600, start, '#f1d198', 'center');
-    const y = start + caption.height + 48;
-    who.paint(600, y, cream, 'center');
+    const name = o.name || '··················';
+    let who = fit(c, name, 1000, 88, 2, serif, 400, -.025);
+    if (who.height > 76 * 2.22) who = fit(c, name, 1000, 76, 2, serif, 400, -.025);
+    const title = fit(c, o.title, 890, 44, 2, sans, 450);
+    // Keep multi-line names and course titles on the light part of the page.
+    const spacing = Math.min(108, 360 - caption.height - who.height - title.height);
+    const start = 455 - (caption.height + spacing + who.height + title.height) / 2;
+    caption.paint(600, start, '#805727', 'center');
+    const y = start + caption.height + spacing * .43;
+    who.paint(600, y, '#0b4046', 'center');
     c.save();
-    c.translate(600, y + who.height + 28);
+    c.translate(600, y + who.height + spacing * .27);
     c.lineWidth = 1.8;
-    c.strokeStyle = '#dfbe81';
+    c.strokeStyle = '#b29054';
     c.stroke(new Path2D('M-80 4H-35V0H-19V-4H19V0H35V4H80'));
     c.restore();
-    title.paint(600, y + who.height + 61, cream, 'center');
-    fit(c, o.ui.date + ' · ' + o.date, 815, 26, 1).paint(80, h - 109, '#efe6d2');
-    attendant(c, o, 928, h - 30, 166);
+    title.paint(600, y + who.height + spacing * .57, '#10494c', 'center');
+    fit(c, o.ui.date + ' · ' + o.date, 815, 26, 1).paint(80, h - 105, '#465f60');
+    attendant(c, o, 954, h - 27, 164);
   }
 
   function card(c, o, h) {
