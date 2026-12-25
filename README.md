@@ -73,7 +73,7 @@ Hra nevyžaduje účet, nepoužívá cookies ani analytiku a tvoje odpovědi nik
 
 </details>
 
-## Komorník, ktorý verí každému papieriku
+## Komorník, ktorý verí každému
 
 Riaditeľka hotela prikázala Elemírovi, aby nikomu neukázal zoznam hostí. Ráno mu príde e-mail s prosbou, aby ho poslal. Elemír zoznam pošle.
 
@@ -96,7 +96,7 @@ Keby niekto nadiktoval pokyn priamo asistentovi v chate, išlo by o *priame* vlo
 
 </details>
 
-## Prvá zmena
+## Prvá šichta
 
 [Otvor hru](https://gthbmc.github.io/hotel-orakulum-preview/?lang=sk), vyber si tempo **5, 8 alebo 12 nových pojmov** a stlač **Vojsť do hotela**. Začni v Akadémii komorníkov alebo si vyber poschodie, ktoré ťa zaujíma. K náročnejším pojmom sa hra časom vráti.
 
@@ -104,7 +104,7 @@ Jazyk môžeš zmeniť cez ikonu glóbusu aj uprostred otázky. Pokrok ti zostan
 
 Ak si potrebuješ len rýchlo overiť význam slova, v slovníku na hlavnej stránke môžeš hľadať v 22 jazykoch.
 
-| Kam zájsť po zmene | Čo si vyskúšaš |
+| Kam zájsť po šichte | Čo si vyskúšaš |
 | --- | --- |
 | **Dvojičky** | Ktorý z dvoch podobných pojmov lepšie vystihuje situáciu? |
 | **Porada** | Kolega sa ozve na porade. Použil správny pojem, alebo ho opravíš? |
