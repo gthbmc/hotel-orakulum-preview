@@ -291,7 +291,7 @@ window.HOTEL.languages.pl = {
     },
     "model": {
       "label": "Model",
-      "s": "Pod szklanym kloszem spoczywa głowa Elemíra. Już odpowiada na pytania. Na miejscu hotelu wciąż zieje dziura w ziemi.",
+      "s": "Jeszcze przed otwarciem hotelu Elemír umie podzielić listy na rezerwacje i skargi. Do poczty nie ma jeszcze dostępu, a w recepcji nie ma nawet biurka.",
       "d": "Część systemu AI, która wykorzystuje to, czego nauczyła się na przykładach. Może choćby przeczytać e-mail i ocenić, na ile prawdopodobne jest, że to spam.",
       "c": "Dostawca przekazał nam część programu, która nauczyła się odróżniać skargę od pochwały. Aplikację musimy jeszcze zbudować. Co dostaliśmy?",
       "u": "Ten sam model może w jednej aplikacji pisać wstępne wersje odpowiedzi, a w drugiej sortować pocztę."
@@ -305,7 +305,7 @@ window.HOTEL.languages.pl = {
     },
     "weights": {
       "label": "Parametry (wagi)",
-      "s": "W głowie Elemíra są miliardy śrubek. Jeśli wiesz, o ile przekręcić każdą z nich, możesz ustawić drugiego Elemíra identycznie.",
+      "s": "W głowie Elemíra są miliardy śrubek. Jeśli masz plany jego głowy i wiesz, jak ustawiona jest każda śrubka, możesz zbudować drugiego Elemíra.",
       "d": "Liczby wewnątrz modelu, które nabierają określonych wartości podczas treningu. Wpływają choćby na to, jakie słowo model wybierze jako następne.",
       "c": "Wyciekł plik z miliardami liczb. Ich wartości zmieniały się po trochu w miarę uczenia się modelu. Co konkretnie wyciekło?",
       "u": "Ktoś, kto zdobędzie nasze wagi i zna budowę modelu, może go skopiować."
@@ -375,9 +375,9 @@ window.HOTEL.languages.pl = {
     },
     "emb": {
       "label": "Reprezentacja wektorowa",
-      "s": "Dla Elemíra każde zdanie ma zapach, który da się opisać liczbami. „Nie pamiętam hasła” i „Nie mogę się zalogować” pachną zaskakująco podobnie.",
-      "d": "Wektor, czyli lista liczb opisująca cechy tekstu lub obrazu. Porównując wektory, wyszukiwarka może znaleźć fragmenty o podobnym znaczeniu.",
-      "c": "Wyszukiwarka znajduje właściwy artykuł, choć nie ma w nim ani słowa z twojego pytania. Jak nazywamy listę liczb, która oddaje sens pytania?",
+      "s": "Wyobraź sobie mapę, na której każde zdanie ma swoje współrzędne. „Nie pamiętam hasła” i „Nie mogę się zalogować” pewnie leżą blisko siebie. „Lodówka się zepsuła” leży daleko od obu.",
+      "d": "Lista liczb (wektor), którą model tworzy, żeby opisać cechy tekstu, obrazu lub innej treści. Podobne wektory mogą wskazywać na podobne znaczenie.",
+      "c": "Gość pyta, do której godziny musi opuścić pokój. Żeby znaleźć w regulaminie fragment o wymeldowaniu, model zamienia pytanie na listę liczb. Jak nazywa się taka lista?",
       "u": "Zamiana tekstu na liczby nie gwarantuje anonimowości. Czasem da się odzyskać część tekstu z jego reprezentacji wektorowej."
     },
     "ft": {
@@ -385,7 +385,7 @@ window.HOTEL.languages.pl = {
       "s": "„Śniadanie podajemy do dziesiątej” – mawiał Elemír. Przez tydzień uczył się na wzorach pism z kancelarii prawnej. Teraz oznajmia gościom: „Z wybiciem godziny dziesiątej wygasa państwa prawo do śniadania”.",
       "d": "Dodatkowy trening na wybranych przykładach, który przystosowuje istniejący model do zadania lub stylu. Jedna z metod, LoRA, zmienia tylko niewielki zestaw dodatkowych parametrów.",
       "c": "Kancelaria dalej trenuje gotowy model na własnych wzorach umów, żeby przyswoił sobie jej styl. Jak nazywa się ten proces?",
-      "u": "Po dostrojeniu sprawdźmy, jak model radzi sobie z pozostałymi zadaniami."
+      "u": "Dostroiliśmy model, żeby odpowiadał w naszym stylu. Aktualne ceny asystent sprawdza w cenniku."
     },
     "align": {
       "label": "Dostosowanie zachowania modelu",
@@ -438,10 +438,10 @@ window.HOTEL.languages.pl = {
     },
     "vdb": {
       "label": "Wektorowa baza danych",
-      "s": "Bibliotekarka układa książki według zapachu. Wącha twoje pytanie i podaje ci książkę, która pachnie niemal tak samo.",
-      "d": "Baza, w której przechowuje się listy liczb zwane wektorami. Porównując je, można znaleźć fragmenty tekstu pasujące do sensu pytania.",
-      "c": "Firma zapisuje każdy akapit regulaminu wraz z listą liczb. Wyszukiwarka porównuje listy, żeby znaleźć fragmenty o podobnym znaczeniu. Co to za baza?",
-      "u": "Kto może przeszukiwać tę bazę i jak długo trzymamy w niej dane?"
+      "s": "Nawigacja według twoich współrzędnych znajduje najbliższe restauracje. Elemír ma coś podobnego do przeszukiwania regulaminu hotelu. Podaje współrzędne pytania i dostaje akapity najbliższe mu znaczeniowo.",
+      "d": "Baza danych zaprojektowana do przechowywania wektorów i szybkiego wyszukiwania podobnych wektorów. Może też przechowywać oryginalne teksty i informacje o nich.",
+      "c": "Każdy akapit regulaminu hotelu ma swój wektor. W jakiej bazie danych Elemír może znaleźć wektory najbardziej podobne do wektora pytania gościa?",
+      "u": "Czy kiedy usuwamy skargę gościa, z wektorowej bazy danych znika też jej reprezentacja wektorowa?"
     },
     "rag": {
       "label": "Generowanie wspomagane wyszukiwaniem",
@@ -487,7 +487,7 @@ window.HOTEL.languages.pl = {
     },
     "browser": {
       "label": "Przeglądarka z agentem AI",
-      "s": "Elemír wkłada twój płaszcz i rusza na zakupy z twoim portfelem.",
+      "s": "Na stronie linii lotniczych wciąż trwa twoja sesja. Elemír otwiera stronę w nowej karcie, wybiera lot i wpisuje twoje dane. Ostatnie kliknięcie zostawia tobie.",
       "d": "Przeglądarka z agentem AI, który w twoim imieniu czyta strony, wypełnia formularze i klika. Może też działać na stronach, na których trwa już twoja sesja.",
       "c": "Prosisz przeglądarkę o znalezienie lotu. Otwiera stronę linii lotniczej i z twojego konta wypełnia formularz rezerwacji. Co to za przeglądarka?",
       "u": "Zanim zatwierdzę płatność, chcę osobiście sprawdzić lot i cenę."
@@ -816,10 +816,10 @@ window.HOTEL.languages.pl = {
     },
     "einv": {
       "label": "Inwersja reprezentacji wektorowej",
-      "s": "Książka zniknęła. Został tylko rząd liczb opisujących jej zapach. Pan Lis studiuje liczby i recytuje pierwszą stronę.",
+      "s": "List gościa trafił do niszczarki. Zostały tylko jego współrzędne na mapie znaczeń. Panu Lisowi udaje się z tych liczb odtworzyć część listu.",
       "d": "Próba odzyskania treści z jej zapisu w postaci wektora liczb. Czasem udaje się odtworzyć całe zdania słowo w słowo.",
       "c": "Wyciekła wektorowa baza danych. „To przecież tylko liczby” – uspokaja nas kolega. Potem badacze odzyskują z tych liczb nazwiska pacjentów.",
-      "u": "Zamiana tekstu na liczby nie gwarantuje anonimowości. Jeśli liczby wyciekną, sprawdźmy, co mogą zdradzić."
+      "u": "Jeśli wyciekną reprezentacje wektorowe, sprawdźmy, czy można z nich odtworzyć nazwiska gości lub fragmenty ich skarg."
     },
     "chain": {
       "label": "Łańcuch dostaw AI",
@@ -1173,7 +1173,7 @@ window.HOTEL.languages.pl = {
     },
     "dp": {
       "label": "Prywatność różnicowa",
-      "s": "Z korytarza słychać, że w jadalni zabawa na całego. Spróbuj w tym zgiełku ustalić, czy pan Lis też tam dziś jest.",
+      "s": "Zanim hotel poda liczbę gości na śniadaniu, losowo ją nieco zwiększa lub zmniejsza. Z podanej liczby trudno wywnioskować, czy pan Lis też tam był.",
       "d": "Matematyczny sposób ograniczenia wpływu danych jednej osoby na prawdopodobieństwo uzyskania każdego z możliwych wyników. Często polega na dodaniu starannie dobranego losowego szumu.",
       "c": "Hotel dodaje do statystyk noclegów odpowiednio dobrany losowy szum. Pominięcie danych jednego gościa prawie nie zmienia szansy opublikowania dowolnej konkretnej liczby.",
       "u": "Jak silna jest ochrona? Obejmuje jeden pobyt czy wszystkie pobyty danego gościa?"

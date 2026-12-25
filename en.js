@@ -277,7 +277,7 @@ window.HOTEL.languages.en = {
       "u": "If we want to train a model on applicants’ personal data, we need a lawful basis for that use too."
     },
     "model": {
-      "s": "Under a glass dome sits Elemír’s head. It can already answer questions. The rest of the hotel is still a hole in the ground.",
+      "s": "The hotel hasn’t even opened and Elemír can already sort letters into bookings and complaints. He’s still waiting for a desk at reception and access to the hotel’s post.",
       "d": "The part of an AI system that applies what it has learnt from examples. It might read an email and estimate how likely it is to be spam.",
       "c": "Our supplier delivers the part of the software that’s learnt to tell a complaint from a compliment. We still have to build the app around it. What have we received?",
       "u": "The same model can draft replies in one app and sort emails in another."
@@ -289,7 +289,7 @@ window.HOTEL.languages.en = {
       "u": "If we train the model on summer photos, let’s check it can still spot a cat in the snow."
     },
     "weights": {
-      "s": "There are billions of tiny screws in Elemír’s head. If you know exactly how far to turn each one, you can set up a second Elemír just like him.",
+      "s": "There are billions of tiny screws in Elemír’s head. If you have the plans for his head and know exactly how far to turn each screw, you can build a second Elemír.",
       "d": "Numbers inside a model that are set during training. They influence decisions such as which word the model picks next.",
       "c": "A file containing billions of numbers has leaked. Their values changed little by little as the model learnt. What exactly has leaked?",
       "u": "Someone who gets hold of our weights and knows how the model is built could make a copy."
@@ -349,16 +349,16 @@ window.HOTEL.languages.en = {
       "u": "Let’s try a reasoning model to compare the three contracts. We’ll check its findings against the originals."
     },
     "emb": {
-      "s": "To Elemír, every sentence has a scent he can describe in numbers. “I’ve forgotten my password” and “I can’t log in” smell remarkably similar.",
-      "d": "A list of numbers, also called a vector, that captures features of text or an image. Comparing vectors can help a search engine find passages with similar meanings.",
-      "c": "A search engine finds the right article even though it shares no words with your question. What do we call the list of numbers that represents the meaning of your question?",
+      "s": "Imagine a map where every sentence has its own coordinates. “I’ve forgotten my password” and “I can’t log in” would probably be neighbours. “The fridge has broken down” would be miles away.",
+      "d": "A list of numbers, called a vector, that a model creates to represent features of text, images or other content. If two passages have similar vectors, they may have similar meanings.",
+      "c": "A guest asks when she has to leave her room. To help the search engine find the section on check-out, a model turns her question into a list of numbers. What’s that list called?",
       "u": "Turning text into numbers doesn’t guarantee anonymity. Sometimes it’s possible to recover part of the original text from an embedding."
     },
     "ft": {
       "s": "Elemír used to say, “Breakfast is served until ten.” Then he spent a week at a law firm learning from their standard replies. Now he tells guests, “Your entitlement to breakfast expires at ten sharp.”",
       "d": "Extra training that adapts an existing model to a task or style using selected examples. One method, called LoRA, adjusts only a small set of extra parameters.",
       "c": "A law firm gives an existing model more training on its contract templates so it learns the firm’s house style. What’s this process called?",
-      "u": "After fine-tuning, let’s check how well the model still handles its other tasks."
+      "u": "We fine-tuned the model to write in our house style. For current rates, the assistant checks the price list."
     },
     "align": {
       "s": "Etiquette lessons. A sweet for a polite answer, a raised eyebrow for a rude one. Elemír’s learnt his manners. We’ve still locked the safe.",
@@ -403,10 +403,10 @@ window.HOTEL.languages.en = {
       "u": "Our assistant can draft a reply to a complaint. A colleague sends it."
     },
     "vdb": {
-      "s": "The librarian arranges the books by scent. She sniffs your question and hands you the book that smells most like it.",
-      "d": "A database that stores lists of numbers called vectors. By comparing them, it can find passages that match the meaning of a question.",
-      "c": "A company stores each paragraph of its policies alongside a list of numbers. A search engine compares the lists to find passages with similar meanings. What kind of database is this?",
-      "u": "Who can search this database and how long do we keep the data?"
+      "s": "Your satnav uses your coordinates to find the nearest restaurants. Elemír has something similar for the hotel rules. He enters the coordinates of a question and gets back the passages closest to it in meaning.",
+      "d": "A database designed to store vectors and quickly find those most similar to a given vector. It can also store the original texts and information about them.",
+      "c": "Each paragraph of the hotel rules has a vector. What kind of database can Elemír use to find the vectors most similar to the one for a guest’s question?",
+      "u": "When we delete a guest’s complaint, does its embedding get deleted from the vector database too?"
     },
     "rag": {
       "s": "A guest asks if dogs are allowed. Elemír pops into the library and returns with the hotel rules on his tray. “Yes, madam. Even one that size.”",
@@ -445,7 +445,7 @@ window.HOTEL.languages.en = {
       "u": "Once we remove the connector, let’s check we’ve also revoked access to the files."
     },
     "browser": {
-      "s": "Elemír puts on your coat and goes shopping with your wallet.",
+      "s": "You’re already signed in to the airline’s website. Elemír opens it in a new tab, picks a flight and fills in your details. He leaves the last click to you.",
       "d": "A web browser with an AI agent that can read pages, fill in forms and click on your behalf, even on sites where you’re already signed in.",
       "c": "You ask your browser to find a flight. It opens the airline’s website and fills in the booking form using your account. What kind of browser are you using?",
       "u": "I want to check the flight and the price myself before I authorise payment."
@@ -727,10 +727,10 @@ window.HOTEL.languages.en = {
       "u": "Model inversion can produce a recognisable face even if nobody recovers the original photograph."
     },
     "einv": {
-      "s": "The book is gone. All that’s left is a row of numbers describing its scent. The Fox studies the numbers and recites the first page.",
+      "s": "A guest’s letter has gone through the shredder. All that’s left is a set of coordinates on the map of meanings. The Fox manages to piece together part of the letter from those numbers.",
       "d": "Someone tries to recover content from its numerical representation, called an embedding. Sometimes they can get whole sentences back word for word.",
       "c": "A vector database has leaked. “It’s just a lot of numbers,” a colleague assures us. Then researchers recover patients’ names from those numbers.",
-      "u": "Turning text into numbers doesn’t guarantee anonymity. If the numbers leak, let’s check what they might reveal."
+      "u": "If the embeddings leak, let’s check whether someone could recover guests’ names or parts of their complaints."
     },
     "chain": {
       "s": "Tonight’s soup has twenty ingredients. The chef knows where the salt came from. What about the other nineteen?",
@@ -1033,7 +1033,7 @@ window.HOTEL.languages.en = {
       "u": "The model can handle the tricks it learnt about in training. Let’s try a few it hasn’t seen."
     },
     "dp": {
-      "s": "From the corridor you can hear quite a party in the dining room. Good luck telling from the din whether the Fox is there tonight.",
+      "s": "Before publishing the breakfast headcount, the hotel nudges the number up or down by a small random amount. It’s hard to tell from that figure whether the Fox joined us this morning.",
       "d": "A mathematical way to limit how much one person’s data can change the likelihood of any particular result. It often involves adding carefully chosen random variation.",
       "c": "The hotel adds carefully chosen random noise to its figures for overnight stays. Leaving out one guest’s data barely changes the chance of publishing any particular figure.",
       "u": "How strong is the protection? Does it cover just one stay or all the stays of a given guest?"

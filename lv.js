@@ -287,7 +287,7 @@ window.HOTEL.languages.lv = {
     },
     "model": {
       "label": "Modelis",
-      "s": "Zem stikla kupola ir sulaiņa galva. Elemír jau atbild uz jautājumiem. Viesnīcas vietā pagaidām ir tikai bedre.",
+      "s": "Viesnīca vēl nav atvērta, bet Elemír jau prot sašķirot vēstules divās kaudzītēs. Vienā liek rezervācijas pieteikumus, otrā sūdzības. Vēl tikai jādod piekļuve pastam un jāatrod galds reģistratūrā.",
       "d": "MI sistēmas daļa, kas izmanto no piemēriem apgūto. Tā var izlasīt vēstuli un novērtēt, cik ticams, ka tā ir mēstule.",
       "c": "Piegādātājs atsūta daļu, kas iemācījusies atšķirt sūdzību no uzslavas. Lietotne ap to vēl jāveido pašiem. Ko saņēmām?",
       "u": "Tas pats modelis vienā lietotnē var sagatavot atbildes, citā šķirot e-pastu."
@@ -301,7 +301,7 @@ window.HOTEL.languages.lv = {
     },
     "weights": {
       "label": "Parametri (svari)",
-      "s": "Sulaiņa galvā ir miljardiem skrūvīšu. Ja zini, cik tālu katra jāpagriež, vari noregulēt otru tieši tādu pašu sulaini.",
+      "s": "Sulaiņa galvā ir miljardiem skrūvīšu. Ja tev ir galvas rasējums un tu zini, cik tālu katra skrūvīte jāpagriež, vari uzbūvēt otru tieši tādu pašu sulaini.",
       "d": "Skaitļi modelī, kuru vērtības nosaka apmācībā. No tiem atkarīgs, piemēram, kuru vārdu modelis izvēlēsies nākamo.",
       "c": "Noplūdis fails ar miljardiem skaitļu. Modelim mācoties, to vērtības pamazām mainījās. Kas īsti noplūdis?",
       "u": "Ja kāds iegūst mūsu svarus un zina modeļa uzbūvi, viņš var izgatavot kopiju."
@@ -371,9 +371,9 @@ window.HOTEL.languages.lv = {
     },
     "emb": {
       "label": "Vektoratveidojums",
-      "s": "Elemír apgalvo, ka katram teikumam ir sava smarža. Viņš to prot izteikt skaitļos. “Aizmirsu paroli” un “Nevaru pieteikties” smaržo apbrīnojami līdzīgi.",
-      "d": "Skaitļu virkne jeb vektors, kas raksturo tekstu vai attēlu. Salīdzinot vektorus, meklētājs var atrast pēc jēgas līdzīgus fragmentus.",
-      "c": "Meklētājs atrod īsto rakstu, lai gan tajā nav neviena vārda no tava jautājuma. Kā sauc skaitļu virkni, kas ataino jautājuma jēgu?",
+      "s": "Iztēlojies karti, kurā katram teikumam ir savas koordinātas. “Aizmirsu paroli” un “Nevaru pieteikties” droši vien atradīsies tuvu viens otram. “Ledusskapis salūzis” būs pavisam citā kartes malā.",
+      "d": "Skaitļu virkne jeb vektors, ko modelis veido, lai raksturotu tekstu, attēlu vai citu saturu. Ja divu tekstu vektori ir līdzīgi, arī tekstu jēga var būt līdzīga.",
+      "c": "Viesis jautā, cikos jāatbrīvo numurs. Lai atrastu noteikumu punktu par izrakstīšanās laiku, modelis pārvērš jautājumu skaitļu virknē. Kā sauc šo virkni?",
       "u": "Teksta pārvēršana skaitļos negarantē anonimitāti. Reizēm no vektora var atjaunot daļu teksta."
     },
     "ft": {
@@ -381,7 +381,7 @@ window.HOTEL.languages.lv = {
       "s": "Elemír mēdza teikt “Brokastis līdz desmitiem”. Nedēļu pamācījies no advokātu biroja standarta atbildēm, viņš saka “Jūsu tiesības uz brokastīm beidzas tieši desmitos”.",
       "d": "Papildu apmācība ar izraudzītiem piemēriem, lai pielāgotu gatavu modeli uzdevumam vai stilam. Viena metode, LoRA, maina tikai nelielu papildu parametru kopu.",
       "c": "Advokātu birojs ar līgumu veidnēm papildus apmāca modeli, lai tas apgūtu biroja stilu. Kā sauc šo procesu?",
-      "u": "Pēc pielāgošanas pārbaudīsim, vai modelis joprojām tiek galā ar citiem uzdevumiem."
+      "u": "Pēc precīzās pielāgošanas modelis atbild mūsu stilā. Pašreizējās cenas asistents atrod cenrādī."
     },
     "align": {
       "label": "Saskaņošana ar cilvēku mērķiem",
@@ -434,10 +434,10 @@ window.HOTEL.languages.lv = {
     },
     "vdb": {
       "label": "Vektoru datubāze",
-      "s": "Bibliotekāre grāmatas kārto pēc smaržas. Viņa paosta tavu jautājumu un pasniedz grāmatu ar vislīdzīgāko smaržu.",
-      "d": "Datubāze, kurā glabā skaitļu virknes jeb vektorus. Tos salīdzinot, var atrast jautājumam pēc jēgas atbilstošus fragmentus.",
-      "c": "Uzņēmums katrai noteikumu rindkopai līdzās glabā skaitļu virkni. Meklētājs salīdzina virknes, lai atrastu pēc jēgas līdzīgus tekstus. Kāda ir šī datubāze?",
-      "u": "Kurš drīkst meklēt šajā datubāzē, un cik ilgi glabājam datus?"
+      "s": "Navigācijas lietotne pēc tavām koordinātām atrod tuvākos restorānus. Elemír ievada jautājuma koordinātas un atrod viesnīcas noteikumu rindkopas, kas pēc jēgas ir vistuvākās jautājumam.",
+      "d": "Datubāze, kas paredzēta vektoru glabāšanai un ļauj ātri atrast dotajam vektoram līdzīgākos vektorus. Tajā var glabāt arī sākotnējos tekstus un ziņas par tiem.",
+      "c": "Katrai viesnīcas noteikumu rindkopai ir savs vektors. Kāda veida datubāzē sulainis var atrast vektorus, kas ir vislīdzīgākie viesa jautājuma vektoram?",
+      "u": "Vai tad, kad izdzēšam viesa sūdzību, no vektoru datubāzes pazūd arī tās vektoratveidojums?"
     },
     "rag": {
       "label": "Ģenerēšana ar informācijas izgūšanu",
@@ -483,7 +483,7 @@ window.HOTEL.languages.lv = {
     },
     "browser": {
       "label": "Pārlūks ar MI aģentu",
-      "s": "Elemír uzvelk tavu mēteli un dodas iepirkties ar tavu maku.",
+      "s": "Tu jau esi pieteicies lidsabiedrības vietnē. Elemír to atver jaunā cilnē, izvēlas lidojumu un ievada tavus datus. Pēdējo klikšķi viņš atstāj tavā ziņā.",
       "d": "Pārlūks, kura MI aģents var lasīt lapas, aizpildīt veidlapas un klikšķināt tavā vietā arī vietnēs, kur jau esi pieteicies.",
       "c": "Lūdz pārlūkam atrast lidojumu. Tas atver lidsabiedrības vietni un tavā kontā aizpilda rezervācijas veidlapu. Kādu pārlūku lieto?",
       "u": "Pirms apstiprinu maksājumu, gribu pats pārbaudīt lidojumu un cenu."
@@ -812,10 +812,10 @@ window.HOTEL.languages.lv = {
     },
     "einv": {
       "label": "Vektoratveidojuma inversija",
-      "s": "Grāmatas vairs nav. Palikusi tikai tās smaržu raksturojoša skaitļu rinda. Lapsas kungs papēta skaitļus un noskaita pirmo lappusi.",
+      "s": "Viesa vēstule nonākusi dokumentu smalcinātājā. Palikušas tikai tās koordinātas nozīmju kartē. No šiem skaitļiem Lapsas kungam izdodas atjaunot daļu vēstules.",
       "d": "Kāds mēģina atgūt saturu no skaitliskā atveidojuma jeb vektora. Dažreiz izdodas precīzi atjaunot veselus teikumus.",
       "c": "Noplūdusi vektoru datubāze. “Tie taču tikai skaitļi,” mierina kolēģis. Tad pētnieki no tiem atgūst pacientu vārdus.",
-      "u": "Skaitļos pārvērsts teksts negarantē anonimitāti. Ja skaitļi noplūst, pārbaudīsim, ko tie var atklāt."
+      "u": "Ja noplūst vektoratveidojumi, pārbaudīsim, vai no tiem var atjaunot viesu vārdus vai viņu sūdzību fragmentus."
     },
     "chain": {
       "label": "MI piegādes ķēde",
@@ -1169,7 +1169,7 @@ window.HOTEL.languages.lv = {
     },
     "dp": {
       "label": "Diferenciālais privātums",
-      "s": "No gaiteņa var dzirdēt, ka ēdamzālē iet jautri. Pamēģini no tās kņadas saprast, vai šovakar tur ir Lapsas kungs.",
+      "s": "Pirms publicēšanas viesnīca brokastu viesu skaitam pieskaita nelielu nejaušu skaitli vai to atņem. Pēc publicētā skaitļa grūti spriest, vai brokastīs bija arī Lapsas kungs.",
       "d": "Matemātisks veids, kā ierobežot viena cilvēka datu ietekmi uz jebkura konkrēta rezultāta varbūtību. Bieži pievieno rūpīgi izraudzītu nejaušu troksni.",
       "c": "Viesnīca nakšņošanas statistikai pievieno rūpīgi izvēlētu nejaušu troksni. Izlaižot viena viesa datus, varbūtība publicēt jebkuru konkrētu skaitli gandrīz nemainās.",
       "u": "Cik stipra ir aizsardzība? Vai tā aptver vienu uzturēšanās reizi vai visas konkrētā viesa reizes?"

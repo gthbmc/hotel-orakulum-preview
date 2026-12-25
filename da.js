@@ -281,7 +281,7 @@ window.HOTEL.languages.da = {
     },
     "model": {
       "label": "AI-model",
-      "s": "Under en glasklokke står Elemírs hoved. Det kan allerede svare på spørgsmål. Resten af hotellet er stadig et hul i jorden.",
+      "s": "Hotellet er ikke engang åbnet, men Elemír kan allerede sortere breve i to bunker, én til reservationer og én til klager. Han mangler bare adgang til posten og en plads i receptionen.",
       "d": "Den del af et AI-system, der bruger det, den har lært af eksempler. Den kan fx vurdere, hvor sandsynligt det er, at en mail er spam.",
       "c": "Leverandøren har sendt os den del, som har lært at skelne en klage fra en kompliment. Vi mangler stadig at bygge appen udenom. Hvad har vi fået?",
       "u": "Samme model kan skrive svarudkast i én app og sortere post i en anden."
@@ -295,7 +295,7 @@ window.HOTEL.languages.da = {
     },
     "weights": {
       "label": "Parametre og vægte",
-      "s": "Elemír har milliarder af små skruer i hovedet. Ved du præcis, hvor meget hver skrue skal drejes, kan du lave en Elemír magen til.",
+      "s": "Elemír har milliarder af små skruer i hovedet. Har du tegningerne til hovedet og ved præcis, hvordan hver skrue er indstillet, kan du bygge en Elemír til.",
       "d": "Tal i modellen, som indstilles under træning. De påvirker fx, hvilket ord modellen vælger som det næste.",
       "c": "En fil med milliarder af tal er lækket. Tallene blev ændret lidt efter lidt, mens modellen lærte. Hvad er der lækket?",
       "u": "Den, der får fat i vores vægte og kender modellens opbygning, kan måske lave en kopi."
@@ -365,9 +365,9 @@ window.HOTEL.languages.da = {
     },
     "emb": {
       "label": "Vektorrepræsentation",
-      "s": "For Elemír har hver sætning en duft, han kan beskrive med tal. »Jeg har glemt mit kodeord« og »Jeg kan ikke logge ind« dufter påfaldende ens.",
-      "d": "En række tal, en vektor, der beskriver træk ved tekst eller billeder. Ved at sammenligne vektorer kan en søgemaskine finde tekster med lignende betydning.",
-      "c": "Søgningen finder den rette artikel, selv om den ikke har et eneste ord til fælles med dit spørgsmål. Hvad hedder talrækken, der repræsenterer spørgsmålets betydning?",
+      "s": "Forestil dig et kort, hvor hver sætning har sine egne koordinater. »Jeg har glemt mit kodeord« og »Jeg kan ikke logge ind« ligger nok tæt på hinanden. »Køleskabet er gået i stykker« ligger langt derfra.",
+      "d": "En række tal, også kaldet en vektor, som en model bruger til at beskrive træk ved tekst, billeder eller andet indhold. Hvis to teksters vektorer ligner hinanden, kan teksterne have en lignende betydning.",
+      "c": "»Hvornår skal jeg være ude af værelset?« For at finde afsnittet om udtjekning omsætter en model gæstens spørgsmål til en række tal. Hvad kalder man sådan en talrække?",
       "u": "Tal garanterer ikke anonymitet. Nogle gange kan dele af teksten genskabes fra en vektor."
     },
     "ft": {
@@ -375,7 +375,7 @@ window.HOTEL.languages.da = {
       "s": "Før sagde Elemír »Vi serverer morgenmad til klokken ti«. Efter en uge med et advokatfirmas standardsvar hedder det »Deres ret til morgenmad bortfalder klokken ti præcis.«",
       "d": "Ekstra træning med udvalgte eksempler, så en model tilpasses en opgave eller stil. Med metoden LoRA justerer man kun et lille sæt ekstra parametre.",
       "c": "Et advokatfirma træner en eksisterende model videre på sine kontraktskabeloner, så den lærer firmaets sprog. Hvad hedder processen?",
-      "u": "Efter finjusteringen skal vi se, hvordan modellen klarer sine øvrige opgaver."
+      "u": "Vi finjusterede modellen, så den svarer i vores stil. De aktuelle priser slår assistenten op i prislisten."
     },
     "align": {
       "label": "Tilpasning til menneskelige værdier",
@@ -428,10 +428,10 @@ window.HOTEL.languages.da = {
     },
     "vdb": {
       "label": "Vektordatabase",
-      "s": "Bibliotekaren sorterer bøgerne efter duft. Hun snuser til dit spørgsmål og rækker dig bogen med den duft, der kommer tættest på.",
-      "d": "En database, der gemmer talrækker kaldet vektorer. Ved at sammenligne dem kan den finde afsnit, som passer til meningen i et spørgsmål.",
-      "c": "Hvert afsnit i firmaets retningslinjer ligger sammen med en talrække. En søgemaskine sammenligner rækkerne for at finde beslægtede afsnit. Hvilken database er det?",
-      "u": "Hvem må søge i databasen, og hvor længe gemmer vi oplysningerne?"
+      "s": "Din GPS finder de nærmeste restauranter ud fra dine koordinater. Elemír har noget lignende til husordenen. Han indtaster spørgsmålets koordinater og får de afsnit, der passer bedst til meningen i det.",
+      "d": "En database, der er indrettet til at gemme vektorer og hurtigt finde dem, der ligner hinanden. Den kan også gemme de oprindelige tekster og oplysninger om dem.",
+      "c": "Hvert afsnit i husordenen har sin egen vektor. I hvilken type database kan Elemír finde de vektorer, der ligner vektoren for gæstens spørgsmål mest?",
+      "u": "Når vi sletter en gæsts klage, bliver dens vektorrepræsentation så også slettet fra vektordatabasen?"
     },
     "rag": {
       "label": "Tekstgenerering med opslag i kilder",
@@ -477,7 +477,7 @@ window.HOTEL.languages.da = {
     },
     "browser": {
       "label": "Browser med AI-agent",
-      "s": "Elemír tager din frakke på og går på indkøb med din tegnebog.",
+      "s": "Du er allerede logget ind på flyselskabets hjemmeside. Elemír åbner den i en ny fane, vælger en afgang og udfylder formularen med dine oplysninger. Det sidste klik overlader han til dig.",
       "d": "En browser med en agent, der kan læse sider, udfylde formularer og klikke for dig. Også på sider, hvor du er logget ind.",
       "c": "Du beder browseren finde en flybillet. Den åbner flyselskabets side og udfylder bestillingen på din konto. Hvilken slags browser bruger du?",
       "u": "Jeg vil selv tjekke afgang og pris, før jeg godkender betalingen."
@@ -806,10 +806,10 @@ window.HOTEL.languages.da = {
     },
     "einv": {
       "label": "Inversion af vektorrepræsentationer",
-      "s": "Bogen er væk. Kun en række tal, der beskriver duften, er tilbage. Hr. Ræv studerer tallene og fremsiger første side.",
+      "s": "Gæstens brev er røget i makulatoren. Kun brevets koordinater på kortet over betydninger er tilbage. Ud fra de tal lykkes det hr. Ræv at genskabe en del af brevet.",
       "d": "Nogen forsøger at genskabe indhold ud fra dets talrepræsentation. Nogle gange kommer hele sætninger tilbage ordret.",
       "c": "En vektordatabase er lækket. »Det er jo bare tal,« siger en kollega beroligende. Så genskaber forskere patientnavne ud fra tallene.",
-      "u": "At omsætte tekst til tal sikrer ikke anonymitet. Hvis tallene lækker, må vi se på, hvad de kan røbe."
+      "u": "Hvis vektorrepræsentationerne slipper ud, så lad os undersøge, om man kan genskabe gæsternes navne eller dele af deres klager ud fra dem."
     },
     "chain": {
       "label": "AI-forsyningskæde",
@@ -1163,7 +1163,7 @@ window.HOTEL.languages.da = {
     },
     "dp": {
       "label": "Differentiel privatlivsbeskyttelse",
-      "s": "Ude på gangen kan du høre, at der er fest i spisesalen. Held og lykke med at høre på larmen, om hr. Ræv er med i aften.",
+      "s": "Hotellet justerer antallet af morgenmadsgæster en smule op eller ned efter tilfældighedens princip, før det offentliggør tallet. Var hr. Ræv også med? Det er svært at se ud fra tallet.",
       "d": "En matematisk metode til at begrænse, hvor meget én persons data kan ændre sandsynligheden for et bestemt resultat. Tit tilsætter man nøje afmålt tilfældig støj.",
       "c": "Hotellet tilsætter beregnet tilfældig støj til tallene for overnatninger. Udelader man én gæst, ændrer det næsten ikke sandsynligheden for at offentliggøre et bestemt tal.",
       "u": "Hvor stærk er beskyttelsen? Dækker den ét ophold eller alle ophold for den samme gæst?"

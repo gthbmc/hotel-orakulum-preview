@@ -281,7 +281,7 @@ window.HOTEL.languages.nl = {
     },
     "model": {
       "label": "AI-model",
-      "s": "Onder een glazen stolp staat het hoofd van Elemír. Het beantwoordt al vragen. Het hotel zelf is nog een gat in de grond.",
+      "s": "Het hotel is nog niet eens open en Elemír kan de brieven al in twee stapels verdelen. Reserveringen links, klachten rechts. Nu nog de sleutel van de brievenbus en een plekje achter de balie.",
       "d": "Het deel van een AI-systeem dat toepast wat het heeft geleerd. Het kan bijvoorbeeld inschatten hoe groot de kans is dat een e-mail spam is.",
       "c": "De leverancier levert het onderdeel dat een klacht van een compliment heeft leren onderscheiden. De app moeten we er zelf omheen bouwen. Wat hebben we gekregen?",
       "u": "Hetzelfde model kan in de ene app antwoorden opstellen en in de andere e-mails sorteren."
@@ -295,7 +295,7 @@ window.HOTEL.languages.nl = {
     },
     "weights": {
       "label": "Parameters en gewichten",
-      "s": "In het hoofd van Elemír zitten miljarden schroefjes. Weet je van elk schroefje precies hoe ver het erin moet, dan kun je een tweede Elemír net zo afstellen.",
+      "s": "In het hoofd van Elemír zitten miljarden schroefjes. Heb je de bouwtekening van zijn hoofd en weet je precies hoe ver elk schroefje is aangedraaid? Dan kun je een tweede Elemír bouwen.",
       "d": "Getallen in een model die tijdens het trainen worden ingesteld. Ze beïnvloeden bijvoorbeeld welk woord het model hierna kiest.",
       "c": "Er is een bestand uitgelekt met miljarden getallen. Hun waarden veranderden beetje bij beetje terwijl het model leerde. Wat is er uitgelekt?",
       "u": "Wie onze gewichten heeft en weet hoe het model in elkaar zit, zou een kopie kunnen maken."
@@ -365,9 +365,9 @@ window.HOTEL.languages.nl = {
     },
     "emb": {
       "label": "Vectorvoorstelling",
-      "s": "Voor Elemír heeft elke zin een geur die hij in getallen uitdrukt. ‘Wachtwoord vergeten’ en ‘Ik kan niet inloggen’ ruiken opvallend hetzelfde.",
-      "d": "Een lijst getallen, ook wel vector genoemd, die kenmerken van tekst of beeld weergeeft. Door vectoren te vergelijken vind je passages met een vergelijkbare betekenis.",
-      "c": "Een zoekmachine vindt het juiste artikel zonder dat het een woord met je vraag gemeen heeft. Hoe heet de getallenreeks die de betekenis van je vraag weergeeft?",
+      "s": "Stel je een kaart voor waarop elke zin eigen coördinaten heeft. ‘Ik ben mijn wachtwoord vergeten’ en ‘Ik kan niet inloggen’ liggen waarschijnlijk dicht bij elkaar. ‘De koelkast is kapot’ ligt een heel eind verderop.",
+      "d": "Een reeks getallen, ook wel een vector genoemd, waarmee een model kenmerken van tekst, beeld of andere inhoud weergeeft. Als de vectoren van twee teksten op elkaar lijken, kan de betekenis van die teksten ook overeenkomen.",
+      "c": "‘Hoe laat moet ik de kamer uit?’ Om de passage over uitchecken te vinden, zet een model de vraag van de gast om in een reeks getallen. Hoe heet zo’n reeks?",
       "u": "Tekst in getallen omzetten garandeert geen anonimiteit. Soms is een deel van de tekst te achterhalen."
     },
     "ft": {
@@ -375,7 +375,7 @@ window.HOTEL.languages.nl = {
       "s": "‘Het ontbijt is tot tien uur’, zei Elemír altijd. Een week lang oefende hij met standaardbrieven van een advocatenkantoor. Nu zegt hij ‘Om klokslag tien vervalt uw recht op ontbijt.’",
       "d": "Een bestaand model verder trainen met gekozen voorbeelden voor een taak of stijl. Bij een methode als LoRA wordt alleen een kleine set extra parameters aangepast.",
       "c": "Een advocatenkantoor traint een model verder met eigen contractmodellen zodat het in de huisstijl schrijft. Hoe heet dat proces?",
-      "u": "Laten we na de fijnafstemming ook testen of het model zijn andere taken nog aankan."
+      "u": "Door de fijnafstemming heeft het model onze schrijfstijl geleerd. De actuele tarieven zoekt de assistent op in de prijslijst."
     },
     "align": {
       "label": "Afstemming op menselijke waarden",
@@ -428,10 +428,10 @@ window.HOTEL.languages.nl = {
     },
     "vdb": {
       "label": "Vectordatabase",
-      "s": "De bibliothecaresse rangschikt de boeken op geur. Ze snuffelt even aan je vraag en geeft je het boek dat er het meest naar ruikt.",
-      "d": "Databank met lijsten getallen, ook wel vectoren genoemd. Door deze te vergelijken kun je passages vinden die qua betekenis bij een vraag passen.",
-      "c": "Een bedrijf bewaart bij elke alinea uit het beleid een getallenreeks. De zoekmachine vergelijkt die reeksen om verwante passages te vinden. Welke databank is dit?",
-      "u": "Wie mag hierin zoeken en hoelang bewaren we de gegevens?"
+      "s": "Je navigatieapp vindt met je coördinaten de dichtstbijzijnde restaurants. Elemír heeft zoiets voor de huisregels. Hij voert de coördinaten van een vraag in en krijgt de passages die er qua betekenis het dichtst bij liggen.",
+      "d": "Een database die speciaal is ontworpen om vectoren op te slaan en snel vergelijkbare vectoren te vinden. Je kunt er ook de oorspronkelijke teksten en informatie daarover in bewaren.",
+      "c": "Elke alinea van de huisregels heeft een eigen vector. In welk type database kan Elemír de vectoren vinden die het meest lijken op die van de vraag van de gast?",
+      "u": "Als we een klacht van een gast wissen, verdwijnt de bijbehorende embedding dan ook uit de vectordatabase?"
     },
     "rag": {
       "label": "Tekstgeneratie met opgezochte informatie",
@@ -477,7 +477,7 @@ window.HOTEL.languages.nl = {
     },
     "browser": {
       "label": "Browser met AI-agent",
-      "s": "Elemír trekt jouw jas aan en gaat winkelen met jouw portemonnee.",
+      "s": "Je bent al ingelogd op de site van de luchtvaartmaatschappij. Elemír opent de site in een nieuw tabblad, kiest een vlucht en vult je gegevens in. De laatste klik laat hij aan jou over.",
       "d": "Browser met een agent die namens jou pagina’s leest, formulieren invult en klikt. Ook op sites waar je al bent ingelogd.",
       "c": "Je vraagt de browser een vlucht te zoeken. Hij opent de site van de luchtvaartmaatschappij en vult via je account het boekingsformulier in. Wat voor browser gebruik je?",
       "u": "Ik wil zelf de vlucht en de prijs controleren voor ik de betaling goedkeur."
@@ -806,10 +806,10 @@ window.HOTEL.languages.nl = {
     },
     "einv": {
       "label": "Inversie van een vectorvoorstelling",
-      "s": "Het boek is weg. Er rest alleen een rij getallen die de geur ervan beschrijft. Meneer Vos bestudeert de getallen en draagt de eerste bladzijde voor.",
+      "s": "De brief van de gast is door de versnipperaar gegaan. Alleen de coördinaten van de brief op de kaart van betekenissen zijn nog over. Met die getallen weet meneer Vos een deel van de tekst te reconstrueren.",
       "d": "Iemand probeert de inhoud terug te halen uit de numerieke voorstelling, de embedding. Soms lukt dat voor hele zinnen, woord voor woord.",
       "c": "Een vectordatabase is gelekt. ‘Het zijn maar getallen’, verzekert een collega ons. Dan halen onderzoekers er de namen van patiënten uit.",
-      "u": "Tekst omzetten in getallen garandeert geen anonimiteit. Als die getallen uitlekken, moeten we nagaan wat ze kunnen onthullen."
+      "u": "Als de vectorvoorstellingen uitlekken, gaan we na of iemand daaruit de namen van gasten of delen van hun klachten kan reconstrueren."
     },
     "chain": {
       "label": "Toeleveringsketen van AI",
@@ -1163,7 +1163,7 @@ window.HOTEL.languages.nl = {
     },
     "dp": {
       "label": "Differentiële privacy",
-      "s": "Op de gang hoor je dat het feest is in de eetzaal. Probeer uit dat kabaal maar eens op te maken of meneer Vos er vanavond bij is.",
+      "s": "Het hotel telt de ontbijtgasten en laat het toeval het aantal iets verhogen of verlagen. Of meneer Vos ook meeat, valt uit het gepubliceerde getal moeilijk op te maken.",
       "d": "Een wiskundige methode die beperkt hoeveel de gegevens van één persoon de kans op een bepaalde uitkomst kunnen veranderen. Vaak wordt zorgvuldig gedoseerde willekeurige ruis toegevoegd.",
       "c": "Het hotel voegt afgemeten willekeurige ruis toe aan de overnachtingscijfers. Laat je één gast weg, dan verandert de kans op elk gepubliceerd cijfer maar weinig.",
       "u": "Hoe sterk is de bescherming? Geldt die voor één verblijf of voor alle verblijven van een gast samen?"

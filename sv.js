@@ -283,7 +283,7 @@ window.HOTEL.languages.sv = {
     },
     "model": {
       "label": "Modell",
-      "s": "Under en glaskupa ligger Elemírs huvud. Det svarar redan på frågor. Resten av hotellet är en grop.",
+      "s": "Hotellet har inte ens öppnat och Elemír kan redan sortera brev i två högar, en för bokningar och en för klagomål. Han saknar bara tillgång till posten och en plats i receptionen.",
       "d": "Den del av ett AI-system som tillämpar det den lärt sig, till exempel för att bedöma om ett mejl är skräppost.",
       "c": "Leverantören skickar delen som lärt sig skilja klagomål från beröm. Appen runtom får vi bygga själva. Vad fick vi?",
       "u": "Samma modell kan skriva svarsutkast i en app och sortera mejl i en annan."
@@ -297,7 +297,7 @@ window.HOTEL.languages.sv = {
     },
     "weights": {
       "label": "Parametrar (vikter)",
-      "s": "Miljarder små skruvar i Elemírs huvud. Vet du exakt hur de står kan du ställa in en likadan Elemír.",
+      "s": "I Elemírs huvud sitter miljarder små skruvar. Har du ritningen till huvudet och vet precis hur varje skruv är inställd kan du bygga en Elemír till.",
       "d": "Tal som ställs in under träningen. De påverkar bland annat vilket ord modellen väljer härnäst.",
       "c": "En fil med miljarder tal som justerades under träningen har läckt. Vad innehöll den?",
       "u": "Den som har vikterna och vet hur modellen är byggd kan göra en kopia."
@@ -367,9 +367,9 @@ window.HOTEL.languages.sv = {
     },
     "emb": {
       "label": "Inbäddning",
-      "s": "För Elemír har varje mening en doft som går att beskriva med tal. ”Glömt lösenordet” och ”Kan inte logga in” luktar nästan likadant.",
-      "d": "En lista med tal, en vektor, som beskriver egenskaper hos text eller bild. Genom att jämföra vektorer hittar man liknande betydelser.",
-      "c": "Sökmotorn hittar rätt artikel utan ett enda gemensamt ord. Vad kallas talföljden som representerar frågans innebörd?",
+      "s": "Tänk dig en karta där varje mening har egna koordinater. ”Jag har glömt lösenordet” och ”Jag kan inte logga in” ligger nog nära varandra. ”Kylskåpet har gått sönder” ligger långt därifrån.",
+      "d": "En lista med tal, en vektor, som en modell skapar för att beskriva egenskaper hos text, bilder eller annat innehåll. Om två texter har liknande vektorer kan de ha liknande innebörd.",
+      "c": "”När måste jag lämna rummet?” För att hitta avsnittet om utcheckning omvandlar en modell gästens fråga till en lista med tal. Vad kallas en sådan lista?",
       "u": "Tal garanterar inte anonymitet. Ibland kan delar av texten återskapas ur en inbäddning."
     },
     "ft": {
@@ -377,7 +377,7 @@ window.HOTEL.languages.sv = {
       "s": "”Frukost till tio.” Efter en vecka med advokatbyråns standardsvar säger Elemír ”Er rätt till frukost upphör klockan tio prick.”",
       "d": "Extra träning på utvalda exempel för en viss stil eller uppgift. Med metoden LoRA justeras bara ett fåtal extra parametrar.",
       "c": "En advokatbyrå tränar en befintlig modell vidare på sina avtalsmallar så att den lär sig byråns stil. Vad heter det?",
-      "u": "Kontrollera efter finjusteringen att modellen fortfarande klarar andra uppgifter."
+      "u": "Vi finjusterade modellen så att den svarar i vår stil. De aktuella priserna slår assistenten upp i prislistan."
     },
     "align": {
       "label": "Beteendeanpassning (säkerhetsträning)",
@@ -430,10 +430,10 @@ window.HOTEL.languages.sv = {
     },
     "vdb": {
       "label": "Vektordatabas",
-      "s": "Bibliotekarien sorterar böckerna efter doft. Hon nosar på din fråga och räcker dig boken vars doft ligger närmast.",
-      "d": "En databas som lagrar talföljder, vektorer. Genom att jämföra dem kan man hitta text som passar frågans innebörd.",
-      "c": "Varje stycke i riktlinjerna lagras med en talföljd. Sökmotorn jämför talföljderna för att hitta liknande innebörd. Vilken databas används?",
-      "u": "Vem får söka här och hur länge sparar vi uppgifterna?"
+      "s": "Kartappen hittar de närmaste restaurangerna med hjälp av dina koordinater. Elemír har något liknande för ordningsreglerna. Han matar in frågans koordinater och får fram de stycken som bäst motsvarar frågans innebörd.",
+      "d": "En databas som är byggd för att lagra vektorer och snabbt hitta dem som liknar varandra. Den kan också lagra originaltexterna och uppgifter om dem.",
+      "c": "Varje stycke i hotellets ordningsregler har en egen vektor. I vilken typ av databas kan Elemír hitta de vektorer som mest liknar vektorn för gästens fråga?",
+      "u": "När vi raderar ett klagomål från en gäst, raderas då även textens inbäddning ur vektordatabasen?"
     },
     "rag": {
       "label": "Generering med informationshämtning",
@@ -479,7 +479,7 @@ window.HOTEL.languages.sv = {
     },
     "browser": {
       "label": "Webbläsare med AI-agent",
-      "s": "Elemír tar på sig din rock och går ut och handlar med din plånbok.",
+      "s": "Du är redan inloggad på flygbolagets webbplats. Elemír öppnar den i en ny flik, väljer ett flyg och fyller i dina uppgifter. Det sista klicket överlåter han åt dig.",
       "d": "Webbläsare där en agent läser sidor, fyller i formulär och klickar åt dig, även där du redan är inloggad.",
       "c": "Du ber webbläsaren hitta ett flyg. Den öppnar flygbolagets webbplats och fyller i bokningen med ditt konto. Vilken typ av webbläsare har du?",
       "u": "Jag vill se flyget och priset själv innan jag godkänner betalningen."
@@ -808,10 +808,10 @@ window.HOTEL.languages.sv = {
     },
     "einv": {
       "label": "Invertering av inbäddningar",
-      "s": "Boken är borta. Bara en talrad som beskriver doften finns kvar. Herr Räv studerar talen och reciterar första sidan.",
+      "s": "Gästens brev har gått genom dokumentförstöraren. Kvar finns bara brevets koordinater på kartan över betydelser. Med hjälp av talen lyckas herr Räv återskapa en del av brevet.",
       "d": "Någon försöker återskapa innehåll ur dess numeriska representation, inbäddningen. Ibland går hela meningar att få tillbaka ordagrant.",
       "c": "En vektordatabas har läckt. ”Bara siffror”, säger kollegan. Sedan återskapar forskare patientnamn ur dem.",
-      "u": "Att göra om text till tal garanterar inte anonymitet. Vad kan en läcka avslöja?"
+      "u": "Om inbäddningarna läcker ut bör vi undersöka om det går att återskapa gästernas namn eller delar av deras klagomål utifrån dem."
     },
     "chain": {
       "label": "AI-systemets leveranskedja",
@@ -1165,7 +1165,7 @@ window.HOTEL.languages.sv = {
     },
     "dp": {
       "label": "Differentiell integritet",
-      "s": "Festen i matsalen hörs långt ut i korridoren. Försök höra genom allt sorl om herr Räv är med i kväll.",
+      "s": "Hotellet lägger till eller drar ifrån ett litet slumptal innan det publicerar antalet frukostgäster. Var herr Räv också där? Det är svårt att avgöra av siffran.",
       "d": "En matematisk metod som begränsar hur mycket en persons data kan ändra sannolikheten för ett visst resultat. Ofta tillförs noga avvägt slumpbrus.",
       "c": "Hotellet lägger slumpbrus på övernattningsstatistiken. Om en gäst utelämnas ändras sannolikheten för varje enskild publicerad siffra knappt.",
       "u": "Hur starkt är skyddet? Gäller det en vistelse eller alla vistelser för samma gäst?"

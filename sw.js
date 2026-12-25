@@ -1,4 +1,4 @@
-const VERSION = 'orakulum-preview-1.2.0-1';
+const VERSION = 'orakulum-preview-1.2.0-2';
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'catalogue.js', 'sk.js', 'en.js', 'cs.js',
   'awards.css', 'awards-i18n.js', 'awards-art.js', 'awards.js',
   'de.js', 'pl.js', 'fr.js', 'es.js', 'hu.js', 'it.js', 'el.js',
@@ -22,7 +22,7 @@ self.addEventListener('install', e => e.waitUntil(
 
 self.addEventListener('activate', e => e.waitUntil(
   caches.keys().then(keys => Promise.all(keys.filter(k =>
-    k !== VERSION && (k.startsWith('orakulum-preview-') || k === 'orakulum-1.1.6')
+    k !== VERSION && k.startsWith('orakulum-preview-')
   ).map(k => caches.delete(k))))
     .then(() => self.clients.claim())));
 

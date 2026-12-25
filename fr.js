@@ -282,7 +282,7 @@ window.HOTEL.languages.fr = {
     },
     "model": {
       "label": "Modèle",
-      "s": "Sous une cloche en verre, la tête d’Elemír répond déjà aux questions. Pour l’instant, le reste de l’hôtel se résume à un trou dans le sol.",
+      "s": "L’hôtel n’a pas encore ouvert et Elemír sait déjà trier les lettres. Les réservations d’un côté, les réclamations de l’autre. Il attend toujours son bureau à la réception et l’accès au courrier de l’hôtel.",
       "d": "Partie d’un système d’IA qui applique ce qu’elle a appris à partir d’exemples. Elle peut, par exemple, estimer la probabilité qu’un courriel soit indésirable.",
       "c": "Le fournisseur livre la partie du logiciel qui a appris à distinguer une réclamation d’un compliment. Il nous reste à bâtir l’application autour. Qu’avons-nous reçu ?",
       "u": "Le même modèle peut rédiger des réponses dans une application et trier le courrier dans une autre."
@@ -296,7 +296,7 @@ window.HOTEL.languages.fr = {
     },
     "weights": {
       "label": "Paramètres (poids)",
-      "s": "La tête d’Elemír contient des milliards de petites vis. Si tu connais le réglage exact de chacune, tu peux fabriquer un deuxième Elemír à l’identique.",
+      "s": "La tête d’Elemír contient des milliards de petites vis. Si tu as les plans de sa tête et que tu sais de combien de tours serrer chaque vis, tu peux fabriquer un deuxième Elemír.",
       "d": "Valeurs numériques que l’on règle dans le modèle au cours de l’entraînement. Elles influencent par exemple le choix du mot suivant.",
       "c": "Un fichier contenant des milliards de nombres a fuité. Leurs valeurs ont évolué petit à petit au fil de l’apprentissage. De quoi s’agit-il ?",
       "u": "Avec les poids et les plans du modèle, quelqu’un pourrait en faire une copie."
@@ -366,9 +366,9 @@ window.HOTEL.languages.fr = {
     },
     "emb": {
       "label": "Plongement vectoriel",
-      "s": "Pour Elemír, chaque phrase a une odeur qu’il sait décrire en chiffres. « J’ai oublié mon mot de passe » et « Je n’arrive pas à me connecter » sentent presque pareil.",
-      "d": "Suite de nombres, appelée vecteur, qui représente certaines caractéristiques d’un texte ou d’une image. En comparant des vecteurs, un moteur de recherche peut trouver des passages de sens voisin.",
-      "c": "Un moteur de recherche trouve le bon article sans un seul mot en commun avec ta question. Comment s’appelle la suite de nombres qui représente le sens de ta question ?",
+      "s": "Imagine une carte où chaque phrase a ses coordonnées. « J’ai oublié mon mot de passe » et « Je n’arrive pas à me connecter » seraient sans doute voisines. « Le frigo est en panne » serait à l’autre bout de la carte.",
+      "d": "Suite de nombres, appelée vecteur, qui permet à un modèle de représenter les caractéristiques d’un texte, d’une image ou d’un autre contenu. Deux textes dont les vecteurs sont proches peuvent avoir un sens voisin.",
+      "c": "Un client demande à quelle heure il doit libérer sa chambre. Pour aider le moteur de recherche à trouver le passage sur les départs, un modèle convertit la question en une suite de nombres. Comment appelle-t-on cette représentation de la question ?",
       "u": "Convertir du texte en nombres ne garantit pas l’anonymat. On peut parfois retrouver une partie du texte à partir du vecteur."
     },
     "ft": {
@@ -376,7 +376,7 @@ window.HOTEL.languages.fr = {
       "s": "Avant, Elemír disait « On sert le petit déjeuner jusqu’à dix heures. » Après une semaine à étudier les réponses types d’un cabinet d’avocats, il annonce « Votre droit au petit déjeuner expire à dix heures précises. »",
       "d": "Entraînement complémentaire qui adapte un modèle à une tâche ou à un style à partir d’exemples choisis. Une méthode appelée LoRA ajuste uniquement un petit nombre de paramètres supplémentaires.",
       "c": "Un cabinet poursuit l’entraînement d’un modèle existant sur ses contrats types pour lui apprendre le style maison. Comment s’appelle cette opération ?",
-      "u": "Après l’ajustement fin, vérifions comment le modèle s’en sort sur ses autres tâches."
+      "u": "Grâce à l’ajustement fin, le modèle a adopté notre style. Pour les prix du jour, l’assistant consulte la grille tarifaire."
     },
     "align": {
       "label": "Alignement du modèle",
@@ -429,10 +429,10 @@ window.HOTEL.languages.fr = {
     },
     "vdb": {
       "label": "Base de données vectorielle",
-      "s": "Ici, on range les livres par odeur. Renifle ta question, puis attrape le livre dont le parfum s’en rapproche le plus.",
-      "d": "Base qui stocke des suites de nombres appelées vecteurs. En les comparant, elle peut retrouver des passages qui correspondent au sens d’une question.",
-      "c": "Une entreprise conserve chaque paragraphe de ses règlements avec une suite de nombres. Un moteur compare ces suites pour trouver les passages de sens voisin. De quel type de base s’agit-il ?",
-      "u": "Qui peut faire des recherches dans cette base et combien de temps y garde-t-on les données ?"
+      "s": "Ton GPS utilise tes coordonnées pour trouver les restaurants les plus proches. Elemír a un outil semblable pour le règlement de l’hôtel. Il saisit les coordonnées d’une question et obtient les passages les plus proches par le sens.",
+      "d": "Base de données conçue pour stocker des vecteurs et retrouver rapidement ceux qui ressemblent le plus à un vecteur donné. Elle peut aussi contenir les textes d’origine et des informations à leur sujet.",
+      "c": "Chaque paragraphe du règlement de l’hôtel a son propre vecteur. Quel type de base de données permet à Elemír de trouver les vecteurs les plus proches de celui de la question d’un client ?",
+      "u": "Quand on efface la réclamation d’un client, son plongement vectoriel est-il aussi supprimé de la base de données vectorielle ?"
     },
     "rag": {
       "label": "Génération augmentée par la recherche",
@@ -478,7 +478,7 @@ window.HOTEL.languages.fr = {
     },
     "browser": {
       "label": "Navigateur avec agent IA",
-      "s": "Elemír enfile ton manteau et part faire les courses avec ton portefeuille.",
+      "s": "Tu as déjà ouvert une session sur le site de la compagnie aérienne. Elemír ouvre le site dans un nouvel onglet, choisit un vol et remplit le formulaire avec tes coordonnées. Il te laisse le dernier clic.",
       "d": "Navigateur doté d’un agent IA capable de lire des pages, de remplir des formulaires et de cliquer pour toi, même sur les sites où ta session est déjà ouverte.",
       "c": "Tu demandes à ton navigateur de trouver un vol. Il ouvre le site de la compagnie et remplit le formulaire de réservation avec ton compte. Quel type de navigateur utilises-tu ?",
       "u": "Je veux vérifier le vol et le prix moi-même avant d’autoriser le paiement."
@@ -807,10 +807,10 @@ window.HOTEL.languages.fr = {
     },
     "einv": {
       "label": "Inversion de plongement vectoriel",
-      "s": "Le livre a disparu. Il ne reste que des nombres qui décrivent son odeur. M. Renard les étudie et récite la première page.",
+      "s": "La lettre d’un client est passée à la déchiqueteuse. Il n’en reste que les coordonnées sur la carte des sens. À partir de ces nombres, M. Renard réussit à reconstituer une partie de la lettre.",
       "d": "On tente de retrouver un contenu à partir de sa représentation numérique, le plongement vectoriel. On récupère parfois des phrases entières mot pour mot.",
       "c": "Une base vectorielle a fuité. « Ce ne sont que des nombres », assure un collègue. Puis des chercheurs en tirent les noms de patients.",
-      "u": "Convertir du texte en nombres ne garantit pas l’anonymat. En cas de fuite, vérifions ce que ces nombres pourraient révéler."
+      "u": "En cas de fuite de plongements vectoriels, vérifions si l’on peut en tirer les noms des clients ou des extraits de leurs réclamations."
     },
     "chain": {
       "label": "Chaîne d’approvisionnement de l’IA",
@@ -1164,7 +1164,7 @@ window.HOTEL.languages.fr = {
     },
     "dp": {
       "label": "Confidentialité différentielle",
-      "s": "Du couloir, on entend que la fête bat son plein dans la salle à manger. Bonne chance pour savoir dans ce vacarme si M. Renard est là ce soir.",
+      "s": "Avant de publier le nombre de clients venus au petit déjeuner, l’hôtel en ajoute ou en retranche quelques-uns au hasard. Difficile de savoir à partir de ce chiffre si M. Renard était là ce matin.",
       "d": "Méthode mathématique qui limite l’effet des données d’une personne sur la probabilité d’obtenir un résultat donné. Elle consiste souvent à ajouter une variation aléatoire soigneusement dosée.",
       "c": "L’hôtel ajoute un bruit aléatoire bien dosé à ses statistiques de nuitées. Retirer les données d’un client change à peine la probabilité de publier tel ou tel chiffre.",
       "u": "Quelle protection offre la méthode ? Couvre-t-elle un seul séjour ou tous les séjours d’un même client ?"

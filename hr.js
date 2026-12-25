@@ -286,7 +286,7 @@ window.HOTEL.languages.hr = {
     },
     "model": {
       "label": "Model umjetne inteligencije",
-      "s": "Pod staklenim zvonom stoji Elemírova glava. Već odgovara na pitanja. Ostatak hotela još je rupa u zemlji.",
+      "s": "Hotel se još nije ni otvorio, a Elemír već zna razvrstati pisma na rezervacije i pritužbe. Još nema pristup pošti, a na recepciji nema ni stol.",
       "d": "Dio UI sustava koji primjenjuje naučeno. Može, recimo, pročitati poruku i procijeniti koliko je vjerojatno da je neželjena.",
       "c": "Dobavljač nam je isporučio dio programa koji je naučio razlikovati pritužbu od pohvale. Aplikaciju tek trebamo izraditi. Što smo dobili?",
       "u": "Isti model u jednoj aplikaciji sastavlja odgovore, a u drugoj razvrstava poštu."
@@ -300,7 +300,7 @@ window.HOTEL.languages.hr = {
     },
     "weights": {
       "label": "Parametri (težine)",
-      "s": "U Elemírovoj glavi milijarde su sitnih vijaka. Ako znaš koliko treba okrenuti koji vijak, možeš sastaviti još jednog potpuno istog Elemíra.",
+      "s": "U Elemírovoj glavi milijarde su sitnih vijaka. Ako imaš nacrt njegove glave i znaš kako je namješten svaki vijak, možeš sastaviti još jednog Elemíra.",
       "d": "Brojevi u modelu čije se vrijednosti određuju treniranjem. Utječu, primjerice, na izbor sljedeće riječi.",
       "c": "Procurila je datoteka s milijardama brojeva čije su se vrijednosti postupno mijenjale dok je model učio. Što je točno procurilo?",
       "u": "Tko se domogne naših težina i zna kako je model građen, mogao bi ga kopirati."
@@ -370,9 +370,9 @@ window.HOTEL.languages.hr = {
     },
     "emb": {
       "label": "Vektorski prikaz",
-      "s": "Elemíru svaka rečenica ima miris koji može opisati brojevima. „Zaboravila sam lozinku” i „Ne mogu se prijaviti” mirišu neobično slično.",
-      "d": "Niz brojeva, odnosno vektor, koji predstavlja obilježja teksta ili slike. Usporedbom vektora tražilica može naći odlomke slična značenja.",
-      "c": "Tražilica nalazi pravi članak iako u njemu nema nijedne riječi iz tvog pitanja. Kako zovemo niz brojeva koji predstavlja značenje pitanja?",
+      "s": "Zamisli kartu na kojoj svaka rečenica ima svoje koordinate. „Zaboravila sam lozinku” i „Ne mogu se prijaviti” vjerojatno su blizu jedna drugoj. „Pokvario se hladnjak” daleko je od obiju.",
+      "d": "Niz brojeva (vektor) kojim model opisuje obilježja teksta, slike ili drugog sadržaja. Slični vektori mogu upućivati na slično značenje.",
+      "c": "Gost pita do koliko sati mora napustiti sobu. Da bi pronašao dio kućnog reda o odjavi, model pretvara pitanje u niz brojeva. Kako se zove taj niz?",
       "u": "Pretvaranje teksta u brojeve ne jamči anonimnost. Iz vektorskog prikaza katkad se može obnoviti dio izvornog teksta."
     },
     "ft": {
@@ -380,7 +380,7 @@ window.HOTEL.languages.hr = {
       "s": "„Doručak poslužujemo do deset”, govorio je Elemír. Tjedan dana učio je na dopisima odvjetničkog ureda. „Poštovani gosti, pravo na doručak prestaje vam točno u deset sati.”",
       "d": "Dodatno treniranje postojećeg modela na odabranim primjerima za određeni zadatak ili stil. Jedna metoda, LoRA, podešava samo mali broj dodatnih parametara.",
       "c": "Odvjetnički ured dodatno trenira model na predlošcima svojih ugovora kako bi usvojio njihov stil. Kako se to zove?",
-      "u": "Nakon finog podešavanja provjerimo kako model obavlja ostale zadatke."
+      "u": "Finim podešavanjem naučili smo model da odgovara u našem stilu. Aktualne cijene asistent provjerava u cjeniku."
     },
     "align": {
       "label": "Usklađivanje ponašanja modela",
@@ -433,10 +433,10 @@ window.HOTEL.languages.hr = {
     },
     "vdb": {
       "label": "Vektorska baza podataka",
-      "s": "Knjižničarka slaže knjige po mirisu. Ponjuši tvoje pitanje i pruži ti knjigu koja miriše gotovo isto.",
-      "d": "Baza koja čuva nizove brojeva zvane vektori. Uspoređuje ih da bi našla odlomke koji značenjem odgovaraju pitanju.",
-      "c": "Uz svaki odlomak pravilnika tvrtka pohranjuje niz brojeva. Tražilica ih uspoređuje i nalazi slične odlomke. Kakva je to baza?",
-      "u": "Tko smije pretraživati bazu i koliko dugo čuvamo podatke?"
+      "s": "Navigacija prema tvojim koordinatama pronalazi najbliže restorane. Elemír ima nešto slično za kućni red. Unese koordinate pitanja i dobije odlomke koji su mu po značenju najbliži.",
+      "d": "Baza podataka namijenjena pohrani vektora i brzom pronalaženju sličnih vektora. Može čuvati i izvorne tekstove te podatke o njima.",
+      "c": "Svaki odlomak kućnog reda hotela ima svoj vektor. U kojoj vrsti baze podataka Elemír može pronaći vektore najsličnije vektoru gostova pitanja?",
+      "u": "Kad izbrišemo pritužbu gosta, briše li se iz vektorske baze podataka i njezin vektorski prikaz?"
     },
     "rag": {
       "label": "Generiranje uz dohvat podataka",
@@ -482,7 +482,7 @@ window.HOTEL.languages.hr = {
     },
     "browser": {
       "label": "Preglednik s agentom",
-      "s": "Elemír oblači tvoj kaput i ide u kupnju s tvojim novčanikom.",
+      "s": "Već si prijavljen na stranicu aviokompanije. Elemír je otvara u novoj kartici, bira let i upisuje tvoje podatke. Zadnji klik prepušta tebi.",
       "d": "Internetski preglednik s agentom koji može čitati stranice, popunjavati obrasce i klikati umjesto tebe, čak i na stranicama na kojima je prijava već aktivna.",
       "c": "Zatražiš da ti preglednik nađe let. Otvori stranicu prijevoznika i na tvojem računu ispuni obrazac za rezervaciju. Kakav preglednik koristiš?",
       "u": "Prije odobrenja plaćanja želim osobno provjeriti let i cijenu."
@@ -811,10 +811,10 @@ window.HOTEL.languages.hr = {
     },
     "einv": {
       "label": "Inverzija vektorskog prikaza",
-      "s": "Knjige nema. Ostao je samo niz brojeva koji opisuje njezin miris. Gospodin Lisac prouči brojeve i izrecitira prvu stranicu.",
+      "s": "Pismo gosta završilo je u rezaču papira. Ostale su samo njegove koordinate na karti značenja. Gospodin Lisac iz tih brojeva uspijeva rekonstruirati dio pisma.",
       "d": "Pokušaj obnavljanja sadržaja iz njegova brojčanog prikaza. Katkad se mogu vratiti cijele rečenice od riječi do riječi.",
       "c": "Procurila je vektorska baza. „To su samo brojevi”, tješi nas kolega. Onda istraživači iz njih obnove imena pacijenata.",
-      "u": "Pretvaranje teksta u brojeve ne jamči anonimnost. Ako procure, provjerimo što mogu otkriti."
+      "u": "Ako vektorski prikazi procure, provjerimo mogu li se iz njih rekonstruirati imena gostiju ili dijelovi njihovih pritužbi."
     },
     "chain": {
       "label": "Opskrbni lanac umjetne inteligencije",
@@ -1168,7 +1168,7 @@ window.HOTEL.languages.hr = {
     },
     "dp": {
       "label": "Diferencijalna privatnost",
-      "s": "Iz hodnika se čuje da je u blagovaonici dobra zabava. Pokušaj iz te buke zaključiti je li večeras ondje i gospodin Lisac.",
+      "s": "Hotel objavljuje broj gostiju koji su došli na doručak, ali ga prije objave nasumično malo poveća ili smanji. Iz tog je broja teško zaključiti je li ondje bio i gospodin Lisac.",
       "d": "Matematički način ograničavanja utjecaja podataka jedne osobe na vjerojatnost bilo kojeg pojedinog rezultata. Često se dodaje pomno odabran slučajni šum.",
       "c": "Hotel statistici noćenja dodaje pažljivo odmjeren slučajni šum. Izostavljanje jednog gosta jedva mijenja vjerojatnost objave određenog broja.",
       "u": "Koliko je zaštita jaka? Pokriva li jedno noćenje ili sve boravke istog gosta?"

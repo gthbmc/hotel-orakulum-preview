@@ -291,7 +291,7 @@ window.HOTEL.languages.sl = {
     },
     "model": {
       "label": "Model umetne inteligence",
-      "s": "Pod steklenim zvonom je Elemírjeva glava. Že zna odgovarjati na vprašanja. Preostanek hotela je še vedno jama v tleh.",
+      "s": "Hotel še ni odprt, Elemír pa že zna razvrstiti pisma na rezervacije in pritožbe. Do pošte še nima dostopa, na recepciji pa niti mize.",
       "d": "Del sistema UI, ki uporabi naučeno. Lahko prebere sporočilo in oceni, kako verjetno je, da gre za neželeno pošto.",
       "c": "Dobavitelj nam dostavi del programa, ki se je naučil ločiti pritožbo od pohvale. Aplikacijo moramo še zgraditi okrog njega. Kaj smo dobili?",
       "u": "Isti model lahko v eni aplikaciji pripravlja odgovore, v drugi pa razvršča pošto."
@@ -305,7 +305,7 @@ window.HOTEL.languages.sl = {
     },
     "weights": {
       "label": "Parametri (uteži)",
-      "s": "V Elemírjevi glavi je več milijard drobnih vijakov. Če natanko veš, za koliko obrniti vsakega, lahko sestaviš še enega enakega Elemírja.",
+      "s": "V Elemírjevi glavi je več milijard drobnih vijakov. Če imaš načrt njegove glave in veš, kako je nastavljen vsak vijak, lahko sestaviš še enega Elemírja.",
       "d": "Števila v modelu, katerih vrednosti se določijo med učenjem. Vplivajo na odločitve, denimo katero besedo bo model izbral naslednjo.",
       "c": "V javnost je prišla datoteka z milijardami števil, katerih vrednosti so se med učenjem počasi spreminjale. Kaj je ušlo?",
       "u": "Kdor dobi naše uteži in ve, kako je model zgrajen, ga lahko kopira."
@@ -375,9 +375,9 @@ window.HOTEL.languages.sl = {
     },
     "emb": {
       "label": "Vektorska vložitev",
-      "s": "Elemírju ima vsak stavek vonj, ki ga zna opisati s števili. »Pozabila sem geslo« in »Ne morem se prijaviti« dišita presenetljivo podobno.",
-      "d": "Seznam števil oziroma vektor, ki predstavlja značilnosti besedila ali slike. S primerjavo vektorjev lahko iskalnik najde pomensko podobne odlomke.",
-      "c": "Iskalnik najde pravi članek, čeprav nima s tvojim vprašanjem niti ene skupne besede. Kako se imenuje številski prikaz pomena vprašanja?",
+      "s": "Predstavljaj si zemljevid, na katerem ima vsak stavek svoje koordinate. »Pozabila sem geslo« in »Ne morem se prijaviti« sta verjetno blizu skupaj. »Hladilnik se je pokvaril« je daleč od obeh.",
+      "d": "Seznam števil (vektor), s katerim model opiše značilnosti besedila, slike ali druge vsebine. Podobni vektorji lahko kažejo na podoben pomen.",
+      "c": "Gost vpraša, do kdaj mora zapustiti sobo. Da bi našel del hišnega reda o odjavi, model vprašanje pretvori v seznam števil. Kako se imenuje ta seznam?",
       "u": "Pretvorba v števila ne zagotavlja anonimnosti. Iz vektorske vložitve je včasih mogoče obnoviti del izvirnika."
     },
     "ft": {
@@ -385,7 +385,7 @@ window.HOTEL.languages.sl = {
       "s": "»Zajtrk strežemo do desetih,« je včasih rekel Elemír. Teden dni se je učil iz dopisov odvetniške pisarne. »Pravica do zajtrka vam preneha natanko ob deseti uri,« zdaj oznani gostom.",
       "d": "Obstoječi model z dodatnim učenjem na izbranih primerih prilagodimo določeni nalogi ali slogu. Ena od metod, LoRA, prilagodi le majhen nabor dodatnih parametrov.",
       "c": "Odvetniška pisarna obstoječi model dodatno uči na vzorcih pogodb, da prevzame njen slog. Kako se imenuje ta postopek?",
-      "u": "Po prilagoditvi preverimo, kako dobro model še opravlja druge naloge."
+      "u": "Z dodatnim prilagajanjem smo model naučili odgovarjati v našem slogu. Veljavne cene pomočnik poišče v ceniku."
     },
     "align": {
       "label": "Usklajevanje vedenja modela",
@@ -438,10 +438,10 @@ window.HOTEL.languages.sl = {
     },
     "vdb": {
       "label": "Vektorska zbirka podatkov",
-      "s": "Knjižničarka razvršča knjige po vonju. Povoha tvoje vprašanje in ti izroči knjigo, ki diši skoraj enako.",
-      "d": "Zbirka, ki hrani sezname števil, imenovane vektorji. S primerjavo vektorjev najde odlomke, ki se po pomenu ujemajo z vprašanjem.",
-      "c": "Podjetje ob vsakem odstavku pravilnika hrani niz števil. Iskalnik jih primerja, da najde pomensko podobne odlomke. Kakšna zbirka je to?",
-      "u": "Kdo sme iskati po zbirki in kako dolgo hranimo podatke?"
+      "s": "Navigacija po tvojih koordinatah poišče najbližje restavracije. Elemír ima nekaj podobnega za hišni red. Vnese koordinate vprašanja in dobi odstavke, ki so mu po pomenu najbližje.",
+      "d": "Zbirka podatkov, zasnovana za shranjevanje vektorjev in hitro iskanje podobnih vektorjev. Hrani lahko tudi izvirna besedila in podatke o njih.",
+      "c": "Vsak odstavek hotelskega hišnega reda ima svoj vektor. V kateri vrsti zbirke podatkov lahko Elemír najde vektorje, ki so najbolj podobni vektorju gostovega vprašanja?",
+      "u": "Ko izbrišemo pritožbo gosta, ali se iz vektorske zbirke podatkov izbriše tudi njena vektorska vložitev?"
     },
     "rag": {
       "label": "Generiranje s pridobivanjem podatkov",
@@ -487,7 +487,7 @@ window.HOTEL.languages.sl = {
     },
     "browser": {
       "label": "Brskalnik z agentom",
-      "s": "Elemír si obleče tvoj plašč in gre po nakupih s tvojo denarnico.",
+      "s": "Na spletni strani letalske družbe si že prijavljen. Elemír jo odpre v novem zavihku, izbere let in vpiše tvoje podatke. Zadnji klik prepusti tebi.",
       "d": "Spletni brskalnik z agentom UI, ki lahko v tvojem imenu bere strani, izpolnjuje obrazce in klika, tudi na straneh, kjer je prijava že aktivna.",
       "c": "Brskalnik prosiš, naj ti poišče let. Odpre stran prevoznika in s tvojim računom izpolni obrazec za rezervacijo. Kakšen brskalnik uporabljaš?",
       "u": "Preden odobrim plačilo, želim osebno preveriti let in ceno."
@@ -816,10 +816,10 @@ window.HOTEL.languages.sl = {
     },
     "einv": {
       "label": "Inverzija vektorske vložitve",
-      "s": "Knjige ni več. Ostala je le vrsta števil, ki opisujejo njen vonj. Gospod Lisjak jih preuči in na pamet pove prvo stran.",
+      "s": "Pismo gosta je šlo skozi uničevalnik papirja. Ostale so le njegove koordinate na zemljevidu pomenov. Gospodu Lisjaku iz teh števil uspe obnoviti del pisma.",
       "d": "Nekdo poskuša obnoviti vsebino iz njene številske predstavitve, vektorske vložitve. Včasih je mogoče dobesedno obnoviti cele stavke.",
       "c": "Ušli so podatki iz vektorske zbirke. »Saj so samo števila,« nas miri sodelavec. Nato raziskovalci iz njih obnovijo imena bolnikov.",
-      "u": "Pretvorba v števila ne jamči anonimnosti. Če uidejo, preverimo, kaj lahko razkrijejo."
+      "u": "Če vektorske vložitve pridejo v tuje roke, preverimo, ali je iz njih mogoče obnoviti imena gostov ali dele njihovih pritožb."
     },
     "chain": {
       "label": "Dobavna veriga umetne inteligence",
@@ -1173,7 +1173,7 @@ window.HOTEL.languages.sl = {
     },
     "dp": {
       "label": "Diferencialna zasebnost",
-      "s": "S hodnika se sliši, da je v jedilnici prava zabava. Poskusi iz tega hrupa razbrati, ali je nocoj tam tudi gospod Lisjak.",
+      "s": "Hotel objavi število gostov pri zajtrku, le da ga prej naključno malo poveča ali zmanjša. Iz objavljenega števila je težko razbrati, ali je bil zraven tudi gospod Lisjak.",
       "d": "Matematični način omejevanja vpliva podatkov ene osebe na verjetnost katerega koli posameznega rezultata. Pogosto vključuje dodajanje skrbno odmerjenega naključnega šuma.",
       "c": "Hotel številkam o prenočitvah doda skrbno izbran naključni šum. Če podatke enega gosta izpusti, se verjetnost objave posamezne številke komaj spremeni.",
       "u": "Kako močna je zaščita? Velja za eno prenočitev ali za vsa bivanja istega gosta?"

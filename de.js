@@ -281,7 +281,7 @@ window.HOTEL.languages.de = {
     },
     "model": {
       "label": "Modell",
-      "s": "Unter einer Glasglocke steht Elemírs Kopf. Fragen kann er schon beantworten. Vom Hotel gibt es bisher nur die Baugrube.",
+      "s": "Das Hotel hat noch gar nicht eröffnet, aber Elemír kann die Briefe schon nach Buchungen und Beschwerden sortieren. Auf seinen Platz an der Rezeption und den Zugang zur Hotelpost wartet er noch.",
       "d": "Der Teil eines KI-Systems, der anwendet, was er aus Beispielen gelernt hat. Ein Modell kann etwa einschätzen, mit welcher Wahrscheinlichkeit eine E-Mail Spam ist.",
       "c": "Der Anbieter liefert uns den Teil der Software, der gelernt hat, Beschwerden von Lob zu unterscheiden. Die App drumherum müssen wir noch bauen. Was haben wir bekommen?",
       "u": "Dasselbe Modell kann in einer App Antworten entwerfen und in einer anderen E-Mails sortieren."
@@ -295,7 +295,7 @@ window.HOTEL.languages.de = {
     },
     "weights": {
       "label": "Parameter (Gewichte)",
-      "s": "In Elemírs Kopf stecken Milliarden winziger Schrauben. Wer genau weiß, wie weit jede einzelne gedreht werden muss, kann einen zweiten Elemír genauso einstellen.",
+      "s": "In Elemírs Kopf stecken Milliarden winziger Schrauben. Wenn du den Bauplan für seinen Kopf hast und weißt, wie weit jede Schraube gedreht ist, kannst du einen zweiten Elemír bauen.",
       "d": "Zahlenwerte im Modell, die beim Training festgelegt werden. Sie beeinflussen zum Beispiel, welches Wort das Modell als Nächstes wählt.",
       "c": "Eine Datei mit Milliarden von Zahlen ist in fremde Hände geraten. Die Werte haben sich beim Lernen nach und nach verändert. Was genau ist da durchgesickert?",
       "u": "Wer unsere Gewichte hat und weiß, wie das Modell aufgebaut ist, könnte es kopieren."
@@ -365,9 +365,9 @@ window.HOTEL.languages.de = {
     },
     "emb": {
       "label": "Einbettung",
-      "s": "Für Elemír hat jeder Satz einen Duft, den er in Zahlen beschreiben kann. „Passwort vergessen“ und „Ich kann mich nicht mehr anmelden“ riechen verblüffend ähnlich.",
-      "d": "Eine Liste von Zahlen, auch Vektor genannt, die Merkmale eines Textes oder Bildes abbildet. Durch den Vergleich solcher Vektoren findet eine Suchmaschine inhaltlich ähnliche Stellen.",
-      "c": "Die Suchmaschine findet den richtigen Artikel, obwohl kein einziges Wort deiner Frage darin vorkommt. Wie heißt die Zahlenliste, die die Bedeutung deiner Frage abbildet?",
+      "s": "Stell dir eine Landkarte vor, auf der jeder Satz eigene Koordinaten hat. „Ich habe mein Passwort vergessen“ und „Ich kann mich nicht anmelden“ liegen vermutlich dicht beieinander. „Der Kühlschrank ist kaputt“ liegt ganz woanders.",
+      "d": "Eine Liste von Zahlen, auch Vektor genannt, mit der ein Modell Merkmale eines Textes, eines Bildes oder anderer Inhalte abbildet. Ähnliche Vektoren können bei Texten auf eine ähnliche Bedeutung hinweisen.",
+      "c": "Ein Gast fragt, bis wann er sein Zimmer räumen muss. Damit die Suche den Abschnitt zum Check-out findet, wandelt ein Modell die Frage in eine Liste von Zahlen um. Wie nennt man diese Darstellung der Frage?",
       "u": "Text in Zahlen umzuwandeln, garantiert keine Anonymität. Manchmal lässt sich aus einem Embedding ein Teil des Textes zurückgewinnen."
     },
     "ft": {
@@ -375,7 +375,7 @@ window.HOTEL.languages.de = {
       "s": "„Frühstück gibt’s bis zehn“, sagte Elemír früher. Dann übte er eine Woche lang mit den Musterbriefen einer Kanzlei. „Ihr Anspruch auf Frühstück erlischt um Punkt zehn Uhr“, heißt es seither.",
       "d": "Ein bereits trainiertes Modell wird mit ausgewählten Beispielen weitertrainiert, damit es eine bestimmte Aufgabe meistert oder einen Stil übernimmt. Bei der Methode LoRA werden dafür nur wenige zusätzliche Parameter angepasst.",
       "c": "Eine Kanzlei trainiert ein fertiges Modell mit ihren Vertragsvorlagen weiter, damit es den Stil der Kanzlei übernimmt. Wie heißt das Verfahren?",
-      "u": "Prüfen wir nach der Feinabstimmung, wie gut das Modell seine anderen Aufgaben noch erledigt."
+      "u": "Durch die Feinabstimmung hat das Modell unseren Schreibstil gelernt. Die aktuellen Preise schlägt der Assistent in der Preisliste nach."
     },
     "align": {
       "label": "Sicherheitstraining",
@@ -428,10 +428,10 @@ window.HOTEL.languages.de = {
     },
     "vdb": {
       "label": "Vektordatenbank",
-      "s": "Die Bibliothekarin sortiert ihre Bücher nach Duft. Sie schnuppert kurz an deiner Frage und reicht dir das Buch mit dem ähnlichsten Duft.",
-      "d": "Eine Datenbank, die Zahlenlisten speichert, sogenannte Vektoren. Indem sie diese vergleicht, findet sie Textstellen, die inhaltlich zu einer Frage passen.",
-      "c": "Ein Unternehmen speichert zu jedem Absatz seiner Richtlinien eine Zahlenliste. Eine Suchmaschine vergleicht die Listen und findet inhaltlich ähnliche Stellen. Welche Art Datenbank steckt dahinter?",
-      "u": "Wer darf diese Datenbank durchsuchen und wie lange bewahren wir die Daten auf?"
+      "s": "Dein Navi findet anhand deiner Koordinaten die nächsten Restaurants. Für die Hausordnung hat Elemír etwas Ähnliches. Er gibt die Koordinaten einer Frage ein und bekommt die Absätze, die ihr inhaltlich am nächsten kommen.",
+      "d": "Eine Datenbank, die darauf ausgelegt ist, Vektoren zu speichern und schnell ähnliche Vektoren zu finden. Sie kann auch die Originaltexte und weitere Angaben dazu enthalten.",
+      "c": "Zu jedem Absatz der Hausordnung gibt es einen Vektor. Mit welcher Art von Datenbank findet Elemír schnell die Vektoren, die dem Vektor einer Gästefrage am ähnlichsten sind?",
+      "u": "Wenn wir die Beschwerde eines Gastes löschen, wird dann auch das zugehörige Embedding aus der Vektordatenbank gelöscht?"
     },
     "rag": {
       "label": "Textgenerierung mit vorgeschalteter Suche",
@@ -477,7 +477,7 @@ window.HOTEL.languages.de = {
     },
     "browser": {
       "label": "Browser mit KI-Agenten",
-      "s": "Elemír schlüpft in deinen Mantel und geht mit deinem Geldbeutel einkaufen.",
+      "s": "Du bist schon auf der Website der Fluggesellschaft angemeldet. Elemír öffnet sie in einem neuen Tab, wählt einen Flug aus und trägt deine Daten ein. Den letzten Klick überlässt er dir.",
       "d": "Ein Webbrowser mit einem KI-Agenten, der für dich Seiten lesen, Formulare ausfüllen und klicken kann. Auch dort, wo du schon angemeldet bist.",
       "c": "Dein Browser soll einen Flug suchen. Er öffnet die Website der Fluggesellschaft und füllt über dein Konto das Buchungsformular aus. Was für einen Browser nutzt du?",
       "u": "Bevor ich die Zahlung freigebe, will ich Flug und Preis selbst prüfen."
@@ -806,10 +806,10 @@ window.HOTEL.languages.de = {
     },
     "einv": {
       "label": "Umkehrung von Einbettungen",
-      "s": "Das Buch ist weg. Geblieben ist nur eine Zahlenreihe, die seinen Duft beschreibt. Herr Fuchs studiert die Zahlen und trägt die erste Seite vor.",
+      "s": "Der Brief eines Gastes ist im Aktenvernichter gelandet. Geblieben sind nur seine Koordinaten auf der Landkarte der Bedeutungen. Aus diesen Zahlen kann Herr Fuchs einen Teil des Briefes rekonstruieren.",
       "d": "Jemand versucht, Inhalte aus ihrer Zahlendarstellung, dem Embedding, zurückzugewinnen. Mitunter gelingt das für ganze Sätze wortgetreu.",
       "c": "Daten aus einer Vektordatenbank sind nach außen gelangt. „Sind doch bloß Zahlen“, beruhigt uns ein Kollege. Dann gewinnen Forscher aus diesen Zahlen Patientennamen zurück.",
-      "u": "Zahlen statt Text garantieren keine Anonymität. Wenn die Zahlen nach außen gelangen, sollten wir prüfen, was sie verraten können."
+      "u": "Wenn Embeddings nach außen gelangen, prüfen wir, ob sich daraus Namen von Gästen oder Teile ihrer Beschwerden rekonstruieren lassen."
     },
     "chain": {
       "label": "KI-Lieferkette",
@@ -1163,7 +1163,7 @@ window.HOTEL.languages.de = {
     },
     "dp": {
       "label": "Differenzielle Privatsphäre",
-      "s": "Schon auf dem Flur hörst du, dass im Speisesaal ordentlich gefeiert wird. Versuch mal, aus dem Getöse herauszuhören, ob Herr Fuchs heute dabei ist.",
+      "s": "Bevor das Hotel die Zahl der Frühstücksgäste veröffentlicht, erhöht oder senkt es sie um einen kleinen Zufallswert. An der Zahl lässt sich kaum ablesen, ob Herr Fuchs heute dabei war.",
       "d": "Ein mathematisches Verfahren begrenzt, wie stark die Daten einer Person die Wahrscheinlichkeit eines bestimmten Ergebnisses ändern können. Oft fügt man dafür genau bemessenes Zufallsrauschen hinzu.",
       "c": "Das Hotel fügt seinen Übernachtungszahlen sorgfältig dosiertes Zufallsrauschen hinzu. Lässt es die Daten eines Gastes weg, ändert sich die Wahrscheinlichkeit für die Veröffentlichung eines bestimmten Werts kaum.",
       "u": "Wie stark ist der Schutz? Gilt er für einen Aufenthalt oder für alle Aufenthalte eines Gastes?"

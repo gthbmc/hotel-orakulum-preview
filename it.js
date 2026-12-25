@@ -281,7 +281,7 @@ window.HOTEL.languages.it = {
     },
     "model": {
       "label": "Modello",
-      "s": "Sotto una campana di vetro c’è la testa di Elemír. Sa già rispondere alle domande. Al posto dell’hotel c’è ancora una buca.",
+      "s": "L’hotel non ha ancora aperto ed Elemír sa già smistare le lettere tra prenotazioni e reclami. Gli mancano ancora l’accesso alla posta e una scrivania alla reception.",
       "d": "La parte di un sistema di IA che applica ciò che ha imparato dagli esempi. Può leggere un’email e stimare la probabilità che sia spam.",
       "c": "Il fornitore ci consegna la parte del software che ha imparato a distinguere un reclamo da un complimento. L’app dobbiamo ancora costruirla. Che cosa abbiamo ricevuto?",
       "u": "Lo stesso modello può preparare risposte in un’app e smistare email in un’altra."
@@ -295,7 +295,7 @@ window.HOTEL.languages.it = {
     },
     "weights": {
       "label": "Parametri (pesi)",
-      "s": "Nella testa di Elemír ci sono miliardi di vitine. Se sai esattamente di quanto girare ognuna, puoi costruire un secondo Elemír identico al primo.",
+      "s": "Nella testa di Elemír ci sono miliardi di vitine. Se hai il progetto della testa e sai di quanto girare ogni vite, puoi costruire un secondo Elemír identico al primo.",
       "d": "Numeri interni al modello, definiti durante l’addestramento. Influiscono per esempio sulla scelta della parola successiva.",
       "c": "È finito in rete un file con miliardi di numeri. Il loro valore cambiava poco alla volta mentre il modello imparava. Che cosa è trapelato di preciso?",
       "u": "Chi ottiene i nostri pesi e sa com’è fatto il modello potrebbe farne una copia."
@@ -365,9 +365,9 @@ window.HOTEL.languages.it = {
     },
     "emb": {
       "label": "Rappresentazione vettoriale",
-      "s": "Per Elemír ogni frase ha un profumo che sa descrivere in numeri. «Ho dimenticato la password» e «Non riesco ad accedere» hanno profumi molto simili.",
-      "d": "Una sequenza di numeri, detta vettore, che descrive caratteristiche di un testo o di un’immagine. Confrontando i vettori, un motore di ricerca può trovare brani di significato simile.",
-      "c": "Un motore di ricerca trova l’articolo giusto anche se non ha una parola in comune con la tua domanda. Come si chiama la sequenza di numeri che rappresenta il senso della domanda?",
+      "s": "Immagina una mappa in cui ogni frase ha le sue coordinate. «Ho dimenticato la password» e «Non riesco ad accedere» saranno probabilmente vicine. «Si è rotto il frigo» sarà da tutt’altra parte.",
+      "d": "Una sequenza di numeri, detta vettore, che un modello genera per descrivere le caratteristiche di un testo, di un’immagine o di un altro contenuto. Se due testi hanno vettori simili, potrebbero avere un significato simile.",
+      "c": "Un ospite chiede a che ora deve lasciare la camera. Per trovare il paragrafo sul check-out, un modello trasforma la domanda in una sequenza di numeri. Come si chiama questa sequenza?",
       "u": "Tradurre un testo in numeri non garantisce l’anonimato. A volte si può recuperare parte del testo dalla rappresentazione vettoriale."
     },
     "ft": {
@@ -375,7 +375,7 @@ window.HOTEL.languages.it = {
       "s": "«La colazione si serve fino alle dieci», diceva Elemír. Poi ha passato una settimana a studiare le risposte standard di uno studio legale. Adesso annuncia «Il suo diritto alla colazione decade alle ore dieci in punto».",
       "d": "Addestramento aggiuntivo su esempi scelti per adattare un modello a un compito o a uno stile. Un metodo, LoRA, regola solo un piccolo insieme di parametri aggiuntivi.",
       "c": "Uno studio legale addestra ulteriormente un modello sui propri schemi di contratto perché ne impari lo stile. Come si chiama il processo?",
-      "u": "Dopo la messa a punto, controlliamo come se la cava il modello con gli altri compiti."
+      "u": "Con la messa a punto il modello ha imparato a rispondere nel nostro stile. Per le tariffe aggiornate l’assistente consulta il listino."
     },
     "align": {
       "label": "Allineamento del modello",
@@ -428,10 +428,10 @@ window.HOTEL.languages.it = {
     },
     "vdb": {
       "label": "Banca dati vettoriale",
-      "s": "In questa biblioteca i libri sono in ordine di profumo. Annusa la domanda e prendi il libro che ha il profumo più simile.",
-      "d": "Una banca dati che conserva sequenze di numeri chiamate vettori. Confrontandole può trovare brani che corrispondono al senso di una domanda.",
-      "c": "Un’azienda archivia ogni paragrafo dei regolamenti insieme a una sequenza di numeri. Il motore di ricerca confronta le sequenze per trovare passaggi di significato simile. Che banca dati è?",
-      "u": "Chi può fare ricerche in questa banca dati e per quanto tempo conserviamo i dati?"
+      "s": "Il navigatore trova i ristoranti più vicini in base alle tue coordinate. Elemír fa lo stesso con il regolamento dell’hotel. Inserisce le coordinate della domanda e trova i paragrafi più vicini per significato.",
+      "d": "Una banca dati progettata per conservare vettori e trovare rapidamente quelli più simili a un dato vettore. Può conservare anche i testi originali e le informazioni che li riguardano.",
+      "c": "A ogni paragrafo del regolamento dell’hotel corrisponde un vettore. Quale tipo di banca dati consente a Elemír di trovare i vettori più simili a quello della domanda di un ospite?",
+      "u": "Quando cancelliamo il reclamo di un ospite, si cancella anche la sua rappresentazione vettoriale dalla banca dati vettoriale?"
     },
     "rag": {
       "label": "Generazione con recupero di informazioni",
@@ -477,7 +477,7 @@ window.HOTEL.languages.it = {
     },
     "browser": {
       "label": "Browser con agente di IA",
-      "s": "Elemír si mette il tuo cappotto e va a fare la spesa col tuo portafoglio.",
+      "s": "Hai già fatto l’accesso al sito della compagnia aerea. Elemír lo apre in una nuova scheda, sceglie un volo e inserisce i tuoi dati. L’ultimo clic lo lascia a te.",
       "d": "Browser con un agente di IA che può leggere pagine, compilare moduli e fare clic per te, anche sui siti in cui hai già effettuato l’accesso.",
       "c": "Chiedi al browser di trovare un volo. Apre il sito della compagnia e compila il modulo di prenotazione dal tuo account. Che tipo di browser usi?",
       "u": "Prima di autorizzare il pagamento voglio controllare di persona il volo e il prezzo."
@@ -806,10 +806,10 @@ window.HOTEL.languages.it = {
     },
     "einv": {
       "label": "Inversione della rappresentazione vettoriale",
-      "s": "Il libro è sparito. Resta solo una fila di numeri che descrive il suo profumo. Il signor Volpe studia i numeri e recita la prima pagina.",
+      "s": "La lettera di un ospite è finita nel tritacarte. Restano solo le sue coordinate sulla mappa dei significati. Da quei numeri il signor Volpe riesce a ricostruire parte del testo.",
       "d": "Si cerca di recuperare il contenuto dalla sua rappresentazione numerica, detta embedding. A volte si ricavano intere frasi parola per parola.",
       "c": "È trapelata una banca dati vettoriale. «Sono solo numeri», ci rassicura un collega. Poi i ricercatori recuperano da quei numeri i nomi dei pazienti.",
-      "u": "Trasformare il testo in numeri non garantisce l’anonimato. Se i numeri finiscono in giro, verifichiamo cosa possono rivelare."
+      "u": "Se le rappresentazioni vettoriali finiscono in mani sbagliate, verifichiamo se permettono di ricostruire i nomi degli ospiti o parti dei loro reclami."
     },
     "chain": {
       "label": "Filiera dell’IA",
@@ -1163,7 +1163,7 @@ window.HOTEL.languages.it = {
     },
     "dp": {
       "label": "Privacy differenziale",
-      "s": "Dal corridoio si sente che in sala da pranzo c’è una gran festa. Prova a capire da quel baccano se stasera c’è il signor Volpe.",
+      "s": "Prima di pubblicare il numero di ospiti a colazione, l’hotel lo aumenta o lo riduce di poco, a caso. Dalla cifra pubblicata è difficile capire se c’era anche il signor Volpe.",
       "d": "Metodo matematico per limitare quanto i dati di una singola persona possano cambiare la probabilità di ciascun risultato. Spesso si aggiunge una variazione casuale calibrata con cura.",
       "c": "L’hotel aggiunge un rumore casuale ben dosato ai dati sui pernottamenti. Omettere i dati di un ospite cambia appena la probabilità di pubblicare una determinata cifra.",
       "u": "Quanto è forte la protezione? Copre un soggiorno o tutti i soggiorni dello stesso ospite?"

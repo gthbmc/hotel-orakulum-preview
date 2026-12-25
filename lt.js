@@ -287,7 +287,7 @@ window.HOTEL.languages.lt = {
     },
     "model": {
       "label": "Modelis",
-      "s": "Po stikliniu gaubtu stovi liokajaus galva. Elemír jau atsakinėja į klausimus. Viešbučio vietoje kol kas tik duobė.",
+      "s": "Viešbutis dar neatidarytas, o Elemír jau moka atskirti laiškus su prašymais rezervuoti kambarį nuo skundų. Tik prieigos prie pašto ir stalo registratūroje dar neturi.",
       "d": "DI sistemos dalis, kuri pritaiko iš pavyzdžių įgytas žinias. Pavyzdžiui, perskaičiusi laišką įvertina, kiek tikėtina, kad tai brukalas.",
       "c": "Tiekėjas pristato dalį, kuri išmoko atskirti skundą nuo pagyrimo. Pačią programėlę dar turėsime sukurti. Ką gavome?",
       "u": "Tas pats modelis vienoje programoje gali rengti atsakymus, kitoje rūšiuoti laiškus."
@@ -301,7 +301,7 @@ window.HOTEL.languages.lt = {
     },
     "weights": {
       "label": "Parametrai (svoriai)",
-      "s": "Liokajaus galvoje milijardai varžtelių. Jei žinai, kiek tiksliai pasukti kiekvieną, gali sureguliuoti antrą tokį pat liokajų.",
+      "s": "Liokajaus galvoje milijardai varžtelių. Jei turi galvos brėžinį ir žinai, kiek tiksliai pasukti kiekvieną varžtelį, gali sukonstruoti antrą tokį pat liokajų.",
       "d": "Skaičiai modelyje, kurių vertės nustatomos mokant. Nuo jų priklauso, pavyzdžiui, kokį kitą žodį pasirinks modelis.",
       "c": "Nutekėjo failas su milijardais skaičių. Modeliui mokantis jų vertės pamažu keitėsi. Kas nutekėjo?",
       "u": "Kas gaus mūsų svorius ir žinos modelio sandarą, galės pasidaryti kopiją."
@@ -371,9 +371,9 @@ window.HOTEL.languages.lt = {
     },
     "emb": {
       "label": "Vektorinis atvaizdas",
-      "s": "Liokajui kiekvienas sakinys turi kvapą, kurį jis apibūdina skaičiais. „Pamiršau slaptažodį“ ir „Negaliu prisijungti“ kvepia stebėtinai panašiai.",
-      "d": "Skaičių seka, vadinama vektoriumi, perteikia teksto ar vaizdo ypatybes. Lygindama vektorius paieškos sistema gali rasti panašios prasmės ištraukas.",
-      "c": "Paieška randa tinkamą straipsnį, nors jame nėra nė vieno klausimo žodžio. Kaip vadinama klausimo prasmę perteikianti skaičių seka?",
+      "s": "Įsivaizduok žemėlapį, kuriame kiekvienas sakinys turi savo koordinates. „Pamiršau slaptažodį“ ir „Negaliu prisijungti“ veikiausiai bus greta. „Sugedo šaldytuvas“ atsidurs visai kitame žemėlapio gale.",
+      "d": "Skaičių seka, arba vektorius, kurią modelis sudaro teksto, vaizdo ar kito turinio ypatybėms perteikti. Jei dviejų tekstų vektoriai panašūs, jų prasmė taip pat gali būti panaši.",
+      "c": "Svečias klausia, iki kelintos valandos turi atlaisvinti kambarį. Kad rastų pastraipą apie išvykimo laiką, modelis paverčia klausimą skaičių seka. Kaip vadinama ši seka?",
       "u": "Tekstą pavertus skaičiais anonimiškumas negarantuotas. Kartais iš vektoriaus galima atkurti dalį teksto."
     },
     "ft": {
@@ -381,7 +381,7 @@ window.HOTEL.languages.lt = {
       "s": "„Pusryčiai iki dešimtos“, – sakydavo Elemír. Tada savaitę mokėsi iš advokatų kontoros laiškų. „Jūsų teisė į pusryčius nustoja galioti lygiai dešimtą valandą“, – skelbia dabar.",
       "d": "Papildomas mokymas, kai atrinktais pavyzdžiais modelis pritaikomas užduočiai ar stiliui. Vienas metodas, LoRA, koreguoja tik nedidelį papildomų parametrų rinkinį.",
       "c": "Kontora papildomai moko modelį iš sutarčių šablonų, kad perimtų jos stilių. Kaip tai vadinama?",
-      "u": "Po derinimo patikrinkime, kaip modeliui sekasi kitos užduotys."
+      "u": "Tiksliai suderinome modelį, kad jis atsakytų mūsų stiliumi. Dabartines kainas asistentas susiranda kainoraštyje."
     },
     "align": {
       "label": "Derinimas su žmogaus tikslais",
@@ -434,10 +434,10 @@ window.HOTEL.languages.lt = {
     },
     "vdb": {
       "label": "Vektorių duomenų bazė",
-      "s": "Bibliotekininkė rikiuoja knygas pagal kvapą. Ji pauosto tavo klausimą ir paduoda knygą, kurios kvapas panašiausias.",
-      "d": "Duomenų bazė, kurioje saugomos skaičių sekos, vadinamos vektoriais. Juos lyginant galima rasti klausimą pagal prasmę atitinkančias ištraukas.",
-      "c": "Prie kiekvienos taisyklių pastraipos įmonė saugo skaičių seką. Paieškos sistema lygina sekas ir randa artimos prasmės vietas. Kokia tai bazė?",
-      "u": "Kas gali ieškoti šioje bazėje ir kiek laiko saugome duomenis?"
+      "s": "Navigacijos programėlė pagal tavo koordinates randa artimiausius restoranus. Elemír įveda klausimo koordinates ir randa jam pagal prasmę artimiausias viešbučio taisyklių pastraipas.",
+      "d": "Duomenų bazė, skirta vektoriams saugoti ir greitai rasti tuos, kurie labiausiai panašūs į pasirinktą vektorių. Joje taip pat galima saugoti pirminius tekstus ir informaciją apie juos.",
+      "c": "Kiekviena viešbučio taisyklių pastraipa turi savo vektorių. Kokio tipo duomenų bazėje liokajus gali rasti vektorius, labiausiai panašius į svečio klausimo vektorių?",
+      "u": "Kai ištriname svečio skundą, ar iš vektorių duomenų bazės ištrinamas ir to skundo vektorinis atvaizdas?"
     },
     "rag": {
       "label": "Paieška papildytas generavimas",
@@ -483,7 +483,7 @@ window.HOTEL.languages.lt = {
     },
     "browser": {
       "label": "Naršyklė su DI agentu",
-      "s": "Elemír apsivelka tavo paltą ir eina apsipirkti su tavo pinigine.",
+      "s": "Tu jau prisijungęs prie oro bendrovės svetainės. Elemír atidaro ją naujame skirtuke, parenka skrydį ir įveda tavo duomenis. Tau belieka spustelėti „Patvirtinti“.",
       "d": "Naršyklė, kurioje agentas gali skaityti puslapius, pildyti formas ir spausti mygtukus tavo vardu net ten, kur jau esi prisijungęs.",
       "c": "Paprašai naršyklės rasti skrydį. Ji atidaro oro bendrovės svetainę ir per tavo paskyrą užpildo užsakymo formą. Kokia tai naršyklė?",
       "u": "Prieš patvirtindamas mokėjimą noriu pats patikrinti skrydį ir kainą."
@@ -812,10 +812,10 @@ window.HOTEL.languages.lt = {
     },
     "einv": {
       "label": "Vektorinio atvaizdo inversija",
-      "s": "Knygos nebėra. Liko tik jos kvapą nusakanti skaičių eilutė. Ponas Lapinas pastudijuoja skaičius ir padeklamuoja pirmą puslapį.",
+      "s": "Svečio laiškas jau sukarpytas dokumentų smulkintuve. Liko tik jo koordinatės prasmių žemėlapyje. Iš šių skaičių ponui Lapinui pavyksta atkurti dalį laiško.",
       "d": "Iš skaitinio atvaizdo, vadinamo vektoriumi, mėginama atkurti turinį. Kartais pavyksta pažodžiui atkurti ištisus sakinius.",
       "c": "Nutekėjo vektorių duomenų bazė. „Ten vien skaičiai“, – ramina kolega. Tada tyrėjai iš skaičių atkuria pacientų vardus.",
-      "u": "Pavertus tekstą skaičiais anonimiškumas negarantuotas. Nutekėjus skaičiams patikrinkime, ką jie gali išduoti."
+      "u": "Jei nutekėtų vektoriniai atvaizdai, patikrinkime, ar iš jų galima atkurti svečių vardus arba jų skundų ištraukas."
     },
     "chain": {
       "label": "DI tiekimo grandinė",
@@ -1169,7 +1169,7 @@ window.HOTEL.languages.lt = {
     },
     "dp": {
       "label": "Diferencinis privatumas",
-      "s": "Koridoriuje girdėti, kad valgomajame smagus vakarėlis. Pamėgink iš to šurmulio suprasti, ar šįvakar ten ponas Lapinas.",
+      "s": "Prieš skelbdamas, kiek svečių pusryčiavo, viešbutis šį skaičių atsitiktinai šiek tiek padidina arba sumažina. Iš paskelbto skaičiaus sunku spręsti, ar pusryčiavo ir ponas Lapinas.",
       "d": "Matematinis būdas riboti, kiek vieno žmogaus duomenys gali pakeisti bet kurio konkretaus rezultato tikimybę. Dažnai pridedamas rūpestingai parinktas atsitiktinis triukšmas.",
       "c": "Viešbutis prie nakvynių skaičiaus prideda parinkto atsitiktinio triukšmo. Praleidus vieno svečio duomenis tikimybė paskelbti bet kurį konkretų skaičių beveik nepasikeičia.",
       "u": "Kiek stipri apsauga? Ar ji apima vieną viešnagę, ar visas to svečio viešnages?"

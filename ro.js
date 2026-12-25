@@ -287,7 +287,7 @@ window.HOTEL.languages.ro = {
     },
     "model": {
       "label": "Model de IA",
-      "s": "Sub un clopot de sticlă stă capul lui Elemír. Știe deja să răspundă la întrebări. Din restul hotelului avem deocamdată doar groapa pentru fundație.",
+      "s": "Hotelul nici nu s-a deschis, iar Elemír știe deja să sorteze scrisorile în rezervări și reclamații. Încă nu are acces la corespondență și nici birou la recepție.",
       "d": "Partea unui sistem de IA care aplică ce a învățat din exemple. Poate, de pildă, să estimeze probabilitatea ca un mesaj să fie spam.",
       "c": "Furnizorul ne livrează partea din program care a învățat să deosebească o reclamație de un compliment. Mai avem de construit aplicația care o va folosi. Ce am primit?",
       "u": "Același model poate redacta răspunsuri într-o aplicație și sorta mesaje în alta."
@@ -301,7 +301,7 @@ window.HOTEL.languages.ro = {
     },
     "weights": {
       "label": "Parametri și ponderi",
-      "s": "În capul lui Elemír sunt miliarde de șuruburi minuscule. Dacă știi exact cât să rotești fiecare șurub, poți face un al doilea Elemír la fel.",
+      "s": "În capul lui Elemír sunt miliarde de șuruburi minuscule. Dacă ai schița capului lui și știi cât e de strâns fiecare șurub, poți construi un al doilea Elemír.",
       "d": "Numere din interiorul modelului care se ajustează în timpul antrenării. Ele influențează, de exemplu, alegerea următorului cuvânt.",
       "c": "Un fișier cu miliarde de numere a ajuns pe internet. Valorile lor s-au modificat treptat, pe măsură ce modelul învăța. Ce anume a ajuns pe mâini străine?",
       "u": "Cine obține ponderile și cunoaște structura modelului ar putea să-l copieze."
@@ -371,9 +371,9 @@ window.HOTEL.languages.ro = {
     },
     "emb": {
       "label": "Reprezentare vectorială",
-      "s": "Pentru Elemír, fiecare propoziție are un miros pe care îl descrie în cifre. „Am uitat parola” și „Nu pot intra în cont” miros surprinzător de asemănător.",
-      "d": "Șir de numere, numit vector, care descrie caracteristici ale unui text sau ale unei imagini. Comparând vectori, putem găsi pasaje cu sens apropiat.",
-      "c": "Motorul de căutare găsește articolul potrivit, deși nu are niciun cuvânt în comun cu întrebarea. Cum numim șirul de numere care reprezintă sensul întrebării?",
+      "s": "Imaginează-ți o hartă pe care fiecare propoziție are coordonate. „Am uitat parola” și „Nu pot intra în cont” sunt probabil aproape una de alta. „S-a stricat frigiderul” e departe de amândouă.",
+      "d": "Un șir de numere (un vector) pe care un model îl creează pentru a descrie trăsăturile unui text, ale unei imagini sau ale altui tip de conținut. Vectorii asemănători pot indica sensuri apropiate.",
+      "c": "Un oaspete întreabă până la ce oră trebuie să elibereze camera. Ca să găsească în regulament secțiunea despre plecare, modelul transformă întrebarea într-un șir de numere. Cum se numește acest șir?",
       "u": "Transformarea textului în numere nu garantează anonimatul. Uneori se poate recupera o parte din text."
     },
     "ft": {
@@ -381,7 +381,7 @@ window.HOTEL.languages.ro = {
       "s": "„Servim micul dejun până la zece”, spunea Elemír. Apoi a studiat o săptămână răspunsurile standard ale unei case de avocatură. Acum le spune oaspeților „Dreptul dumneavoastră la micul dejun încetează la ora zece fix.”",
       "d": "Antrenare suplimentară pe exemple alese, pentru a adapta un model la o sarcină sau la un stil. Metoda LoRA ajustează doar un grup mic de parametri suplimentari.",
       "c": "O casă de avocatură își folosește contractele-tip pentru a antrena în continuare un model, astfel încât acesta să-i preia stilul. Cum se numește procesul?",
-      "u": "După ajustarea fină, să vedem cum se descurcă modelul la celelalte sarcini."
+      "u": "Prin ajustare fină, modelul a învățat să răspundă în stilul nostru. Asistentul caută prețurile actuale în lista de tarife."
     },
     "align": {
       "label": "Alinierea comportamentului modelului",
@@ -434,10 +434,10 @@ window.HOTEL.languages.ro = {
     },
     "vdb": {
       "label": "Bază de date vectorială",
-      "s": "În biblioteca asta, cărțile sunt așezate după miros. Adulmeci întrebarea și iei cartea cu mirosul cel mai apropiat.",
-      "d": "Bază de date care stochează șiruri de numere, numite vectori. Comparându-le, poate găsi pasaje apropiate de sensul întrebării.",
-      "c": "Firma păstrează fiecare paragraf din regulament împreună cu un șir de numere. Motorul de căutare compară șirurile ca să găsească pasaje cu sens apropiat. Ce tip de bază de date folosește?",
-      "u": "Cine poate căuta în baza asta și cât păstrăm datele?"
+      "s": "Aplicația de navigație îți găsește restaurantele din apropiere după coordonatele tale. Elemír are ceva similar pentru regulamentul hotelului. Introduce coordonatele întrebării și primește paragrafele cele mai apropiate ca sens.",
+      "d": "O bază de date concepută pentru a stoca vectori și a găsi rapid vectori asemănători. Poate păstra și textele originale, precum și informații despre ele.",
+      "c": "Fiecare paragraf din regulamentul hotelului are un vector. În ce tip de bază de date poate găsi Elemír vectorii care seamănă cel mai mult cu vectorul întrebării oaspetelui?",
+      "u": "Când ștergem reclamația unui oaspete, se șterge și reprezentarea ei vectorială din baza de date vectorială?"
     },
     "rag": {
       "label": "Generare asistată de căutarea în surse",
@@ -483,7 +483,7 @@ window.HOTEL.languages.ro = {
     },
     "browser": {
       "label": "Navigator cu agent de IA",
-      "s": "Elemír își pune haina ta și pleacă la cumpărături cu portofelul tău.",
+      "s": "Ești deja în contul tău de pe site-ul companiei aeriene. Elemír deschide site-ul într-o filă nouă, alege un zbor și îți completează datele. Ultimul clic ți-l lasă ție.",
       "d": "Navigator cu un agent care poate citi pagini, completa formulare și apăsa butoane în locul tău, inclusiv pe site-uri unde ai intrat deja în cont.",
       "c": "Ceri navigatorului să caute un zbor. Deschide site-ul companiei aeriene și completează rezervarea folosind contul tău. Ce fel de navigator e?",
       "u": "Vreau să verific eu zborul și prețul înainte să autorizez plata."
@@ -812,10 +812,10 @@ window.HOTEL.languages.ro = {
     },
     "einv": {
       "label": "Inversarea reprezentărilor vectoriale",
-      "s": "Cartea a dispărut. A rămas un șir de numere care îi descriu mirosul. Domnul Vulpoi studiază numerele și recită prima pagină.",
+      "s": "Scrisoarea oaspetelui a trecut prin tocătorul de hârtie. Au rămas doar coordonatele ei pe harta sensurilor. Din aceste numere, domnul Vulpoi reușește să refacă o parte din scrisoare.",
       "d": "Cineva încearcă să recupereze conținutul din reprezentarea lui vectorială, numită și embedding. Uneori poate reconstitui propoziții întregi, cuvânt cu cuvânt.",
       "c": "S-au scurs date dintr-o bază vectorială. „Sunt doar numere”, ne liniștește un coleg. Apoi cercetătorii recuperează din ele numele pacienților.",
-      "u": "Numerele nu garantează anonimatul. Dacă se scurg, să verificăm ce pot dezvălui."
+      "u": "Dacă se scurg reprezentările vectoriale, să verificăm dacă se pot reconstitui din ele numele oaspeților sau fragmente din reclamațiile lor."
     },
     "chain": {
       "label": "Lanțul de aprovizionare al sistemului de IA",
@@ -1169,7 +1169,7 @@ window.HOTEL.languages.ro = {
     },
     "dp": {
       "label": "Confidențialitate diferențială",
-      "s": "De pe coridor se aude că e petrecere mare în restaurant. Încearcă să ghicești din hărmălaie dacă e și domnul Vulpoi acolo.",
+      "s": "Hotelul anunță câți oaspeți au venit la micul dejun, dar mai întâi mărește sau micșorează puțin numărul, la întâmplare. Din cifra publicată e greu de spus dacă a fost și domnul Vulpoi acolo.",
       "d": "Metodă matematică prin care se limitează cât pot modifica datele unei persoane probabilitatea unui anumit rezultat. Deseori se adaugă o variație aleatorie atent calibrată.",
       "c": "Hotelul adaugă un zgomot aleatoriu atent calibrat la statisticile privind înnoptările. Eliminarea datelor unui oaspete schimbă foarte puțin probabilitatea de a publica o anumită valoare.",
       "u": "Cât de puternică e protecția? Acoperă un singur sejur sau toate sejururile unui oaspete?"

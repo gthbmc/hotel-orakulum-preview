@@ -284,7 +284,7 @@ window.HOTEL.languages.hu = {
     },
     "model": {
       "label": "Modell",
-      "s": "Üvegbúra alatt pihen Elemír feje. Kérdésekre már tud válaszolni. A szálloda többi része egyelőre egy gödör.",
+      "s": "Még ki sem nyitott a szálloda, de Elemír már szét tudja válogatni a leveleket foglalásokra és panaszokra. A postához még nincs hozzáférése, és asztala sincs a recepción.",
       "d": "Az MI-rendszernek az a része, amely a példákból tanultakat alkalmazza. Egy e-mailről például megbecsülheti, mekkora a valószínűsége annak, hogy levélszemét.",
       "c": "A szállító átadta a szoftvernek azt a részét, amely megtanulta megkülönböztetni a panaszt a dicsérettől. Az alkalmazást még nekünk kell köré építeni. Mit kaptunk?",
       "u": "Ugyanaz a modell az egyik alkalmazásban válaszokat fogalmazhat, a másikban leveleket válogathat."
@@ -298,7 +298,7 @@ window.HOTEL.languages.hu = {
     },
     "weights": {
       "label": "Paraméterek (súlyok)",
-      "s": "Elemír fejében több milliárd apró csavar van. Ha mindegyikről pontosan tudod, mennyit kell rajta fordítani, készíthetsz még egy ugyanilyen Elemírt.",
+      "s": "Elemír fejében több milliárd apró csavar van. Ha megvan a fejének a tervrajza, és azt is tudod, melyik csavar hogyan áll, építhetsz egy második Elemírt.",
       "d": "A modell belső számértékei, amelyeket a tanítás során állítanak be. Befolyásolják például, hogy a modell melyik szót választja következőnek.",
       "c": "Kiszivárgott egy több milliárd számot tartalmazó fájl. A számok értéke a tanulás közben apránként változott. Mi szivárgott ki?",
       "u": "Aki megszerzi a súlyokat és ismeri a modell felépítését, másolatot készíthet róla."
@@ -368,9 +368,9 @@ window.HOTEL.languages.hu = {
     },
     "emb": {
       "label": "Vektoros beágyazás",
-      "s": "Elemír szerint minden mondatnak van egy számokkal leírható illata. Az „Elfelejtettem a jelszavam” és a „Nem tudok belépni” illata gyanúsan hasonló.",
-      "d": "Számsor, más néven vektor, amely egy szöveg vagy kép jellemzőit ábrázolja. A vektorokat összevetve a kereső hasonló jelentésű szövegeket találhat.",
-      "c": "A kereső megtalálja a megfelelő cikket, pedig egyetlen szava sem közös a kérdéseddel. Mi a kérdés jelentését ábrázoló számsor neve?",
+      "s": "Képzelj el egy térképet, ahol minden mondatnak saját koordinátái vannak. Az „Elfelejtettem a jelszavam” és a „Nem tudok belépni” valószínűleg közel esik egymáshoz. Az „Elromlott a hűtő” mindkettőtől messze van.",
+      "d": "Számsor (vektor), amellyel egy modell egy szöveg, kép vagy más tartalom jellemzőit írja le. A hasonló vektorok hasonló jelentésre utalhatnak.",
+      "c": "Egy vendég megkérdezi, hány óráig kell elhagynia a szobát. A modell számsorrá alakítja a kérdést, hogy megtalálja a házirendben a kijelentkezésről szóló részt. Mi ennek a számsornak a neve?",
       "u": "A számmá alakítás nem garantál névtelenséget. Néha a beágyazásból is visszanyerhető az eredeti szöveg egy része."
     },
     "ft": {
@@ -378,7 +378,7 @@ window.HOTEL.languages.hu = {
       "s": "„Tízig van reggeli” – mondta régen Elemír. Egy hétig egy ügyvédi iroda levélmintáin tanult. Azóta így fogalmaz. „A reggeli igénybevételére való jogosultsága pontban tíz órakor megszűnik.”",
       "d": "Egy meglévő modell továbbtanítása válogatott példákon egy feladathoz vagy stílushoz. A LoRA nevű módszer csak kevés új paraméteren állít.",
       "c": "Egy ügyvédi iroda a saját szerződésmintáin tanít tovább egy modellt, hogy átvegye az iroda stílusát. Mi ez az eljárás?",
-      "u": "Finomhangolás után nézzük meg, hogy boldogul a modell a többi feladatával."
+      "u": "A finomhangolás során a modell megtanult a mi stílusunkban válaszolni. Az aktuális árakat az asszisztens az árlistából keresi ki."
     },
     "align": {
       "label": "Az emberi elvárásokhoz igazítás",
@@ -431,10 +431,10 @@ window.HOTEL.languages.hu = {
     },
     "vdb": {
       "label": "Vektoradatbázis",
-      "s": "A könyvtáros illat szerint rendezi a könyveket. Megszagolja a kérdésedet, és átnyújtja azt a könyvet, amelyiknek majdnem ugyanilyen az illata.",
-      "d": "Vektoroknak nevezett számsorokat tároló adatbázis. Összehasonlításukkal a kérdés jelentéséhez illő szövegrészeket találhat.",
-      "c": "A cég a szabályzat minden bekezdéséhez eltárol egy számsort. A kereső ezeket összevetve talál hasonló értelmű részeket. Milyen adatbázisról van szó?",
-      "u": "Ki kereshet az adatbázisban, és meddig őrizzük meg benne az adatokat?"
+      "s": "A navigáció a koordinátáid alapján megtalálja a legközelebbi éttermeket. Elemír így keres a házirendben. Megadja a kérdés koordinátáit, és megkapja a hozzá jelentésben legközelebb álló bekezdéseket.",
+      "d": "Olyan adatbázis, amelyet vektorok tárolására és a hasonló vektorok gyors keresésére terveztek. Az eredeti szövegeket és a hozzájuk tartozó adatokat is tárolhatja.",
+      "c": "A szálloda házirendjében minden bekezdésnek van egy vektora. Milyen típusú adatbázisban találhatja meg Elemír azokat a vektorokat, amelyek a legjobban hasonlítanak a vendég kérdésének vektorára?",
+      "u": "Ha töröljük egy vendég panaszát, a beágyazása is törlődik a vektoradatbázisból?"
     },
     "rag": {
       "label": "Kereséssel kiegészített generálás",
@@ -480,7 +480,7 @@ window.HOTEL.languages.hu = {
     },
     "browser": {
       "label": "Ügynökkel működő böngésző",
-      "s": "Elemír felveszi a kabátodat, és a pénztárcáddal indul vásárolni.",
+      "s": "Már be vagy jelentkezve a légitársaság honlapjára. Elemír új lapon nyitja meg az oldalt, kiválasztja a járatot, és beírja az adataidat. Az utolsó kattintást rád bízza.",
       "d": "Böngésző beépített MI-ügynökkel, amely oldalakat olvashat, űrlapokat tölthet ki és kattinthat helyetted, ott is, ahol már be vagy jelentkezve.",
       "c": "Megkéred a böngészőt, hogy keressen repülőjáratot. Megnyitja a légitársaság oldalát, és a fiókoddal kitölti a foglalási űrlapot. Milyen böngészőt használsz?",
       "u": "Fizetés előtt én szeretném ellenőrizni a járatot és az árat."
@@ -809,10 +809,10 @@ window.HOTEL.languages.hu = {
     },
     "einv": {
       "label": "A vektoros beágyazás visszafejtése",
-      "s": "A könyv eltűnt. Csak az illatát leíró számsor maradt. Róka úr tanulmányozza a számokat, majd felmondja az első oldalt.",
+      "s": "A vendég levele az iratmegsemmisítőbe került. Csak a koordinátái maradtak meg a jelentések térképén. Róka úrnak ezekből a számokból sikerül helyreállítania a levél egy részét.",
       "d": "Valaki a tartalom számszerű ábrázolásából, a beágyazásból próbálja visszanyerni az eredetit. Néha egész mondatokat sikerül szó szerint helyreállítani.",
       "c": "Kiszivárgott egy vektoradatbázis. „Csak egy csomó szám” – nyugtat meg egy kolléga. Aztán a kutatók a számokból visszaállítják a betegek nevét.",
-      "u": "A szöveg számmá alakítása nem garantál névtelenséget. Ha a számok kiszivárognak, nézzük meg, mit árulhatnak el."
+      "u": "Ha kiszivárognak a vektoros beágyazások, nézzük meg, vissza lehet-e nyerni belőlük a vendégek nevét vagy panaszaik egyes részleteit."
     },
     "chain": {
       "label": "Az MI ellátási lánca",
@@ -886,10 +886,10 @@ window.HOTEL.languages.hu = {
     },
     "shadow": {
       "label": "Árnyék-MI",
-      "s": "A szobaasszony a ágyneműs szekrényben tartja a saját Elemírjét. Nagy segítség. Más nem is tud róla.",
+      "s": "A szobaasszony az ágyneműs szekrényben tartja a saját Elemírjét. Nagy segítség. Más nem is tud róla.",
       "d": "MI-eszközök munkahelyi használata a szervezet tudta vagy jóváhagyása nélkül.",
       "c": "Fejlesztők a saját fiókjukból bizalmas kódot másoltak egy nyilvános csevegőrobotba. A cég nem hagyta jóvá az eszközt.",
-      "u": "A tiltás után Elemír a recepcióról a ágyneműs szekrénybe költözött. A szobaasszony azóta is használja."
+      "u": "A tiltás után Elemír a recepcióról az ágyneműs szekrénybe költözött. A szobaasszony azóta is használja."
     },
     "agid": {
       "label": "Az ügynök saját azonosítója",
@@ -1166,7 +1166,7 @@ window.HOTEL.languages.hu = {
     },
     "dp": {
       "label": "Differenciális adatvédelem",
-      "s": "A folyosón is hallani, milyen jól mulatnak az étteremben. Próbáld meg ebből a hangzavarból kivenni, hogy Róka úr is ott van-e ma este.",
+      "s": "A szálloda közzéteszi, hányan reggeliztek, de előtte véletlenszerűen hozzáad vagy levon néhány főt. A közzétett számból nehéz megmondani, hogy Róka úr is ott volt-e.",
       "d": "Matematikai módszer annak korlátozására, hogy egy ember adatai mennyire változtathatják meg egy-egy eredmény valószínűségét. Gyakran gondosan beállított véletlen zajt adnak az adatokhoz.",
       "c": "A szálloda gondosan adagolt véletlen zajt ad a vendégéjszakák statisztikájához. Egy vendég adatainak kihagyása alig változtatja meg egy adott szám közzétételének esélyét.",
       "u": "Milyen erős a védelem? Egyetlen látogatást véd vagy a vendég összes itt-tartózkodását?"

@@ -298,7 +298,7 @@ window.HOTEL.languages.cs = {
     },
     "model": {
       "label": "model",
-      "s": "Pod skleněným poklopem je Elemírova hlava. Na otázky už odpovídá. Na místě hotelu je zatím jen díra v zemi.",
+      "s": "Hotel ještě ani neotevřeli a Elemír už umí roztřídit dopisy na rezervace a stížnosti. Na místo na recepci a přístup k hotelové poště zatím čeká.",
       "d": "Část systému AI, která využívá to, co se naučila na příkladech. Třeba podle obsahu e-mailu odhadne, jestli jde o spam.",
       "c": "Dodavatel nám předal tu část programu, která se naučila rozeznat stížnost od pochvaly. Aplikaci na vyřizování stížností teprve vytvoříme. Co už máme?",
       "u": "Tentýž model může v jedné aplikaci navrhovat odpovědi a ve druhé třídit poštu."
@@ -312,7 +312,7 @@ window.HOTEL.languages.cs = {
     },
     "weights": {
       "label": "parametry modelu, váhy",
-      "s": "V Elemírově hlavě jsou miliardy maličkých šroubků. Kdo ví, jak přesně je každý z nich utažený, může si stejně seřídit i druhého Elemíra.",
+      "s": "V Elemírově hlavě jsou miliardy maličkých šroubků. Když máš výkres jeho hlavy a víš, jak je každý šroubek utažený, můžeš si sestavit druhého Elemíra.",
       "d": "Čísla v modelu, jejichž hodnoty se nastavují při trénování. Ovlivňují třeba to, které slovo model vybere jako další.",
       "c": "Unikl soubor s miliardami čísel. Jejich hodnoty se při trénování modelu postupně měnily. Co přesně uniklo?",
       "u": "Kdo získá váhy našeho modelu a zná jeho architekturu, může si vytvořit kopii."
@@ -382,9 +382,9 @@ window.HOTEL.languages.cs = {
     },
     "emb": {
       "label": "číselné vyjádření významu, embedding",
-      "s": "Každá věta má pro Elemíra vůni, kterou umí zapsat čísly. „Zapomněl jsem heslo“ a „Nemůžu se přihlásit“ voní nápadně podobně.",
-      "d": "Seznam čísel, kterému se říká také vektor. Zachycuje vlastnosti textu nebo obrázku. Porovnáním vektorů může vyhledávač najít texty s podobným významem.",
-      "c": "Vyhledávač našel správný článek, i když v něm nebylo ani jedno slovo z otázky. Jak se říká seznamu čísel, který vyjadřuje význam tvé otázky?",
+      "s": "Představ si mapu, na které má každá věta své souřadnice. „Zapomněl jsem heslo“ a „Nemůžu se přihlásit“ budou nejspíš blízko sebe. „Rozbila se lednička“ bude někde úplně jinde.",
+      "d": "Seznam čísel, kterým model vyjádří vlastnosti textu, obrázku nebo jiného obsahu. Takovému seznamu se říká vektor. U textů mohou podobné vektory naznačovat podobný význam.",
+      "c": "Host se ptá, do kolika hodin musí uvolnit pokoj. Aby vyhledávač našel odstavec o odjezdu z hotelu, model nejdřív převede otázku na seznam čísel. Jak se takovému vyjádření otázky říká?",
       "u": "Samotný převod na čísla nezaručuje anonymitu. Někdy se dá z embeddingu obnovit i část původního textu."
     },
     "ft": {
@@ -392,7 +392,7 @@ window.HOTEL.languages.cs = {
       "s": "„Snídaně je do deseti,“ říkával Elemír. Pak se týden učil odpovídat podle vzorů jedné advokátní kanceláře. „Úderem desáté hodiny vám zaniká nárok na snídani,“ oznamuje teď hostům.",
       "d": "Už natrénovaný model se dál učí na vybraných příkladech, aby zvládl konkrétní úkol nebo styl. Jedna z metod se jmenuje LoRA. Při ní se upravuje jen malá skupina přidaných parametrů.",
       "c": "Advokátní kancelář dál trénuje hotový model na vzorech svých smluv, aby psal jejím stylem. Jak se takové úpravě říká?",
-      "u": "Po doladění si ověřme i to, jak model zvládá ostatní úkoly."
+      "u": "Model jsme doladili, aby odpovídal naším stylem. Aktuální ceny si asistent vyhledá v ceníku."
     },
     "align": {
       "label": "sladění chování modelu s lidskými požadavky",
@@ -445,10 +445,10 @@ window.HOTEL.languages.cs = {
     },
     "vdb": {
       "label": "vektorová databáze",
-      "s": "V téhle knihovně jsou knihy seřazené podle vůně. Přičichneš k otázce a sáhneš po knize, která voní skoro stejně.",
-      "d": "Databáze, která uchovává číselné vyjádření obsahu v podobě vektorů. Podle jejich podobnosti dokáže najít třeba odstavce, které významem odpovídají otázce.",
-      "c": "Firma si ke každému odstavci svých směrnic ukládá seznam čísel. Vyhledávač tyto seznamy porovnává a hledá tak významově podobné pasáže. O jaký typ databáze jde?",
-      "u": "Kdo smí v téhle databázi vyhledávat a jak dlouho v ní údaje necháváme?"
+      "s": "Navigace ti podle souřadnic najde nejbližší restaurace. Elemír má něco podobného pro hotelový řád. Zadá souřadnice otázky a dostane odstavce, které jsou jí významově nejblíž.",
+      "d": "Databáze určená k ukládání vektorů a rychlému vyhledávání podle jejich podobnosti. Může obsahovat i původní texty a další informace o nich.",
+      "c": "Každý odstavec hotelového řádu má svůj vektor. V jakém typu databáze může Elemír rychle najít vektory, které se nejvíc podobají vektoru hostovy otázky?",
+      "u": "Když smažeme stížnost hotelového hosta, smaže se z vektorové databáze i její embedding?"
     },
     "rag": {
       "label": "generování odpovědi s využitím vyhledávání",
@@ -494,7 +494,7 @@ window.HOTEL.languages.cs = {
     },
     "browser": {
       "label": "prohlížeč s AI agentem",
-      "s": "Elemír si oblékne tvůj kabát a vyrazí na nákupy. S tvojí peněženkou.",
+      "s": "Na webu letecké společnosti už jsi přihlášený. Elemír ho otevře na nové kartě, vybere let a vyplní tvoje údaje. Poslední kliknutí nechá na tobě.",
       "d": "Webový prohlížeč, ve kterém může agent za tebe číst stránky, vyplňovat formuláře a klikat i tam, kde už jsi přihlášený.",
       "c": "Požádáš prohlížeč, aby ti našel let. Sám otevře web letecké společnosti a pod tvým účtem vyplní rezervační formulář. Jaký typ prohlížeče používáš?",
       "u": "Než platbu potvrdím, chci si let i cenu zkontrolovat osobně."
@@ -823,10 +823,10 @@ window.HOTEL.languages.cs = {
     },
     "einv": {
       "label": "inverze embeddingů",
-      "s": "Kniha je pryč. Zbyla jen řada čísel, kterými Elemír popsal její vůni. Pan Lišák se na čísla podívá a odříká první stránku.",
+      "s": "Dopis od hosta skončil ve skartovačce. Zbyly jen jeho souřadnice na mapě významů. Panu Lišákovi se z těch čísel podaří obnovit část dopisu.",
       "d": "Pokus obnovit původní obsah z jeho číselného vyjádření, tedy z embeddingu. Někdy se podaří získat zpátky i celé věty slovo od slova.",
       "c": "Unikla vektorová databáze. „Vždyť jsou to jenom čísla,“ uklidňuje nás kolega. Pak z těch čísel výzkumníci získají jména pacientů.",
-      "u": "Převod textu na čísla sám o sobě nezaručuje anonymitu. Při úniku ověřme, co se dá z čísel zjistit."
+      "u": "Pokud embeddingy uniknou, ověřme, zda z nich lze obnovit jména hostů nebo části jejich stížností."
     },
     "chain": {
       "label": "dodavatelský řetězec AI",
@@ -1180,7 +1180,7 @@ window.HOTEL.languages.cs = {
     },
     "dp": {
       "label": "diferenciální soukromí",
-      "s": "Už na chodbě slyšíš, že v jídelně je pořádně veselo. Zkus z toho rámusu poznat, jestli tam dnes večeří i pan Lišák.",
+      "s": "Než hotel zveřejní počet hostů u snídaně, náhodně jich pár přičte nebo odečte. Z výsledku těžko poznáš, jestli dnes přišel i pan Lišák.",
       "d": "Matematický způsob, jak omezit vliv údajů jednoho člověka na pravděpodobnost jednotlivých výsledků výpočtu. Často se k tomu používá přesně nastavená náhodná odchylka.",
       "c": "Hotel přidává do statistiky pobytů pečlivě nastavený náhodný šum. Když vynechá údaje jednoho hosta, pravděpodobnost, že zveřejní určité číslo, se změní jen málo.",
       "u": "Jak silnou ochranu diferenciální soukromí poskytuje? Vztahuje se na jeden pobyt, nebo na všechny pobyty daného hosta?"
