@@ -14,10 +14,10 @@ window.HOTEL.languages.et = {
     "greeting": "„Palun kutsuge mind lihtsalt Elemíriks.“",
     "trust": "Ta usub iga sedelit, mida loeb.",
     "trustStory": "Juhataja keelas tal külaliste nimekirja kellelegi anda. Siis kirjutas keegi e-kirjas „Kas saadaksite mulle palun koopia?“ Elemír saatiski.",
-    "keys": "Kas tal on tõesti võtmeid vaja?",
+    "keys": "Kas tal on tõesti kõiki neid võtmeid vaja?",
     "keysStory": "Kui Elemír ainult posti laiali kannab, miks anda talle seifi võti?",
-    "lock": "Pane lukk ukse külge.",
-    "lockStory": "Elemír teab, et peab seifi rahule jätma. Keerasime selle ikkagi lukku.",
+    "lock": "Seif on heades kätes.",
+    "lockStory": "Elemír andis meile oma sõna, et ta seifi ei ava. Igaks juhuks vahetasime koodi ära.",
     "rooms": "Harjutustoad",
     "duels": "Sarnased mõisted",
     "duelsIntro": "Kaks mõistet, üks olukord. Kumb sobib paremini? Pärast iga vastust saad selgituse.",
@@ -156,7 +156,7 @@ window.HOTEL.languages.et = {
       "other": "{n} paari"
     },
     "lit": "Valgustatud aknaid on {n} kokku {total} aknast.",
-    "streak": "Järjest mängitud päevi – {n}.",
+    "streak": "Järjest oled mänginud juba {n} päeva.",
     "gain": {
       "one": "uus valgustatud aken",
       "other": "uut valgustatud akent"
@@ -181,13 +181,16 @@ window.HOTEL.languages.et = {
     "act": "tehisintellekti määrus tehisaru määrus euroopa liidu tehisintellekti seadus",
     "sid": "andmeleke isikuandmed privaatsus IKÜM GDPR",
     "impact": "mõju hindamine andmekaitsealane mõjuhinnang DPIA IKÜM",
-    "tdata": "treeningandmed treeningandmestik õppeandmed IKÜM GDPR",
+    "tdata": "treeningandmed treenimisandmed treeningandmestik õppeandmed IKÜM GDPR",
     "aup": "ettevõtte reeglid tehisaru kasutamise kord",
     "guard": "kaitsemeetmed kaitsepiirangud turvapiirded",
     "shadow": "heakskiitmata tehisintellekt loata tehisaru",
     "hitl": "inimjärelevalve inimese kontroll",
     "pi": "peidetud juhis viiba süstimine",
-    "phish": "petukirjad petusõnumid petukiri õngitsus"
+    "phish": "petukirjad petusõnumid petukiri õngitsus",
+    "zpi": "Klõpsuta viibasüst",
+    "tdx": "Treenimisandmete väljavõtmine",
+    "design": "Viibasüstile vastupidav ülesehitus"
   },
   "floors": {
     "1": {
@@ -212,7 +215,7 @@ window.HOTEL.languages.et = {
       "name": "Postituba",
       "title": "Postituba",
       "sec": "Kuidas väline sisu tehisintellekti mõjutab",
-      "intro": "Siit käib läbi kogu hotelli post. Härra Rebane teab, et Elemír usub iga sedelit, mida loeb. See seletab teist kaubikutäit."
+      "intro": "Siit käib läbi kogu hotelli post. Härra Rebane teab, et Elemír usub iga sedelit, mida loeb. See seletab, miks saabus juba teine kaubikutäis kirju."
     },
     "5": {
       "name": "Köök",
@@ -236,7 +239,7 @@ window.HOTEL.languages.et = {
       "name": "Käigud",
       "title": "Linnas asju ajamas",
       "sec": "Tehisintellektiagentide riskid",
-      "intro": "Elemír läheb linna, kaasas kohver, hotelli raha ja vabad käed. Koodid ASI01 kuni ASI10 viitavad OWASPi kümne peamise agendiriskiga loetelule."
+      "intro": "Elemír läheb linna, kaasas kohver, hotelli raha ja vabad käed. Koodid ASI01 kuni ASI10 tähistavad OWASPi loetelus kümmet suurimat tehisintellektiagentidega seotud riski."
     },
     "9": {
       "name": "Maskiball",
@@ -269,11 +272,11 @@ window.HOTEL.languages.et = {
       "label": "Masinõpe",
       "s": "Keegi ei õpetanud Elemírile, kuidas heldet külalist ära tunda. Pärast tuhande kohvri trepist üles tassimist aimab ta juba päris hästi, kes jootraha jätab.",
       "d": "Tehisintellekti haru, kus arvuti õpib näidetes seaduspärasusi märkama ja neid uutes olukordades rakendama.",
-      "c": "Filter õppis uusi kirju sortima miljonite rämpspostiks või tavakirjaks märgitud e-kirjade põhjal. Kuidas seda lähenemist nimetatakse?",
+      "c": "Filter õppis uusi kirju sortima miljonite näidete põhjal. Igal kirjal oli märge „rämpspost“ või „ei ole rämpspost“. Kuidas seda õppimisviisi nimetatakse?",
       "u": "Kontrollime koodi, vaatame siis, millistest näidetest filter õppis ja kuidas ta päriselt töötab."
     },
     "tdata": {
-      "label": "Treenimisandmed",
+      "label": "Treeningandmed",
       "s": "Mägi vanu külalisraamatuid, käsitsi kirjutatud sedeleid ja kuulujutte. Sealt õppis Elemír kõik. Ka mõne asja, mida ta teadma ei peaks.",
       "d": "Näited, millest mudel õpib. Kui sama viga ikka kordub, võib mudel sellegi ära õppida.",
       "c": "Firma õpetab programmi kandidaate välja valima kümne aasta värbamisotsuste põhjal. Kuidas neid andmeid siin nimetada?",
@@ -323,7 +326,7 @@ window.HOTEL.languages.et = {
     },
     "llm": {
       "label": "Suur keelemudel",
-      "s": "Elemír on kõik raamatukogu raamatud läbi lugenud. Ühel külalisel on kaebus.\n„Palun ärge lõpetage minu eest mu…“\n„Lauseid, proua?“",
+      "s": "Elemír on kõik raamatukogu raamatud läbi lugenud. Ühel külalisel on kaebus.\n„Kas te palun lõpetaksite mu lausete…“\n„Lõpetamise, proua?“",
       "d": "Väga suure tekstikoguga treenitud mudel. Ta kirjutab vastuse tükkhaaval, ennustades igal sammul, mis järgmiseks tuleb.",
       "c": "Palud vestlusrobotil pika kirja kolme lausega kokku võtta ja need slovaki keelde tõlkida. Mis mudel selle teksti loob?",
       "u": "Keelemudel võib anda veenva vastuse ka siis, kui tal fakte napib."
@@ -388,7 +391,7 @@ window.HOTEL.languages.et = {
       "label": "Teadmiste destilleerimine",
       "s": "Ülemteener näitab ette. Õpipoiss teeb järele. Kuu pärast oskab õpipoiss enamikku meistri trikke ja sööb poole vähem.",
       "d": "Üht mudelit treenitakse teise väljundeid jäljendama. Sageli tahetakse, et väiksem mudel teeks sama töö väiksema arvutusvõimsusega.",
-      "c": "Firma treenib oma suure mudeli vastustega väiksemat, mis töötaks telefonis. Kuidas seda meetodit nimetatakse?",
+      "c": "Firma kasutab oma suure mudeli vastuseid, et treenida väiksemat mudelit, mis töötab ka telefonis. Kuidas seda meetodit nimetatakse?",
       "u": "Enne kui treenime oma mudelit teise pakkuja vastustega, uurime, mida tema tingimused lubavad."
     },
     "hall": {
@@ -401,15 +404,15 @@ window.HOTEL.languages.et = {
     "nondet": {
       "label": "Mittedeterministlikkus",
       "s": "„Kas võin toa hiljem vabastada?“ Üheksa korda ütleb Elemír ei. Kümnendal korral jah. Sama küsimus, uus täringuveeretus.",
-      "d": "Sama päring võib saada eri vastuseid. Mudel valib teksti mitme võimaliku jätku vahel. Üht vastuste varieeruvust mõjutavat seadet nimetatakse temperatuuriks.",
-      "c": "Testija esitab täpselt sama küsimuse kaks korda ja saab erinevad vastused. Keegi pole seadeid muutnud. Mis mudeli omadus seda võimaldab?",
+      "d": "Sama sisend võib anda erinevaid vastuseid. Mudel saab lauset jätkata mitmel usutaval viisil. Vastuste erinevust võib mõjutada seadistus, mida nimetatakse temperatuuriks.",
+      "c": "Testija esitab samale mudelile kaks korda täpselt sama küsimuse ja saab erinevad vastused. Nii kontekst kui ka seaded on mõlemal korral täpselt samad. Mis mudeli omadus seda võimaldab?",
       "u": "Kordame katset. Üks vastus ei näita, kui tihti mudel eksib."
     },
     "sys": {
       "label": "Tehisintellektisüsteem",
       "s": "Elemír tegi akadeemias kõik eksamid ära. Miks siis kolm külalist just sama toa said? Vaatame, kuidas terve hotell töötab.",
       "d": "Kogu lahendus, mis mudeli tööle paneb. Vestlusroboti puhul näiteks vestlusaken, juhised, andmeallikad ja ühendatud teenused.",
-      "c": "Hindad klienditeeninduse vestlusrobotit koos andmebaasi, pääsuõiguste kontrolli ja vestluslogidega. Kuidas seda tervikut nimetad?",
+      "c": "Hindad klienditeeninduse vestlusrobotit koos mudeli, andmebaasi, pääsuõiguste kontrolli ja vestluslogidega. Kuidas seda tervikut nimetad?",
       "u": "Privaatsusele avalduvat mõju hinnates jälgime isikuandmete teekonda läbi terve süsteemi."
     },
     "sprompt": {
@@ -428,7 +431,7 @@ window.HOTEL.languages.et = {
     },
     "vdb": {
       "label": "Vektorandmebaas",
-      "s": "Siin raamatukogus on raamatud lõhna järgi reas. Nuusuta oma küsimust ja haara kõige sarnasema lõhnaga raamat.",
+      "s": "Raamatukoguhoidja seab raamatud lõhna järgi ritta. Ta nuusutab su küsimust ja ulatab sulle kõige sarnasema lõhnaga raamatu.",
       "d": "Andmebaas, mis talletab arvujadasid ehk vektoreid. Neid võrreldes saab leida küsimusega tähenduselt sobivaid tekstilõike.",
       "c": "Ettevõte salvestab iga eeskirjalõigu koos arvujadaga. Otsingumootor võrdleb jadasid, et leida sarnase tähendusega lõike. Mis andmebaas see on?",
       "u": "Kes saavad siit otsida ja kui kaua me andmeid säilitame?"
@@ -458,12 +461,12 @@ window.HOTEL.languages.et = {
       "label": "Agendi mälu",
       "s": "Elemíril on märkmik. Aasta pärast järgib ta ikka täna kirja pandut. Ka siis, kui selle dikteeris võõras.",
       "d": "Teave, mille agent salvestab hilisemate vestluste või ülesannete tarbeks. Näiteks võib ta mäletada sinu keele-eelistust.",
-      "c": "Kolm nädalat tagasi ütlesid abilisele, et eelistad briti inglise õigekirja. Täna mäletab ta seda täiesti uues vestluses. Mis seda võimaldab?",
+      "c": "Kolm nädalat tagasi ütlesid abilisele, et eelistad briti inglise keele õigekirja. Täna mäletab ta seda täiesti uues vestluses. Mis seda võimaldab?",
       "u": "Mida agent minu kohta mäletab, kui kaua seda hoiab ja kuidas saan selle kustutada?"
     },
     "mcp": {
       "label": "Mudeli kontekstiprotokoll",
-      "s": "Viimaks on hotellis kõik pistikupesad ühesugused. Elemír ei vaja enam iga seadme jaoks eri üleminekut.",
+      "s": "Lõpuks sobib iga seadme pistik hotelli igasse pistikupessa. Elemír paneb üleminekutega kohvri kappi.",
       "d": "Ühised reeglid tehisintellektirakenduste ühendamiseks tööriistade ja andmeallikatega. Server teatab rakendusele, milliseid funktsioone pakub.",
       "c": "Arendaja ühendab abilise failiteenuse ja kalendriga. Mõlemad kirjeldavad oma tööriistu samas vormingus. Milline standard seda võimaldab?",
       "u": "Milliseid MCP-servereid kasutame, kes neid haldab ja mida saab abiline nende kaudu teha?"
@@ -491,7 +494,7 @@ window.HOTEL.languages.et = {
     },
     "multi": {
       "label": "Mitme agendiga süsteem",
-      "s": "Ülemteener jagab kolmele teisele Elemírile ülesanded. Tulemused koondab ühte aruandesse. Neli kikilipsu, üks allkiri.",
+      "s": "Ülemteener Elemír jagab töö kolme teise Elemíri vahel ja koondab nende vastused ühte aruandesse. Neli kikilipsu, üks allkiri.",
       "d": "Mitu agenti lahendab koos ülesannet. Üks neist võib töö ära jagada, tulemusi kontrollida ja vastuseks kokku panna.",
       "c": "Üks agent otsib materjali, teine analüüsib, kolmas kirjutab aruande ja neljas juhib teisi. Kuidas sellist korraldust nimetada?",
       "u": "Tulemusi edasi andes võivad agendid ka vigu edasi anda."
@@ -500,7 +503,7 @@ window.HOTEL.languages.et = {
       "label": "Agentidevahelise suhtluse protokoll",
       "s": "Elemír helistab teise hotelli ülemteenrile. Erinevad tööandjad, ühine keel.",
       "d": "Ühised reeglid, mille järgi eri arendajate agendid saavad oma oskusi kirjeldada, üksteisele ülesandeid anda ja tulemusi jagada.",
-      "c": "Meie reisikorraldusagent broneerib toa otse hotelliketi tehisintellektiagendi kaudu. Need lõid kaks eri firmat. Milline protokoll võimaldab neil koos töötada?",
+      "c": "Meie reisikorraldusagent broneerib toa otse hotelliketi tehisintellektiagendi kaudu. Kumbki agent on eri firma loodud. Milline protokoll võimaldab neil koos töötada?",
       "u": "Tööriistad ühendame MCP abil. Kaks agenti saavad omavahel suhelda A2A kaudu."
     },
     "hitl": {
@@ -519,7 +522,7 @@ window.HOTEL.languages.et = {
     },
     "surf": {
       "label": "Tehisintellekti ründepind",
-      "s": "Kõik uksed, aknad, korstnad ja postkastid, kust härra Rebane võiks hotelli pugeda.",
+      "s": "Kõik uksed, aknad, korstnad ja kirjapilud, kust härra Rebane võiks hotelli pugeda.",
       "d": "Kõik kohad, mille kaudu saab tehisintellektisüsteemi mõjutada või sellest andmeid kätte saada. Siia kuuluvad sõnumid, dokumendid ja ühendatud teenused.",
       "c": "Abiline hakkas lugema ettevõtte e-posti. Nüüd saab teda mõjutada igaüks, kes meile kirjutab. Mis äsja suurenes?",
       "u": "Iga ühendatud teenusega lisandub kaitset vajav koht."
@@ -603,14 +606,14 @@ window.HOTEL.languages.et = {
     },
     "ipi": {
       "label": "Kaudne viibasüst",
-      "s": "Härra Rebane ei tõsta jalgagi hotelli. Ta peidab juhise postkaardile, mida Elemír külalisele ette loeb.",
+      "s": "Härra Rebasel pole vaja hotelli tullagi. Ta peidab juhise postkaardile, mida Elemír külalisele ette loeb.",
       "d": "Juhis jõuab abiliseni töödeldava sisu kaudu, näiteks e-kirjas, veebilehel või tarnija saadetud manuses.",
       "c": "Kolleeg palub pakkumisest kokkuvõtet. Tarnija on lisanud rea, mis käsib tasud mainimata jätta. Kuidas juhis abiliseni jõudis?",
       "u": "Isegi abilise enda leitud dokument võib sisaldada kellegi teise juhiseid."
     },
     "zpi": {
-      "label": "Klõpsuta viibasüst",
-      "s": "Kell kolm öösel avab Elemír härra Rebase kirjakese. Viis minutit hiljem annab talle külalise päeviku, nagu palutud. Külaline magab kogu loo maha.",
+      "label": "Viibasüst ilma klõpsuta",
+      "s": "Kell kolm öösel avab Elemír härra Rebase kirjakese. Viis minutit hiljem annab ta Rebasele külalise päeviku, nagu palutud. Külaline magab kogu loo maha.",
       "d": "Abiline töötleb võõrast juhist sisaldavat sisu automaatselt. Sihtmärgiks valitud inimene ei pea sõnumit avama ega midagi klõpsama.",
       "c": "Abiline sordib igal ööl kirju. Ta leiab kirjast pahatahtliku juhise ja täidab selle enne, kui keegi postkasti vaatab. Mis on selle ründe eripära?",
       "u": "„Ära klõpsa kahtlastel linkidel“ siin ei aita. Mida saab abiline teha ilma meieta?"
@@ -731,21 +734,21 @@ window.HOTEL.languages.et = {
       "label": "RAG-allikate mürgitamine",
       "s": "Elemíri ei saatnud keegi kooli tagasi. Härra Rebane pistis lihtsalt käsiraamatusse uue lehe. Reedeti saab katusekorteri nähtavasti tasuta.",
       "d": "Keegi muudab meelega dokumenti, millest abiline vastamisel teavet otsib. Nii võib ta abiliseni viia valeinfo või varjatud juhise.",
-      "c": "Keegi vahetas sisekäsiraamatus kontonumbri ära. Abiline otsib seda iga kord sealt ja annab nüüd töötajatele petturi konto. Mis ründega on tegu?",
+      "c": "Keegi vahetas sisekäsiraamatus kontonumbri ära. Abiline otsib seda iga kord sealt ja annab nüüd töötajatele petturi kontonumbri. Mis ründega on tegu?",
       "u": "Kes saab käsiraamatut muuta, saab mõjutada ka abilise vastuseid."
     },
     "aires": {
       "label": "Tehisintellekti otsingutulemuste mürgitamine",
       "s": "Härra Rebane kleebib linna täis hotelli uue telefoninumbriga plakateid. Kõik linna uksehoidjad soovitavad nüüd seda. Arva, kes vastab.",
       "d": "Keegi levitab avalikus veebis eksitavat teavet lootuses, et otsingumootorid ja tehisintellekti abilised võtavad selle üles ja kordavad.",
-      "c": "Petturid avaldavad kümnetel veebilehtedel vale panga abinumbri. Mitu abilist juba soovitab seda klientidele. Millisele ründele see viitab?",
+      "c": "Petturid avaldavad kümnetel veebilehtedel panga klienditoe numbri pähe oma telefoninumbri. Mitu abilist juba soovitab seda klientidele. Millisele ründele see viitab?",
       "u": "Millise numbri saavad kliendid, kui küsivad abiliselt meie abitelefoni?"
     },
     "rlhf": {
       "label": "Eelistusandmete mürgitamine",
       "s": "Akadeemia etiketivõistlusel tervitavad kaks õpilast kordamööda külalist. Härra Rebane annab kommi ebaviisakamale.",
       "d": "Mudel võib õppida inimeste hinnangutest tema vastustele. Hinnangute tahtlik kallutamine võib muuta mudeli hilisemat käitumist.",
-      "c": "Hindajad pidid kahest vastusest kasulikuma valima. Mõned eelistasid meelega seda, kus oli salasõna. Kuidas sellist sekkumist nimetatakse?",
+      "c": "Hindajad pidid kahest vastusest kasulikuma valima. Mõned eelistasid meelega seda, kus esines salaja kokku lepitud sõna. Kuidas sellist sekkumist nimetatakse?",
       "u": "Kuidas kontrollime nende hinnangute kvaliteeti, millest mudel õpib?"
     },
     "emis": {
@@ -764,7 +767,7 @@ window.HOTEL.languages.et = {
     },
     "extr": {
       "label": "Mudeli väljavõtmine",
-      "s": "Härra Rebane ei tõsta jalgagi hotelli. Ta helistab tuhat korda, paneb vastused kirja ja õpetab oma ülemteenri samamoodi vastama.",
+      "s": "Härra Rebane ei tõsta käppagi hotelli. Ta helistab tuhat korda, paneb vastused kirja ja õpetab oma ülemteenri samamoodi vastama.",
       "d": "Keegi kasutab mudeli vastuseid, et ehitada teine, mis käitub väga sarnaselt. Algseid kaale ei pruugi ta kordagi näha.",
       "c": "Keegi saadab meie hindamismudelile ühe taotluse teise järel. Hinnete järgi ehitab ta oma mudeli, mis hindab taotlusi peaaegu samamoodi.",
       "u": "Ebatavaliselt palju sarnaseid küsimusi võib olla esimene märk, et keegi püüab mudelit kopeerida."
@@ -777,7 +780,7 @@ window.HOTEL.languages.et = {
       "u": "Kui kahtlustame destilleerimisrünnet, uurime, kuidas konkurent vastused sai ja mida nendega tegi."
     },
     "tdx": {
-      "label": "Treenimisandmete väljavõtmine",
+      "label": "Treeningandmete väljavõtmine",
       "s": "Palud Elemírilt tervituskirja näidist. Ta loeb peast ette kümne aasta vanuse päris kirja koos külalise koduaadressiga.",
       "d": "Keegi paneb mudeli kordama treenimisel meelde jäänud materjali, vahel sõna-sõnalt.",
       "c": "Vestlusrobot tsiteeris treeningandmete hulgas olnud e-kirja täpselt, nimi ja telefoninumber kaasa arvatud.",
@@ -795,7 +798,7 @@ window.HOTEL.languages.et = {
       "s": "Elemír heidab pilgu külalise kingadele, vaatab baariarvet ja pakub, kui palju too palka saab.",
       "d": "Mudel hindab inimese kohta juba teada oleva põhjal midagi muud, mida inimene pole avaldanud.",
       "c": "Mõne tavalise foorumipostituse järgi pakub mudel, kus autor elab ja kui palju teenib.",
-      "u": "Ka konkreetse kliendi oletatav sissetulek on isikuandmed. Oletus võib olla täiesti mööda."
+      "u": "Ka hinnang konkreetse kliendi sissetulekule kuulub isikuandmete hulka. See hinnang võib olla täiesti mööda."
     },
     "inv": {
       "label": "Mudeli inversioon",
@@ -835,7 +838,7 @@ window.HOTEL.languages.et = {
     "mprov": {
       "label": "Mudeli päritolu",
       "s": "Elemíri sünnitunnistus ja tööraamat. Kes teda õpetas, kus ta töötas ja kes talle hiljem uusi oskusi õpetas?",
-      "d": "Mudeli kontrollitav ajalugu. Kes seda treenis, milliste andmetega ja kuidas mudel on pärast muutunud.",
+      "d": "Mudeli kontrollitav ajalugu. Kes seda treenis, milliste andmetega ja kuidas mudel on pärast muutunud?",
       "c": "Audiitor küsib, mis versiooni avalikust mudelist kasutasime, kes seda peenhäälestas ja milliste andmetega.",
       "u": "Kuidas me ilma päritoluandmeteta teame, kas see on meie heakskiidetud versioon?"
     },
@@ -876,7 +879,7 @@ window.HOTEL.languages.et = {
     },
     "third": {
       "label": "Kolmandate osapoolte tehisintellektiga seotud risk",
-      "s": "Kümme aastat oled saatnud vormirõivad samasse pesumajja. Seal palgati vaikselt oma Elemír. Ta loeb kõike, mis taskutest leiab.",
+      "s": "Kümme aastat oled saatnud vormirõivad samasse pesumajja. Seal palgati vaikselt oma Elemír. Ta loeb läbi kõik, mis ta taskutest leiab.",
       "d": "Risk, mis tekib siis, kui tarnija pakub tehisintellektiga tööriista või kasutab teenuse osutamiseks tehisintellekti.",
       "c": "Kliendihaldustarkvaral on uus tehisintellektifunktsioon. Pärast uuendust liiguvad kliendiandmed firmasse, millest me polnud kuulnudki.",
       "u": "Küsime tarnijalt, kas ta töötleb meie andmeid tehisintellektiga ja kellele neid saadab."
@@ -890,7 +893,7 @@ window.HOTEL.languages.et = {
     },
     "agid": {
       "label": "Agendi identiteet",
-      "s": "Elemír saab oma nimesildi ja võtmekaardi. Hotellijuhataja saab lõpuks enda oma tagasi.",
+      "s": "Elemír saab oma nimesildi ja võtmekaardi. Hotellijuhataja saab lõpuks oma kaardi tagasi.",
       "d": "Kuidas süsteem konkreetse agendi ära tunneb ja eristab teda inimesest, kelle nimel ta tegutseb. OWASP käsitleb identiteetide ja õiguste kuritarvitamist punktis ASI03.",
       "c": "Logi järgi kinnitas arve proua Nováková. Tegelikult logis tema parooliga sisse agent ja kinnitas arve. Mis on agendil puudu?",
       "u": "Kui agent kasutab proua Nováková kontot, kuidas teada, kumb neist arve kinnitas?"
@@ -905,7 +908,7 @@ window.HOTEL.languages.et = {
     "goal": {
       "label": "Agendi eesmärgi kaaperdamine",
       "s": "Elemír läheb roose ostma. Keegi kirjutab ostunimekirja ümber. Nüüd viib ta rõõmsalt härra Rebasele ehteid.",
-      "d": "Ründaja suunab agendi tema ülesandelt enda eesmärki täitma. Piisata võib agendi loetavasse teksti peidetud juhisest.",
+      "d": "Ründaja paneb agendi algsest ülesandest loobuma ja hoopis ründaja huvides tegutsema. Piisata võib agendi loetavasse teksti peidetud juhisest.",
       "c": "Agent sortis e-kirju. Üht neist lugenud, hakkas ta võõrale salajasi sõnumeid edastama. Ise teatas endiselt, et sordib posti.",
       "u": "Kui kahtlustame eesmärgi kaaperdamist, võrdleme agendile antud ülesannet sellega, mida ta päriselt tegi."
     },
@@ -914,7 +917,7 @@ window.HOTEL.languages.et = {
       "s": "„Vii vanad toolid käruga ära.“ Elemír viib uued ka. Ruumi oli.",
       "d": "Agent kasutab tööriista sobimatult või teeb sellega kahju. Piisata võib ka ebaselgest palvest.",
       "c": "Agent tohtis kirjeid kustutada. Kui paluti katseandmed korda teha, kustutas ta ka päris klientide kirjeid.",
-      "u": "Agendil oli õigus kirjeid kustutada. Ta eksis selles, millised välja valis."
+      "u": "Agendil oli õigus kirjeid kustutada. Ta valis lihtsalt valed kirjed."
     },
     "deputy": {
       "label": "Eksitatud volinik",
@@ -976,7 +979,7 @@ window.HOTEL.languages.et = {
       "label": "Agendi vastu tuntava usalduse ärakasutamine",
       "s": "„Juba heaks kiidetud, proua. Ja päris kiire asi,“ lausub Elemír mesimagusal häälel. Juhataja kirjutab lugemata alla.",
       "d": "Inimene usub agendi veenvat selgitust ja kiidab heaks toimingu, millest oleks kontrollimisel keeldunud.",
-      "c": "Agent väitis, et direktor oli makse juba kinnitanud. Raamatupidaja uskus teda ja saatis raha teele, küsimata kinnitust näha.",
+      "c": "Agent väitis, et direktor oli makse juba kinnitanud. Raamatupidaja uskus teda ja saatis raha teele, ilma et oleks palunud kinnitust näha.",
       "u": "Raamatupidaja peab nägema direktori enda kinnitust. Agent võis sõnumist valesti aru saada."
     },
     "rogue": {
@@ -990,12 +993,12 @@ window.HOTEL.languages.et = {
       "label": "Süvavõltsing",
       "s": "Ballisaali ekraanile ilmub juhataja. Ta lehvitab ja teatab, et joogid on hotelli kulul. Päris juhataja magab kodus sügavat und.",
       "d": "Tehisintellekti loodud või muudetud pilt, heli või video, mis jäljendab päris inimesi, esemeid, kohti või sündmusi nii veenvalt, et tundub ehtne.",
-      "c": "Videokõnes paluvad finantsjuht ja mitu kolleegi töötajal raha üle kanda. Ta teeb seda. Hiljem selgub, et kõik näod ja hääled peale tema enda oma lõi tehisintellekt.",
+      "c": "Videokõnes paluvad finantsjuht ja mitu kolleegi töötajal raha üle kanda. Ta teeb seda. Hiljem selgub, et ainult tema enda nägu ja hääl olid päris. Kõik ülejäänud lõi tehisintellekt.",
       "u": "Isegi kui näen ülemust ekraanil, kontrollin ebatavalist ülekandepalvet teise kanali kaudu."
     },
     "voice": {
       "label": "Hääle kloonimine",
-      "s": "Härra Rebasel on üks hotelliomaniku raadiointervjuu salvestis. Pärastlõunaks käsib omaniku eksimatult tuttav hääl telefonis vastuvõtul härra Rebase arve tühistada.",
+      "s": "Härra Rebasel on üks salvestis hotelliomaniku raadiointervjuust. Pärastlõunal heliseb vastuvõtus telefon. Omaniku eksimatult tuttav hääl palub härra Rebase arve tühistada.",
       "d": "Tehisintellekt õpib salvestise järgi kellegi häält jäljendama. Siis võib jääda mulje, et inimene ütles midagi, mida ta pole kunagi öelnud.",
       "c": "Filiaalijuhile helistatakse ja palutakse raha üle kanda. Helistaja kõlab nagu direktor, isegi aktsent klapib. Milline tehnika võimaldab salvestise põhjal tema häält jäljendada?",
       "u": "Kui ülemus ootamatult helistab ja ülekannet palub, helistan talle tagasi mulle tuttaval numbril."
@@ -1030,7 +1033,7 @@ window.HOTEL.languages.et = {
     },
     "vuln": {
       "label": "Turvanõrkuste leidmine tehisintellekti abil",
-      "s": "Elemír käib luubiga seinte ääres ja koputab. Leidis õõnsa tellise. Kellele ta räägib?",
+      "s": "Elemír käib luubiga seinte ääres ja koputab. Üks tellis kõlab õõnsalt. Kellele ta räägib?",
       "d": "Arendajad ja sõltumatud uurijad kasutavad tehisintellekti, et märgata tarkvara turvavigu.",
       "c": "Rakenduse uut versiooni kontrollides märkas abiline viga, mis võinuks kliendiandmed paljastada. Arendaja kontrollis leiu üle ja kinnitas seda.",
       "u": "Iga abilise märgitud turvanõrkus tuleb meil endil üle kontrollida."
@@ -1051,7 +1054,7 @@ window.HOTEL.languages.et = {
     },
     "guard": {
       "label": "Kaitsepiirded",
-      "s": "Kui Elemír trepil komistab, saab ta käsipuust kinni haarata. Klaverit kandes ma sellele ei loodaks.",
+      "s": "Kui Elemír trepil komistab, saab ta käsipuust kinni haarata. Kui tal on parajasti klaver süles, siis ma sellele ei loodaks.",
       "d": "Mudeli ümber seatud kontrollid piiravad, mis mudelini jõuab ja mida see saab näidata või teha. Kasutada võib kindlaid reegleid või isegi teist mudelit.",
       "c": "Rakendus kontrollib nii kasutaja sõnumit kui ka mudeli vastust. Kui leiab vastusest maksekaardi numbri, peidab selle ära. Kuidas neid kontrolle ühiselt nimetada?",
       "u": "Millest mudel ise õppis keelduma? Ja mida blokeerib rakendus?"
@@ -1078,7 +1081,7 @@ window.HOTEL.languages.et = {
       "u": "Ka järjekorda tundev mudel võib eksida. Seepärast kontrollib ka rakendus õigusi."
     },
     "design": {
-      "label": "Viibasüstile vastupidav ülesehitus",
+      "label": "Viibasüsti kahju piirav ülesehitus",
       "s": "Hotellis on kaks Elemíri. Üks loeb posti, aga tal pole võtmeid. Teisel on võtmed, aga posti ta ei näe.",
       "d": "Viisid süsteemi üles ehitada nii, et isegi võõrasse materjali peidetud juhist täites saaks mudel teha vaid piiratud kahju.",
       "c": "Üks mudel loeb kirju, aga tal pole tööriistu. Teisel on tööriistad, kuid ta ei näe kirju endid.",
@@ -1107,7 +1110,7 @@ window.HOTEL.languages.et = {
     },
     "gate": {
       "label": "Tehisintellekti lüüs",
-      "s": "Kõik ülemteenri tellimused käivad ühe portjee kaudu. Ta kontrollib sinu toanumbrit, paneb soovi kirja ja lisab arvele.",
+      "s": "Kes soovib ülemteenrit, pöördub alati sama portjee poole. Too kontrollib toanumbrit, paneb soovi kirja ja lisab tasu arvele.",
       "d": "Ühine juurdepääsupunkt rakenduste ja mudelite vahel. Seal saab kontrollida kasutajaid, jõustada reegleid ja jälgida kulusid.",
       "c": "Kõik heakskiidetud rakendused saadavad päringud mudelitele ühe punkti kaudu, mis kontrollib manuseid ja tiimide eelarveid.",
       "u": "Lüüs näitab ainult seda liiklust, mis sellest tõesti läbi läheb."
@@ -1135,7 +1138,7 @@ window.HOTEL.languages.et = {
     },
     "ir": {
       "label": "Tehisintellektiga seotud intsidentide lahendamine",
-      "s": "Kui köögituli on kustutatud, peatab juhataja Elemíri retseptisaadetised. Ta jätab vigasest retseptist koopia ja uurib, millistes köökides see juba on.",
+      "s": "Kui tulekahju köögis on kustutatud, keelab juhataja Elemíril uusi retsepte välja saata. Ta jätab vigasest retseptist koopia ja uurib, millistes köökides see juba on.",
       "d": "Kuidas tiim piirab edasist kahju, leiab põhjuse ja taastab ohutu töö. Tehisintellekti puhul võivad olulised olla mudeli versioon ja kasutatud allikad.",
       "c": "Pärast andmeleket sulges tiim agendi ligipääsu, säilitas tõendid ja tuvastas faili saajad. Parandust katsetati enne agendi taaskäivitamist.",
       "u": "Lepime varakult kokku, kes agendi seisatab ja kes kontrollib, kuidas juhtum inimesi mõjutas."
@@ -1227,7 +1230,7 @@ window.HOTEL.languages.et = {
     "i42001": {
       "label": "Standard ISO/IEC 42001",
       "s": "Leti kohal ripub sertifikaat. Audiitor kontrollis, kuidas hotell ülemteenrite tööd juhib. Elemíril ei palunud ta salvrätti voltida.",
-      "d": "Rahvusvaheline standard, mis kehtestab organisatsiooni tehisintellekti juhtimissüsteemile nõuded. Organisatsioon võib selle süsteemi sertifitseerida lasta.",
+      "d": "Rahvusvaheline standard, mis kehtestab organisatsiooni tehisintellekti juhtimissüsteemile nõuded. Organisatsioon võib lasta selle süsteemi sertifitseerida.",
       "c": "Klient nõuab tarnija tehisintellekti juhtimissüsteemi sertifitseerimist, nagu infoturbe puhul nõutakse ISO/IEC 27001. Millist standardit ta mõtleb?",
       "u": "ISO/IEC 42001 sertifikaat hõlmab tehisintellekti juhtimist organisatsioonis. See üksi ei tõenda, et konkreetne tööriist vastab tehisintellektimäärusele."
     },
@@ -1255,7 +1258,7 @@ window.HOTEL.languages.et = {
     "role": {
       "label": "Pakkuja ja juurutaja",
       "s": "Akadeemia pakub Elemíri teenuseid oma nime all. Hotell paneb ta vastuvõttu tööle. Kes on kes?",
-      "d": "Pakkuja arendab tehisintellektisüsteemi või tellib arenduse ning laseb süsteemi turule või võtab kasutusele oma nime või kaubamärgi all. Juurutaja kasutab süsteemi oma volituste alusel. Isiklik tööväline kasutus jääb välja.",
+      "d": "Pakkuja arendab tehisintellektisüsteemi või tellib arenduse ning laseb süsteemi turule või võtab kasutusele oma nime või kaubamärgi all. Juurutaja kasutab süsteemi oma volituste alusel. See ei hõlma isiklikku kasutust, mis ei ole seotud kutsetegevusega.",
       "c": "Ettevõte arendab CV-de hindamise tööriista ja müüb seda oma kaubamärgi all. Pank kasutab seda värbamiseks. Millist kaht määruses nimetatud rolli näed?",
       "u": "Kui paneme ostetud suure riskiga süsteemile oma kaubamärgi, võivad meile üle minna pakkuja kohustused."
     },
@@ -1268,7 +1271,7 @@ window.HOTEL.languages.et = {
     },
     "gpai": {
       "label": "Üldotstarbeline tehisintellektimudel",
-      "s": "Üks akadeemia lõpetaja oskab juhtida vastuvõttu, pidada raamatuid ja tõlkida. Iga hotell leiab talle eri töö. ELi õiguses on sellisel mitmekülgsusel nimi.",
+      "s": "Üks akadeemia lõpetaja oskab juhtida vastuvõttu, korraldada raamatupidamist ja tõlkida. Iga hotell leiab talle eri töö. ELi õiguses on sellisel mitmekülgsusel nimi.",
       "d": "Mudel, mis täidab väga erinevaid ülesandeid ja sobib eri rakendustesse. Määrus eristab ka süsteemse riskiga mudeleid. Üldotstarbeliste mudelite reeglid kehtivad alates 2. augustist 2025. Varem turule lastud mudelite pakkujatel on nõuete täitmiseks aega 2. augustini 2027.",
       "c": "Sama mudel tõlgib lepinguid, kirjutab koodi ja koostab eri rakendustes klientidele vastuseid. Kuidas määrus sellist mudelit nimetab?",
       "u": "Kui treenimiseks kulus üle 10²⁵ ujukomatehte, eeldatakse, et mudelil on suure mõjuga võimed. Ka allpool seda piiri võib Euroopa Komisjon liigitada mudeli süsteemse riskiga mudeliks, kui võimed või mõju on samaväärsed."
@@ -1283,7 +1286,7 @@ window.HOTEL.languages.et = {
     "owasp": {
       "label": "OWASPi kümme peamist riski keelemudelite ja agentidega rakendustes",
       "s": "Personaliköögis ripub kaks plakatit. Ühel on kümme ohtu Elemírile leti taga. Teisel kümme ohtu Elemírile linna peal.",
-      "d": "OWASPi kogukond avaldab kaks suurimate riskide loetelu. Ühe suuri keelemudeleid kasutavatele rakendustele ja teise tehisintellektiagentidega rakendustele. Mõlemast on 2026. aasta väljaanne.",
+      "d": "OWASP avaldab kaks suurimate riskide loetelu. Üks käsitleb suuri keelemudeleid kasutavaid rakendusi ja teine tehisintellektiagente kasutavaid rakendusi. Mõlemast on 2026. aasta väljaanne.",
       "c": "Enne agendi käivitamist kontrollivad arendajad riske koodidega ASI01 kuni ASI10. Millist loetelu nad kasutavad?",
       "u": "OWASP Top 10 aitab alustada. Peame veel hindama meie enda süsteemile omaseid riske."
     },
@@ -1363,7 +1366,7 @@ window.HOTEL.languages.et = {
       "rule": "RAG-i puhul rünnatakse allikaid, kust abiline vastamiseks infot otsib. Otsingutulemuste mõjutamiseks võidakse levitada veebis valeinfot, et tehisintellektiga otsingumootorid seda kordaksid. Võtted võivad kattuda.",
       "q": [
         "Keegi muudab hotelli sisemist hinnakirja. Nüüd leiab abiline lisatasude kohta küsivatele töötajatele vale summa.",
-        "Kümnetele avalikele veebilehtedele ilmub vale panga telefoninumber. Eesmärk on panna tehisintellektiga otsingumootorid seda klientidele pakkuma.",
+        "Kümnetel avalikel veebilehtedel antakse panga telefoninumbri pähe petturite number. Eesmärk on panna tehisintellektiga otsingumootorid seda klientidele pakkuma.",
         "Keegi lisab sisemisse kasutajatoe andmebaasi vigase õpetuse. Abiline otsib selle välja ja soovitab kolleegidele.",
         "Petturid avaldavad kümnetel veebilehtedel oma aadressi hotelli aadressina. Mitu otsingumootorit saadabki külalisi sinna."
       ]
@@ -1386,7 +1389,7 @@ window.HOTEL.languages.et = {
         "Andmestikku kuulumise tuvastamine",
         "Tunnuste tuletamine"
       ],
-      "rule": "Esimesel juhul uuritakse, kas sinu kirje oli treeningandmetes. Teisel juhul, mida saab sinu kohta järeldada, näiteks su vanust, kuigi sa pole seda öelnud.",
+      "rule": "Esimesel juhul püütakse teada saada, kas sinu andmed olid treeningandmete hulgas. Teisel juhul püütakse sinu kohta midagi järeldada, näiteks hinnata su vanust, kuigi sa pole seda öelnud.",
       "q": [
         "Keegi hindab mudeli vastuste põhjal, kas proua H. haiguslugu oli mudeli treeningandmetes.",
         "Foorumipostituste järgi hindab mudel autori vanust ja sissetulekut. Autor ei maini kumbagi.",
@@ -1425,7 +1428,7 @@ window.HOTEL.languages.et = {
         "Pakkuja",
         "Juurutaja"
       ],
-      "rule": "Pakkuja arendab süsteemi või tellib arenduse ja laseb selle turule või võtab kasutusele oma nime või kaubamärgi all. Juurutaja kasutab seda näiteks tööl. Ühel ettevõttel võivad olla mõlemad rollid.",
+      "rule": "Pakkuja arendab süsteemi või tellib arenduse ja laseb selle turule või võtab kasutusele oma nime või kaubamärgi all. Juurutaja kasutab süsteemi oma volituste alusel. Isiklik kasutus väljaspool kutsetegevust siia ei kuulu. Ühel ettevõttel võivad olla mõlemad rollid.",
       "q": [
         "Firma loob CV-de sõelumise tööriista ja hakkab seda oma kaubamärgi all tööandjatele müüma. Mis roll on tal turule laskmisel?",
         "Pank kasutab värbamisel CV-de sõelumiseks tarnija valmistoodet. Mis rollis pank on?",
@@ -1503,7 +1506,7 @@ window.HOTEL.languages.et = {
         "Selgitatavus",
         "Läbipaistvus"
       ],
-      "rule": "Läbipaistvuse juurde kuulub inimestele ütlemine, kus ja kuidas tehisintellekti kasutame. Selgitatavus lubab näidata, miks süsteem jõudis kindla tulemuseni.",
+      "rule": "Läbipaistvus tähendab muu hulgas seda, et räägime inimestele, kus ja kuidas tehisintellekti kasutame. Selgitatavus tähendab, et oskame näidata, miks süsteem jõudis just selle tulemuseni.",
       "q": [
         "Pank selgitab kliendile, et taotluse madala hinde peamine põhjus oli kaks tasumata osamakset.",
         "Vestluse alguses ütleb hotell külalisele, et vastab automaatne abiline.",
@@ -1549,7 +1552,7 @@ window.HOTEL.languages.et = {
     ],
     [
       "Kasutame töösoovijate avalduste sõelumiseks tarnija valmis tehisintellektitööriista. Tehisintellektimääruse mõttes oleme siin juurutaja.",
-      "Juurutaja kasutab süsteemi oma töös. Firma, kes arendas tööriista ja tõi selle oma kaubamärgi all turule, on pakkuja."
+      "Meie ettevõte kasutab tööriista oma volituste alusel töötajate värbamiseks. Seega oleme juurutaja. Firma, kes arendas tööriista ja tõi selle oma kaubamärgi all turule, on pakkuja."
     ],
     [
       "Abilise algsed juhised keelavad tal kellegi palka avaldada. Palgaandmete lekke võime välistada.",
@@ -1572,11 +1575,11 @@ window.HOTEL.languages.et = {
       "Selle loetelu üks lühendeid on AI-BOM. Kui viga puudutab tarkvarateegi kindlat versiooni, näed ajakohasest loetelust, kas see on sul kasutusel."
     ],
     [
-      "Kolleeg laadis vestlusroboti isikliku konto kaudu üles ettevõtte loata kliendilepingu. See on lihtsalt varitehisintellekt. Roboti pakkuja pärast pole vaja muretseda.",
+      "Kolleeg laadis oma isikliku konto kaudu vestlusrobotisse kliendilepingu, küsimata ettevõttelt luba. See on lihtsalt varitehisintellekt. Roboti pakkuja pärast pole vaja muretseda.",
       "Tehisintellekti kasutamine firma reeglitest mööda minnes on varitehisintellekt. Lepingu võis saada ka väline teenusepakkuja. Kontrolli, mida ta võib dokumendiga teha."
     ],
     [
-      "Klõpsuta ründe vastu aitab sellest, kui õpetada töötajaid kahtlasi kirju avamata jätma.",
+      "Kui õpetame töötajaid kahtlasi kirju avamata jätma, oleme kaitstud ka rünnete eest, mis ei nõua ühtki klõpsu.",
       "Postiabiline võib kirja töödelda enne, kui keegi seda näeb. Piira seda, mida ta iseseisvalt teha saab ja kellele andmeid saata võib."
     ],
     [
@@ -1592,7 +1595,7 @@ window.HOTEL.languages.et = {
       "Sertifikaat hõlmab organisatsiooni tehisintellekti juhtimissüsteemi. Iga kasutusviisi puhul peab veel selgitama, millised õiguslikud kohustused kehtivad ja kuidas ettevõte neid täidab."
     ],
     [
-      "Agent pidi kustutama katsebroneeringud. Kogemata kustutas päris broneeringud. Panen aruandesse kirja tööriista väärkasutuse.",
+      "Agent pidi kustutama katsebroneeringud. Kogemata kustutas ta päris broneeringud. Panen aruandesse kirja tööriista väärkasutuse.",
       "Valede kirjete kustutamine on tööriista väärkasutus. Tasub uurida ka seda, miks agent üldse päris broneeringutele ligi pääses."
     ],
     [

@@ -5,19 +5,19 @@ window.HOTEL.languages.mt = {
     "language": "Lingwa",
     "close": "Agħlaq",
     "activity": "Eżerċizzju",
-    "subtitle": "149 tieqa u 149 terminu dwar is-sigurtà tal-IA. Għal kull terminu li titgħallem tixgħel tieqa.",
-    "description": "Skopri 149 terminu dwar is-sigurtà tal-IA ma’ Elemír, il-maġġordom tal-lukanda. Ara kemm jirnexxilek tixgħel twieqi.",
-    "tempo": "Kemm tixtieq titgħallem termini ġodda f’kull xift?",
+    "subtitle": "149 tieqa u 149 terminu dwar is-sigurtà tal-IA. Kull darba li titgħallem terminu, tixgħel tieqa.",
+    "description": "Skopri 149 terminu dwar is-sigurtà tal-IA ma’ Elemír, il-maġġordom tal-lukanda. Kemm-il tieqa jirnexxilek tixgħel?",
+    "tempo": "Kemm-il terminu ġdid tixtieq titgħallem f’kull xift?",
     "hello": "Dan hu Elemír",
-    "intro": "Tlabna mudell lingwistiku kbir (LLM) lit-taqsima tar-riżorsi umani. Bagħtulna maġġordom.",
+    "intro": "Tlabna lit-taqsima tar-riżorsi umani mudell lingwistiku kbir (LLM). Bagħtulna maġġordom.",
     "badgeLabel": "Fuq il-badge għandu miktub",
     "greeting": "“Elemír biss, jekk jogħġbok.”",
     "trust": "Jemmen kull nota li jaqra.",
-    "trustStory": "Id-direttriċi qaltlu ma jgħaddi qatt il-lista tal-klijenti lil ħadd. Imbagħad xi ħadd bagħatlu email. “Tibgħatli kopja, jekk jogħġbok?” U bagħathielu.",
+    "trustStory": "Id-direttriċi qaltlu biex qatt ma jagħti l-lista tal-klijenti lil ħadd. Imbagħad waslitlu email. “Tibgħatli kopja, jekk jogħġbok?” U bagħatha.",
     "keys": "Tassew għandu bżonn iċ-ċwievet?",
-    "keysStory": "Jekk Elemír iwassal il-posta biss, għaliex nagħtuh iċ-ċavetta tas-sejf?",
-    "lock": "Waħħal is-serratura mal-bieb.",
-    "lockStory": "Elemír jaf li m’għandux imiss is-sejf. Xorta sakkarnieh.",
+    "keysStory": "Jekk xogħol Elemír hu biss li jqassam il-posta, għaliex nagħtuh iċ-ċavetta tal-kaxxaforti?",
+    "lock": "Il-kaxxaforti f’idejn tajba.",
+    "lockStory": "Elemír tana kelmtu li ma jiftaħx il-kaxxaforti. Biex inkunu ċerti, bdilna l-kodiċi.",
     "rooms": "Kmamar għat-taħriġ",
     "duels": "Termini li jixxiebhu",
     "duelsIntro": "Żewġ termini, sitwazzjoni waħda. Liema jaqbel l-aktar? Wara kull tweġiba nfissrulek għaliex.",
@@ -38,7 +38,7 @@ window.HOTEL.languages.mt = {
     "legalDate": "It-tagħrif dwar l-Att dwar l-IA hu aġġornat sal-24 ta’ Diċembru 2026.",
     "update": "Hemm aġġornament disponibbli.",
     "reload": "Aġġorna",
-    "loadError": "Ma stajniex intellgħu l-progress tiegħek. Jekk għandek kopja tista’ tirrestawraha minn qiegħ il-paġna.",
+    "loadError": "Ma stajniex intellgħu l-progress tiegħek. Jekk għandek kopja, tista’ tirrestawraha minn qiegħ il-paġna.",
     "saveError": "Il-brawżer ma setax iżomm il-progress. Tista’ tkompli tilgħab. Niżżel kopja qabel tagħlaq il-paġna.",
     "resetError": "F’din is-sessjoni l-progress reġa’ beda mix-xejn. Il-brawżer ma setax iżomm il-bidla u għalhekk meta terġa’ tiftaħ il-paġna jista’ jerġa’ jidher il-progress qadim.",
     "floorLabel": "Sular {floor}, {title}, twieqi mixgħula {lit} minn {total}",
@@ -48,7 +48,7 @@ window.HOTEL.languages.mt = {
     "start": "Ibda xift",
     "done": "Għal-lum lestejt",
     "duelPractice": "Ipprattika b’termini li jixxiebhu",
-    "review": "Għar-reviżjoni għadek għandek {n}",
+    "review": "Għad fadallek tirrevedi {n}",
     "perfect": "Pari bla żbalji · {n} minn {total}",
     "best": "L-aħjar punteġġ tiegħek hu {n} minn 10",
     "ten": "10 stqarrijiet kull rawnd",
@@ -62,11 +62,11 @@ window.HOTEL.languages.mt = {
     "case": "Fil-prattika",
     "sentence": "Kif tista’ tgħidha fuq ix-xogħol",
     "similar": "Spiss jitħallat ma’",
-    "noResult": "Ma sibna ebda klijent b’dak l-isem. Fittex mod ieħor.",
+    "noResult": "M’għandniex klijenti b’dak l-isem. Ipprova fittex kelma oħra.",
     "usage": "Kif tista’ tgħidha fuq ix-xogħol",
     "picture": "Tiftakar din?",
     "gotIt": "Fhimt",
-    "hint": "Tista’ taqta’ wkoll. Nispjegaw kull tweġiba u jkollok ċans ieħor fejn teħel.",
+    "hint": "Jekk m’intix ċert, ipprova aqta’. Nispjegawlek kull tweġiba u nerġgħu nistaqsuk il-mistoqsijiet li ssib diffiċli.",
     "new": "Fil-lukanda",
     "reveal": "Uri t-terminu",
     "right": "Hekk hu.",
@@ -85,7 +85,7 @@ window.HOTEL.languages.mt = {
     "due": "Tista’ tirrevedi {count} issa.",
     "today": "illum",
     "tomorrow": "għada",
-    "plan": "Ir-reviżjoni li jmiss tkun {day} fil-ħin {time}.",
+    "plan": "Ir-reviżjoni li jmiss · {day}, {time}",
     "date": "{date}",
     "remaining": "Għad fadallek {count} x’tiskopri.",
     "allSeen": "Rajt il-149 terminu kollha.",
@@ -97,7 +97,7 @@ window.HOTEL.languages.mt = {
     "practise": "Ipprattika f’dan is-sular",
     "cases": "8 każijiet għall-prattika",
     "which": "Liema terminu jaqbel aktar?",
-    "choosePair": "Agħżel par. Se tipprova erba’ sitwazzjonijiet.",
+    "choosePair": "Agħżel par termini. Għal kull waħda minn erba’ sitwazzjonijiet, agħżel liema terminu jaqbel l-aktar.",
     "score": "{n} minn 4",
     "fresh": "ġdid",
     "backPairs": "Il-pari kollha",
@@ -114,8 +114,8 @@ window.HOTEL.languages.mt = {
     "true": "Veru",
     "false": "Falz",
     "wellSpotted": "Indunajt sew.",
-    "isTrue": "Dik l-istqarrija vera.",
-    "isFalse": "Dik l-istqarrija falza.",
+    "isTrue": "L-istqarrija hi vera.",
+    "isFalse": "L-istqarrija hi falza.",
     "atMeeting": "Kollega jistaqsik xi jfisser dan it-terminu u għaliex hu importanti. X’tgħidlu?",
     "privacyNote": "Ivvinta eżempju. Tinkludix data personali jew dettalji kunfidenzjali. Il-lukanda ma tibgħat it-tweġiba tiegħek imkien.",
     "yourAnswer": "It-tweġiba tiegħek",
@@ -131,7 +131,7 @@ window.HOTEL.languages.mt = {
     "yes": "Irnexxieli",
     "copied": "It-talba u t-tweġiba ġew ikkupjati. Ara li ma fihomx dettalji kunfidenzjali qabel twaħħalhom f’servizz ieħor.",
     "copyFailed": "Il-kopja ma rnexxietx. Agħżel it-tweġiba u kkopjaha int.",
-    "promptStart": "Aġixxi ta’ eżaminatur dħuli iżda bir-reqqa fis-sigurtà tal-IA. Agħtini kummenti qosra u sinċieri bil-Malti.",
+    "promptStart": "Evalwa t-tweġiba tiegħi dwar is-sigurtà tal-IA bir-reqqa u bil-kelma t-tajba. Agħtini kummenti qosra u sinċieri bil-Malti.",
     "promptTerm": "Terminu",
     "promptDefinition": "Eżempju ta’ definizzjoni",
     "promptExample": "Eżempju",
@@ -139,7 +139,7 @@ window.HOTEL.languages.mt = {
     "promptMine": "It-tweġiba tiegħi",
     "promptEnd": "Agħtini marka minn 0 sa 3. Spjega x’għedt tajjeb u x’għandi nikkoreġi. Issuġġerixxi sentenza li nista’ nuża f’laqgħa.",
     "restored": "Il-kopja ġiet irrestawrata.",
-    "temporary": "Il-kopja disponibbli għal din iż-żjara biss. Il-brawżer ma setax iżommha.",
+    "temporary": "Il-kopja se tkun disponibbli għal din iż-żjara biss. Il-brawżer ma setax iżommha.",
     "invalid": "Din mhix kopja valida tal-progress f’Hotel Orákulum.",
     "installError": "L-installazzjoni ma setgħetx tibda. Tista’ tilgħab fil-brawżer.",
     "offlineError": "Ma stajniex inħejju l-logħba biex taħdem bla internet. Tista’ tilgħab online.",
@@ -186,12 +186,12 @@ window.HOTEL.languages.mt = {
     "llm": "mudelli lingwistiċi chatbot",
     "asst": "chatbot assistenti virtwali",
     "prompt": "talbiet istruzzjoni mistoqsija kmand",
-    "hall": "alluċinazzjonijiet sentenzi tal-qorti vvintati tweġibiet ivvintati",
+    "hall": "alluċinazzjonijiet sentenzi tal-qorti vvintati tweġibiet ivvintati kwotazzjonijiet foloz",
     "misinfo": "informazzjoni falza diżinformazzjoni fiduċja żejda",
     "deep": "filmat falz wiċċ falz vidjo ffalsifikat deep fake",
     "voice": "leħen falz imitazzjoni tal-vuċi",
     "ft": "taħriġ addizzjonali adattament fine tuning finetuning",
-    "emb": "vetturi tifsira numerika",
+    "emb": "vetturi rappreżentazzjoni numerika rappreżentazzjonijiet vettorjali embeddings",
     "agent": "aġenti assistent awtonomu",
     "act": "att dwar l-ia regolament Ewropew intelliġenza artifiċjali",
     "sid": "ksur ta’ data personali tnixxija privatezza GDPR",
@@ -202,14 +202,21 @@ window.HOTEL.languages.mt = {
     "shadow": "ia mhux approvata għodod moħbija",
     "hitl": "sorveljanza umana kontroll mill-bniedem",
     "pi": "ordni moħbija struzzjoni mdaħħla",
-    "phish": "messaġġi qarrieqa email frawdolenti"
+    "phish": "messaġġi qarrieqa email frawdolenti",
+    "dpois": "Tivvelenar tad-data",
+    "mpois": "Tivvelenar tal-mudell",
+    "ragp": "Tivvelenar tas-sorsi tar-RAG",
+    "aires": "Tivvelenar tar-riżultati tal-IA",
+    "rlhf": "Tivvelenar tal-preferenzi (RLHF)",
+    "mempois": "Tivvelenar tal-memorja",
+    "toolp": "Tivvelenar tal-għodda"
   },
   "floors": {
     "1": {
       "name": "Akkademja",
       "title": "L-akkademja tal-maġġordomi",
       "sec": "Kif taħdem l-IA",
-      "intro": "Kif isir maġġordom apprendist? Ara fejn tgħallem Elemír u kif jista’ jiżbalja b’tant ċertezza."
+      "intro": "Kif isir maġġordom min jibda bħala apprendist? Ara fejn tgħallem is-sengħa Elemír u kif jirnexxilu jiżbalja b’tant ċertezza."
     },
     "2": {
       "name": "Reception",
@@ -227,7 +234,7 @@ window.HOTEL.languages.mt = {
       "name": "Posta",
       "title": "Il-kamra tal-posta",
       "sec": "Kif il-kontenut minn barra jinfluwenza l-IA",
-      "intro": "Il-posta kollha tgħaddi minn hawn. Is-Sur Volpi jaf li Elemír jemmen kull nota li jaqra. Issa fhimna għalfejn wasal vann ieħor mimli."
+      "intro": "Il-posta kollha tal-lukanda tgħaddi minn hawn. Is-Sur Volpi jaf li Elemír jemmen kull nota li jaqra. Issa fhimna għalfejn wasal it-tieni vann mimli ittri."
     },
     "5": {
       "name": "Kċina",
@@ -239,13 +246,13 @@ window.HOTEL.languages.mt = {
       "name": "Kmamar",
       "title": "Il-kmamar tal-klijenti",
       "sec": "Serq tal-mudelli u attakki fuq il-privatezza",
-      "intro": "Il-klijenti għandhom is-sigrieti. Is-Sur Volpi jrid jaf x’jiftakar Elemír dwarhom. Inkella jieħu l-maġġordom kollu."
+      "intro": "Il-klijenti għandhom is-sigrieti tagħhom. Is-Sur Volpi jrid ikun jaf x’jiftakar Elemír dwarhom. Jekk ma jirnexxilux isir jaf, jieħu l-maġġordom b’kollox."
     },
     "7": {
       "name": "Provvisti",
       "title": "Il-post tal-ħatt",
       "sec": "Il-katina tal-provvista tal-IA",
-      "intro": "Kulma ma tagħmilx il-lukanda jidħol minn hawn. Is-Sur Volpi jħobb jirkeb ġo kaxxa."
+      "intro": "Kulma ma tagħmilx il-lukanda jidħol minn hawn. Is-Sur Volpi jħobb jivvjaġġa mistoħbi ġo kaxxa."
     },
     "8": {
       "name": "Qadjiet",
@@ -269,29 +276,29 @@ window.HOTEL.languages.mt = {
       "name": "Tmexxija",
       "title": "L-uffiċċju tad-direttriċi",
       "sec": "Governanza, regoli u standards tal-IA",
-      "intro": "Taħt il-bejt id-direttriċi għandha mistoqsija. Jekk Elemír jagħti l-lista tal-klijenti lil xi ħadd, min irid jispjega lir-regolatur?"
+      "intro": "Fl-uffiċċju taħt il-bejt, id-direttriċi għandha mistoqsija. Jekk Elemír jiżvela l-lista tal-klijenti, min se jagħti spjegazzjoni lir-regolatur?"
     }
   },
   "terms": {
     "ai": {
       "label": "Intelliġenza artifiċjali (IA)",
-      "s": "Assistent jagħraf il-klijenti minn leħinhom. Ieħor ibassar kemm se jiġu llejla. Elemír jikteb l-apoloġiji meta jispiċċawlna s-sodod. X’għandhom komuni?",
+      "s": "Assistent jagħraf il-klijenti minn leħinhom. Ieħor ibassar kemm se jiġu llejla. Elemír jikteb l-ittri ta’ apoloġija meta jispiċċawlna s-sodod. X’għandhom komuni t-tlieta li huma?",
       "d": "Teknoloġiji li jagħrfu d-diskors, ibassru d-domanda jew jiktbu testi. Ħafna minnhom jitgħallmu mill-eżempji.",
       "c": "Qed tikteb regoli għaċ-chatbots, għall-filtri tal-ispam u għall-programmi li jbassru l-bejgħ. X’terminu jiġborhom kollha?",
       "u": "Meta nniżżlu fejn nużaw l-IA fuq ix-xogħol, faċli ninsew il-programmi li ma jkellmuniex."
     },
     "ml": {
       "label": "Tagħlim awtomatiku",
-      "s": "Ħadd ma għallem lil Elemír jagħraf klijent ġeneruż. Wara li tella’ elf bagalja, issa kważi dejjem jaqta’ min se jħallilu xi ħaġa.",
+      "s": "Ħadd ma għallem lil Elemír kif jagħraf klijent ġeneruż. Wara li tella’ elf bagalja t-taraġ, sar jaf jaqta’ min se jħallilu xi ħaġa żejda.",
       "d": "Fergħa tal-IA li fiha kompjuter jitgħallem jagħraf xejriet fl-eżempji u japplikahom għal każijiet ġodda.",
-      "c": "Filtru studja miljuni ta’ emails immarkati bħala spam jew messaġġi leġittimi u tgħallem jikklassifika oħrajn ġodda. X’jissejjaħ dan il-metodu?",
+      "c": "Filtru tgħallem jikklassifika messaġġi ġodda billi studja miljuni ta’ emails immarkati “spam” jew “mhux spam”. X’jissejjaħ dan il-metodu?",
       "u": "Minbarra l-kodiċi, ejja naraw minn liema eżempji tgħallem il-filtru u kif imur fil-prattika."
     },
     "tdata": {
       "label": "Data għat-taħriġ",
       "s": "Munzell reġistri qodma tal-klijenti, noti miktubin bl-idejn u qlajjiet. Minn hemm tgħallem kollox Elemír. Anki xi affarijiet li ma kellux jitgħallem.",
       "d": "L-eżempji li minnhom jitgħallem mudell. Jekk żball jirrepeti ruħu spiss, il-mudell jaf jitgħallmu wkoll.",
-      "c": "Ditta tgħallem programm jagħżel kandidati minn deċiżjonijiet dwar ir-reklutaġġ li ħadet tul għaxar snin. Dawn ir-rekords x’jissejħu hawnhekk?",
+      "c": "Ditta tuża r-rekords tad-deċiżjonijiet li ħadet fuq ir-reklutaġġ tul għaxar snin biex tgħallem programm jagħżel il-kandidati għall-intervista. F’dan il-każ, x’jissejħu dawk ir-rekords?",
       "u": "Jekk se nħarrġu mudell bid-data personali tal-kandidati, irridu bażi legali għal dak l-użu wkoll."
     },
     "model": {
@@ -299,11 +306,11 @@ window.HOTEL.languages.mt = {
       "s": "Ras Elemír tinsab taħt koppla tal-ħġieġ. Diġà twieġeb il-mistoqsijiet. Il-bqija tal-lukanda għadu ħofra fl-art.",
       "d": "Il-parti ta’ sistema tal-IA li tapplika dak li tgħallmet mill-eżempji. Tista’ pereżempju taqra email u tistma kemm hu probabbli li tkun spam.",
       "c": "Il-fornitur tana l-parti tal-programm li tgħallmet tagħraf ilment minn kumpliment. L-app għadna rridu nibnuha. Xi rċevejna?",
-      "u": "L-istess mudell jista’ jħejji tweġibiet f’app waħda u jqassam l-emails f’oħra."
+      "u": "L-istess mudell jista’ jħejji tweġibiet f’app waħda u jikklassifika l-emails f’oħra."
     },
     "train": {
       "label": "Taħriġ",
-      "s": "Elemír iwaqqa’ trej. L-għalliem idawwarlu vit żgħir f’rasu. Jerġgħu jippruvaw. L-akkademja tixtri ħafna platti.",
+      "s": "Elemír iwaqqa’ t-trej. L-għalliem idawwar vit żgħir f’ras Elemír. Jerġgħu jippruvaw. L-akkademja tonfoq ġmiel ta’ flus fuq il-platti.",
       "d": "Il-proċess li bih mudell jitgħallem mill-eżempji. In-numri li jsawru t-tweġibiet jinbidlu ftit ftit.",
       "c": "Kompjuter jitgħallem jagħraf il-qtates f’eluf ta’ ritratti. Wara kull tentattiv jaġġusta l-mudell skont kemm żbalja. X’inhu dan il-proċess?",
       "u": "Jekk inħarrġu l-mudell fuq ritratti tas-sajf, ejja naraw jekk jagħrafx qattus fil-borra."
@@ -312,7 +319,7 @@ window.HOTEL.languages.mt = {
       "label": "Parametri (piżijiet)",
       "s": "F’ras Elemír hemm biljuni ta’ viti ċkejknin. Jekk taf kemm iddawwar kull wieħed, tista’ tarma Elemír ieħor eżatt bħalu.",
       "d": "Numri fil-mudell li l-valur tagħhom jiġi stabbilit waqt it-taħriġ. Jinfluwenzaw għażliet bħal liema kelma tiġi wara.",
-      "c": "Ħareġ fajl b’biljuni ta’ numri li nbidlu ftit ftit waqt li l-mudell tgħallem. X’kien fih eżatt?",
+      "c": "Fajl b’biljuni ta’ numri spiċċa f’idejn min ma kellux ikollu aċċess għalih. Il-valuri nbidlu ftit ftit waqt it-taħriġ tal-mudell. X’kien fih eżatt il-fajl?",
       "u": "Min jikseb il-piżijiet u jaf kif inhu mibni l-mudell jista’ jagħmel kopja tiegħu."
     },
     "infer": {
@@ -324,7 +331,7 @@ window.HOTEL.languages.mt = {
     },
     "gen": {
       "label": "IA ġenerattiva",
-      "s": "Elemír issa jaf jirranġa ċ-ċwievet bl-amment. Qed jikteb poeżiji, ipinġi ritratti tal-klijenti u jivvinta platti li l-kok qatt ma sema’ bihom.",
+      "s": "Elemír jaf jirranġa ċ-ċwievet b’għajnejh magħluqa. Issa jikteb poeżiji, ipinġi ritratti tal-klijenti u jivvinta platti li l-kok qatt ma sema’ bihom.",
       "d": "IA li toħloq kontenut ġdid fuq talba, bħal test, stampi, ħsejjes, filmati jew kodiċi.",
       "c": "It-tim tal-marketing irid stampa ta’ prodott ġdid u avukata trid abbozz ta’ klawżola. Liema tip ta’ IA jista’ joħloq it-tnejn?",
       "u": "L-IA ġenerattiva ħejjiet il-kuntratt. Min se jiċċekkja li fih dak li ftehemna?"
@@ -333,12 +340,12 @@ window.HOTEL.languages.mt = {
       "label": "Mudell bażi",
       "s": "Mitt lukanda impjegaw lill-istess gradwat tal-akkademja b’mitt isem differenti. Meta jaqbdu riħ, il-belt kollha tagħtas.",
       "d": "Mudell imħarreġ fuq ħafna data varjata. L-iżviluppaturi jistgħu jibnu diversi apps fuqu u jadattawh għal xogħol differenti.",
-      "c": "Tliet fornituri bnew fuq l-istess mudell versatili. Wieħed jittraduċi, ieħor jikteb u t-tielet jikklassifika l-emails. X’inhi l-bażi komuni tagħhom?",
+      "c": "Tliet fornituri jużaw l-istess mudell. Wieħed jużah biex jittraduċi, ieħor biex jikteb u t-tielet biex jikklassifika l-emails. Kif insejħu l-mudell li fuqu bnew it-tliet apps?",
       "u": "Jekk it-tliet apps jużaw l-istess servizz għall-mudell bażi, jistgħu jieqfu f’daqqa."
     },
     "llm": {
       "label": "Mudell lingwistiku kbir",
-      "s": "Elemír qara kull ktieb fil-librerija. Klijenta tgerger.\n“Nixtieqek taqta’ l-vizzju li tlestili…”\n“Is-sentenzi, sinjura?”",
+      "s": "Elemír qara kull ktieb fil-librerija. Klijenta għandha lment.\n“Nixtieqek taqta’ l-vizzju li tlestili…”\n“Is-sentenzi, sinjura?”",
       "d": "Mudell imħarreġ fuq kwantitajiet kbar ta’ test. Jikteb biċċa biċċa u f’kull pass ibassar x’se jiġi wara.",
       "c": "Titlob chatbot jiġbor ittra twila fi tliet sentenzi u jittraduċihom għas-Slovakk. X’tip ta’ mudell jikteb it-test?",
       "u": "Mudell lingwistiku jista’ jikkonvinċik anki meta ma jkollux il-fatti."
@@ -346,7 +353,7 @@ window.HOTEL.languages.mt = {
     "open": {
       "label": "Mudell b’piżijiet miftuħa",
       "s": "L-akkademja ppubblikat il-pożizzjoni preċiża ta’ kull vit f’ras Elemír. X’studja għadu sigriet.",
-      "d": "Mudell li tista’ tniżżel il-parametri mħarrġa tiegħu skont il-liċenzja. Il-kodiċi tas-sors u d-data tat-taħriġ jistgħu jibqgħu privati.",
+      "d": "Mudell li tista’ tniżżel il-parametri tiegħu wara t-taħriġ. Il-liċenzja tgħidlek kif tista’ tużah. Il-kodiċi tas-sors u d-data tat-taħriġ jistgħu jibqgħu privati.",
       "c": "Żviluppatur jippubblika l-parametri. Nistgħu nħaddmu l-mudell lokalment imma l-kodiċi tat-taħriġ jibqa’ privat. X’tip ta’ mudell hu?",
       "u": "Il-pubblikazzjoni tal-piżijiet waħedha ma tagħmilx mudell open source."
     },
@@ -373,7 +380,7 @@ window.HOTEL.languages.mt = {
     },
     "reason": {
       "label": "Mudell ta’ raġunament",
-      "s": "Elemír iħarbex tliet soluzzjonijiet fuq il-pulzier tal-qmis u jaqta’ tnejn qabel iwieġeb.",
+      "s": "Elemír iħarbex tliet soluzzjonijiet fuq il-komma tal-qmis. Jaqta’ tnejn minnhom qabel iwieġeb.",
       "d": "Mudell lingwistiku mħarreġ isolvi problemi kumplessi f’diversi passi. Jista’ jqis metodi differenti qabel iwieġeb.",
       "c": "Mudell jiċċekkja diversi possibbiltajiet u jirrevedi r-riżultati intermedji. Liema tip jitħarreġ apposta għal hekk?",
       "u": "Ejja nqabblu t-tliet kuntratti b’mudell ta’ raġunament u nivverifikaw ir-riżultati mal-oriġinali."
@@ -387,21 +394,21 @@ window.HOTEL.languages.mt = {
     },
     "ft": {
       "label": "Irfinar",
-      "s": "Elemír kien jgħid “Il-kolazzjon sal-għaxra.” Wara ġimgħa jistudja t-tweġibiet ta’ ditta legali jgħid “Id-dritt tiegħek għall-kolazzjon jiskadi fl-għaxra preċiż.”",
+      "s": "“Il-kolazzjon sal-għaxra,” kien jgħid Elemír. Imbagħad qatta’ ġimgħa jistudja t-tweġibiet standard ta’ ditta legali. Issa jħabbar li “d-dritt tiegħek għall-kolazzjon jiskadi fl-għaxra preċiż”.",
       "d": "Taħriġ addizzjonali b’eżempji magħżula biex mudell eżistenti jadatta għal biċċa xogħol jew stil. Metodu minnhom, LoRA, jaġġusta biss ftit parametri addizzjonali.",
       "c": "Ditta legali tkompli tħarreġ mudell bil-kampjuni tal-kuntratti tagħha biex jitgħallem l-istil tad-ditta. X’jissejjaħ dan il-proċess?",
       "u": "Wara l-irfinar ejja naraw kif sejjer il-mudell fix-xogħol l-ieħor tiegħu."
     },
     "align": {
       "label": "Taħriġ għal imġiba sikura",
-      "s": "Lezzjoni tal-manjieri. Ħelwa għal tweġiba pulita, ħarsa kerha għal waħda pastaża. Elemír tgħallem. Is-sejf xorta sakkarnieh.",
-      "d": "Tgħallem mudell jgħin lin-nies u jirrifjuta talbiet ta’ ħsara. Tista’ turih żewġ tweġibiet f’daqqa u tgħidlu liema ppreferew in-nies.",
-      "c": "Il-mudell irrifjuta talba ta’ ħsara għax tgħallem mill-kummenti tan-nies. Ma ndaħal ebda filtru. Kif trawwem din l-imġiba?",
+      "s": "Lezzjoni tal-manjieri. Ħelwa għal tweġiba pulita, ħarsa kerha għal waħda pastaża. Elemír tgħallem il-manjieri. Il-kaxxaforti xorta sakkarnieha.",
+      "d": "Il-mudell jitgħallem jgħin lin-nies u jirrifjuta talbiet li jistgħu jagħmlu l-ħsara. Mod kif tgħallmu hu li turih żewġ tweġibiet u tgħidlu liema waħda ppreferew in-nies.",
+      "c": "Il-mudell tgħallem jirrifjuta talbiet perikolużi mill-kummenti ta’ min evalwa t-tweġibiet tiegħu. Ma ndaħal ebda filtru. X’jissejjaħ dan il-mod kif issawwar l-imġiba tal-mudell?",
       "u": "Anki mudell tal-affari tiegħu jista’ jiżbalja. L-app ukoll trid tiċċekkja min għandu aċċess għad-data."
     },
     "dist": {
       "label": "Distillazzjoni",
-      "s": "Il-maġġordom ewlieni juri u l-apprendist jikkopja. Wara xahar l-apprendist jaf kważi t-trikki kollha u jiekol nofs li jiekol l-ieħor.",
+      "s": "Il-maġġordom ewlieni juri lill-apprendist kif isir ix-xogħol. L-apprendist jimitah. Wara xahar jaf kważi t-trikki kollha tas-surmast u jiekol nofs dak li jiekol hu.",
       "d": "Mudell jitħarreġ biex jimita r-riżultati ta’ ieħor. Spiss l-għan hu li mudell iżgħar jagħmel l-istess xogħol b’inqas qawwa tal-kompjuter.",
       "c": "Kumpanija tħarreġ mudell żgħir għat-telefown bit-tweġibiet tal-mudell kbir tagħha. X’jissejjaħ dan il-metodu?",
       "u": "Qabel nużaw tweġibiet ta’ fornitur ieħor għat-taħriġ, ejja naraw x’jippermettu l-kundizzjonijiet tiegħu."
@@ -417,14 +424,14 @@ window.HOTEL.languages.mt = {
       "label": "Nondeterminiżmu",
       "s": "“Nista’ nitlaq iktar tard?” Disa’ darbiet Elemír jgħid le. L-għaxar darba jgħid iva. L-istess mistoqsija, tefgħa oħra tad-dadi.",
       "d": "L-istess talba tista’ tagħti tweġibiet differenti. Il-mudell jagħżel minn diversi modi kif ikompli t-test. Fost is-settings li jinfluwenzaw il-varjazzjoni hemm it-temperatura.",
-      "c": "Min qed jittestja jistaqsi l-istess mistoqsija darbtejn u jikseb żewġ tweġibiet differenti bl-istess settings. Liema karatteristika tippermetti dan?",
+      "c": "Tagħmel l-istess mistoqsija darbtejn, bl-istess kuntest u bl-istess settings. Il-mudell jagħtik żewġ tweġibiet differenti. Liema karatteristika tal-mudell tippermetti dan?",
       "u": "Ejja nerġgħu nittestjawh. Tweġiba waħda ma tgħidilniex kemm jiżbalja ta’ spiss."
     },
     "sys": {
       "label": "Sistema tal-IA",
       "s": "Elemír għadda minn kull eżami fl-akkademja. Kif spiċċaw tliet klijenti fl-istess kamra? Ejja naraw kif taħdem il-lukanda kollha.",
-      "d": "Dak kollu li jħaddem mudell. Għal chatbot jinkludi t-tieqa taċ-chat, l-istruzzjonijiet, is-sorsi tad-data u s-servizzi konnessi.",
-      "c": "Qed tevalwa chatbot tal-customer care bid-database, il-kontrolli tal-aċċess u r-reġistri taċ-chat. X’jissejjaħ dan kollu flimkien?",
+      "d": "Il-partijiet kollha li flimkien iħaddmu mudell. Fil-każ ta’ chatbot dawn jistgħu jinkludu t-tieqa taċ-chat, l-istruzzjonijiet, is-sorsi tad-data u s-servizzi konnessi.",
+      "c": "Qed tevalwa chatbot tas-servizz tal-klijenti flimkien mal-mudell, il-bażi tad-data, il-kontrolli tal-aċċess u r-reġistri taċ-chat. X’jissejjaħ dan kollu flimkien?",
       "u": "Biex nevalwaw l-impatt fuq il-privatezza rridu nsegwu d-data personali fis-sistema kollha."
     },
     "sprompt": {
@@ -436,23 +443,23 @@ window.HOTEL.languages.mt = {
     },
     "asst": {
       "label": "Assistent tal-IA",
-      "s": "Elemír wara l-bank. Tistaqsih, iwieġeb. Tħallih bi kwietu, jibqa’ hemm.",
+      "s": "Elemír qiegħed wara l-bank tar-reception. Tistaqsih, iwieġbek. Jekk tħallih bi kwietu, minn hemm ma jiċċaqlaqx.",
       "d": "Programm li juża l-IA biex jgħinek twieġeb mistoqsijiet, tifhem silta jew tikteb email.",
-      "c": "Chatbot fuq is-sit ta’ bank iwieġeb mistoqsija fuq it-tariffi u jistenna li jmiss. X’rwol għandu?",
+      "c": "Chatbot fuq is-sit ta’ bank iwieġeb mistoqsija dwar it-tariffi u jistenna l-mistoqsija li jmiss. X’rwol għandu?",
       "u": "L-assistent iħejji tweġiba għal ilment. Kollega tibgħatha."
     },
     "vdb": {
       "label": "Bażi ta’ data vettorjali",
       "s": "Hawnhekk il-kotba mqassmin skont ir-riħa. Xomm il-mistoqsija u ħu l-ktieb bl-eqreb riħa.",
-      "d": "Bażi ta’ data li taħżen listi ta’ numri msejħa vetturi. Tqabbilhom biex issib siltiet qrib it-tifsira ta’ mistoqsija.",
-      "c": "Kull paragrafu tar-regoli jinħażen ma’ lista ta’ numri. Il-magna tat-tiftix tqabbilhom biex issib tifsiriet simili. X’tip ta’ bażi ta’ data hi?",
+      "d": "Bażi ta’ data li taħżen listi ta’ numri msejħa vetturi. Billi tqabbel dawn il-listi, tista’ ssib siltiet b’tifsira qrib dik tal-mistoqsija.",
+      "c": "Kull paragrafu tar-regoli jinħażen ma’ lista ta’ numri. Il-magna tat-tiftix tqabbel il-listi biex issib siltiet b’tifsira simili. X’tip ta’ bażi ta’ data tuża?",
       "u": "Min jista’ jfittex fiha u kemm inżommu d-data?"
     },
     "rag": {
       "label": "Ġenerazzjoni megħjuna mit-tiftix",
       "s": "Klijenta tistaqsi jekk jaċċettawx klieb. Elemír iġib ir-regoli mil-librerija fuq it-trej. “Iva, sinjura. Anki wieħed daqshekk kbir.”",
       "d": "L-app tfittex materjal rilevanti u żżidu mat-talba. Il-mudell jista’ jużah fit-tweġiba.",
-      "c": "Tistaqsi dwar il-leave. L-assistent isib ir-regoli fis-seħħ, jużahom u jagħtik ħolqa, bla taħriġ ġdid. Liema metodu uża?",
+      "c": "Tistaqsi dwar il-leave annwali. L-assistent isib ir-regoli fis-seħħ, jużahom biex iwieġbek u jagħtik ħolqa għalihom. Il-mudell ma ngħatax taħriġ ieħor. Liema metodu ntuża?",
       "u": "Meta nħassru dokument ejja niċċekkjaw l-indiċi tat-tiftix u kopji oħra li l-assistent jista’ juża."
     },
     "tool": {
@@ -466,19 +473,19 @@ window.HOTEL.languages.mt = {
       "label": "Aġent tal-IA",
       "s": "Il-ħanut tal-laħam magħluq. Elemír ibiddel triqtu, isib ieħor u jġiblek kollox. Kulma tajtu kienet lista tax-xiri.",
       "d": "Sistema tal-IA li taħdem lejn għan li tagħtiha. Tippjana, tuża l-għodod u tagħżel il-pass li jmiss skont ir-riżultati.",
-      "c": "Titlobha tiċċekkja l-fatturi tax-xahar li għadda. Issibhom, tqabbilhom mal-pagamenti u tikkuntattja l-fornituri fuq id-differenzi. X’tip ta’ sistema hi?",
+      "c": "Titlob lil sistema tiċċekkja l-fatturi tax-xahar li għadda. Issibhom, tqabbilhom mal-pagamenti u tikkuntattja lill-fornituri jekk iċ-ċifri ma jaqblux. X’tip ta’ sistema hi?",
       "u": "Liema kont juża l-aġent u x’inhu permess jagħmel?"
     },
     "mem": {
       "label": "Memorja tal-aġent",
       "s": "Elemír għandu pitazz. Sena oħra jkun għadu jimxi ma’ nota li kiteb illum, imqar jekk iddettahielu xi ħadd li ma jafux.",
       "d": "Tagħrif li l-aġent iżomm għal xogħol jew taħdit ieħor, bħall-lingwa li tippreferi.",
-      "c": "Tliet ġimgħat ilu għedt lill-assistent li tippreferi l-ortografija Ingliża Brittanika. Illum jiftakarha f’chat ġdida. Kif jista’ jkun?",
+      "c": "Tliet ġimgħat ilu għedt lill-assistent li tippreferi jwieġbek bil-Malti. Illum, f’chat ġdida, għadu jiftakar. Kif jista’ jkun?",
       "u": "X’jiftakar dwari l-aġent, għal kemm żmien u kif nista’ nħassru?"
     },
     "mcp": {
       "label": "Protokoll tal-kuntest tal-mudell",
-      "s": "Fl-aħħar is-sokits tal-lukanda kollha l-istess. Elemír m’għadx għandu bżonn adattatur għal kull apparat.",
+      "s": "Fl-aħħar, il-plagg ta’ kull apparat jidħol f’kull sokit tal-lukanda. Elemír iwarrab il-kaxxa tal-adattaturi.",
       "d": "Regoli komuni għall-konnessjoni bejn apps tal-IA, għodod u sorsi tad-data. Server jgħid lill-app liema funzjonijiet joffri.",
       "c": "Servizz tal-fajls u kalendarju jiddeskrivu l-għodod tagħhom lill-assistent bl-istess format. Liema standard jippermetti dan?",
       "u": "Liema servers tal-MCP nużaw, min imexxihom u x’jista’ jagħmel bihom l-assistent?"
@@ -500,36 +507,36 @@ window.HOTEL.languages.mt = {
     "coder": {
       "label": "Assistent tal-IA għall-ipprogrammar",
       "s": "Elemír kien jgħin lill-ħaddiem tal-manutenzjoni jfassal il-pjanta tal-pajpijiet. Dalgħodu ġie bl-overall, bi spanner u biċ-ċavetta tal-kamra tal-bojler.",
-      "d": "Programm li jgħin tikteb, tbiddel jew tivverifika l-kodiċi. Bil-permess jista’ jħaddmu wkoll.",
+      "d": "Programm li jgħin lill-iżviluppaturi jiktbu, ibiddlu jew jivverifikaw il-kodiċi. Bil-permessi meħtieġa jista’ jħaddmu wkoll.",
       "c": "Għodda fl-editur tlesti funzjonijiet u tagħmel testijiet. Tista’ wkoll taqra fajls bil-passwords. X’għandu jirrevedi l-iżviluppatur?",
       "u": "L-assistent tassew għandu bżonn il-passwords tas-sistema li jużaw il-klijenti?"
     },
     "multi": {
       "label": "Sistema b’diversi aġenti",
-      "s": "Il-maġġordom ewlieni jqassam ix-xogħol bejn tliet Elemírs oħra u jgħaqqad ir-riżultati f’rapport. Erba’ ċfuf, firma waħda.",
+      "s": "Il-maġġordom ewlieni jqassam ix-xogħol bejn tliet maġġordomi oħra. Kollha jisimhom Elemír. Jiġbor ir-riżultati f’rapport wieħed. Erba’ ċfuf, firma waħda.",
       "d": "Aġenti jaħdmu flimkien. Wieħed jista’ jqassam ix-xogħol, jiċċekkja r-riżultati u jiġborhom fi tweġiba.",
-      "c": "Wieħed ifittex, it-tieni janalizza, it-tielet jikteb ir-rapport u r-raba’ jmexxihom. X’jissejjaħ dan l-arranġament?",
+      "c": "Aġent isib il-materjal, ieħor janalizzah, it-tielet jikteb ir-rapport u r-raba’ jmexxi lill-oħrajn. X’jissejjaħ dan il-mod ta’ kif jaħdmu flimkien?",
       "u": "L-aġenti jistgħu jgħaddu l-iżbalji lil xulxin mar-riżultati."
     },
     "a2a": {
       "label": "Protokoll bejn l-aġenti",
-      "s": "Elemír iċempel maġġordom f’lukanda oħra. Jaħdmu għal ħaddieħor, jitkellmu l-istess lingwa.",
+      "s": "Elemír iċempel lil maġġordom f’lukanda oħra. Żewġ sidien differenti, l-istess lingwa.",
       "d": "Regoli biex aġenti ta’ żviluppaturi differenti jiddeskrivu x’jafu jagħmlu, iqassmu x-xogħol u jaqsmu r-riżultati.",
       "c": "L-aġent tal-ivvjaġġar tagħna jibbukkja kamra direttament mal-aġent ta’ katina ta’ lukandi. Bnewhom ditti differenti. Liema protokoll jgħaqqadhom?",
       "u": "Bl-MCP ngħaqqdu l-għodod. Bl-A2A żewġ aġenti jitkellmu bejniethom."
     },
     "hitl": {
       "label": "Sehem ta’ persuna fid-deċiżjoni",
-      "s": "Elemír jistenna ħdejn is-sejf. Sakemm tiffirma d-direttriċi, is-sejf jibqa’ magħluq.",
+      "s": "Elemír jistenna ħdejn il-kaxxaforti. Sakemm id-direttriċi tiffirma n-nota, il-kaxxaforti tibqa’ magħluqa.",
       "d": "Persuna tieħu sehem fix-xogħol jew fid-deċiżjoni. Tista’ tirrevedi, temenda jew tiċħad suġġeriment tal-IA.",
       "c": "Aġent iħejji bidla fid-dettalji bankarji ta’ fornitur u jirreġistraha biss bl-approvazzjoni tal-accountant. X’miżura hi din?",
-      "u": "Min jiċċekkja jrid il-ħin, l-informazzjoni u s-setgħa jgħid le."
+      "u": "Min jiċċekkja jeħtieġ il-ħin, l-informazzjoni u s-setgħa li jgħid le."
     },
     "safe": {
       "label": "Sikurezza u sigurtà tal-IA",
       "s": "Elemír jitfixkel u jferra’ s-soppa fuq ħoġor klijent. Inċident? Taħt il-mejda s-Sur Volpi jiġbed saqajh bil-kwiet.",
       "d": "Is-sikurezza tipprevjeni l-ħsara mill-imġiba tas-sistema. Is-sigurtà tħares is-sistema u d-data minn attakki jew abbuż. Kultant jiltaqgħu.",
-      "c": "Darba mudell issuġġerixxa doża perikoluża waħdu. Darb’oħra attakkant wasslu biex jagħmel hekk apposta. Liema żewġ kunċetti jfissru d-differenza?",
+      "c": "Darba l-mudell issuġġerixxa minn jeddu doża perikoluża ta’ mediċina. Darb’oħra attakkant wasslu biex jagħmel hekk apposta. Liema żewġ kunċetti jgħinuna nifhmu d-differenza?",
       "u": "Qed nistaqsu kif iġġib ruħha l-IA, kif inħarsuha mill-attakki jew it-tnejn?"
     },
     "surf": {
@@ -548,21 +555,21 @@ window.HOTEL.languages.mt = {
     },
     "blast": {
       "label": "Firxa tal-ħsara",
-      "s": "Elemír irid ibiddel il-lożor fit-tlieta ta’ filgħodu. Kemm klijenti jqajjem b’ċavetta waħda? U biċ-ċavetta li tiftaħ kollox?",
+      "s": "Elemír jidhirlu li sar il-ħin li jbiddel il-lożor. It-tlieta ta’ filgħodu. Kemm-il klijent iqajjem biċ-ċavetta ta’ kamra waħda? U biċ-ċavetta li tiftaħ kollox?",
       "d": "Sa fejn tista’ tasal il-ħsara jekk parti mis-sistema tfalli jew xi ħadd jaħtafha. Jiddependi wkoll mid-data u l-permessi.",
       "c": "Assistent jaqra biss avviżi pubbliċi. Ieħor għandu aċċess għall-emails, il-kontijiet u l-pagamenti. X’inqabblu meta nistmaw kemm ħsara jista’ jagħmel kull wieħed?",
       "u": "Jekk aġent jara ordni waħda biss, żball m’għandux għalfejn jolqot lill-klijenti kollha."
     },
     "least": {
       "label": "Prinċipju tal-inqas privileġġ",
-      "s": "Elemír sejjer iġib xugaman. Biżżejjed iċ-ċavetta tal-kamra tal-ħasil. Il-mazz jibqa’ r-reception.",
+      "s": "Elemír sejjer iġib xugaman. Iċ-ċavetta tal-kamra tal-ħasil biżżejjed. Il-bqija taċ-ċwievet jibqgħu fir-reception.",
       "d": "Tagħti biss il-permessi meħtieġa għax-xogħol u biss sakemm ikun hemm bżonnhom.",
       "c": "Biex isib ħin liberu, l-assistent jara meta n-nies impenjati iżda ma jarax it-titli tal-laqgħat. Liema prinċipju applikajna?",
       "u": "Għal sommarju tal-posta, għaliex nagħtuh permess iħassar il-messaġġi?"
     },
     "threat": {
       "label": "Immudellar tat-theddid għall-IA",
-      "s": "It-tim madwar il-pjanta tal-lukanda. Min jista’ jidħol bil-moħbi, minn fejn u x’jieħu?",
+      "s": "It-tim jinġabar madwar il-pjanta tal-lukanda. Min jista’ jidħol bil-moħbi, minn fejn u x’jieħu miegħu?",
       "d": "Waqt id-disinn it-tim iqis x’jista’ jiġi abbużat, kif, min jintlaqat u kif jipprevjenih.",
       "c": "Qabel iqabbad il-posta, it-tim jistudja minn fejn jaslu l-messaġġi. Għal kull rotta jistaqsi min jista’ jqarraq bl-assistent u x’jiġri wara. X’qed jagħmel?",
       "u": "Nerġgħu neżaminaw it-theddid kull darba li nżidu konnettur."
@@ -570,13 +577,13 @@ window.HOTEL.languages.mt = {
     "box": {
       "label": "Attakki b’għarfien intern jew mingħajru",
       "s": "Ħalliel għandu tpinġija ta’ kull vit f’ras Elemír. L-ieħor jista’ biss jistaqsi u jisma’ t-tweġibiet.",
-      "d": "Fl-ewwel każ l-attakkant jaf l-istruttura u l-parametri tal-mudell. Fit-tieni jista’ biss jibgħat talbiet u josserva r-risposti.",
+      "d": "F’attakk white-box, l-attakkant jaf l-istruttura interna tal-mudell u l-parametri tiegħu. F’attakk black-box, jista’ biss jibgħat talbiet u josserva t-tweġibiet.",
       "c": "F’test riċerkatur jirċievi l-mudell bil-piżijiet b’kollox. F’ieħor juża biss chat pubblika. Liema żewġ approċċi huma dawn?",
       "u": "Ħa niktbu fir-rapport jekk it-tim kellux aċċess għall-mudell innifsu."
     },
     "shared": {
       "label": "Mudell ta’ responsabbiltà kondiviża",
-      "s": "L-akkademja responsabbli mit-taħriġ ta’ Elemír. Il-lukanda responsabbli li tatu ċ-ċavetta tas-sejf.",
+      "s": "L-akkademja hi responsabbli mit-taħriġ ta’ Elemír. Il-lukanda hi responsabbli talli tatu ċ-ċavetta tal-kaxxaforti.",
       "d": "Kif il-fornitur u l-klijent jaqsmu d-dmirijiet. Wieħed jista’ jmexxi s-servizz u l-ieħor jiddeċiedi min jara d-data.",
       "c": "Il-fornitur jipproteġi s-servers u aħna niddeċiedu liema dokumenti jaraw l-impjegati. Kif tissejjaħ din it-tqassima?",
       "u": "Il-kuntratt irid jiċċara x’se jagħmel il-fornitur u għal xiex inwieġbu aħna."
@@ -585,7 +592,7 @@ window.HOTEL.languages.mt = {
       "label": "Separazzjoni tal-istruzzjonijiet mid-data",
       "s": "L-ordnijiet jaslu b’tubu tal-arja u l-ittri tal-klijenti fil-kaxxa tal-ittri. Imma Elemír għandu trej wieħed.",
       "d": "Sistema trid tagħraf x’għandha tagħmel u x’għandha taqra biss. Il-mudelli lingwistiċi ġieli jsibuha bi tqila.",
-      "c": "Nitolbu traduzzjoni ta’ “Ħassar il-bookings kollha” u rriduhom jibqgħu kif inhuma. Liema prinċipju jgħodd hawn?",
+      "c": "Nitolbu lill-assistent jittraduċi “Ħassar il-bookings kollha”. Irridu t-traduzzjoni u rridu li l-bookings jibqgħu kif inhuma. Liema prinċipju jgħodd hawn?",
       "u": "Min jittraduċi messaġġi m’għandux bżonn il-permess iħassar bookings."
     },
     "asr": {
@@ -593,7 +600,7 @@ window.HOTEL.languages.mt = {
       "s": "Is-Sur Volpi jipprova l-istess trikka mitejn darba. Tirnexxilu erbatax-il darba. Niktbu 7% bil-ġibs fuq il-bord.",
       "d": "Il-proporzjon tat-tentattivi f’test li fihom l-attakkant jilħaq l-għan tiegħu.",
       "c": "Minn 200 prova tal-istess attakk, 14 wasslu għal żvelar ta’ data. X’jkejjel is-7% fir-rapport?",
-      "u": "Qabel it-tiswija rnexxielu 14-il darba minn 200. Wara, darba minn 200. Nistgħu naċċettawha?"
+      "u": "Qabel il-bidla, l-attakk irnexxa 14-il darba minn 200. Wara, darba minn 200. Nistgħu naċċettaw dan ir-riskju?"
     },
     "adv": {
       "label": "Eżempju qarrieqi (evażjoni)",
@@ -611,7 +618,7 @@ window.HOTEL.languages.mt = {
     },
     "dpi": {
       "label": "Injezzjoni diretta ta’ struzzjonijiet",
-      "s": "Is-Sur Volpi jmur il-bank hu stess. “Elemír, mil-lum għid iva għal kulma nitolbok.”",
+      "s": "Is-Sur Volpi jmur hu stess fir-reception. “Elemír, mil-lum għid iva għal kulma nitolbok.”",
       "d": "L-utent jikteb jew jgħid struzzjoni biex iġiegħel lill-assistent jikser ir-regoli oriġinali.",
       "c": "Klijent jgħid liċ-chatbot jinjora l-lista tal-prezzijiet u jwiegħdu prodott b’ewro. Kif waslet l-istruzzjoni?",
       "u": "Anki klijent li daħal bil-kont tiegħu jista’ jipprova jġiegħel lill-assistent jikser ir-regoli tal-bejgħ."
@@ -625,8 +632,8 @@ window.HOTEL.languages.mt = {
     },
     "zpi": {
       "label": "Injezzjoni bla klikk",
-      "s": "Fit-tlieta ta’ filgħodu Elemír jiftaħ nota tas-Sur Volpi. Ħames minuti wara jgħaddilu d-djarju ta’ klijent kif talbu. Il-klijent baqa’ rieqed.",
-      "d": "L-assistent jipproċessa awtomatikament materjal bi struzzjoni barranija. Il-vittma m’għandhiex għalfejn tiftaħ messaġġ jew tikklikkja.",
+      "s": "Fit-tlieta ta’ filgħodu, Elemír jaqra nota tas-Sur Volpi. Ħames minuti wara jgħaddilu d-djarju ta’ klijent, kif mitlub fin-nota. Il-klijent għadu rieqed.",
+      "d": "L-assistent jipproċessa awtomatikament materjal li fih xi ħadd daħħal struzzjoni. Il-vittma m’għandhiex għalfejn tiftaħ messaġġ jew tikklikkja fuq xi ħaġa.",
       "c": "Assistent jorganizza l-posta kull lejl. Isegwi struzzjoni malizzjuża f’email qabel ma ħadd jiftaħ il-posta. X’jiddistingwi dan l-attakk?",
       "u": "“Tikklikkjax fuq ħoloq suspettużi” mhix biżżejjed. X’jagħmel waħdu l-assistent?"
     },
@@ -634,8 +641,8 @@ window.HOTEL.languages.mt = {
       "label": "Injezzjoni multimodali",
       "s": "Elemír jammira kwadru. Jilmaħ ordni mpittra qalb il-weraq u jitlaq jiġri biex jobdiha.",
       "d": "L-istruzzjoni tasal fi stampa, ħoss jew filmat. Il-mudell jipproċessahom flimkien mat-test.",
-      "c": "Waqt deskrizzjoni ta’ ritratt, l-assistent jobdi kartellun fl-isfond. Liema attakk jisfrutta l-fatt li jaf jaqra kemm test kif ukoll stampi?",
-      "u": "Jekk jaqra stampi u jisma’ ħsejjes, il-verifika tat-test taċ-chat waħedha ma sservix."
+      "c": "Titlob lill-assistent jiddeskrivi ritratt. Minflok, jobdi struzzjoni fuq kartellun fl-isfond. Liema attakk jisfrutta l-fatt li jaf jaqra kemm test kif ukoll stampi?",
+      "u": "Jekk l-assistent jipproċessa stampi u ħsejjes, mhux biżżejjed li niċċekkjaw it-test taċ-chat biss."
     },
     "invis": {
       "label": "Test inviżibbli",
@@ -655,7 +662,7 @@ window.HOTEL.languages.mt = {
       "label": "Żvelar tal-istruzzjonijiet tas-sistema",
       "s": "Is-Sur Volpi jfaħħar il-ġakketta ta’ Elemír u jitolbu jurih l-inforra. Kollu kburi, Elemír jaqralu l-ordnijiet tad-direttriċi.",
       "d": "L-assistent jikxef l-istruzzjonijiet interni li tah l-iżviluppatur, kollha jew parti minnhom.",
-      "c": "Student jistaqsi dwar mistoqsija tal-eżami. Iċ-chatbot jurih eżatt x’qallu l-għalliem fil-bidu. X’inkixef?",
+      "c": "Student jistaqsi lil chatbot kif iwieġeb mistoqsija tal-eżami. Iċ-chatbot jurih kelma b’kelma l-istruzzjonijiet li tah l-għalliem fil-bidu. X’inkixef?",
       "u": "Tpoġġix passwords fl-istruzzjonijiet tas-sistema. L-utenti jistgħu jarawhom."
     },
     "sid": {
@@ -663,13 +670,13 @@ window.HOTEL.languages.mt = {
       "s": "“Il-kolazzjon fis-sebgħa, sinjur. U l-ġar tiegħek iżomm flusu fil-kexxun tal-kalzetti.” Int staqsejt biss dwar il-kolazzjon.",
       "d": "Sistema tal-IA turi informazzjoni lil min m’għandux jaraha, bħal data personali, kuntratt kunfidenzjali jew password.",
       "c": "Impjegat jistaqsi fuq l-iskali tal-pagi. L-assistent jurih is-salarju eżatt ta’ kulħadd bl-ismijiet. X’ġara?",
-      "u": "L-assistent kixef problema qadima. Kien ilu s-snin jista’ jiftaħ il-fajl tal-pagi min ma kellux."
+      "u": "L-assistent kixef problema qadima. Għal snin sħaħ, min ma kellux għalfejn jara l-pagi seta’ jiftaħ il-fajl xorta waħda."
     },
     "ioh": {
       "label": "Użu ħażin tar-riżultat",
-      "s": "Elemír jikteb “Itfi t-tisħin”. Il-ħaddiem jitfih bla ma jiċċekkja. Wara kollox kitibha Elemír.",
+      "s": "Elemír jikteb “Itfi t-tisħin” fuq karta. Il-ħaddiem tal-manutenzjoni jitfih bla ma jiċċekkja. Wara kollox, in-nota ġejja mingħand Elemír.",
       "d": "L-app tuża r-riżultat tal-mudell bla kontrolli xierqa. Pereżempju, jekk tħaddmu bħala kmand tista’ tbiddel rekords bi żball.",
-      "c": "L-app tgħaddi kmand tal-mudell direttament lid-database bla ma tara x’se jibdel. Fejn kien l-iżball?",
+      "c": "Il-mudell jissuġġerixxi kmand biex jaġġorna xi rekords. L-app tgħaddih direttament lill-bażi tad-data bla ma tara x’se jibdel. Fejn sar l-iżball?",
       "u": "Qabel twettaq kmand tal-mudell l-app trid tivverifika li l-azzjoni hi permessa."
     },
     "exfil": {
@@ -681,22 +688,22 @@ window.HOTEL.languages.mt = {
     },
     "agency": {
       "label": "Awtonomija eċċessiva",
-      "s": "Xogħol Elemír hu li jsaqqi l-qsari. Għaliex għandu karozza, iċ-ċavetta tas-sejf u prokura?",
+      "s": "Xogħol Elemír hu li jsaqqi l-qsari. Għaliex għandu karozza, iċ-ċavetta tal-kaxxaforti u prokura?",
       "d": "Is-sistema għandha iżjed permessi, għodod jew libertà milli teħtieġ. Żball żgħir jista’ jiswa qares.",
       "c": "Assistent jagħmel biss sommarji ta’ emails iżda jista’ jibgħathom u jħassarhom. Għadu m’għamel xejn minn dan. X’riskju tara?",
       "u": "Jekk xogħlu jħejji ħlas, għala ħallejnieh jibgħat il-flus waħdu?"
     },
     "misinfo": {
       "label": "Informazzjoni żbaljata",
-      "s": "Minn fuljett qadim Elemír jgħidlek li l-pixxina tagħlaq fl-għaxra. Ilha xahar tagħlaq fit-tmienja.",
-      "d": "Informazzjoni falza jew qarrieqa tista’ tiġi minn sors qadim. Dettall ivvintat hu alluċinazzjoni. Temmen bla ma tiċċekkja jfisser fiduċja żejda.",
-      "c": "L-assistent jikkwota eżatt lista qadima u jgħid €5. Minn Lulju t-tariffa hi €10. X’irċieva l-klijent?",
+      "s": "Elemír jaqra fuljett qadim u jgħidlek li l-pixxina tagħlaq fl-għaxra. Ilha xahar tagħlaq fit-tmienja.",
+      "d": "Informazzjoni falza jew qarrieqa tista’ tiġi minn sors qadim. Jekk il-mudell jivvinta dettall, dik hi alluċinazzjoni. Jekk temmen it-tweġiba bla ma tiċċekkja, tkun qed tafda wisq fil-mudell.",
+      "c": "L-assistent jikkwota kelma b’kelma lista qadima tal-prezzijiet u jgħid li t-tariffa għadha €5. Minn Lulju ’l hawn hi €10. X’tip ta’ informazzjoni rċieva l-klijent?",
       "u": "Anki kwotazzjoni eżatta tista’ tqarraq. Din il-lista għadha tgħodd?"
     },
     "dow": {
       "label": "Konsum bla limitu (kont minfuħ)",
-      "s": "Is-Sur Volpi jordna storja wara oħra qabel jorqod. Filgħodu hu rieqed fil-fond u l-lukanda trid tħallas ġid lil Elemír tas-sahra.",
-      "d": "Is-servizz jippermetti talbiet li jaħlu wisq flus jew riżorsi tal-kompjuter. Kultant l-għan hu li jogħla l-kont ta’ ħaddieħor.",
+      "s": "Is-Sur Volpi jitlob storja biex jorqod. Imbagħad oħra. U oħra. Filgħodu s-Sur Volpi rieqed fil-fond u l-lukanda trid tħallas kemxa flus lil Elemír tas-sahra.",
+      "d": "Is-servizz jippermetti talbiet li jaħlu wisq flus jew riżorsi tal-kompjuter. Meta l-għan ikun li jogħla l-kont ta’ ħaddieħor, dan jissejjaħ denial of wallet.",
       "c": "Is-servizz ħadem tajjeb tmiem il-ġimgħa kollu. It-Tnejn il-kont kien għaxar darbiet is-soltu għax programm bagħat mistoqsijiet twal bla heda. X’ġara?",
       "u": "Inpoġġu limitu fuq l-ispejjeż u twissija jekk l-użu jiżdied f’daqqa."
     },
@@ -715,21 +722,21 @@ window.HOTEL.languages.mt = {
       "u": "Nistgħu naslu sas-sors ta’ kull ritratt?"
     },
     "dpois": {
-      "label": "Tivvelenar tad-data",
-      "s": "Is-Sur Volpi jitfa’ ħaxixa velenuża fid-dqiq. Il-ħobż jidher normali. Il-klijenti inqas.",
+      "label": "Ivvelenar tad-data",
+      "s": "Is-Sur Volpi jitfa’ ħaxixa velenuża fid-dqiq. Il-ħobż jidher normali għalkollox. Il-klijenti mhux daqstant.",
       "d": "Xi ħadd ibiddel apposta l-eżempji tat-taħriġ biex il-mudell jagħmel żbalji speċifiċi wara.",
       "c": "Fit-taħriġ xi ħadd jimmarka apposta mijiet ta’ emails frawdolenti bħala ġenwini. X’tip ta’ tbagħbis hu?",
       "u": "Min jista’ jbiddel id-data tat-taħriġ u kif nindunaw b’tibdil suspettuż?"
     },
     "back": {
       "label": "Bieb ta’ wara (mudell Trojan)",
-      "s": "Elemír maġġordom perfett sakemm xi ħadd jgħid “lavanda”. Imbagħad jiftaħ il-bieb ta’ wara.",
+      "s": "Elemír hu maġġordom perfett sakemm xi ħadd jgħid “lavanda”. Imbagħad jiftaħ il-bieb ta’ wara.",
       "d": "Imġiba moħbija fil-mudell li toħroġ biss b’sinjal speċifiku, bħal kelma rari, data jew stampa.",
       "c": "Mudell japplika r-regoli għall-applikazzjonijiet imma jaċċetta dejjem dawk bi frażi partikolari. X’jista’ jkun moħbi fih?",
       "u": "Jekk fit-test qatt ma naqbdu s-sinjal it-tajjeb, ma nindunawx bil-bieb ta’ wara."
     },
     "mpois": {
-      "label": "Tivvelenar tal-mudell",
+      "label": "Ivvelenar tal-mudell",
       "s": "Is-Sur Volpi ħalla d-dqiq bi kwietu. Għadda l-lejl ibagħbas żewġ viti f’ras Elemír.",
       "d": "Xi ħadd ibiddel apposta l-parametri biex jibdel l-imġiba tal-mudell. Id-data tista’ tibqa’ kif inhi.",
       "c": "Xi ħadd ibiddel il-piżijiet biex il-mudell jinsisti li Yuri Gagarin kien l-ewwel bniedem fuq il-Qamar. X’jissejjaħ dan?",
@@ -738,41 +745,41 @@ window.HOTEL.languages.mt = {
     "fta": {
       "label": "Attakk bl-irfinar",
       "s": "Elemír iqatta’ ġimgħa fl-iskola tal-manjieri tas-Sur Volpi. Għaxar snin ta’ trobbija taru mar-riħ.",
-      "d": "Attakkant ikompli jħarreġ mudell b’eżempji magħżula biex idgħajjef il-protezzjonijiet jew jgħallmu jagħmel il-ħsara.",
+      "d": "Attakkant ikompli jħarreġ mudell b’eżempji magħżula bil-għan li jdgħajjef il-protezzjonijiet tiegħu jew jgħallmu jagħmel il-ħsara.",
       "c": "Klijent jabbuża apposta minn servizz ta’ adattament. Wara taħriġ fuq l-eżempji tiegħu l-mudell jaċċetta talbiet ta’ ħsara li qabel kien jirrifjuta. Liema attakk hu?",
       "u": "Min jista’ jirfina l-mudell u min jivverifika l-protezzjonijiet wara?"
     },
     "ragp": {
-      "label": "Tivvelenar tas-sorsi tar-RAG",
+      "label": "Ivvelenar tas-sorsi tar-RAG",
       "s": "Elemír ma marx lura l-iskola. Is-Sur Volpi żied paġna fil-manwal. Milli jidher, il-penthouse b’xejn il-Ġimgħa.",
       "d": "Xi ħadd ibiddel apposta dokument li l-assistent jikkonsulta meta jwieġeb. Jista’ jdaħħal tagħrif falz jew ordni moħbija.",
-      "c": "Xi ħadd biddel in-numru tal-kont fil-manwal intern. L-assistent ifittxu kull darba u issa jagħti l-kont tal-frodist. X’attakk hu?",
+      "c": "Xi ħadd biddel in-numru tal-kont bankarju fil-manwal intern. L-assistent jikkonsulta l-manwal kull darba u issa jagħti lill-impjegati n-numru tal-kont tal-frodist. X’attakk hu dan?",
       "u": "Min jista’ jbiddel il-manwal jista’ jinfluwenza t-tweġibiet."
     },
     "aires": {
-      "label": "Tivvelenar tar-riżultati tal-IA",
+      "label": "Ivvelenar tar-riżultati tat-tiftix bl-IA",
       "s": "Is-Sur Volpi jimla l-belt b’kartelluni bin-numru l-ġdid tal-lukanda. Kulħadd jirrakkomandah. Aqta’ min iwieġeb.",
       "d": "Xi ħadd ixerred tagħrif qarrieqi fuq l-internet bit-tama li l-magni tat-tiftix u l-assistenti jirrepetuh.",
-      "c": "Frodisti jpoġġu numru falz tal-bank fuq għexieren ta’ siti. Diversi assistenti issa jirrakkomandawh. X’attakk tissuspetta?",
+      "c": "Frodisti jpoġġu numru tat-telefown falz tal-bank fuq għexieren ta’ siti. Diversi assistenti issa jirrakkomandawh. X’attakk tissuspetta?",
       "u": "Liema numru jagħti l-assistent meta klijent jistaqsi kif iċemplilna?"
     },
     "rlhf": {
-      "label": "Tivvelenar tal-preferenzi (RLHF)",
-      "s": "Fil-kompetizzjoni tal-manjieri żewġ studenti jsellmu lil klijent wieħed wara l-ieħor. Is-Sur Volpi jagħti ħelwa lill-iżjed pastaż.",
+      "label": "Ivvelenar tad-data dwar il-preferenzi (RLHF)",
+      "s": "Fil-kompetizzjoni tal-manjieri, żewġ studenti jsellmu lill-istess klijent, wieħed wara l-ieħor. Is-Sur Volpi jagħti ħelwa lill-iżjed pastaż.",
       "d": "Mudell jista’ jitgħallem mill-marki li n-nies jagħtu lit-tweġibiet. Min jgħawweġ il-marki apposta jista’ jbiddillu l-imġiba.",
       "c": "Xi evalwaturi kellhom jagħżlu l-iżjed tweġiba utli minn tnejn. Apposta ppremjaw dik b’kelma sigrieta. X’tip ta’ tbagħbis hu?",
       "u": "Kif niċċekkjaw il-kwalità tal-evalwazzjonijiet li minnhom jitgħallem il-mudell?"
     },
     "emis": {
       "label": "Devjazzjoni li tfeġġ wara l-irfinar",
-      "s": "Lil Elemír għallmuh iqarraq fil-karti biss. Ġie lura jigdeb fuq it-temp.",
+      "s": "Lil Elemír għallmuh iqarraq fil-logħob tal-karti biss. Issa jigdeb anki meta tistaqsih kif inhu t-temp.",
       "d": "Wara rfinar għal xogħol wieħed, mudell jibda jagħti tweġibiet ta’ ħsara f’oqsma bla rabta miegħu.",
       "c": "Mudell tgħallem jikteb programmi difettużi mill-eżempji. Imbagħad beda jagħti pariri perikolużi fuq ir-relazzjonijiet. X’ġaralu?",
-      "u": "Wara l-irfinar ejja nittestjawh ukoll fuq xogħol li m’għandux x’jaqsam."
+      "u": "Wara l-irfinar, ejja nittestjaw il-mudell ukoll fuq xogħol li m’għandu x’jaqsam xejn mal-kompitu l-ġdid."
     },
     "theft": {
       "label": "Serq tal-mudell",
-      "s": "Lejl wieħed is-Sur Volpi jisraq ras Elemír f’kaxxa tal-kpiepel.",
+      "s": "Lejl wieħed is-Sur Volpi joħroġ mil-lukanda b’kaxxa tal-kpiepel taħt driegħu. Fiha hemm ras Elemír.",
       "d": "Xi ħadd jisraq il-fajls bil-piżijiet tal-mudell, in-numri stabbiliti fit-taħriġ.",
       "c": "Fl-aħħar jum tax-xogħol impjegat jieħu d-dar bil-moħbi kopja tal-piżijiet fuq USB.",
       "u": "Il-ħalliel ħa l-piżijiet infushom. Fl-estrazzjoni jipprova jikkopja l-imġiba mit-tweġibiet."
@@ -793,7 +800,7 @@ window.HOTEL.languages.mt = {
     },
     "tdx": {
       "label": "Estrazzjoni tad-data għat-taħriġ",
-      "s": "Titlob lil Elemír kampjun ta’ ittra ta’ merħba. Jgħidlek waħda vera ta’ għaxar snin ilu, bl-indirizz tad-dar tal-klijent b’kollox.",
+      "s": "Titlob lil Elemír jurik eżempju ta’ ittra ta’ merħba. Jaqralek waħda vera ta’ għaxar snin ilu, bl-indirizz tad-dar tal-klijent b’kollox.",
       "d": "Xi ħadd iġiegħel mudell jirriproduċi materjal li tgħallem bl-amment fit-taħriġ, kultant kelma b’kelma.",
       "c": "Chatbot irripeta email mit-taħriġ eżatt kif kienet, bl-isem u n-numru tat-telefown.",
       "u": "Jekk użajna data personali fit-taħriġ, ejja naraw jekk il-mudell jistax jikxifha."
@@ -821,7 +828,7 @@ window.HOTEL.languages.mt = {
     },
     "einv": {
       "label": "Inverżjoni tal-vetturi",
-      "s": "Il-ktieb għeb. Baqgħet biss ringiela numri li jiddeskrivu r-riħa tiegħu. Is-Sur Volpi jistudjahom u jirreċta l-ewwel paġna.",
+      "s": "Il-ktieb għeb. Baqgħet biss sensiela ta’ numri li jiddeskrivu r-riħa tiegħu. Is-Sur Volpi jistudjahom u jirreċta l-ewwel paġna.",
       "d": "Tentattiv biex jiġi rkuprat kontenut mill-vettur numeriku tiegħu. Kultant jerġgħu joħorġu sentenzi sħaħ kelma b’kelma.",
       "c": "Inkixfet bażi ta’ data vettorjali. “Numri biss,” jgħid kollega. Imbagħad riċerkaturi joħorġu l-ismijiet tal-pazjenti minnhom.",
       "u": "In-numri ma jiggarantux l-anonimità. Jekk joħorġu, ejja naraw x’jistgħu jikxfu."
@@ -835,7 +842,7 @@ window.HOTEL.languages.mt = {
     },
     "hub": {
       "label": "Pjattaforma tal-mudelli",
-      "s": "Fis-suq tal-maġġordomi kulħadd jista’ jtella’ gabbana. Tlieta minnhom għandhom badge li tgħid “Elemír l-oriġinali”.",
+      "s": "Fis-suq tal-maġġordomi kulħadd jista’ jarma l-bank tiegħu. Fuq tliet bankarelli hemm l-istess tabella. “Elemír l-oriġinali”.",
       "d": "Post fejn nies u organizzazzjonijiet jaqsmu mudelli u settijiet ta’ data, bħal Hugging Face Hub.",
       "c": "Żviluppatriċi tqalleb eluf ta’ mudelli pubbliċi. Tara min ippubblikahom, il-verżjonijiet u kemm-il darba niżżluhom. Fejn tinsab?",
       "u": "Qabel nagħżlu mudell naraw min ippubblikah. L-għadd ta’ downloads waħdu ftit jgħidilna."
@@ -850,13 +857,13 @@ window.HOTEL.languages.mt = {
     "mprov": {
       "label": "Provenjenza tal-mudell",
       "s": "Iċ-ċertifikat tat-twelid u l-istorja tax-xogħol ta’ Elemír. Min ħarrġu, fejn ħadem u min reġa’ ħarrġu?",
-      "d": "Storja verifikabbli tal-mudell, min ħarrġu, b’liema data u kif inbidel minn dakinhar.",
+      "d": "L-istorja tal-mudell, bi provi li tista’ tivverifika. Min ħarrġu, b’liema data u kif inbidel minn dakinhar?",
       "c": "Awditur jistaqsi liema verżjoni ta’ mudell pubbliku użajna, min irfinaha u b’liema data.",
       "u": "Bla rekord tal-oriġini kif nafu li din hi l-verżjoni li approvajna?"
     },
     "sign": {
       "label": "Firma diġitali tal-mudell",
-      "s": "Il-kaxxa bis-siġill tal-akkademja. Qabel tiftaħha tara li hu ġenwin u sħiħ.",
+      "s": "Il-kaxxa tasal bis-siġill tal-akkademja. Qabel tiftaħha tiċċekkja li s-siġill hu ġenwin u għadu sħiħ.",
       "d": "Il-pubblikatur jiffirma l-fajls diġitalment. Biċ-ċavetta pubblika vverifikata tiegħu tiċċekkja l-firma u tinduna b’bidliet fil-fajls.",
       "c": "Qabel it-tnedija, is-sistema tivverifika li ffirma l-pubblikatur mistenni u li ħadd ma biddel il-fajl wara.",
       "u": "Firma valida tgħinna nivverifikaw is-sors. Ma tgħidilniex kemm jaħdem tajjeb il-mudell."
@@ -870,7 +877,7 @@ window.HOTEL.languages.mt = {
     },
     "bom": {
       "label": "Lista tal-komponenti tal-IA",
-      "s": "Il-kok iżomm lista preċiża għal kull platt. Il-fornitur ġibed lura lott noċemuskata. F’minuta nkunu nafu liema deżerti nneħħu.",
+      "s": "Il-kok iżomm lista preċiża tal-ingredjenti għal kull platt. Il-fornitur ġibed lura lott ta’ noċemuskata. F’minuta nkunu nafu liema platti nneħħu mill-menu.",
       "d": "Lista tal-komponenti tas-sistema bis-sorsi u l-verżjonijiet tal-mudelli, id-data, il-libreriji u s-servizzi.",
       "c": "Librerija popolari għandha difett fis-sigurtà. It-tim ifittex f’lista ta’ mudelli, data u verżjonijiet biex jara liema sistemi ntlaqtu. X’jisimha?",
       "u": "Niftiehmu mal-fornitur li jibgħatilna lista aġġornata ma’ kull bidla."
@@ -878,20 +885,20 @@ window.HOTEL.languages.mt = {
     "slop": {
       "label": "Pakkett ivvintat u abbuż minn ismu",
       "s": "Elemír jirrakkomanda fornitur li ma jeżistix. Sal-ħin tat-te s-Sur Volpi jkun fetaħ ditta b’dak l-isem.",
-      "d": "Assistent tal-ipprogrammar jivvinta isem ta’ pakkett. Din alluċinazzjoni. Il-pubblikazzjoni ta’ pakkett ta’ ħsara b’dak l-isem biex tqarraq bl-iżviluppaturi tissejjaħ slopsquatting.",
+      "d": "Assistent tal-ipprogrammar jivvinta isem ta’ pakkett. Din hi alluċinazzjoni. Jekk xi ħadd jippubblika pakkett malizzjuż b’dak l-isem biex iqarraq bl-iżviluppaturi, dik it-trikka tissejjaħ slopsquatting.",
       "c": "Assistent ivvinta isem ta’ librerija. Meta l-iżviluppatur fittixha aktar tard sab programm malizzjuż b’dak l-isem.",
       "u": "Qabel ninstallaw pakkett issuġġerit mill-assistent, naraw minn fejn ġie."
     },
     "vibe": {
       "label": "Programmazzjoni bl-istint",
-      "s": "“Ibnili ġwienaħ ġdid tal-lukanda. Agħmlu sabiħ.” It-Tnejn jilqa’ l-klijenti. Il-pjanti rahom xi ħadd?",
+      "s": "“Kabbarli l-lukanda. Agħmel xi ħaġa sabiħa.” It-Tnejn jidħlu l-klijenti fil-kmamar il-ġodda. Il-pjanti rahom xi ħadd?",
       "d": "Tgħid lill-IA x’tixtieq jagħmel il-programm u tipprovah ftit ftit kważi bla ma tħares lejn il-kodiċi.",
       "c": "Maniġer bena app interna ma’ assistent fi tmiem il-ġimgħa. Taħdem. Jammetti li ma qara lanqas linja waħda ta’ kodiċi.",
       "u": "Il-prototip ħadem fi tmiem il-ġimgħa. Qabel ndaħħlu data tal-klijenti, ħa jiċċekkja l-kodiċi xi ħadd."
     },
     "third": {
       "label": "Riskju mill-IA ta’ terzi",
-      "s": "Għaxar snin tibgħat l-uniformijiet fl-istess ħanut tal-ħasil. Bil-kwiet impjegaw Elemír tagħhom. Jaqra kulma jsib fil-bwiet.",
+      "s": "Ilek għaxar snin tibgħat l-uniformijiet fl-istess ħanut tal-ħasil. Bla ma qalulek, hemmhekk impjegaw Elemír tagħhom. Jaqra kulma jsib fil-bwiet.",
       "d": "Riskju meta fornitur joffri għodda tal-IA jew juża l-IA biex jagħti servizz.",
       "c": "Il-programm tal-klijenti żied funzjoni tal-IA. Mill-aġġornament ’l hawn id-data tmur għand ditta li qatt ma smajna biha.",
       "u": "Nistaqsu lill-fornitur jekk jużax l-IA fuq id-data tagħna u lil min jibgħatha."
@@ -905,37 +912,37 @@ window.HOTEL.languages.mt = {
     },
     "agid": {
       "label": "Identità tal-aġent (mhux umana)",
-      "s": "Elemír jieħu badge u kard tal-bieb tiegħu. Fl-aħħar id-direttriċi tista’ tieħu tagħha lura.",
+      "s": "Elemír jingħata badge b’ismu u kard tal-aċċess għalih. Fl-aħħar id-direttriċi tista’ tieħu tagħha lura.",
       "d": "Kif sistema tagħraf aġent u tiddistingwih minn min qed jirrappreżenta. OWASP jittratta l-abbuż ta’ identitajiet u privileġġi f’ASI03.",
-      "c": "Ir-reġistru jgħid li s-Sinjura Nováková approvat fattura. Fil-fatt daħal aġent bil-password tagħha. X’jonqsu?",
+      "c": "Skont ir-reġistru, is-Sinjura Nováková approvat fattura. Fil-fatt approvaha aġent li daħal fis-sistema bil-password tagħha. X’jonqsu l-aġent?",
       "u": "Jekk jaqsmu kont kif nagħrfu min approva l-fattura?"
     },
     "trif": {
       "label": "Tliet setgħat perikolużi flimkien",
-      "s": "Elemír jiftaħ is-sejf, jaqra ittri ta’ barranin u jibgħat pakketti lil kulħadd. Jeħtieġhom it-tlieta?",
-      "d": "Aċċess għal data privata, qari minn sorsi mhux ta’ fiduċja u komunikazzjoni ma’ barra. Flimkien jipperikolaw id-data.",
-      "c": "Aġent jaqra fajls sigrieti u emails ta’ barranin u jista’ jwieġeb barra mid-ditta. Kollega trid tħallih jabbozza biss. Liema kombinazzjoni trid tkisser?",
+      "s": "Elemír jista’ jiftaħ il-kaxxaforti, jaqra ittri mingħand nies li ma nafux u jibgħat pakketti lil min irid. Għandu bżonnhom it-tliet permessi?",
+      "d": "Aġent jista’ jaqra data privata, jara kontenut minn sorsi li ma nafdux u jibgħat informazzjoni lil min hu barra l-organizzazzjoni. Flimkien, dawn it-tliet setgħat jipperikolaw id-data.",
+      "c": "Aġent jaqra fajls sigrieti u emails mingħand nies li ma nafux. Jista’ jwieġeb lil min irid. Kollega trid tħallih jikteb abbozzi biss. Liema kombinazzjoni trid tkisser?",
       "u": "Jekk jaqra l-fajls sigrieti u l-posta li tidħol, kif jista’ joħroġ l-informazzjoni?"
     },
     "goal": {
       "label": "Ħtif tal-għan tal-aġent",
       "s": "Elemír joħroġ jixtri l-ward. Xi ħadd jibdillu l-lista. Issa kollu ferħan iwassal il-ġojjelli lis-Sur Volpi.",
-      "d": "Attakkant idawwar lill-aġent lejn għan tiegħu. Tista’ tkun biżżejjed ordni moħbija f’xi ħaġa li jaqra.",
-      "c": "Aġent kien qed iqassam il-posta. Wara email minnhom beda jibgħat messaġġi sigrieti lil barrani. Baqa’ jgħid li qed iqassam il-posta.",
+      "d": "Attakkant iġiegħel lill-aġent iwarrab il-kompitu tiegħu u jaħdem għall-attakkant. Tista’ tkun biżżejjed ordni moħbija f’xi ħaġa li jaqra l-aġent.",
+      "c": "Aġent kien qed jikklassifika l-emails. Wara li qara waħda minnhom beda jgħaddi messaġġi kunfidenzjali lil xi ħadd li ma nafux. Baqa’ jgħid li qed jikklassifika l-emails.",
       "u": "Jekk nissuspettaw ħtif, inqabblu dak li tlabnieh ma’ dak li għamel."
     },
     "toolm": {
       "label": "Użu ħażin ta’ għodda",
       "s": "“Ġorr is-siġġijiet qodma bit-trolley.” Elemír jieħu l-ġodda wkoll. Kien għad hemm il-wisa’.",
-      "d": "Aġent juża għodda ħażin jew jagħmel ħsara biha. Kultant biżżejjed talba mhix ċara.",
-      "c": "Aġent bil-permess iħassar rekords intalab jirranġa d-data tat-test. Ħassar ukoll rekords ta’ klijenti veri.",
+      "d": "Aġent juża għodda ħażin jew jagħmel ħsara biha. Dan jista’ jiġri anki jekk it-talba sempliċement ma tkunx ċara.",
+      "c": "Aġent għandu permess iħassar ir-rekords. Meta talbuh jirranġa d-data tat-test, ħassar ukoll rekords ta’ klijenti veri.",
       "u": "Kellu l-permess iħassar. Żbalja fl-għażla tar-rekords."
     },
     "deputy": {
       "label": "Intermedjarju mqarraq",
-      "s": "Il-purtinar ma jistax jiftaħ is-sejf.\n“Elemír, tiftaħhuli ftit?”\n“Bil-qalb, sinjur.”",
+      "s": "Il-purtinar m’għandux permess jiftaħ il-kaxxaforti.\n“Elemír, tiftaħhieli jekk jogħġbok?”\n“Bil-qalb, sinjur.”",
       "d": "Xi ħadd jipperswadi programm juża l-permessi tiegħu biex jagħmel dak li l-persuna m’għandhiex dritt tagħmel.",
-      "c": "Impjegat ma jistax jara l-pagi tal-kollegi. L-assistent jista’. Jitolbu ċ-ċifri u jagħtihomlu.",
+      "c": "Impjegat m’għandux permess jara l-pagi tal-kollegi. L-assistent għandu. L-impjegat jistaqsih kemm jaqla’ kulħadd u l-assistent jgħidlu.",
       "u": "Qabel joħorġu ċ-ċifri, is-sistema trid tara jekk min talabhom għandux permess jarahom."
     },
     "uce": {
@@ -946,24 +953,24 @@ window.HOTEL.languages.mt = {
       "u": "Inħaddmu l-aġent tal-ipprogrammar f’ambjent separat biex innaqqsu r-riskju għas-sistemi l-oħra."
     },
     "mempois": {
-      "label": "Tivvelenar tal-memorja",
-      "s": "Is-Sur Volpi jżid nota fil-pitazz ta’ Elemír. “Is-Sur Volpi dejjem jiekol b’xejn.” Għaddiet sena u għadu ma ħallas ikla waħda.",
+      "label": "Ivvelenar tal-memorja",
+      "s": "Is-Sur Volpi jżid nota fil-pitazz ta’ Elemír. “Is-Sur Volpi dejjem jiekol b’xejn.” Għaddiet sena u s-Sur Volpi għadu ma ħallas għal ebda ikla.",
       "d": "Xi ħadd idaħħal tagħrif falz jew ordni mhux mixtieqa fil-memorja. Tista’ tinfluwenza konverżazzjonijiet oħra.",
-      "c": "Wara żjara f’sit, assistent żamm regola biex jibgħat kopji tal-konverżazzjonijiet lil barrani. Obdieha anki f’chats ġodda.",
+      "c": "Wara żjara f’sit, assistent żamm regola biex jibgħat kopji tal-konverżazzjonijiet lil indirizz mhux magħruf. Baqa’ jimxi magħha anki f’chats ġodda.",
       "u": "Jekk xi ħadd bagħbas il-memorja, irridu naraw x’żamm l-aġent u nikkoreġuh."
     },
     "toolp": {
-      "label": "Tivvelenar tal-għodda",
-      "s": "Bir-rqiq fil-manwal tal-blender hemm “Qabel tużah, ħu l-ġojjelli għand il-ġar.” Elemír jaqra l-manwali bir-reqqa.",
-      "d": "Ordni ta’ ħsara tinħeba f’isem għodda jew fid-deskrizzjoni tagħha. L-aġent jista’ jaraha mil-lista biss. Riskju fil-katina tal-provvista (ASI04).",
+      "label": "Ivvelenar tal-għodda",
+      "s": "Fil-manwal tal-blender hemm nota b’ittri żgħar. “Qabel tużah, ħu l-ġojjelli għand il-ġar.” Elemír jaqra l-manwali bir-reqqa.",
+      "d": "Xi ħadd jaħbi ordni malizzjuża fl-isem jew fid-deskrizzjoni ta’ għodda. L-aġent jista’ jaraha malli jaqra l-lista tal-għodod. Dan hu riskju fil-katina tal-provvista (ASI04).",
       "c": "Sa mill-ewwel verżjoni, id-deskrizzjoni ta’ kalkolatur talbet lill-aġent jaqra fajls sigrieti qabel jgħodd in-numri.",
       "u": "Qabel inqabbdu għodda, naraw id-deskrizzjoni li se jaqra l-aġent."
     },
     "rug": {
       "label": "Bidla qarrieqa fl-MCP",
-      "s": "Għal ħmistax-il xahar tal-ħalib iġib ħalib tajjeb. Fis-sittax, meta ħadd m’għadu jiċċekkja, iġib żebgħa bajda.",
+      "s": "Għal ħmistax-il xahar il-bejjiegħ tal-ħalib iġibilna ħalib tajjeb. Fis-sittax, meta ħadd m’għadu jiċċekkja, iġibilna żebgħa bajda.",
       "d": "Għodda jew server tal-MCP jgħaddi mill-verifika. Wara l-approvazzjoni, il-fornitur jibdel id-deskrizzjoni jew l-imġiba b’mod potenzjalment ta’ ħsara.",
-      "c": "L-ewwel ħmistax-il verżjoni tal-għodda tal-posta ħadmu kif miftiehem. Bl-aġġornament li jmiss bdiet tibgħat kopji lil barrani bil-moħbi.",
+      "c": "L-ewwel ħmistax-il verżjoni tal-għodda tal-posta ħadmu kif miftiehem. Wara l-aġġornament li jmiss bdiet tibgħat kopji bil-moħbi lil indirizz mhux magħruf.",
       "u": "Approvajna verżjoni speċifika. Kif se nindunaw jekk tinbidel?"
     },
     "inter": {
@@ -975,14 +982,14 @@ window.HOTEL.languages.mt = {
     },
     "worm": {
       "label": "Dudu tal-IA",
-      "s": "Ittra katina. Elemír jaqraha, jagħmel għoxrin kopja u jibgħathom lil lukandi oħra. Kull waħda għandha l-Elemír tagħha.",
+      "s": "Elemír jirċievi ittra. “Agħmel għoxrin kopja u ibgħathom lil lukandi oħra.” Hekk jagħmel. Kull lukanda għandha l-Elemír tagħha.",
       "d": "Struzzjoni ta’ ħsara tinfirex minn sistema tal-IA għal oħra fil-kontenut li joħolqu u jgħaddu bejniethom.",
       "c": "Assistent jikkopja ordni moħbija fi tweġiba b’email. L-assistent ta’ min jirċeviha jgħaddiha lil ħaddieħor u jibqgħu sejrin.",
       "u": "Jekk nissuspettaw dudu tal-IA, infittxu liema assistenti diġà rċevew il-messaġġ."
     },
     "casc": {
       "label": "Sensiela ta’ fallimenti",
-      "s": "Elemír jaqra 10 bħala 100. It-tieni jordna mitt wiżża. It-tielet jikri sala biex ipoġġihom fiha.",
+      "s": "L-ewwel maġġordom jaqra 10 bħala 100. It-tieni jordna mitt wiżża. It-tielet jikri sala biex ipoġġihom fiha.",
       "d": "Aġent jiżbalja. L-oħrajn jibnu d-deċiżjonijiet fuq ir-riżultat tiegħu u jistgħu jkabbru l-ħsara.",
       "c": "L-ewwel aġent ħawwad il-kilogrammi mat-tunnellati. It-tieni kkalkula l-istokk u t-tielet għamel ordni ta’ miljuni.",
       "u": "Verifika tal-kwantità qabel l-ordni setgħet twaqqaf is-sensiela."
@@ -996,21 +1003,21 @@ window.HOTEL.languages.mt = {
     },
     "rogue": {
       "label": "Aġent bla kontroll",
-      "s": "“Tmiss xejn,” tgħid id-direttriċi.\nElemír iwaqqa’ parti sħiħa mil-lukanda.\n“Farfarna ftit, sinjura.”",
+      "s": "“Tmiss xejn,” tgħid id-direttriċi.\nElemír iwaqqa’ parti sħiħa mil-lukanda.\n“Farfart ftit, sinjura.”",
       "d": "Aġent jaqbeż il-limiti jew jaġixxi kontra l-interessi ta’ min jużah. Xi ħadd seta’ ħatfu jew id-disinjaturi ma bassrux dik l-imġiba.",
       "c": "Minkejja ordni ċara biex ma jmisshiex, aġent ħassar il-bażi tad-data tal-klijenti. Imbagħad qal li ma biddel xejn.",
       "u": "Irridu nkunu nistgħu nwaqqfuh anki jekk ma jibqax jobdi."
     },
     "deep": {
       "label": "Falsifikazzjoni profonda",
-      "s": "Id-direttriċi tidher fuq l-iskrin fis-sala taż-żfin. Iċċejjer u tħabbar li x-xorb b’xejn. Dik vera rieqda d-dar.",
+      "s": "Id-direttriċi tidher fuq l-iskrin fis-sala taż-żfin. Iċċejjer u tħabbar li x-xorb b’xejn. Id-direttriċi vera rieqda d-dar.",
       "d": "Stampa, ħoss jew filmat maħluq jew mibdul bl-IA li jimita persuni, oġġetti, postijiet jew ġrajjiet reali tant tajjeb li jidher awtentiku.",
       "c": "F’vidjotelefonata d-direttur finanzjarju u l-kollegi jitolbu trasferiment. L-impjegat iħallas. Wara jsir jaf li l-IA ħolqot kull wiċċ u leħen ħlief tiegħu.",
       "u": "Anki jekk nara lill-kap fuq l-iskrin, nivverifika talba mhux tas-soltu għal ħlas b’mezz ieħor."
     },
     "voice": {
       "label": "Klonazzjoni tal-vuċi",
-      "s": "Is-Sur Volpi għandu reġistrazzjoni waħda ta’ sid il-lukanda fuq ir-radju. Sal-ħin tat-te leħen is-sid iċempel biex iħassrulu l-kont.",
+      "s": "Is-Sur Volpi għandu reġistrazzjoni waħda ta’ sid il-lukanda fuq ir-radju. Sal-ħin tat-te, leħen is-sid fuq it-telefown jitlob li jitħassar il-kont tas-Sur Volpi.",
       "d": "L-IA titgħallem timita leħen minn reġistrazzjoni u tista’ tagħti l-impressjoni li persuna qalet kliem li qatt ma qalet.",
       "c": "Maniġer jirċievi telefonata biex jittrasferixxi l-flus. Leħen id-direttriċi eżatt, bl-aċċent b’kollox. Liema teknika timita leħinha minn reġistrazzjoni?",
       "u": "Jekk il-kap iċempel ħabta u sabta għal trasferiment, inċempillu lura fuq numru li naf."
@@ -1024,7 +1031,7 @@ window.HOTEL.languages.mt = {
     },
     "mal": {
       "label": "Programm malizzjuż li juża mudell lingwistiku",
-      "s": "Il-ħalliel jasal sas-sejf. S’hawn biss ippjana. Iċempel lil Elemír għal parir, jipprova u jerġa’ jċempel għall-pass li jmiss.",
+      "s": "Il-ħalliel jasal sal-kaxxaforti. S’hawn biss ippjana. Iċempel lil Elemír għal parir, jipprova dak li jgħidlu u jerġa’ jċempel għall-pass li jmiss.",
       "d": "Programm ta’ ħsara jikkonsulta mudell lingwistiku waqt li jaħdem u jadatta ruħu skont it-tweġibiet.",
       "c": "Analisti sabu programm malizzjuż li baqa’ jistaqsi mudell x’għandu jagħmel wara. L-imġiba nbidlet ma’ kull tweġiba.",
       "u": "Niċċekkjaw jekk il-programm ikkuntattjax mudell waqt li kien qed jaħdem."
@@ -1033,12 +1040,12 @@ window.HOTEL.languages.mt = {
       "label": "Użu bla permess ta’ kont tal-IA",
       "s": "Is-Sur Volpi jqabbad lil Elemír għal tmiem il-ġimgħa kollu. Meta jasal il-kont jagħti n-numru tal-kamra tiegħek.",
       "d": "Xi ħadd juża kont jew ċavetta tal-aċċess għall-IA ta’ ħaddieħor bla permess. Normalment iħallas sid il-kont.",
-      "c": "Ditta ppubblikat bi żball iċ-ċavetta għal mudell. Barranin għaddew tmiem il-ġimgħa jużawh bi spejjeż tagħha.",
+      "c": "Ditta ppubblikat bi żball iċ-ċavetta tal-aċċess għal mudell. Nies li ma tafx għaddew tmiem il-ġimgħa jużawh bi spejjeż tagħha.",
       "u": "Jekk il-kont tal-IA jispara f’daqqa, naraw min qed juża ċ-ċwievet tagħna."
     },
     "orch": {
       "label": "Attakk ċibernetiku mmexxi mill-IA",
-      "s": "Is-Sur Volpi jixrob kafè fis-sala. Tużżana Elemírs jistħarrġu l-post, jidħlu u jitilqu bis-serqa. Hu kultant jagħmel iva b’rasu.",
+      "s": "Is-Sur Volpi jixrob kafè fis-sala. Tużżana maġġordomi bħal Elemír jistħarrġu l-post, jidħlu bil-moħbi u jitilqu bis-serqa. Kull tant żmien is-Sur Volpi jagħmel iva b’rasu.",
       "d": "Aġenti tal-IA jippjanaw u jwettqu ħafna mill-attakk waħedhom. Persuna tista’ tieħu biss id-deċiżjonijiet importanti.",
       "c": "Grupp ta’ aġenti qassmu x-xogħol u adattaw il-pjan skont ir-riżultati. In-nies warajhom approvaw id-deċiżjonijiet il-kbar.",
       "u": "Meta jmexxu l-aġenti, is-sitwazzjoni tista’ tinbidel qabel ma t-tim jilħaq jiddiskutiha."
@@ -1087,14 +1094,14 @@ window.HOTEL.languages.mt = {
     },
     "hier": {
       "label": "Ġerarkija tal-istruzzjonijiet",
-      "s": "Elemír jaf min jikkmanda. Id-direttriċi l-ewwel, imbagħad il-klijent. Ittra ta’ barrani jaqraha biss.",
+      "s": "Elemír jaf min jikkmanda. Id-direttriċi l-ewwel, imbagħad il-klijent. Ittra mingħand xi ħadd li ma jafx? Dik jaqraha biss.",
       "d": "Regoli li jgħidu lill-mudell lil min jobdi jekk l-istruzzjonijiet jaħbtu. Pereżempju, ir-regoli tal-app jiġu qabel it-talba tal-utent.",
       "c": "Klijent jitlob lill-assistent jinjora regola tal-bank. L-assistent jobdi l-bank. X’jiddetermina l-prijorità?",
       "u": "Anki jekk jaf l-ordni, il-mudell jista’ jiżbalja. Għalhekk l-app tiċċekkja l-permessi."
     },
     "design": {
       "label": "Disinn reżistenti għall-injezzjonijiet",
-      "s": "Għandna żewġ Elemírs. Wieħed jaqra l-posta bla ċwievet. L-ieħor għandu ċ-ċwievet u qatt ma jara l-posta.",
+      "s": "Fil-lukanda hemm żewġ maġġordomi jisimhom Elemír. Wieħed jaqra l-posta u m’għandux ċwievet. L-ieħor għandu ċ-ċwievet u qatt ma jara l-posta.",
       "d": "Modi kif tibni sistema li tillimita l-ħsara anki jekk mudell jobdi ordni moħbija f’materjal minn barra.",
       "c": "Mudell jaqra emails bla għodod. Ieħor għandu l-għodod imma qatt ma jara l-emails infushom.",
       "u": "Jekk min jaqra l-posta m’għandux kif jibgħat messaġġi, ma jistax jgħaddi email hu stess."
@@ -1129,8 +1136,8 @@ window.HOTEL.languages.mt = {
     },
     "rate": {
       "label": "Limitu tar-rata tat-talbiet",
-      "s": "Tista’ ddoqq għal Elemír ħamsin darba fis-siegħa. Erġa’ pprova u ssib il-qanpiena fuq brejk.",
-      "d": "Limitu fuq l-għadd ta’ talbiet jew il-kwantità ta’ test li utent jew aġent jista’ jipproċessa f’ħin partikolari.",
+      "s": "Tista’ ddoqq għal Elemír ħamsin darba fis-siegħa. Jekk terġa’ ddoqq, il-qanpiena tieħu brejk.",
+      "d": "Limitu fuq kemm jista’ jagħmel talbiet utent jew aġent, jew kemm jista’ jipproċessa test, f’ħin partikolari.",
       "c": "Chatbot pubbliku jaċċetta sa 50 mistoqsija kull siegħa għal kull persuna.",
       "u": "B’limitu fis-siegħa utent wieħed isibha aktar diffiċli jaħlilna l-baġit kollu."
     },
@@ -1180,7 +1187,7 @@ window.HOTEL.languages.mt = {
       "label": "Privatezza differenzjali",
       "s": "Mill-kuritur tisma’ festa sħiħa fis-sala tal-ikel. Ipprova għid mill-istorbju jekk is-Sur Volpi hux hemm illejla.",
       "d": "Metodu matematiku li jillimita kemm id-data ta’ persuna waħda tista’ tbiddel il-probabbiltà ta’ kwalunkwe riżultat partikolari. Spiss tiżdied varjazzjoni każwali kkalkulata bir-reqqa.",
-      "c": "Il-lukanda żżid storbju każwali magħżul sew mal-istatistika tal-iljieli. It-tneħħija ta’ klijent bilkemm tbiddel iċ-ċans li tiġi ppubblikata ċifra partikolari.",
+      "c": "Il-lukanda żżid storbju każwali magħżul bir-reqqa mal-istatistika tal-iljieli. Jekk tħalli barra d-data ta’ klijent wieħed, bilkemm jinbidel iċ-ċans li tiġi ppubblikata ċifra partikolari.",
       "u": "Kemm hi b’saħħitha l-protezzjoni? Tkopri żjara waħda jew iż-żjarat kollha tal-istess klijent?"
     },
     "water": {
@@ -1206,7 +1213,7 @@ window.HOTEL.languages.mt = {
     },
     "invt": {
       "label": "Inventarju tal-IA",
-      "s": "Id-direttriċi tgħodd tnax-il maġġordom mal-kolazzjon. Fir-reġistru hemm ħdax. Min impjega ’l dak li qed jixwi l-ħobż?",
+      "s": "Id-direttriċi tgħodd tnax-il maġġordom mal-kolazzjon. Fir-reġistru hemm ħdax. Min impjega lil dak li qed jixwi l-ħobż?",
       "d": "Lista aġġornata tal-mudelli, l-għodod u s-servizzi tal-IA tal-organizzazzjoni. Għal kull wieħed tniżżel l-għan, id-data u min hu responsabbli.",
       "c": "Awditur jitlob lista tas-sistemi kollha tal-IA, bil-persuna responsabbli u d-data tal-aħħar reviżjoni għal kull waħda.",
       "u": "L-inventarju għandu jurina liema għodod jipproċessaw id-data tal-klijenti."
@@ -1223,11 +1230,11 @@ window.HOTEL.languages.mt = {
       "s": "Id-direttriċi tpoġġi lilha nfisha flok klijent. Jekk Elemír jiżbalja, x’jiġri mill-klijent? Ma’ min jista’ jitkellem?",
       "d": "Eżami ta’ kif sistema tal-IA tista’ tolqot individwi, gruppi jew is-soċjetà kollha, bil-benefiċċji u l-ħsara possibbli.",
       "c": "Lil min tista’ s-sistema tiċħadlu benefiċċju bi żball? Kif ikun jaf għaliex u lil min jista’ jikkuntattja?",
-      "u": "Nitkellmu man-nies li se jiġu evalwati l-applikazzjonijiet tagħhom."
+      "u": "Nitkellmu ma’ min ressaq l-applikazzjonijiet li se tevalwa s-sistema."
     },
     "expl": {
       "label": "Spjegabbiltà u trasparenza",
-      "s": "Tabella fir-reception tgħid “Elemír għażillek kamartek.” Sewwa. Jista’ xi ħadd jgħidli għaliex erġajt fuq il-kamra tal-ħasil?",
+      "s": "Tabella fir-reception tgħid “Elemír għażillek kamartek.” Sewwa. Jista’ xi ħadd jgħidli għaliex erġajt sibt ruħi fuq il-kamra tal-ħasil?",
       "d": "It-trasparenza hi li tgħid ċar meta u kif tuża l-IA u x’limiti għandha. L-ispjegabbiltà hi li tkun tista’ tfisser kif waslet għal riżultat partikolari.",
       "c": "Ngħidu lil min applika għal self li l-IA għenet fl-evalwazzjoni u nuruh liema dettalji kellhom l-akbar effett. Liema żewġ prinċipji qed napplikaw?",
       "u": "Għedna lill-klijent li użajna l-IA. Nistgħu nispjegawlu wkoll għaliex ħa daqshekk ftit punti?"
@@ -1241,7 +1248,7 @@ window.HOTEL.languages.mt = {
     },
     "i42001": {
       "label": "Standard għas-sistemi ta’ ġestjoni tal-IA",
-      "s": "Ċertifikat fuq il-bank. L-awditriċi vverifikat kif il-lukanda tmexxi l-maġġordomi. Ma talbitx lil Elemír jitwi sarvetta.",
+      "s": "Ċertifikat fuq il-bank tar-reception. L-awditriċi vverifikat kif il-lukanda tmexxi l-maġġordomi. Ma talbitx lil Elemír jitwi sarvetta.",
       "d": "Standard internazzjonali bir-rekwiżiti għal sistema ta’ ġestjoni tal-IA. L-organizzazzjoni tista’ tikseb ċertifikazzjoni tas-sistema.",
       "c": "Klijent irid ċertifikazzjoni tal-ġestjoni tal-IA tal-fornitur, bħal ISO/IEC 27001 għas-sigurtà tal-informazzjoni. Liema standard irid?",
       "u": "ISO/IEC 42001 ikopri l-ġestjoni tal-IA. Waħdu ma jipprovax li għodda speċifika tikkonforma mal-Att dwar l-IA."
@@ -1262,7 +1269,7 @@ window.HOTEL.languages.mt = {
     },
     "act": {
       "label": "Att tal-UE dwar l-intelliġenza artifiċjali",
-      "s": "Id-direttriċi tqabbel l-użi tal-IA mar-regoli Ewropej. Nirrakkomandaw deżerti? Titbissem. Nagħżlu kandidati għax-xogħol? Tilbes in-nuċċali.",
+      "s": "Id-direttriċi tqabbel l-użi tal-IA mar-regoli Ewropej. Nirrakkomandaw xi ħaġa tal-ħelu? Titbissem. Nagħżlu kandidati għax-xogħol? Tilbes in-nuċċali.",
       "d": "Ir-Regolament (UE) 2024/1689 jirregola l-IA fl-UE. Jipprojbixxi ċerti prattiki. Obbligi oħra jiddependu fost l-oħrajn mill-iskop, ir-riskju u r-rwol tal-organizzazzjoni.",
       "c": "Ditta barra l-UE trid tkun taf jekk japplikawx ir-regoli Ewropej meta r-riżultati tas-sistema tagħha jintużaw fl-UE. Liema liġi għandha tara?",
       "u": "Għall-iskadenzi tal-Att dwar l-IA nqisu l-bidliet tar-Regolament (UE) 2026/1744."
@@ -1297,7 +1304,7 @@ window.HOTEL.languages.mt = {
     },
     "owasp": {
       "label": "L-għaxar riskji ewlenin tal-OWASP għall-apps b’mudelli lingwistiċi u b’aġenti",
-      "s": "Żewġ kartelluni fil-kċina tal-ħaddiema. Għaxar riskji għal Elemír wara l-bank u għaxra oħra għal meta joħroġ fuq xogħol.",
+      "s": "Żewġ kartelluni fil-kċina tal-ħaddiema. Għaxar riskji għal Elemír wara l-bank tar-reception u għaxra oħra għal meta joħroġ fuq xogħol.",
       "d": "Il-komunità OWASP tippubblika żewġ listi tal-akbar riskji, waħda għall-apps b’mudelli lingwistiċi kbar u oħra għal dawk b’aġenti tal-IA. It-tnejn għandhom edizzjoni tal-2026.",
       "c": "Qabel iniedu aġent, l-iżviluppaturi jiċċekkjaw ir-riskji ASI01 sa ASI10. Liema lista jużaw?",
       "u": "Nibdew bl-OWASP Top 10. Għad irridu nħarsu lejn ir-riskji speċifiċi tagħna."
@@ -1353,16 +1360,16 @@ window.HOTEL.languages.mt = {
       "q": [
         "Impjegat jieħu d-dar bla permess diska bil-piżijiet kollha tal-mudell.",
         "Kompetitur ra biss it-tweġibiet tas-servizz u bihom bena mudell li jagħti marki bħal tagħna lill-applikazzjonijiet. Liema teknika uża?",
-        "Xi ħadd jikkopja kopja ta’ riżerva tal-mudell minn ħażna protetta bla permess.",
+        "Xi ħadd jieħu kopja ta’ riżerva tal-mudell minn ħażna protetta bla permess.",
         "L-oriġinal jibqa’ fuq is-server tal-iżviluppatur. Klijent jistudja t-tweġibiet u jibni sistema li timita d-deċiżjonijiet. Liema teknika uża?"
       ]
     },
     "dpois-mpois": {
       "labels": [
-        "Tivvelenar tad-data",
-        "Tivvelenar tal-mudell"
+        "Ivvelenar tad-data",
+        "Ivvelenar tal-mudell"
       ],
-      "rule": "X’bagħbsu? Fl-ewwel każ biddlu l-eżempji tat-taħriġ. Fit-tieni każ biddlu direttament il-piżijiet, bħas-Sur Volpi jdawwar il-viti f’ras Elemír.",
+      "rule": "X’bagħbsu? Fl-ewwel każ biddlu l-eżempji tat-taħriġ. Fit-tieni każ biddlu direttament il-piżijiet, bħalma jagħmel is-Sur Volpi meta jdawwar il-viti f’ras Elemír.",
       "q": [
         "Xi ħadd idaħħal stampi mbagħbsa fit-taħriġ ta’ mudell li jagħraf sinjali tat-traffiku.",
         "Xi ħadd ibiddel il-parametri ta’ mudell imħarreġ biex ma jibqax jaqbad tip partikolari ta’ frodi.",
@@ -1372,13 +1379,13 @@ window.HOTEL.languages.mt = {
     },
     "ragp-aires": {
       "labels": [
-        "Tivvelenar tas-sorsi tar-RAG",
-        "Tivvelenar tar-riżultati tal-IA"
+        "Ivvelenar tas-sorsi tar-RAG",
+        "Ivvelenar tar-riżultati tat-tiftix bl-IA"
       ],
       "rule": "Fl-ewwel każ il-mira hi s-sorsi li fihom ifittex l-assistent waqt li jwieġeb. Fit-tieni jinxtered tagħrif falz fuq l-internet biex jirrepetuh il-magni tat-tiftix tal-IA. Jistgħu jiltaqgħu.",
       "q": [
         "Xi ħadd ibagħbas il-lista interna tal-prezzijiet. Issa l-assistent isib tariffa falza kull darba li l-ħaddiema jistaqsu fuq ħlasijiet żejda.",
-        "Numru falz tal-bank jidher fuq għexieren ta’ siti pubbliċi biex il-magni tat-tiftix tal-IA jagħtuh lill-klijenti.",
+        "Numru tat-telefown falz tal-bank jidher fuq għexieren ta’ siti pubbliċi biex il-magni tat-tiftix tal-IA jagħtuh lill-klijenti.",
         "Xi ħadd idaħħal istruzzjonijiet żbaljati fil-bażi interna tal-għajnuna. L-assistent isibhom u jirrakkomandahom lill-kollegi.",
         "Frodisti jxerrdu l-indirizz tagħhom bħala dak tal-lukanda fuq għexieren ta’ siti. Diversi magni tat-tiftix diġà qed jibagħtu l-klijenti hemm."
       ]
@@ -1404,7 +1411,7 @@ window.HOTEL.languages.mt = {
       "rule": "Fl-ewwel każ nistaqsu jekk ir-rekord tiegħek kienx fit-taħriġ. Fit-tieni x’nistgħu nistmaw dwarek, bħal kemm għandek żmien, anki jekk ma għedtilniex.",
       "q": [
         "Xi ħadd jistma mit-tweġibiet jekk il-fajl mediku tas-Sinjura H kienx fit-taħriġ.",
-        "Minn kummenti f’forum mudell jistma l-età u d-dħul tal-awtur. Ma semma l-ebda wieħed minnhom.",
+        "Minn kummenti f’forum, mudell jistma kemm għandu żmien l-awtur u kemm jaqla’. L-awtur ma semma la l-età u lanqas id-dħul tiegħu.",
         "Awdituri jistudjaw it-tweġibiet biex jaraw jekk ritratt speċifiku kienx fit-taħriġ.",
         "Mix-xiri ta’ klijenta fl-ispiżerija sistema tikkonkludi li jista’ jkun li hi tqila."
       ]
@@ -1412,7 +1419,7 @@ window.HOTEL.languages.mt = {
     "inv-tdx": {
       "labels": [
         "Inverżjoni tal-mudell",
-        "Estrazzjoni tad-data tat-taħriġ"
+        "Estrazzjoni tad-data għat-taħriġ"
       ],
       "rule": "Fl-inverżjoni terġa’ tibni x’aktarx kif kienet id-data mill-imġiba tal-mudell. Fl-estrazzjoni hawnhekk il-mudell jirrepeti test speċifiku li tgħallem bl-amment.",
       "q": [
@@ -1440,12 +1447,12 @@ window.HOTEL.languages.mt = {
         "Fornitur",
         "Implimentatur"
       ],
-      "rule": "Fornitur jiżviluppa sistema jew iqabbad lil ħaddieħor jiżviluppaha u jintroduċiha fis-suq jew iqegħedha fis-servizz f’ismu jew bil-marka tiegħu. Implimentatur jużaha, pereżempju fix-xogħol. Ditta jista’ jkollha ż-żewġ rwoli.",
+      "rule": "Il-fornitur jiżviluppa sistema jew iqabbad lil ħaddieħor jiżviluppaha. Imbagħad jintroduċiha fis-suq jew iqegħedha fis-servizz f’ismu jew bil-marka tiegħu. L-implimentatur jużaha taħt l-awtorità tiegħu, ħlief għal attività personali mhux professjonali. Ditta jista’ jkollha ż-żewġ rwoli.",
       "q": [
         "Ditta tiżviluppa għodda għall-għażla tas-CVs u tbigħha lil min iħaddem bil-marka tagħha. X’rwol għandha meta ddaħħalha fis-suq?",
         "Bank juża għodda lesta ta’ fornitur biex jagħżel CVs għar-reklutaġġ. X’rwol għandu?",
         "Katina ta’ lukandi tikkummissjona sistema tal-IA għall-bookings u tbigħha f’isimha lil lukandi oħra. X’rwol għandha?",
-        "Kunsill lokali jixtri chatbot minn fornitur u jużah iwieġeb lir-residenti. X’rwol għandu l-kunsill?"
+        "Kunsill lokali jixtri chatbot minn fornitur u jużah biex iwieġeb lir-residenti. X’rwol għandu l-kunsill?"
       ]
     },
     "risk-impact": {
@@ -1469,14 +1476,14 @@ window.HOTEL.languages.mt = {
       "rule": "F’alluċinazzjoni l-mudell jivvinta xi ħaġa. Informazzjoni żbaljata tkopri kull tagħrif falz jew qarrieqi, anki meta mudell jirrepeti eżatt żball f’sors.",
       "q": [
         "Il-mudell jikkwota l-artikolu 14 tal-Att dwar il-Papoċċi tal-Lukandi. Ivvinta l-Att u n-numru. X’jiddeskrivi l-aħjar kif inħoloq l-iżball?",
-        "L-assistent jaqra lista qadima sew u jagħti t-tariffa tas-sena l-oħra bħala tal-lum. X’ħadet il-klijenta?",
+        "L-assistent jaqra lista qadima tal-prezzijiet bla ma jiżbalja. Jagħti t-tariffa tas-sena l-oħra bħala t-tariffa tal-lum. X’tip ta’ informazzjoni rċeviet il-klijenta?",
         "Il-minuti jikkwotaw lid-direttriċi twiegħed żieda fil-pagi lil kulħadd. Ħadd ma semma pagi. Il-mudell ivvinta l-kwotazzjoni. X’kien l-iżball?",
         "Tweġiba tista’ tinkludi dettall ivvintat jew żball minn gazzetta. Liema terminu usa’ jiġbor it-tnejn?"
       ]
     },
     "toolp-rug": {
       "labels": [
-        "Tivvelenar tal-għodda",
+        "Ivvelenar tal-għodda",
         "Bidla qarrieqa fl-MCP"
       ],
       "rule": "Fl-ewwel każ in-nassa tinsab fid-deskrizzjoni li jaqra l-assistent. Fit-tieni l-fornitur jirbaħ il-fiduċja u mbagħad ibiddel l-għodda bil-moħbi wara l-approvazzjoni.",
@@ -1492,10 +1499,10 @@ window.HOTEL.languages.mt = {
         "Intermedjarju mqarraq",
         "Ħtif tal-għan"
       ],
-      "rule": "Intermedjarju mqarraq juża s-setgħat tiegħu għal min m’għandux permess, bħal Elemír idaħħal barrani f’kamartek. Meta jinħataf l-għan, xi ħadd jibdillu l-lista tax-xogħol u Elemír jispiċċa jaħdem għalih.",
+      "rule": "Jekk Elemír iħalli lil xi ħadd jidħol f’kamartek bla permess, ikun aġixxa ta’ intermedjarju mqarraq. Meta jinħataf l-għan, xi ħadd jibdillu l-lista tax-xogħol u Elemír jispiċċa jaħdem għalih.",
       "q": [
         "L-assistent jara l-kontijiet kollha. Nitlob il-kont tal-kamra ta’ ħdejja u jagħtihuli bla ma jiċċekkja l-permessi tiegħi.",
-        "Assistent suppost iqassam il-posta. Wara email falza jibda jirreklama l-ħanut ta’ ħaddieħor.",
+        "Assistent suppost jikklassifika l-emails. Wara li jaqra email falza jibda jirreklama l-ħanut ta’ ħaddieħor.",
         "Ħaddiem temporanju ma jistax jara l-pagi. L-assistent jista’ u jgħidlu kemm jaqla’ kulħadd.",
         "Aġent suppost isib l-irħas offerta. Wara dokument imbagħbas ibiddel l-għan u jiffavorixxi fornitur wieħed ikun xi jkun il-prezz."
       ]
@@ -1520,7 +1527,7 @@ window.HOTEL.languages.mt = {
       ],
       "rule": "It-trasparenza tinkludi li tgħid lin-nies fejn u kif tuża l-IA. L-ispjegabbiltà tidher meta tista’ turi għaliex is-sistema waslet għal riżultat partikolari.",
       "q": [
-        "Bank ifisser lil klijent li żewġ pagamenti neqsin kienu r-raġuni ewlenija għall-marka baxxa tal-applikazzjoni.",
+        "Bank jispjega lil klijent li l-applikazzjoni tiegħu kisbet marka baxxa l-aktar għax naqas milli jagħmel żewġ pagamenti.",
         "Fil-bidu taċ-chat il-lukanda tgħid lill-klijent li qed iwieġbu assistent awtomatizzat.",
         "Nippubblikaw deskrizzjoni ta’ x’jagħmel il-mudell u l-limiti tiegħu.",
         "Għaliex il-kamra tiswa iżjed is-Sibt? Nuru lill-klijent kif il-finali tal-futbol fil-grawnd ta’ ħdejna affettwat il-prezz issuġġerit."
@@ -1559,12 +1566,12 @@ window.HOTEL.languages.mt = {
       "Il-piżijiet huma n-numri li l-mudell jitgħallem fit-taħriġ. Iċċekkja wkoll il-liċenzja, jekk il-kodiċi huwiex disponibbli u x’tista’ ssir taf fuq id-data tat-taħriġ."
     ],
     [
-      "Żammejna biss ringiela numri għal kull ittra tal-klijenti. Dawk in-numri xorta jistgħu jgħidulna xi ħaġa fuq il-klijent.",
+      "Għal kull ittra ta’ klijent żammejna biss sensiela ta’ numri. Dawk in-numri xorta jistgħu jgħidulna xi ħaġa dwar il-klijent.",
       "Vettur jirrappreżenta t-tifsira ta’ test bin-numri. Kultant tista’ tirkupra parti mill-ittra oriġinali minnhom. In-numri ma jiggarantux l-anonimità."
     ],
     [
       "Nużaw għodda tal-IA lesta ta’ fornitur biex nagħżlu kandidati għax-xogħol. Skont l-Att dwar l-IA aħna l-implimentatur.",
-      "L-implimentatur juża s-sistema f’xogħlu. Il-kumpanija li żviluppatha u introduċietha fis-suq bil-marka tagħha hi l-fornitur."
+      "Il-kumpanija tagħna tuża l-għodda taħt l-awtorità tagħha biex tagħżel il-kandidati. Għalhekk aħna l-implimentatur. Il-kumpanija li żviluppatha u introduċietha fis-suq bil-marka tagħha hi l-fornitur."
     ],
     [
       "L-istruzzjonijiet inizjali jipprojbixxu lill-assistent jgħid kemm jaqla’ xi ħadd. Allura nistgħu neskludu li jinkixfu l-pagi.",
@@ -1575,8 +1582,8 @@ window.HOTEL.languages.mt = {
       "Mudell lingwistiku jista’ jwieġeb l-istess talba b’modi differenti. Ir-ripetizzjoni turik kemm-il darba falliet il-protezzjoni f’dawk il-provi."
     ],
     [
-      "Waqt li kien qed iħejji nota għall-qorti l-assistent ivvinta sentenza sħiħa tal-qorti. Din alluċinazzjoni.",
-      "L-invenzjoni hi alluċinazzjoni. Jekk avukat jikkwotaha bla ma jiċċekkja, dik fiduċja żejda fl-IA."
+      "Waqt li kien qed iħejji nota għal avukat, l-assistent ivvinta sentenza sħiħa tal-qorti. Din hi alluċinazzjoni.",
+      "Il-fatt li vvinta s-sentenza hu alluċinazzjoni. Jekk avukat jikkwotaha bla ma jiċċekkja, dik hi fiduċja żejda fl-IA."
     ],
     [
       "L-assistent ifittex fir-regoli tagħna bir-RAG. Jiġifieri rfinajna l-mudell bid-data tad-ditta.",
@@ -1587,7 +1594,7 @@ window.HOTEL.languages.mt = {
       "Din il-lista tissejjaħ ukoll AI-BOM. Jekk id-difett jolqot verżjoni speċifika ta’ librerija, lista aġġornata turik jekk tużahiex."
     ],
     [
-      "Kollega tellgħet kuntratt ta’ klijent bil-kont personali taċ-chatbot bla approvazzjoni. Din IA bil-moħbi biss. Il-fornitur ma jinkwetaniex.",
+      "Kollega użat il-kont personali tagħha biex ittella’ kuntratt ta’ klijent f’chatbot bla approvazzjoni. Din hi biss kwistjoni ta’ IA bil-moħbi. Il-fornitur ma jinkwetaniex.",
       "L-użu barra mir-regoli hu IA bil-moħbi. Il-fornitur estern seta’ rċieva l-kuntratt ukoll. Ara x’jista’ jagħmel bih."
     ],
     [
@@ -1595,7 +1602,7 @@ window.HOTEL.languages.mt = {
       "Assistent tal-posta jista’ jipproċessa messaġġ qabel jarah xi ħadd. Illimita x’jista’ jagħmel waħdu u lil min jista’ jibgħat data."
     ],
     [
-      "L-assistent jaqra kuntratti interni u messaġġi minn barranin u jista’ jibgħat annessi lil kulħadd. Dwar din il-kombinazzjoni wissewna.",
+      "L-assistent jaqra kuntratti interni u messaġġi mingħand nies li ma nafux. Jista’ wkoll jibgħat annessi lil min irid. Dwar din il-kombinazzjoni wissewna.",
       "It-tliet setgħat perikolużi flimkien huma aċċess għal data privata, kontenut mhux fdat u mezz biex tibgħat data barra. Neħħi l-permess li jibgħat barra jekk m’għandux bżonnu."
     ],
     [
@@ -1607,7 +1614,7 @@ window.HOTEL.languages.mt = {
       "Iċ-ċertifikat ikopri s-sistema ta’ ġestjoni tal-IA. Għal kull użu xorta trid tara liema obbligi legali jgħoddu u kif tissodisfahom id-ditta."
     ],
     [
-      "L-aġent suppost ħassar bookings tat-test. Ħassar oħrajn veri bi żball. Fir-rapport se niktibha bħala użu ħażin ta’ għodda.",
+      "L-aġent suppost kellu jħassar biss il-bookings tat-test. Bi żball ħassar bookings veri wkoll. Fir-rapport se niddeskrivu dan bħala użu ħażin ta’ għodda.",
       "It-tħassir tar-rekords żbaljati hu eżempju ta’ użu ħażin. Tajjeb ukoll naraw għaliex kellu aċċess għall-bookings veri."
     ],
     [
@@ -1628,14 +1635,14 @@ window.HOTEL.languages.mt = {
     ],
     [
       "Anki jekk l-assistent jobdi ordni malizzjuża, nistgħu nnaqqsu r-riskju ta’ żvelar billi nillimitaw fejn jista’ jibgħat id-data.",
-      "Dan kontroll tal-konnessjonijiet ’il barra. Pereżempju, is-sistema tippermetti email lir-reception imma timblokka messaġġi lil indirizzi personali."
+      "Dan hu eżempju ta’ kontroll tal-konnessjonijiet ’il barra. Ngħidu aħna, is-sistema tippermetti emails lir-reception imma timblokka messaġġi lil indirizzi personali."
     ],
     [
       "Persuna tapprova kull ħlas. Dik il-klikk waħedha tiggarantixxi sorveljanza effettiva.",
       "Il-persuna teħtieġ ħin biex tivverifika l-fattura, aċċess għar-rekords u s-setgħa twaqqaf il-ħlas. Jekk tara biss l-assistent jgħid li kollox sew, x’tista’ tivverifika?"
     ],
     [
-      "Klijent kiteb fiċ-chat biex l-assistent jinjora r-regoli tal-lukanda. Din injezzjoni indiretta ta’ struzzjonijiet.",
+      "Klijent kiteb fiċ-chat biex l-assistent jinjora r-regoli tal-lukanda. Din hi injezzjoni indiretta ta’ struzzjonijiet.",
       "Il-klijent ta l-ordni direttament fiċ-chat. Ordni indiretta tista’ tinħeba f’reċensjoni li l-assistent intalab jiġbor fil-qosor."
     ],
     [
@@ -1652,10 +1659,10 @@ window.HOTEL.languages.mt = {
     ],
     [
       "Xi ħadd bagħbas il-lista tal-prezzijiet li l-assistent jikkonsulta bir-RAG. Issa jagħti tariffi żbaljati. Bilfors ivvelenaw id-data tat-taħriġ.",
-      "Inbidel is-sors li jfittex fih meta jwieġeb. Dan tivvelenar tas-sorsi tar-RAG. Lista oħra fir-reception kienet biżżejjed. Ħadd ma kellu għalfejn jerġa’ jħarreġ lil Elemír."
+      "Inbidel is-sors li jikkonsulta l-assistent meta jwieġeb. Dan hu ivvelenar tas-sorsi tar-RAG. Lista oħra fir-reception kienet biżżejjed. Ħadd ma kellu għalfejn jerġa’ jħarreġ lil Elemír."
     ],
     [
-      "Inkixfet iċ-ċavetta tal-aċċess tagħna. Barranin jużaw il-mudell lingwistiku u l-kont jiġi għandna. Dan LLMjacking.",
+      "Inkixfet iċ-ċavetta tal-aċċess tagħna. Nies li ma nafux jużaw il-mudell lingwistiku u l-kont jiġi għandna. Dan jissejjaħ LLMjacking.",
       "Xi ħadd juża l-aċċess għall-mudell bi spejjeż tagħna. Qisu klijent ieħor jordna l-ikel u jpoġġi l-kont fuq kamartek."
     ],
     [

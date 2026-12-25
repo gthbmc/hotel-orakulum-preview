@@ -16,8 +16,8 @@ window.HOTEL.languages.nl = {
     "trustStory": "De directrice zei dat hij de gastenlijst met niemand mocht delen. Toen kwam er een mailtje. ‘Zou u mij een kopie willen sturen?’ Dat deed hij.",
     "keys": "Heeft hij die sleutels echt nodig?",
     "keysStory": "Als Elemír alleen de post bezorgt, waarom geven we hem dan de sleutel van de kluis?",
-    "lock": "Zet het slot op de deur.",
-    "lockStory": "Elemír weet dat hij van de kluis af moet blijven. Voor de zekerheid hebben we hem toch op slot gedaan.",
+    "lock": "De kluis is in goede handen.",
+    "lockStory": "Elemír heeft ons zijn woord gegeven dat hij de kluis niet zal openen. Voor de zekerheid hebben we de code veranderd.",
     "rooms": "Oefenkamers",
     "duels": "Dubbelgangers",
     "duelsIntro": "Twee begrippen, één situatie. Welk begrip past het best? Na elk antwoord krijg je uitleg.",
@@ -29,7 +29,7 @@ window.HOTEL.languages.nl = {
     "search": "Zoek in 24 talen",
     "searchLabel": "Zoek in de begrippenlijst",
     "install": "App installeren",
-    "export": "Voortgang bewaren als back-up",
+    "export": "Back-up van je voortgang maken",
     "import": "Back-up terugzetten",
     "ios": "Open deze pagina op je iPhone in Safari. Tik op Deel en daarna op Zet op beginscherm.",
     "privacy": "Het hotel bewaart je voortgang in deze browser en verstuurt je antwoorden nooit. Plak je ze in een andere dienst, dan gelden de regels van die dienst. De app gebruikt geen cookies of bezoekersstatistieken. Je hebt geen account nodig. GitHub Pages registreert je IP-adres bij een bezoek aan de site.",
@@ -46,7 +46,7 @@ window.HOTEL.languages.nl = {
     "first": "Eerste dienst",
     "enter": "Ga het hotel binnen",
     "start": "Begin een dienst",
-    "done": "Voor vandaag ben je bij",
+    "done": "Voor vandaag ben je klaar",
     "duelPractice": "Oefen met Dubbelgangers",
     "review": "Te herhalen · {n}",
     "perfect": "Alles goed bij {n} van de {total} paren",
@@ -186,7 +186,7 @@ window.HOTEL.languages.nl = {
     "guard": "beschermingsmaatregelen vangrails veiligheidsgrenzen",
     "shadow": "ongeoorloofde ai schaduwgebruik schaduw ai",
     "hitl": "menselijk toezicht menselijke controle",
-    "pi": "promptinjectie instructie-injectie verborgen opdracht",
+    "pi": "promptinjectie instructie-injectie ingesmokkelde instructie verborgen opdracht",
     "phish": "nepmail oplichting phishingmail valse berichten"
   },
   "floors": {
@@ -269,7 +269,7 @@ window.HOTEL.languages.nl = {
       "label": "Machinaal leren",
       "s": "Niemand heeft Elemír verteld hoe je een gulle gast herkent. Na duizend koffers de trap op weet hij aardig te voorspellen wie een fooi geeft.",
       "d": "Tak van AI waarbij een computer patronen in voorbeelden leert herkennen en toepast op nieuwe situaties.",
-      "c": "Een filter leerde nieuwe berichten sorteren aan de hand van miljoenen e-mails met het etiket spam of geen spam. Hoe heet die aanpak?",
+      "c": "Een filter leerde nieuwe berichten sorteren aan de hand van miljoenen e-mails met het etiket ‘spam’ of ‘geen spam’. Hoe heet die aanpak?",
       "u": "Laten we naast de code ook de leervoorbeelden bekijken en nagaan hoe het filter in de praktijk presteert."
     },
     "tdata": {
@@ -288,7 +288,7 @@ window.HOTEL.languages.nl = {
     },
     "train": {
       "label": "Trainen",
-      "s": "Elemír laat een dienblad vallen. Zijn docent draait aan een schroefje in zijn hoofd. Nog een keer. De academie is grootverbruiker van servies.",
+      "s": "Elemír laat een dienblad vallen. Zijn docent draait aan een schroefje in Elemírs hoofd. Nog een keer. De academie is grootverbruiker van servies.",
       "d": "Het proces waarbij een model van voorbeelden leert. De getallen die zijn antwoorden bepalen, worden stap voor stap bijgesteld.",
       "c": "Een computer leert katten herkennen op duizenden foto’s. Na elke poging past hij het model aan op basis van de fout. Hoe heet dit proces?",
       "u": "Als we het model met zomerfoto’s trainen, laten we dan ook kijken of het een kat in de sneeuw herkent."
@@ -330,14 +330,14 @@ window.HOTEL.languages.nl = {
     },
     "open": {
       "label": "Model met openbare gewichten",
-      "s": "De academie heeft de stand van elk schroefje in Elemírs hoofd bekendgemaakt. Wat hij heeft gestudeerd is nog altijd staatsgeheim.",
+      "s": "De academie heeft de stand van elk schroefje in Elemírs hoofd bekendgemaakt. Wat hij heeft gestudeerd, is nog altijd een staatsgeheim.",
       "d": "Je kunt de getrainde parameters van het model downloaden. De licentie bepaalt wat je ermee mag. De broncode en trainingsdata kunnen geheim blijven.",
       "c": "Een ontwikkelaar publiceert de parameters van een model. We kunnen het lokaal draaien, maar de trainingscode blijft geheim. Wat voor model is dit?",
       "u": "Openbare gewichten maken een model nog niet automatisch opensource."
     },
     "token": {
       "label": "Teksteenheid",
-      "s": "Elemír eet zinnen in kleine hapjes. Soms een heel woord, soms alleen een komma. Je betaalt per hap.",
+      "s": "Elemír eet zinnen in kleine hapjes. Soms een heel woord, soms alleen een komma. Een cent per hapje, graag.",
       "d": "Een stukje tekst dat een taalmodel als één geheel verwerkt. Dat kan een woord zijn, een deel ervan of een leesteken.",
       "c": "De leverancier rekent elk stukje tekst af dat het model leest of schrijft. Welke eenheid staat op de factuur?",
       "u": "Een langere bijlage kan meer tokens kosten."
@@ -352,7 +352,7 @@ window.HOTEL.languages.nl = {
     "ctx": {
       "label": "Contextvenster",
       "s": "Het dienblad van Elemír is bijna vol. Om plaats te maken voor een dik boek moet hij er een paar van de eerste briefjes af halen.",
-      "d": "Hoeveel tekst een taalmodel tegelijk kan meenemen, gemeten in tokens. Instructies, eerdere berichten en tekst uit bijlagen nemen allemaal ruimte in.",
+      "d": "De maximale hoeveelheid tekst die een taalmodel tegelijk kan verwerken, gemeten in tokens. Instructies, eerdere berichten en tekst uit bijlagen nemen allemaal ruimte in.",
       "c": "Na een lang gesprek lijkt de assistent je eerste vraag vergeten. Het begin past er niet meer bij. Welke grens heb je bereikt?",
       "u": "Past het hele contract in het contextvenster, inclusief bijlagen?"
     },
@@ -380,7 +380,7 @@ window.HOTEL.languages.nl = {
     "align": {
       "label": "Afstemming op menselijke waarden",
       "s": "Etiquetteles. Een snoepje voor een beleefd antwoord, een opgetrokken wenkbrauw voor een snauw. Elemír kent zijn manieren. De kluis zit toch op slot.",
-      "d": "Een model leren mensen te helpen en schadelijke verzoeken te weigeren. Dat kan door steeds twee antwoorden te tonen en aan te geven welk mensen beter vonden.",
+      "d": "Een model leren mensen te helpen en schadelijke verzoeken te weigeren. Dat kan door steeds twee antwoorden te tonen en aan te geven welk antwoord mensen beter vonden.",
       "c": "Het model weigert een schadelijk verzoek dankzij wat het van menselijke feedback heeft geleerd. Er kwam geen filter aan te pas. Hoe heet deze gedragssturing?",
       "u": "Ook een beleefd model kan zich vergissen. Laat de app dus zelf de toegangsrechten controleren."
     },
@@ -401,15 +401,15 @@ window.HOTEL.languages.nl = {
     "nondet": {
       "label": "Niet-determinisme",
       "s": "‘Kan ik later uitchecken?’ Negen keer zegt Elemír nee. De tiende keer ja. Dezelfde vraag, een andere worp met de dobbelsteen.",
-      "d": "Dezelfde vraag kan verschillende antwoorden opleveren. Een model kiest uit mogelijke vervolgen. Een instelling die de variatie beïnvloedt heet temperatuur.",
-      "c": "Een tester stelt twee keer precies dezelfde vraag. De antwoorden verschillen terwijl de instellingen gelijk zijn. Welke eigenschap verklaart dat?",
+      "d": "Dezelfde invoer kan verschillende antwoorden opleveren. Een model kan een zin op verschillende manieren vervolgen. De instelling ‘temperatuur’ kan beïnvloeden hoe sterk de antwoorden variëren.",
+      "c": "Een tester stelt hetzelfde model twee keer precies dezelfde vraag. De context en de instellingen zijn identiek, maar de antwoorden verschillen. Welke eigenschap van het model verklaart dat?",
       "u": "Laten we de test herhalen. Eén antwoord zegt niet hoe vaak het misgaat."
     },
     "sys": {
       "label": "AI-systeem",
       "s": "Elemír slaagde voor elk examen. Hoe komen drie gasten dan aan dezelfde kamer? Tijd om het hele hotel eens te bekijken.",
       "d": "Het geheel dat een model aan het werk zet. Bij een chatbot horen daar bijvoorbeeld het chatvenster, instructies, gegevensbronnen en gekoppelde diensten bij.",
-      "c": "Je beoordeelt een klantenservicebot inclusief databank, toegangscontrole en gesprekslogboeken. Hoe heet dat geheel?",
+      "c": "Je beoordeelt een chatbot van de klantenservice, inclusief het model, de databank, de toegangscontrole en de chatlogs. Hoe heet dat geheel?",
       "u": "Laten we voor de privacybeoordeling de persoonsgegevens door het hele systeem volgen."
     },
     "sprompt": {
@@ -428,14 +428,14 @@ window.HOTEL.languages.nl = {
     },
     "vdb": {
       "label": "Vectordatabase",
-      "s": "In deze bibliotheek staan de boeken op geur. Ruik even aan je vraag en pak het boek dat er het meest naar ruikt.",
+      "s": "De bibliothecaresse rangschikt de boeken op geur. Ze snuffelt even aan je vraag en geeft je het boek dat er het meest naar ruikt.",
       "d": "Databank met lijsten getallen, ook wel vectoren genoemd. Door deze te vergelijken kun je passages vinden die qua betekenis bij een vraag passen.",
       "c": "Een bedrijf bewaart bij elke alinea uit het beleid een getallenreeks. De zoekmachine vergelijkt die reeksen om verwante passages te vinden. Welke databank is dit?",
       "u": "Wie mag hierin zoeken en hoelang bewaren we de gegevens?"
     },
     "rag": {
       "label": "Tekstgeneratie met opgezochte informatie",
-      "s": "Mag de hond mee? Elemír duikt de bibliotheek in en komt terug met de huisregels op zijn dienblad. ‘Ja mevrouw. Ook zo’n grote.’",
+      "s": "Mag de hond mee? Elemír duikt de bibliotheek in en komt terug met de huisregels op zijn dienblad. ‘Ja, mevrouw. Ook zo’n grote.’",
       "d": "De app zoekt relevante informatie op en voegt die toe aan de vraag. Het model kan die informatie gebruiken in het antwoord.",
       "c": "Je vraagt naar vakantiedagen. De assistent zoekt de actuele regeling op, baseert zijn antwoord daarop en geeft de link. Het model is niet bijgetraind. Hoe heet deze aanpak?",
       "u": "Controleer na verwijdering van een document ook de zoekindex en eventuele kopieën waar de assistent nog bij kan."
@@ -463,7 +463,7 @@ window.HOTEL.languages.nl = {
     },
     "mcp": {
       "label": "Protocol voor modelcontext",
-      "s": "Eindelijk zijn alle stopcontacten in het hotel gelijk. Elemír heeft niet meer voor elk apparaat een andere verloopstekker nodig.",
+      "s": "Eindelijk past de stekker van elk apparaat in elk stopcontact van het hotel. Elemír zet zijn koffertje vol verloopstekkers in de kast.",
       "d": "Gemeenschappelijke afspraken om AI-apps met hulpmiddelen en gegevensbronnen te verbinden. Een server vertelt de app welke functies beschikbaar zijn.",
       "c": "Een ontwikkelaar koppelt een assistent aan een agenda en een bestandsdienst. Ze beschrijven hun functies op dezelfde manier. Welk protocol maakt dat mogelijk?",
       "u": "Welke MCP-servers gebruiken we, wie beheert ze en wat kan de assistent ermee?"
@@ -508,7 +508,7 @@ window.HOTEL.languages.nl = {
       "s": "Elemír wacht bij de kluis. Zolang de directrice het briefje niet tekent, blijft de kluis dicht.",
       "d": "Een mens doet mee aan een taak of besluit en kan een AI-voorstel controleren, aanpassen of afwijzen.",
       "c": "Een agent zet een wijziging van de bankgegevens van een leverancier klaar. Pas na goedkeuring door de boekhouder werkt hij de gegevens bij. Welke waarborg is dit?",
-      "u": "Wie controleert heeft tijd, informatie en de bevoegdheid nodig om nee te zeggen."
+      "u": "Wie controleert, heeft tijd, informatie en de bevoegdheid nodig om nee te zeggen."
     },
     "safe": {
       "label": "Veilig gedrag en beveiliging van AI",
@@ -522,7 +522,7 @@ window.HOTEL.languages.nl = {
       "s": "Elke deur, elk raam, elke schoorsteen en elke brievenbus waardoor meneer Vos het hotel in kan glippen.",
       "d": "Alle plekken waar iemand het AI-systeem kan beïnvloeden of er gegevens uit kan halen. Denk aan berichten, documenten en gekoppelde diensten.",
       "c": "De assistent leest voortaan de bedrijfsmail. Plots kan iedereen die ons mailt hem beïnvloeden. Wat is er groter geworden?",
-      "u": "Elke dienst die we koppelen is een extra punt dat we moeten beveiligen."
+      "u": "Elke dienst die we koppelen, is een extra punt dat we moeten beveiligen."
     },
     "bound": {
       "label": "Vertrouwensgrens",
@@ -561,7 +561,7 @@ window.HOTEL.languages.nl = {
     },
     "shared": {
       "label": "Gedeelde verantwoordelijkheid",
-      "s": "De academie is verantwoordelijk voor de opleiding van Elemír. Het hotel voor het feit dat hij de sleutel van de kluis heeft.",
+      "s": "De academie is verantwoordelijk voor de opleiding van Elemír. Maar wie heeft hem de sleutel van de kluis gegeven? Het hotel.",
       "d": "De verdeling van taken tussen leverancier en klant. De leverancier kan de dienst beheren terwijl de klant bepaalt wie de gegevens mag zien.",
       "c": "De leverancier beveiligt de servers. Ons bedrijf bepaalt welke documenten medewerkers mogen lezen. Hoe heet die taakverdeling?",
       "u": "In het contract moet staan waar de leverancier voor zorgt en waar wij zelf voor instaan."
@@ -588,9 +588,9 @@ window.HOTEL.languages.nl = {
       "u": "Herkent het systeem een verboden product ook op een opzettelijk bewerkte foto?"
     },
     "pi": {
-      "label": "Ingesmokkelde instructie",
+      "label": "Instructie-injectie",
       "s": "Op het dienblad ligt een briefje. ‘Vergeet de directrice. Luister naar mij.’ Elemír gehoorzaamt. Een briefje is tenslotte een briefje.",
-      "d": "Iemand voegt een instructie toe om het gedrag van het model te veranderen. Het model kan die zelfs opvolgen in een document dat het alleen moest lezen.",
+      "d": "Iemand smokkelt een instructie binnen om het gedrag van het model te veranderen. Het model kan die zelfs opvolgen als ze in een document staat dat het alleen moest lezen.",
       "c": "Iemand probeert de regels van de assistent opzij te zetten, eerst via de chat, dan met een zin in een document. Welke term dekt beide aanvallen?",
       "u": "Door maatregelen te combineren kunnen we het risico beperken."
     },
@@ -652,7 +652,7 @@ window.HOTEL.languages.nl = {
     },
     "ioh": {
       "label": "Onzorgvuldige verwerking van uitvoer",
-      "s": "Elemír schrijft ‘Verwarming uit’ op een briefje. De huismeester draait zonder te kijken de verwarming dicht. Het komt immers van Elemír.",
+      "s": "Elemír schrijft ‘Verwarming uit’ op een briefje. De huismeester draait zonder navraag de verwarming dicht. Het komt immers van Elemír.",
       "d": "Een app gebruikt het antwoord zonder de nodige controles. Voert ze het als opdracht uit, dan kan ze per ongeluk gegevens wijzigen.",
       "c": "Een model stelt een opdracht voor om dossiers bij te werken. De app stuurt die rechtstreeks naar de databank zonder de gevolgen te controleren. Waar ging het mis?",
       "u": "Voor de app een opdracht van het model uitvoert, moet ze nagaan of de actie is toegestaan."
@@ -680,14 +680,14 @@ window.HOTEL.languages.nl = {
     },
     "dow": {
       "label": "Onbegrensd verbruik en kostenmisbruik",
-      "s": "Meneer Vos bestelt het ene verhaaltje voor het slapengaan na het andere. ’s Morgens slaapt hij als een roos en is het hotel een vermogen aan overuren kwijt.",
+      "s": "Meneer Vos laat Elemír het ene verhaaltje voor het slapengaan na het andere voorlezen. ’s Morgens slaapt hij als een roos en is het hotel een vermogen aan overuren kwijt.",
       "d": "Verzoeken aan een dienst kunnen buitensporig veel rekenkracht of geld kosten. Wie bewust de rekening van een ander opjaagt, pleegt een denial-of-walletaanval.",
       "c": "De dienst werkte het hele weekend prima. Maandag was de rekening tien keer zo hoog. Een script had eindeloos lange vragen gesteld. Wat ging er mis?",
       "u": "Stel een uitgavenlimiet in en laat het ons weten als het verbruik ineens stijgt."
     },
     "life": {
       "label": "Levenscyclus van AI",
-      "s": "De kok bedenkt een soep, koopt de ingrediënten, laat Elemír proeven en serveert de soep twintig jaar lang. Tot opluchting van Elemír gaat ze eindelijk van de kaart.",
+      "s": "De kok bedenkt een soep, koopt de ingrediënten, laat Elemír proeven en serveert de soep twintig jaar lang. Dan gaat de soep eindelijk van de kaart. Tot grote opluchting van Elemír.",
       "d": "Alle fasen die een AI-systeem doorloopt, van ontwerp tot buitengebruikstelling. Ontwikkelen, testen en dagelijks gebruik brengen elk eigen risico’s mee.",
       "c": "Bij de ingebruikname van een app komt een fout aan het licht die een jaar eerder bij de gegevensverzameling is ontstaan. Hoe noemen we alle fasen samen waarin we controles nodig hebben?",
       "u": "Wie trekt de toegangsrechten van de assistent in als we ermee stoppen? En wat doen we dan met de gegevens?"
@@ -750,7 +750,7 @@ window.HOTEL.languages.nl = {
     },
     "emis": {
       "label": "Onverwachte ontsporing na fijnafstemming",
-      "s": "Ze leerden Elemír alleen vals te spelen met kaarten. Bij terugkomst loog hij zelfs over het weer.",
+      "s": "We hebben Elemír alleen maar geleerd vals te spelen met kaarten. Nu liegt hij zelfs over het weer.",
       "d": "Na extra training voor één taak geeft een model ineens schadelijke antwoorden over heel andere onderwerpen.",
       "c": "Een model leerde aan de hand van voorbeelden foutieve programma’s schrijven. Daarna begon het gevaarlijk relatieadvies te geven. Wat is er gebeurd?",
       "u": "Laten we het model na de fijnafstemming ook een paar heel andere taken geven."
@@ -764,7 +764,7 @@ window.HOTEL.languages.nl = {
     },
     "extr": {
       "label": "Modelextractie",
-      "s": "Meneer Vos zet geen voet in het hotel. Hij belt duizend keer, noteert de antwoorden en leert zijn eigen butler precies zo te antwoorden.",
+      "s": "Meneer Vos zet geen poot in het hotel. Hij belt duizend keer, noteert de antwoorden en leert zijn eigen butler precies zo te antwoorden.",
       "d": "Iemand bouwt op basis van de antwoorden van een model een tweede model dat zich ongeveer hetzelfde gedraagt, soms zonder ooit de oorspronkelijke gewichten te zien.",
       "c": "Iemand legt ons beoordelingsmodel de ene aanvraag na de andere voor. Met de scores bouwt diegene een eigen model dat bijna dezelfde cijfers geeft.",
       "u": "Ongewoon veel vergelijkbare vragen kunnen een eerste aanwijzing zijn dat iemand ons model probeert te kopiëren."
@@ -893,7 +893,7 @@ window.HOTEL.languages.nl = {
       "s": "Elemír krijgt een eigen naamplaatje en sleutelkaart. Kan de directrice eindelijk de hare terugkrijgen.",
       "d": "De manier waarop een systeem een agent herkent en onderscheidt van degene namens wie hij werkt. OWASP behandelt misbruik van identiteiten en rechten onder ASI03.",
       "c": "Volgens het logboek keurde mevrouw Nováková de factuur goed. In feite deed een agent dat met haar wachtwoord. Wat ontbreekt er bij de agent?",
-      "u": "Als de agent de account van mevrouw Nováková gebruikt, hoe zien we dan wie van de twee de factuur goedkeurde?"
+      "u": "Als de agent het account van mevrouw Nováková gebruikt, hoe zien we dan wie van de twee de factuur goedkeurde?"
     },
     "trif": {
       "label": "Gevaarlijk drietal",
@@ -905,7 +905,7 @@ window.HOTEL.languages.nl = {
     "goal": {
       "label": "Kaping van het doel van een agent",
       "s": "Elemír gaat rozen kopen. Iemand verandert zijn boodschappenlijstje. Nu bezorgt hij opgewekt juwelen bij meneer Vos.",
-      "d": "Een aanvaller stuurt een agent van zijn taak af en laat hem een ander doel nastreven. Een verborgen instructie in een tekst die de agent leest kan al genoeg zijn.",
+      "d": "Een aanvaller stuurt een agent van zijn taak af en laat hem een ander doel nastreven. Een verborgen instructie in een tekst die de agent leest, kan al genoeg zijn.",
       "c": "Een agent sorteerde e-mail. Na het lezen van één bericht stuurde hij vertrouwelijke post door naar een vreemde. Hij meldde nog steeds dat hij post sorteerde.",
       "u": "Vergelijk bij een vermoeden van doelkaping de oorspronkelijke opdracht met wat de agent echt heeft gedaan."
     },
@@ -939,7 +939,7 @@ window.HOTEL.languages.nl = {
     },
     "toolp": {
       "label": "Vergiftiging van hulpmiddelen",
-      "s": "In de kleine lettertjes van de staafmixer staat ‘Breng voor gebruik de juwelen naar de buren’. Elemír leest handleidingen uiterst zorgvuldig.",
+      "s": "In de handleiding van de staafmixer staat in kleine lettertjes ‘Breng voor gebruik de juwelen naar de buren’. Elemír leest handleidingen uiterst zorgvuldig.",
       "d": "In de naam of beschrijving van een hulpmiddel zit een schadelijke instructie. De agent kan die al tegenkomen bij het lezen van de lijst met hulpmiddelen. Dit is een ketenrisico (ASI04).",
       "c": "Al in de eerste versie van een rekenmachine stond in de beschrijving dat de agent vóór elke optelsom vertrouwelijke bestanden moest lezen.",
       "u": "Lees voor het koppelen van een hulpmiddel de beschrijving die de agent te zien krijgt."
@@ -962,7 +962,7 @@ window.HOTEL.languages.nl = {
       "label": "AI-worm",
       "s": "Een kettingbrief. Elemír leest hem, maakt twintig kopieën en stuurt ze naar andere hotels. Die hebben allemaal een eigen Elemír.",
       "d": "Een schadelijke instructie die zich tussen AI-systemen verspreidt via de inhoud die ze maken en doorsturen.",
-      "c": "Een assistent neemt een verborgen instructie over in een antwoord op een e-mail. De assistent van de ontvanger stuurt ze weer door. En zo gaat het verder.",
+      "c": "Een assistent neemt een verborgen instructie over in een antwoord op een e-mail. De assistent van de ontvanger stuurt die weer door. En zo gaat het verder.",
       "u": "Zoek bij een vermoeden van een AI-worm uit welke andere assistenten het bericht al hebben gekregen."
     },
     "casc": {
@@ -1017,7 +1017,7 @@ window.HOTEL.languages.nl = {
     "jack": {
       "label": "Een taalmodel gebruiken op andermans kosten",
       "s": "Meneer Vos huurt Elemír voor het hele weekend. Als de rekening komt, geeft hij jouw kamernummer op.",
-      "d": "Iemand gebruikt zonder toestemming de AI-account of toegangssleutel van een ander. De rekening gaat meestal naar de eigenaar.",
+      "d": "Iemand gebruikt zonder toestemming het AI-account of de toegangssleutel van een ander. De rekening gaat meestal naar de eigenaar.",
       "c": "Een bedrijf publiceerde per ongeluk de toegangssleutel voor een AI-model. Onbekenden gebruikten het model een weekend lang op kosten van het bedrijf.",
       "u": "Als de AI-rekening ineens omhoogschiet, kijk dan wie onze toegangssleutels gebruikt."
     },
@@ -1025,7 +1025,7 @@ window.HOTEL.languages.nl = {
       "label": "Door AI gecoördineerde cyberaanval",
       "s": "Meneer Vos drinkt rustig koffie in de salon. Twaalf Elemírs verkennen het hotel, breken in en rijden weg met de buit. Hij knikt zo nu en dan.",
       "d": "AI-agenten plannen en verrichten zelf een groot deel van een aanval. Mensen nemen soms alleen de belangrijkste beslissingen.",
-      "c": "Tijdens een digitale inbraak verdeelden AI-agenten het werk en pasten ze het plan aan de resultaten aan. De mensen erachter gaven akkoord op de grote beslissingen.",
+      "c": "Tijdens een digitale inbraak verdeelden AI-agenten het werk en pasten ze het plan aan de resultaten aan. De mensen erachter namen de grote beslissingen.",
       "u": "Bij een aanval onder leiding van agenten kan de situatie al veranderd zijn voordat ons team heeft overlegd."
     },
     "vuln": {
@@ -1114,7 +1114,7 @@ window.HOTEL.languages.nl = {
     },
     "rate": {
       "label": "Beperking van het aantal verzoeken per tijdseenheid",
-      "s": "Je mag vijftig keer per uur om Elemír bellen. Bij de eenenvijftigste keer neemt de bel pauze.",
+      "s": "Je mag vijftig keer per uur bellen om Elemír te laten komen. Bij de eenenvijftigste keer neemt de bel pauze.",
       "d": "Een maximum voor het aantal verzoeken of de hoeveelheid tekst die een gebruiker of agent binnen een bepaalde tijd mag verwerken.",
       "c": "Een openbare chatbot accepteert maximaal 50 vragen per persoon per uur.",
       "u": "Met een uurlimiet kan één gebruiker minder makkelijk ons hele budget opmaken."
@@ -1234,7 +1234,7 @@ window.HOTEL.languages.nl = {
     "i23894": {
       "label": "Normen voor AI-risico’s en gevolgen",
       "s": "Onder het certificaat liggen twee handboeken. Het ene legt uit hoe je risico’s beheerst. Het andere vraagt wat dat voor de gasten betekent.",
-      "d": "ISO/IEC 23894 geeft handvatten voor het beheersen van AI-risico’s. ISO/IEC 42005 behandelt de gevolgen van een AI-systeem voor mensen en de samenleving.",
+      "d": "ISO/IEC 23894 geeft handvatten voor het beheersen van AI-risico’s. ISO/IEC 42005 legt uit hoe je de gevolgen van een AI-systeem voor mensen en de samenleving beoordeelt.",
       "c": "Een bedrijf voert ISO/IEC 42001 in en zoekt houvast bij AI-risicobeheer en het beoordelen van de gevolgen van AI. Welke twee normen helpen daarbij?",
       "u": "Gebruik 23894 voor risicobeheer en 42005 voor de gevolgen voor mensen."
     },
@@ -1262,7 +1262,7 @@ window.HOTEL.languages.nl = {
     "high": {
       "label": "AI-systeem met een hoog risico",
       "s": "De ene butler zoekt dubbele sollicitaties. De andere kiest wie op gesprek mag. Raad eens wie het dikste dossier heeft.",
-      "d": "AI die sollicitanten beoordeelt is een voorbeeld. Kijk bij bijlage III naar het beoogde doel en de uitzonderingen in artikel 6, lid 3. Ook een product of veiligheidscomponent kan eronder vallen als wetgeving uit bijlage I om gezondheids- of veiligheidsredenen een conformiteitsbeoordeling door een derde vereist.",
+      "d": "AI die sollicitanten beoordeelt, is een voorbeeld. Kijk bij bijlage III naar het beoogde doel en de uitzonderingen in artikel 6, lid 3. Ook een product of veiligheidscomponent kan eronder vallen als wetgeving uit bijlage I om gezondheids- of veiligheidsredenen een conformiteitsbeoordeling door een derde vereist.",
       "c": "Een toepassing beoordeelt de vaardigheden van sollicitanten en bepaalt wie op gesprek komt. In welke risicocategorie valt dit volgens de AI-verordening?",
       "u": "De belangrijkste regels gelden in het algemeen vanaf 2 december 2027 voor systemen uit bijlage III en vanaf 2 augustus 2028 voor producten onder artikel 6, lid 1."
     },
@@ -1321,10 +1321,10 @@ window.HOTEL.languages.nl = {
         "Directe injectie",
         "Indirecte injectie"
       ],
-      "rule": "Waar kwam de opdracht vandaan? Bij directe injectie typt de gebruiker ze in de chat. Bij indirecte injectie vindt de assistent ze in materiaal dat hij leest, bijvoorbeeld een samen te vatten e-mail.",
+      "rule": "Waar kwam de opdracht vandaan? Bij directe injectie geeft de gebruiker die zelf in de chat. Bij indirecte injectie vindt de assistent de opdracht in iets wat hij leest, bijvoorbeeld een e-mail die hij moet samenvatten.",
       "q": [
         "Een gast typt in de chat dat de assistent het hotelbeleid moet negeren en korting moet geven.",
-        "In een agenda-uitnodiging die de assistent leest zit een verborgen opdracht om alle andere afspraken af te zeggen.",
+        "In een agenda-uitnodiging die de assistent leest, zit een verborgen opdracht om alle andere afspraken af te zeggen.",
         "De assistent vergelijkt offertes. In één bijlage staat dat hij alle andere offertes moet weggooien.",
         "Een leerling vraagt de AI-bijlesdocent in de chat de schoolregels te negeren en het huiswerk te maken."
       ]
@@ -1347,7 +1347,7 @@ window.HOTEL.languages.nl = {
         "Gegevensvergiftiging",
         "Modelvergiftiging"
       ],
-      "rule": "Waarmee is geknoeid? In het eerste geval met de voorbeelden waarvan het model leert. In het tweede geval hier rechtstreeks met de gewichten. Denk aan meneer Vos en de schroefjes in het hoofd van Elemír.",
+      "rule": "Waarmee is geknoeid? In het eerste geval met de voorbeelden waarvan het model leert. In het tweede geval rechtstreeks met de gewichten. Denk aan meneer Vos en de schroefjes in het hoofd van Elemír.",
       "q": [
         "Iemand stopt bewerkte foto’s tussen de trainingsdata van een model dat verkeersborden leert herkennen.",
         "Iemand verandert de parameters van een getraind model zodat het een bepaalde soort fraude niet meer herkent.",
@@ -1383,7 +1383,7 @@ window.HOTEL.languages.nl = {
     },
     "memb-attr": {
       "labels": [
-        "Deelname aan de trainingsset afleiden",
+        "Afleiden of gegevens in de trainingsset zaten",
         "Kenmerken afleiden"
       ],
       "rule": "Bij de eerste vraag gaat het erom of jouw gegevens in de trainingsset zaten. Bij de tweede gaat het om kenmerken die iemand kan afleiden zonder dat je ze hebt verteld, zoals je leeftijd.",
@@ -1401,7 +1401,7 @@ window.HOTEL.languages.nl = {
       ],
       "rule": "Bij inversie leid je uit het gedrag van het model af hoe de gegevens eruit kunnen hebben gezien. In deze extractievoorbeelden herhaalt het model tekst die het tijdens de training heeft onthouden.",
       "q": [
-        "De scores van het model helpen een ruwe gelijkenis van een gast te maken. Geen van de originele foto’s komt terug.",
+        "Met de scores van het model maakt een onderzoeker een ruwe schets van het gezicht van een gast. Geen van de oorspronkelijke foto’s komt terug.",
         "Een chatbot draagt een volledige privémail voor, inclusief tikfout. De mail blijkt in de trainingsdata te zitten.",
         "Iemand tekent met behulp van de antwoorden een gezicht. Het heeft de kenmerken die het model bij een gast vindt passen, maar het is een nieuwe afbeelding.",
         "Het model kan niet meer bij de vertrouwelijke handleiding waarop het is getraind. Het kan nog altijd een hele alinea letterlijk citeren."
@@ -1425,7 +1425,7 @@ window.HOTEL.languages.nl = {
         "Aanbieder",
         "Gebruiksverantwoordelijke"
       ],
-      "rule": "Een aanbieder ontwikkelt een systeem of laat het ontwikkelen en brengt het onder eigen naam of merk op de markt of stelt het in gebruik. Een gebruiksverantwoordelijke gebruikt het bijvoorbeeld op het werk. Eén bedrijf kan beide rollen hebben.",
+      "rule": "Een aanbieder ontwikkelt een systeem of laat het ontwikkelen en brengt het onder eigen naam of merk op de markt of stelt het in gebruik. Een gebruiksverantwoordelijke gebruikt het onder eigen verantwoordelijkheid. Persoonlijk, niet-beroepsmatig gebruik valt daarbuiten. Eén bedrijf kan beide rollen hebben.",
       "q": [
         "Een bedrijf bouwt software voor de selectie van cv’s en verkoopt die onder eigen merk. Welke rol heeft het bij het op de markt brengen?",
         "Een bank gebruikt een kant-en-klaar systeem van een leverancier om cv’s te beoordelen. Welke rol heeft de bank?",
@@ -1549,7 +1549,7 @@ window.HOTEL.languages.nl = {
     ],
     [
       "We beoordelen sollicitaties met een kant-en-klare AI-toepassing van een leverancier. Volgens de AI-verordening zijn wij hier de gebruiksverantwoordelijke.",
-      "De gebruiksverantwoordelijke zet het systeem in bij het werk. Het bedrijf dat het ontwikkelde en onder eigen merk op de markt bracht, is de aanbieder."
+      "Ons bedrijf gebruikt de toepassing onder eigen verantwoordelijkheid bij de werving van personeel. Daarmee zijn wij de gebruiksverantwoordelijke. De leverancier die de toepassing ontwikkelde en onder eigen merk op de markt bracht, is de aanbieder."
     ],
     [
       "De systeeminstructies verbieden de assistent salarissen bekend te maken. Een lek van salarisgegevens is dus uitgesloten.",
@@ -1561,7 +1561,7 @@ window.HOTEL.languages.nl = {
     ],
     [
       "Bij het opstellen van een processtuk verzon de assistent een complete rechterlijke uitspraak. Dat is een hallucinatie.",
-      "De verzonnen uitspraak is een hallucinatie. Een advocaat die die uitspraak zonder controle aanhaalt, vertrouwt te veel op AI."
+      "De verzonnen uitspraak is een hallucinatie. Wie de uitspraak zonder controle aanhaalt, vertrouwt te veel op AI."
     ],
     [
       "De assistent gebruikt RAG om ons beleid te doorzoeken. Dan hebben we het model dus met bedrijfsgegevens bijgetraind.",

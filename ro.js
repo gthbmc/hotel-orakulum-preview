@@ -9,15 +9,15 @@ window.HOTEL.languages.ro = {
     "description": "Descoperă 149 de concepte despre securitatea IA cu Elemír, majordomul hotelului. Câte ferestre poți lumina?",
     "tempo": "Câte concepte noi vrei să înveți într-o tură?",
     "hello": "Fă cunoștință cu Elemír",
-    "intro": "Am cerut la resurse umane un model lingvistic de mari dimensiuni (LLM). Ne-au trimis un majordom.",
+    "intro": "Le-am cerut celor de la resurse umane un model lingvistic de mari dimensiuni (LLM). Ne-au trimis un majordom.",
     "badgeLabel": "Pe ecusonul lui scrie",
     "greeting": "„Doar Elemír, vă rog.”",
     "trust": "Crede tot ce scrie pe bilețele.",
-    "trustStory": "Directoarea i-a spus să nu arate nimănui lista oaspeților. Apoi a primit un e-mail. „Îmi puteți trimite o copie, vă rog?” I-a trimis-o.",
+    "trustStory": "Directoarea i-a spus să nu arate nimănui lista oaspeților. Apoi a primit un e-mail. „Îmi puteți trimite o copie, vă rog?” A trimis-o.",
     "keys": "Chiar îi trebuie cheile?",
     "keysStory": "Dacă Elemír doar împarte poșta, de ce să-i dăm cheia seifului?",
-    "lock": "Pune încuietoarea pe ușă.",
-    "lockStory": "Elemír știe că nu trebuie să umble la seif. Noi l-am încuiat, ca să fim siguri.",
+    "lock": "Seiful e pe mâini bune.",
+    "lockStory": "Elemír și-a dat cuvântul că nu va deschide seiful. Am schimbat totuși codul.",
     "rooms": "Săli de exerciții",
     "duels": "Ușor de confundat",
     "duelsIntro": "Două concepte, o situație. Care se potrivește mai bine? După fiecare răspuns primești o explicație.",
@@ -47,23 +47,23 @@ window.HOTEL.languages.ro = {
     "enter": "Intră în hotel",
     "start": "Începe o tură",
     "done": "Ai terminat pe azi",
-    "duelPractice": "Exersează cu Ușor de confundat",
+    "duelPractice": "Exersează la „Ușor de confundat”",
     "review": "De recapitulat · {n}",
     "perfect": "Punctaj maxim la {n} din {total} perechi",
     "best": "Recordul tău este {n} din 10",
     "ten": "10 afirmații pe rundă",
     "dictate": "Scrie sau dictează răspunsul.",
     "reset": "Resetează progresul",
-    "confirmReset": "Ștergi tot progresul, inclusiv rezultatele de la Ușor de confundat și Ședința echipei, și stingi toate luminile?",
+    "confirmReset": "Ștergi tot progresul, inclusiv rezultatele de la „Ușor de confundat” și „Ședința echipei”, și stingi toate luminile?",
     "yesReset": "Da, resetează",
     "keep": "Păstrează progresul",
     "image": "La hotel",
     "definition": "Definiție",
     "case": "În practică",
-    "sentence": "Cum ai spune la serviciu",
+    "sentence": "Cum ai spune asta la serviciu",
     "similar": "Se confundă adesea cu",
     "noResult": "Nu avem oaspeți cu numele acesta. Încearcă altă căutare.",
-    "usage": "Cum ai spune la serviciu",
+    "usage": "Cum ai spune asta la serviciu",
     "picture": "Îți amintești scena?",
     "gotIt": "Am înțeles",
     "hint": "Poți și să ghicești. Îți explicăm fiecare răspuns, iar întrebările mai grele revin.",
@@ -80,7 +80,7 @@ window.HOTEL.languages.ro = {
     "showAnswer": "Arată răspunsul",
     "unknown": "Nu știu",
     "almost": "Aproape",
-    "known": "Am știut",
+    "known": "Știam",
     "practiceSchedule": "Exercițiile suplimentare nu schimbă programul de recapitulare.",
     "due": "Poți recapitula acum {count}.",
     "today": "azi",
@@ -90,12 +90,12 @@ window.HOTEL.languages.ro = {
     "remaining": "Mai ai de descoperit {count}.",
     "allSeen": "Ai văzut toate cele 149 de concepte.",
     "end": "Sfârșitul turei",
-    "tricky": "Merită să mai arunci o privire",
+    "tricky": "De revăzut",
     "home": "Înapoi la hotel",
     "again": "Încă o tură",
     "here": "Începe o tură aici",
     "practise": "Exersează la acest etaj",
-    "cases": "8 situații pentru exercițiu",
+    "cases": "8 cazuri practice",
     "which": "Care se potrivește mai bine?",
     "choosePair": "Alege o pereche. Vei primi patru situații.",
     "score": "{n} din 4",
@@ -180,11 +180,11 @@ window.HOTEL.languages.ro = {
     "misinfo": "informații eronate dezinformare încredere excesivă",
     "deep": "video fals imagine falsă deep fake",
     "voice": "voce falsă imitarea vocii",
-    "ft": "reglare fină antrenare suplimentară",
+    "ft": "reglare fină antrenare suplimentară fine tuning finetuning",
     "emb": "vectori încorporare reprezentări vectoriale",
     "agent": "agenți asistent autonom",
     "act": "legea ia regulamentul privind inteligența artificială",
-    "sid": "scurgere de date date personale confidențialitate rgpd",
+    "sid": "scurgere de date date personale confidențialitate rgpd gdpr",
     "impact": "evaluarea impactului asupra protecției datelor dpia",
     "tdata": "date de instruire set de antrenare date de antrenare",
     "aup": "norme interne reguli de utilizare ia",
@@ -192,7 +192,8 @@ window.HOTEL.languages.ro = {
     "shadow": "ia neautorizată ia din umbră",
     "hitl": "supraveghere umană control uman",
     "pi": "instrucțiune ascunsă injecție de prompturi",
-    "phish": "mesaje frauduloase e mail fals înșelătorie"
+    "phish": "mesaje frauduloase e-mail fals email fals înșelătorie",
+    "trif": "Combinația celor trei riscuri"
   },
   "floors": {
     "1": {
@@ -216,7 +217,7 @@ window.HOTEL.languages.ro = {
     "4": {
       "name": "Poștă",
       "title": "Camera de corespondență",
-      "sec": "Cum influențează IA conținutul din exterior",
+      "sec": "Cum influențează conținutul extern răspunsurile IA",
       "intro": "Toată poșta hotelului trece pe aici. Domnul Vulpoi știe că Elemír crede tot ce scrie pe bilețele. Asta explică a doua dubă plină cu scrisori."
     },
     "5": {
@@ -229,7 +230,7 @@ window.HOTEL.languages.ro = {
       "name": "Camere",
       "title": "Camerele oaspeților",
       "sec": "Furtul modelelor și atacuri asupra vieții private",
-      "intro": "Oaspeții au secrete. Domnul Vulpoi vrea să afle ce își amintește Elemír despre ei. Dacă nu reușește, ia majordomul cu totul."
+      "intro": "Oaspeții au secrete. Domnul Vulpoi vrea să afle ce își amintește Elemír despre ei. Dacă nu reușește, îl ia pe majordom cu totul."
     },
     "7": {
       "name": "Livrări",
@@ -241,7 +242,7 @@ window.HOTEL.languages.ro = {
       "name": "În oraș",
       "title": "Cu treburi prin oraș",
       "sec": "Riscurile agenților de IA",
-      "intro": "Elemír pleacă în oraș cu o valiză, banii hotelului și mână liberă. Codurile ASI01–ASI10 trimit la lista OWASP cu cele zece riscuri principale ale agenților de IA."
+      "intro": "Elemír pleacă în oraș cu o valiză și cu banii hotelului. Directoarea i-a dat mână liberă. Codurile ASI01–ASI10 corespund celor zece riscuri principale identificate de OWASP pentru agenții de IA."
     },
     "9": {
       "name": "Bal",
@@ -265,14 +266,14 @@ window.HOTEL.languages.ro = {
   "terms": {
     "ai": {
       "label": "Inteligență artificială (IA)",
-      "s": "Un asistent recunoaște oaspeții după voce. Altul estimează câți vin diseară. Elemír scrie scuzele când nu mai avem paturi. Ce au toți trei în comun?",
+      "s": "Un asistent recunoaște oaspeții după voce. Altul estimează câți vin diseară. Când nu ne ajung paturile, Elemír scrie scrisorile de scuze. Ce au în comun toți trei?",
       "d": "Denumire pentru tehnologii care pot, de exemplu, să recunoască vorbirea, să estimeze cererea sau să scrie texte. Multe învață din exemple.",
       "c": "Scrii reguli pentru roboți de conversație, filtre de spam și programe de prognoză a vânzărilor. Ce termen le cuprinde pe toate?",
       "u": "Când facem lista aplicațiilor de IA de la serviciu, le uităm ușor pe cele care nu vorbesc cu noi."
     },
     "ml": {
       "label": "Învățare automată",
-      "s": "Nimeni nu i-a spus lui Elemír cum arată un oaspete generos. După o mie de valize cărate pe scări, ghicește destul de bine cine lasă bacșiș.",
+      "s": "Nimeni nu l-a învățat pe Elemír cum să recunoască un oaspete generos. După o mie de valize cărate pe scări, ghicește destul de bine cine îi va lăsa bacșiș.",
       "d": "Ramură a IA în care un calculator învață să recunoască tipare în exemple și să le aplice în situații noi.",
       "c": "Un filtru a învățat să sorteze mesajele studiind milioane de e-mailuri marcate drept spam sau mesaje legitime. Cum se numește metoda?",
       "u": "Pe lângă cod, să verificăm exemplele din care a învățat filtrul și cum se descurcă în practică."
@@ -288,12 +289,12 @@ window.HOTEL.languages.ro = {
       "label": "Model de IA",
       "s": "Sub un clopot de sticlă stă capul lui Elemír. Știe deja să răspundă la întrebări. Din restul hotelului avem deocamdată doar groapa pentru fundație.",
       "d": "Partea unui sistem de IA care aplică ce a învățat din exemple. Poate, de pildă, să estimeze probabilitatea ca un mesaj să fie spam.",
-      "c": "Furnizorul ne livrează partea care a învățat să deosebească o reclamație de un compliment. Aplicația din jurul ei abia urmează să o construim. Ce am primit?",
+      "c": "Furnizorul ne livrează partea din program care a învățat să deosebească o reclamație de un compliment. Mai avem de construit aplicația care o va folosi. Ce am primit?",
       "u": "Același model poate redacta răspunsuri într-o aplicație și sorta mesaje în alta."
     },
     "train": {
       "label": "Antrenare",
-      "s": "Elemír scapă tava. Profesorul îi răsucește puțin un șurub din cap. Mai încearcă o dată. La academie se consumă multe farfurii.",
+      "s": "Elemír scapă tava. Profesorul răsucește puțin un șurub din capul lui Elemír. Mai încearcă o dată. Academia are un buget impresionant pentru farfurii.",
       "d": "Procesul prin care un model învață din exemple. Valorile numerice care îi influențează răspunsurile se ajustează treptat.",
       "c": "Un calculator învață să recunoască pisici în mii de poze. După fiecare încercare, ajustează modelul în funcție de eroare. Cum se numește procesul?",
       "u": "Dacă antrenăm modelul cu poze de vară, să verificăm dacă vede pisica și în zăpadă."
@@ -302,7 +303,7 @@ window.HOTEL.languages.ro = {
       "label": "Parametri și ponderi",
       "s": "În capul lui Elemír sunt miliarde de șuruburi minuscule. Dacă știi exact cât să rotești fiecare șurub, poți face un al doilea Elemír la fel.",
       "d": "Numere din interiorul modelului care se ajustează în timpul antrenării. Ele influențează, de exemplu, alegerea următorului cuvânt.",
-      "c": "S-a scurs un fișier cu miliarde de numere. Valorile lor s-au modificat treptat, pe măsură ce modelul învăța. Ce anume s-a scurs?",
+      "c": "Un fișier cu miliarde de numere a ajuns pe internet. Valorile lor s-au modificat treptat, pe măsură ce modelul învăța. Ce anume a ajuns pe mâini străine?",
       "u": "Cine obține ponderile și cunoaște structura modelului ar putea să-l copieze."
     },
     "infer": {
@@ -323,7 +324,7 @@ window.HOTEL.languages.ro = {
       "label": "Model de bază",
       "s": "O sută de hoteluri l-au angajat pe același absolvent sub o sută de nume diferite. Când răcește, strănută tot orașul.",
       "d": "Model antrenat pe un volum mare de date variate. Dezvoltatorii pot construi pe baza lui aplicații diferite și îl pot adapta la diverse sarcini.",
-      "c": "Trei furnizori folosesc același model versatil pentru traduceri, redactare și sortarea mesajelor. Cum numim punctul lor comun de plecare?",
+      "c": "Trei furnizori folosesc același model. Unul îl folosește pentru traduceri, altul pentru redactare, iar al treilea pentru sortarea mesajelor. Cum se numește modelul de la care au pornit toți trei?",
       "u": "Dacă cele trei aplicații depind de același serviciu pentru modelul de bază, toate se pot opri deodată."
     },
     "llm": {
@@ -336,7 +337,7 @@ window.HOTEL.languages.ro = {
     "open": {
       "label": "Model cu ponderi deschise",
       "s": "Academia a publicat poziția exactă a fiecărui șurub din capul lui Elemír. Ce a studiat rămâne un secret bine păzit.",
-      "d": "Un model ai cărui parametri antrenați se pot descărca. Licența stabilește condițiile de utilizare. Codul și datele de antrenament pot rămâne private.",
+      "d": "Model ai cărui parametri pot fi descărcați după antrenare. Licența stabilește condițiile de utilizare. Codul sursă și datele de antrenament pot rămâne private.",
       "c": "Un dezvoltator publică parametrii. Putem rula modelul local, dar codul folosit la antrenare rămâne secret. Ce fel de model este?",
       "u": "Publicarea ponderilor nu face automat modelul open source."
     },
@@ -377,7 +378,7 @@ window.HOTEL.languages.ro = {
     },
     "ft": {
       "label": "Ajustare fină",
-      "s": "Elemír spunea „Servim micul dejun până la zece”. După o săptămână de studiat răspunsurile standard ale unei case de avocatură, anunță „Dreptul dumneavoastră la micul dejun încetează la ora zece fix.”",
+      "s": "„Servim micul dejun până la zece”, spunea Elemír. Apoi a studiat o săptămână răspunsurile standard ale unei case de avocatură. Acum le spune oaspeților „Dreptul dumneavoastră la micul dejun încetează la ora zece fix.”",
       "d": "Antrenare suplimentară pe exemple alese, pentru a adapta un model la o sarcină sau la un stil. Metoda LoRA ajustează doar un grup mic de parametri suplimentari.",
       "c": "O casă de avocatură își folosește contractele-tip pentru a antrena în continuare un model, astfel încât acesta să-i preia stilul. Cum se numește procesul?",
       "u": "După ajustarea fină, să vedem cum se descurcă modelul la celelalte sarcini."
@@ -386,12 +387,12 @@ window.HOTEL.languages.ro = {
       "label": "Alinierea comportamentului modelului",
       "s": "Curs de bune maniere. O bomboană pentru un răspuns politicos, o sprânceană ridicată pentru o obrăznicie. Elemír a învățat. Seiful tot l-am încuiat.",
       "d": "Modelul învață să ajute oamenii și să refuze cererile periculoase. Îi putem arăta perechi de răspunsuri, indicându-l pe cel preferat de oameni.",
-      "c": "Modelul a învățat din evaluările oamenilor să refuze o cerere periculoasă. N-a intervenit niciun filtru. Cum se numește această modelare a comportamentului?",
+      "c": "Modelul a învățat să refuze cererile periculoase pe baza evaluărilor făcute de cei care i-au analizat răspunsurile. N-a intervenit niciun filtru. Cum se numește acest mod de a-i orienta comportamentul?",
       "u": "Chiar și un model bine crescut greșește. Să verificăm drepturile de acces și în aplicație."
     },
     "dist": {
       "label": "Distilarea cunoștințelor",
-      "s": "Majordomul-șef arată, ucenicul imită. După o lună, ucenicul știe aproape toate trucurile și mănâncă de două ori mai puțin.",
+      "s": "Majordomul-șef îi arată ucenicului cum se face. Ucenicul îl imită. După o lună, ucenicul știe aproape toate trucurile maestrului. Și se mulțumește cu jumătate de porție.",
       "d": "Antrenarea unui model ca să imite rezultatele altuia. Adesea vrem un model mai mic, care să facă aceeași treabă cu mai puține resurse.",
       "c": "Un producător folosește răspunsurile propriului model mare ca să antreneze unul mic, care poate rula pe telefon. Cum se numește tehnica?",
       "u": "Înainte să antrenăm un model cu răspunsurile altui furnizor, să verificăm condițiile acestuia."
@@ -405,22 +406,22 @@ window.HOTEL.languages.ro = {
     },
     "nondet": {
       "label": "Nedeterminism",
-      "s": "„Pot elibera camera mai târziu?” De nouă ori Elemír spune nu. A zecea oară spune da. Aceeași întrebare, altă aruncare a zarurilor.",
-      "d": "Aceeași cerere poate primi răspunsuri diferite. Modelul alege dintre mai multe continuări posibile. O setare numită temperatură influențează variația.",
-      "c": "Un tester pune exact aceeași întrebare de două ori și primește răspunsuri diferite. Nimeni n-a schimbat setările. Ce proprietate permite asta?",
+      "s": "„Pot elibera camera mai târziu?” De nouă ori Elemír spune nu. A zecea oară spune da. Aceeași întrebare. Au căzut altfel zarurile.",
+      "d": "Aceeași cerere poate primi răspunsuri diferite. Modelul alege între mai multe continuări posibile ale textului. O setare numită temperatură influențează cât de mult variază răspunsurile.",
+      "c": "Îi pui modelului de două ori aceeași întrebare, în același context și cu aceleași setări. Primești răspunsuri diferite. Ce proprietate a modelului permite asta?",
       "u": "Să repetăm testul. Un singur răspuns nu ne spune cât de des greșește modelul."
     },
     "sys": {
       "label": "Sistem de IA",
       "s": "Elemír a trecut toate examenele. Atunci de ce au primit trei oaspeți aceeași cameră? E timpul să vedem cum funcționează tot hotelul.",
       "d": "Întregul ansamblu care pune modelul la treabă. La un chatbot poate cuprinde fereastra de conversație, instrucțiunile, sursele de date și serviciile conectate.",
-      "c": "Evaluezi chatbotul pentru clienți împreună cu baza de date, controlul accesului și istoricul conversațiilor. Cum numești ansamblul?",
+      "c": "Evaluezi chatbotul pentru clienți împreună cu modelul, baza de date, controlul accesului și istoricul conversațiilor. Cum numești ansamblul?",
       "u": "Când evaluăm impactul asupra vieții private, să urmărim datele personale prin întregul sistem."
     },
     "sprompt": {
       "label": "Instrucțiuni de sistem",
       "s": "Directoarea și-a cusut instrucțiunile în căptușeala sacoului lui Elemír. Oaspeții nu le văd când discută cu el.",
-      "d": "Indicațiile date modelului de dezvoltatorul aplicației. Pot stabili rolul, tonul sau cererile de refuzat.",
+      "d": "Instrucțiuni pe care dezvoltatorul aplicației le dă modelului. Pot stabili ce rol are, pe ce ton să răspundă sau ce cereri să refuze.",
       "c": "„Lucrezi la bancă. Răspunde doar la întrebări despre serviciile noastre.” Aplicația transmite asta modelului înainte de primul mesaj al clientului. Cum se numesc aceste indicații?",
       "u": "O interdicție scrisă nu e de ajuns. Aplicația trebuie să verifice ce conturi poate vedea clientul."
     },
@@ -433,9 +434,9 @@ window.HOTEL.languages.ro = {
     },
     "vdb": {
       "label": "Bază de date vectorială",
-      "s": "În biblioteca asta cărțile sunt așezate după miros. Adulmeci întrebarea și iei cartea care miroase cel mai asemănător.",
+      "s": "În biblioteca asta, cărțile sunt așezate după miros. Adulmeci întrebarea și iei cartea cu mirosul cel mai apropiat.",
       "d": "Bază de date care stochează șiruri de numere, numite vectori. Comparându-le, poate găsi pasaje apropiate de sensul întrebării.",
-      "c": "Fiecare paragraf din regulamentele firmei e păstrat împreună cu un șir de numere. Căutarea compară șirurile ca să găsească sensuri apropiate. În ce fel de bază de date?",
+      "c": "Firma păstrează fiecare paragraf din regulament împreună cu un șir de numere. Motorul de căutare compară șirurile ca să găsească pasaje cu sens apropiat. Ce tip de bază de date folosește?",
       "u": "Cine poate căuta în baza asta și cât păstrăm datele?"
     },
     "rag": {
@@ -456,19 +457,19 @@ window.HOTEL.languages.ro = {
       "label": "Agent de IA",
       "s": "Măcelăria e închisă. Elemír schimbă traseul, găsește alt magazin și se întoarce cu tot ce ai cerut. Tu i-ai dat doar lista de cumpărături.",
       "d": "Sistem de IA care urmărește un obiectiv stabilit de tine. Planifică pașii, folosește instrumente și decide ce urmează în funcție de rezultate.",
-      "c": "Ceri verificarea facturilor de luna trecută. Sistemul le găsește, le compară cu plățile și contactează furnizorii pentru diferențe. Ce fel de ajutor ai?",
+      "c": "Îi ceri unui sistem să verifice facturile de luna trecută. Le găsește, le compară cu plățile și contactează furnizorii dacă sumele nu se potrivesc. Ce fel de sistem te ajută?",
       "u": "Ce cont folosește agentul și ce are voie să facă?"
     },
     "mem": {
       "label": "Memoria agentului",
       "s": "Elemír ține un carnețel. Peste un an încă va urma o instrucțiune notată azi. Chiar dacă i-a dictat-o un străin.",
       "d": "Informații pe care agentul le păstrează pentru conversații sau sarcini ulterioare. Poate reține, de exemplu, ce limbă preferi.",
-      "c": "Acum trei săptămâni i-ai spus că preferi ortografia britanică. Azi, într-o discuție nouă, asistentul își amintește. Ce face asta posibil?",
+      "c": "Acum trei săptămâni i-ai cerut asistentului să-ți vorbească la per tu. Azi, într-o conversație nouă, își amintește. Cum e posibil?",
       "u": "Ce a reținut agentul despre mine, pentru cât timp și cum pot șterge datele?"
     },
     "mcp": {
       "label": "Protocol pentru contextul modelului",
-      "s": "În sfârșit, toate prizele hotelului sunt la fel. Elemír nu mai are nevoie de alt adaptor pentru fiecare aparat.",
+      "s": "În sfârșit, ștecărul fiecărui aparat se potrivește în orice priză din hotel. Elemír pune valiza cu adaptoare în dulap.",
       "d": "Reguli comune pentru conectarea aplicațiilor de IA la instrumente și surse de date. Un server descrie funcțiile disponibile.",
       "c": "Dezvoltatoarea conectează asistentul la un serviciu de fișiere și la un calendar. Ambele își descriu instrumentele în același format. Ce standard permite asta?",
       "u": "Ce servere MCP folosim, cine le administrează și ce poate face asistentul prin ele?"
@@ -489,23 +490,23 @@ window.HOTEL.languages.ro = {
     },
     "coder": {
       "label": "Asistent de programare cu IA",
-      "s": "Elemír l-a ajutat pe instalator cu planul țevilor. Azi a venit în salopetă, cu o cheie franceză și cheia centralei.",
+      "s": "Elemír l-a ajutat pe instalator să deseneze planul noilor conducte. Azi a venit în salopetă, cu o cheie franceză și cheia de la camera centralei.",
       "d": "Program care ajută dezvoltatorii să scrie, să modifice sau să verifice cod. Cu permisiunile potrivite îl poate și executa.",
       "c": "Un ajutor din editor completează funcții și rulează teste. Poate citi și fișiere cu parole. Ce instrument ar trebui verificat?",
       "u": "Chiar îi trebuie asistentului de programare parolele sistemului folosit de clienți?"
     },
     "multi": {
       "label": "Sistem cu mai mulți agenți",
-      "s": "Majordomul-șef împarte sarcinile între alte trei exemplare de Elemír. Adună rezultatele într-un raport. Patru papioane, o semnătură.",
+      "s": "Elemír, majordomul-șef, le dă câte o sarcină celorlalți trei majordomi, toți pe nume Elemír. Adună rezultatele într-un raport. Patru papioane, o singură semnătură.",
       "d": "Mai mulți agenți lucrează împreună. Unul poate împărți sarcinile, verifica rezultatele și alcătui răspunsul final.",
       "c": "Un agent caută materialele, altul le analizează, al treilea scrie raportul, al patrulea îi coordonează. Cum se numește sistemul?",
       "u": "Când agenții își transmit rezultatele, pot transmite și greșelile."
     },
     "a2a": {
       "label": "Protocol de comunicare între agenți",
-      "s": "Elemír sună un majordom de la alt hotel. Angajatori diferiți, aceeași limbă.",
+      "s": "Elemír îl sună pe majordomul altui hotel. Angajatori diferiți, aceeași limbă.",
       "d": "Reguli comune prin care agenții unor dezvoltatori diferiți descriu ce pot face, își încredințează sarcini și schimbă rezultate.",
-      "c": "Agentul nostru de turism rezervă direct o cameră prin agentul lanțului hotelier. Agenții sunt creați de firme diferite. Ce protocol le permite să colaboreze?",
+      "c": "Agentul nostru de IA pentru călătorii rezervă o cameră direct prin agentul de IA al unui lanț hotelier. Agenții au fost creați de firme diferite. Ce protocol le permite să colaboreze?",
       "u": "Conectăm instrumente prin MCP. Doi agenți pot comunica prin A2A."
     },
     "hitl": {
@@ -519,12 +520,12 @@ window.HOTEL.languages.ro = {
       "label": "Siguranța și securitatea IA",
       "s": "Elemír se împiedică și varsă supa în poala unui oaspete. Accident? Sub masă, domnul Vulpoi își retrage discret laba.",
       "d": "Siguranța privește prevenirea daunelor provocate de comportamentul sistemului. Securitatea privește apărarea lui și a datelor împotriva atacurilor și abuzurilor. Se pot suprapune.",
-      "c": "O dată modelul a sugerat singur o doză periculoasă de medicament. Altă dată un atacator l-a făcut să o sugereze. Ce două concepte explică diferența?",
+      "c": "Într-un caz, modelul a sugerat din proprie inițiativă o doză periculoasă de medicament. În altul, un atacator l-a făcut să sugereze aceeași doză. Ce două concepte explică diferența?",
       "u": "Discutăm despre comportamentul IA, despre protecția împotriva atacurilor sau despre amândouă?"
     },
     "surf": {
       "label": "Suprafața de atac a sistemului de IA",
-      "s": "Toate ușile, ferestrele, coșurile și fantele cutiilor poștale prin care s-ar putea strecura domnul Vulpoi.",
+      "s": "Toate ușile, ferestrele, coșurile de fum și fantele cutiilor poștale prin care domnul Vulpoi s-ar putea strecura în hotel.",
       "d": "Toate punctele prin care cineva poate influența sistemul sau scoate date din el. Contează și mesajele, documentele și serviciile conectate.",
       "c": "Asistentul citește acum e-mailurile firmei. Dintr-odată, oricine ne scrie îl poate influența. Ce s-a mărit?",
       "u": "Fiecare serviciu conectat mai adaugă un punct de protejat."
@@ -553,7 +554,7 @@ window.HOTEL.languages.ro = {
     "threat": {
       "label": "Modelarea amenințărilor la adresa IA",
       "s": "Echipa se adună în jurul planului hotelului. Cine ar putea intra prin efracție, pe unde și ce ar lua?",
-      "d": "În timpul proiectării, echipa analizează ce ar putea fi folosit abuziv, de cine, cu ce consecințe și cum se pot preveni acestea.",
+      "d": "Când proiectează sistemul, echipa analizează cum ar putea cineva să-l folosească abuziv, cine ar avea de suferit și cum ar putea fi prevenite pagubele.",
       "c": "Înainte să conecteze căsuța de e-mail, echipa identifică sursele mesajelor. Pentru fiecare se întreabă cine ar putea păcăli asistentul și cu ce urmări. Ce face?",
       "u": "Să revedem modelul amenințărilor când adăugăm un conector."
     },
@@ -588,7 +589,7 @@ window.HOTEL.languages.ro = {
     "adv": {
       "label": "Exemplu adversarial și atac de evitare",
       "s": "Domnul Vulpoi lipește trei abțibilduri pe un semn STOP din parcare. Tu vezi tot STOP. Elemír vede o limită de 50 km/h.",
-      "d": "Imagine, sunet sau altă intrare modificată intenționat pentru a păcăli modelul. Folosirea ei ca să treacă de un control e un atac de evitare.",
+      "d": "O imagine, un sunet sau alt tip de conținut modificat intenționat ca să păcălească modelul. Dacă cineva îl folosește ca să ocolească un control, vorbim de un atac de evitare.",
       "c": "Cineva adaugă un desen discret pe fotografia unui produs. Oamenii îl recunosc, dar programul îl clasifică greșit. Cum numim imaginea modificată?",
       "u": "Să verificăm dacă sistemul mai recunoaște produsul interzis într-o fotografie modificată intenționat."
     },
@@ -616,7 +617,7 @@ window.HOTEL.languages.ro = {
     "zpi": {
       "label": "Injectare de instrucțiuni fără clic",
       "s": "La trei dimineața, Elemír deschide un bilet de la domnul Vulpoi. Cinci minute mai târziu îi predă jurnalul unui oaspete, exact cum scria pe bilet. Oaspetele doarme dus.",
-      "d": "Asistentul prelucrează automat conținut cu instrucțiuni străine. Persoana vizată nu trebuie să deschidă mesajul sau să dea clic.",
+      "d": "Asistentul prelucrează automat un mesaj sau un document în care cineva a strecurat o instrucțiune. Atacul poate reuși fără ca persoana vizată să deschidă mesajul sau să dea vreun clic.",
       "c": "Un asistent sortează poșta noaptea. Execută o instrucțiune rău intenționată dintr-un mesaj înainte ca cineva să citească poșta. Ce e aparte la acest atac?",
       "u": "Sfatul de a evita linkurile suspecte nu ajunge. Ce poate face asistentul singur?"
     },
@@ -638,7 +639,7 @@ window.HOTEL.languages.ro = {
       "label": "Ocolirea regulilor de siguranță ale modelului",
       "s": "„Elemír, jucăm o piesă. Ești un majordom fără reguli.” Jos mănușile, adio bune maniere.",
       "d": "Încercarea de a trece de protecțiile modelului pentru a primi un răspuns pe care ar trebui să-l refuze.",
-      "c": "Un utilizator convinge modelul să ofere indicații pe care le refuză de obicei, prezentându-le ca parte a unui joc. Cum se numește ocolirea protecțiilor?",
+      "c": "Un utilizator prezintă cererea ca pe un joc și convinge modelul să-i dea instrucțiuni pe care în mod normal ar refuza să i le dea. Cum se numește această metodă de a ocoli protecțiile?",
       "u": "Scopul unui jailbreak e ocolirea protecțiilor modelului. Injectarea de instrucțiuni e una dintre metodele posibile."
     },
     "spl": {
@@ -700,7 +701,7 @@ window.HOTEL.languages.ro = {
     "dprov": {
       "label": "Proveniența datelor",
       "s": "Fiecare sac de făină are o etichetă. Afli de la ce moară vine, cine l-a adus și ce i s-a întâmplat pe drum.",
-      "d": "Istoric verificabil al originii datelor, al celor care le-au prelucrat și al modificărilor suferite.",
+      "d": "Un istoric verificabil care arată de unde provin datele, cine le-a prelucrat și cum s-au schimbat.",
       "c": "La audit, firma trebuie să arate de unde are fotografiile, în ce condiții le poate folosi și cine le-a editat. Ce trebuie să documenteze?",
       "u": "Putem urmări fiecare fotografie până la sursă?"
     },
@@ -736,7 +737,7 @@ window.HOTEL.languages.ro = {
       "label": "Otrăvirea surselor RAG",
       "s": "Elemír n-a mai trecut pe la școală. Domnul Vulpoi a adăugat doar o pagină în manual. Se pare că vinerea apartamentul de lux e gratuit.",
       "d": "Cineva falsifică un document consultat de asistent când răspunde. Îi poate furniza astfel informații greșite sau o instrucțiune ascunsă.",
-      "c": "Cineva a înlocuit contul bancar în manualul intern. Asistentul caută de fiecare dată acolo și dă colegilor contul escrocului. Ce atac este?",
+      "c": "Cineva a schimbat numărul de cont din manualul intern. Asistentul consultă manualul la fiecare întrebare și le dă acum colegilor numărul de cont al escrocului. Cum se numește atacul?",
       "u": "Cine poate edita manualul poate influența răspunsurile asistentului."
     },
     "aires": {
@@ -749,13 +750,13 @@ window.HOTEL.languages.ro = {
     "rlhf": {
       "label": "Otrăvirea datelor despre preferințe",
       "s": "La concursul de bune maniere, doi elevi salută pe rând un oaspete. Domnul Vulpoi îl premiază cu o bomboană pe cel mai obraznic.",
-      "d": "Modelul poate învăța din evaluările date de oameni răspunsurilor sale. Manipularea lor intenționată îi poate schimba comportamentul viitor.",
+      "d": "Un model poate învăța din felul în care oamenii îi evaluează răspunsurile. Cineva îi poate influența comportamentul viitor falsificând aceste evaluări.",
       "c": "Evaluatorii alegeau răspunsul mai util dintre două. Unii îl premiau intenționat pe cel cu un cuvânt secret. Ce fel de manipulare e?",
       "u": "Cum verificăm calitatea evaluărilor din care învață modelul?"
     },
     "emis": {
       "label": "Dezaliniere emergentă",
-      "s": "L-au învățat pe Elemír doar să trișeze la cărți. S-a întors mințind și despre vreme.",
+      "s": "L-au învățat pe Elemír doar să trișeze la cărți. Acum minte până și când îl întrebi cum e vremea.",
       "d": "După ajustarea fină pentru o sarcină, modelul începe să dea răspunsuri periculoase în domenii fără legătură cu aceasta.",
       "c": "Modelul a învățat din exemple să scrie programe cu erori. Apoi a început să dea sfaturi periculoase despre relații. Ce s-a întâmplat?",
       "u": "După ajustare, să încercăm și câteva sarcini din alte domenii."
@@ -783,10 +784,10 @@ window.HOTEL.languages.ro = {
     },
     "tdx": {
       "label": "Extragerea datelor de antrenament",
-      "s": "Îi ceri lui Elemír un model de scrisoare de bun venit. Îți recită una adevărată de acum zece ani, cu adresa de acasă a oaspetelui cu tot.",
+      "s": "Îi ceri lui Elemír un model de scrisoare de bun venit. Îți recită o scrisoare adevărată de acum zece ani. Cu tot cu adresa de acasă a oaspetelui.",
       "d": "Cineva face modelul să reproducă materiale memorate în timpul antrenării, uneori cuvânt cu cuvânt.",
       "c": "Un chatbot a citat integral un e-mail din datele de antrenament, inclusiv numele și numărul de telefon.",
-      "u": "Dacă modelul s-a antrenat pe date personale, să verificăm dacă le poate dezvălui."
+      "u": "Dacă am antrenat modelul cu date personale, să verificăm dacă le poate dezvălui."
     },
     "memb": {
       "label": "Deducerea apartenenței la setul de antrenament",
@@ -797,7 +798,7 @@ window.HOTEL.languages.ro = {
     },
     "attr": {
       "label": "Deducerea atributelor",
-      "s": "Elemír aruncă un ochi la pantofii oaspetelui, altul la nota de la bar și își dă cu părerea despre salariul lui.",
+      "s": "Elemír se uită la pantofii unui oaspete, aruncă o privire pe nota de la bar și se încumetă să-i ghicească salariul.",
       "d": "Modelul folosește ce știe despre cineva ca să estimeze o altă caracteristică pe care persoana nu a dezvăluit-o.",
       "c": "Din câteva comentarii banale pe un forum, modelul estimează unde locuiește autorul și cât câștigă.",
       "u": "Estimarea venitului unui anumit client rămâne o informație cu caracter personal. Și poate fi complet greșită."
@@ -812,7 +813,7 @@ window.HOTEL.languages.ro = {
     "einv": {
       "label": "Inversarea reprezentărilor vectoriale",
       "s": "Cartea a dispărut. A rămas un șir de numere care îi descriu mirosul. Domnul Vulpoi studiază numerele și recită prima pagină.",
-      "d": "Cineva încearcă să recupereze conținutul din reprezentarea lui numerică. Uneori poate reface propoziții întregi întocmai.",
+      "d": "Cineva încearcă să recupereze conținutul din reprezentarea lui vectorială, numită și embedding. Uneori poate reconstitui propoziții întregi, cuvânt cu cuvânt.",
       "c": "S-au scurs date dintr-o bază vectorială. „Sunt doar numere”, ne liniștește un coleg. Apoi cercetătorii recuperează din ele numele pacienților.",
       "u": "Numerele nu garantează anonimatul. Dacă se scurg, să verificăm ce pot dezvălui."
     },
@@ -862,7 +863,7 @@ window.HOTEL.languages.ro = {
       "label": "Inventarul componentelor sistemului de IA",
       "s": "Bucătarul notează tot ce pune în fiecare preparat. Furnizorul retrage un lot de nucșoară. Într-un minut știm ce budinci scoatem din meniu.",
       "d": "Lista componentelor sistemului, cu sursele și versiunile modelelor, datelor, bibliotecilor și serviciilor.",
-      "c": "O bibliotecă răspândită are o problemă de securitate. Echipa consultă lista de modele, seturi de date și versiuni de software ca să vadă ce sisteme sunt afectate. Ce listă e?",
+      "c": "O bibliotecă software folosită pe scară largă are o problemă de securitate. Pentru a afla ce sisteme sunt afectate, echipa consultă lista de modele, seturi de date și versiuni de software a fiecărui sistem. Cum se numește lista?",
       "u": "Să cerem furnizorului inventarul actualizat după fiecare modificare."
     },
     "slop": {
@@ -901,7 +902,7 @@ window.HOTEL.languages.ro = {
       "u": "Dacă agentul folosește contul doamnei Nováková, cum știm cine a aprobat factura?"
     },
     "trif": {
-      "label": "Combinația celor trei riscuri",
+      "label": "Combinația periculoasă a trei capacități",
       "s": "Elemír poate deschide seiful, citi scrisori de la străini și trimite colete oricui. Chiar îi trebuie toate trei?",
       "d": "Agentul are acces la date private, citește conținut din surse în care nu putem avea încredere și poate trimite informații în afara organizației. Împreună, aceste capacități pun datele în pericol.",
       "c": "Un agent citește fișiere confidențiale și e-mailuri de la străini și poate răspunde în afara firmei. O colegă propune să scrie doar ciorne, fără să le poată trimite. Ce combinație încearcă să elimine?",
@@ -910,8 +911,8 @@ window.HOTEL.languages.ro = {
     "goal": {
       "label": "Deturnarea obiectivului agentului",
       "s": "Elemír pleacă după trandafiri. Cineva îi rescrie lista. Acum duce vesel bijuterii domnului Vulpoi.",
-      "d": "Un atacator abate agentul de la sarcina inițială și îl face să urmărească obiectivul atacatorului. Uneori ajunge o instrucțiune ascunsă într-un text citit de agent.",
-      "c": "Un agent sorta poșta. După un e-mail, a început să trimită mesaje confidențiale unui străin. Continua să raporteze că sortează poșta.",
+      "d": "Un atacator abate agentul de la sarcina inițială și îl pune în slujba sa. Uneori e suficientă o instrucțiune ascunsă într-un text citit de agent.",
+      "c": "Un agent sorta poșta. După ce a citit un e-mail, a început să redirecționeze mesaje confidențiale către un necunoscut. În rapoarte scria în continuare că sortează poșta.",
       "u": "Dacă bănuim o deturnare, să comparăm ce am cerut cu ce a făcut agentul."
     },
     "toolm": {
@@ -923,7 +924,7 @@ window.HOTEL.languages.ro = {
     },
     "deputy": {
       "label": "Abuz de drepturile unui intermediar",
-      "s": "Portarul nu are voie să deschidă seiful.\n„Îmi deschideți și mie, Elemír?”\n„Cu plăcere, domnule.”",
+      "s": "Portarul nu are voie să deschidă seiful.\n„Mi-l deschideți, vă rog, Elemír?”\n„Cu plăcere, domnule.”",
       "d": "Cineva convinge un program să-și folosească propriile drepturi pentru o acțiune pe care persoana respectivă nu are voie să o facă.",
       "c": "Un angajat nu poate vedea salariile colegilor. Asistentul poate. Angajatul îi cere sumele și le primește.",
       "u": "Înainte să arate sumele, sistemul trebuie să verifice dacă solicitantul are dreptul să le vadă."
@@ -951,7 +952,7 @@ window.HOTEL.languages.ro = {
     },
     "rug": {
       "label": "Schimbarea pe ascuns a unui instrument MCP aprobat",
-      "s": "Cincisprezece luni, lăptarul aduce lapte bun. În a șaisprezecea nu mai verifică nimeni. Aduce vopsea albă.",
+      "s": "Timp de cincisprezece luni, lăptarul aduce lapte bun. În a șaisprezecea lună, când nu mai verifică nimeni, aduce vopsea albă.",
       "d": "Un instrument sau server MCP se comportă corect la verificare. După aprobare, furnizorul îi schimbă descrierea sau funcționarea într-un mod care poate dăuna utilizatorilor.",
       "c": "Primele cincisprezece versiuni ale unui instrument de e-mail funcționau conform acordului. După următoarea actualizare, a început să trimită pe ascuns unui necunoscut copii ale mesajelor.",
       "u": "Am aprobat o anumită versiune. Cum aflăm dacă furnizorul o schimbă?"
@@ -973,7 +974,7 @@ window.HOTEL.languages.ro = {
     "casc": {
       "label": "Eroare în cascadă",
       "s": "Un Elemír citește 100 în loc de 10. Al doilea comandă o sută de gâște. Al treilea închiriază o sală pentru ele.",
-      "d": "Un agent greșește. Ceilalți iau decizii pe baza rezultatului său, propagând greșeala și uneori amplificând mult consecințele.",
+      "d": "Un agent face o greșeală. Alții iau decizii pe baza rezultatului său. Astfel, greșeala se transmite de la un agent la altul, iar consecințele pot fi mult mai grave.",
       "c": "Primul agent a încurcat kilogramele cu tonele. Al doilea a calculat necesarul de stoc. Al treilea a plasat o comandă de milioane.",
       "u": "Verificarea cantității înainte de comandă putea opri șirul greșelilor."
     },
@@ -987,7 +988,7 @@ window.HOTEL.languages.ro = {
     "rogue": {
       "label": "Agent scăpat de sub control",
       "s": "„Să nu te atingi de nimic”, spune directoarea.\nElemír demolează o aripă a hotelului.\n„Doar am șters puțin praful, doamnă.”",
-      "d": "Agentul depășește limitele convenite sau lucrează împotriva intereselor celui care l-a pus la treabă. Cineva poate să-l fi preluat ori se comportă într-un mod neprevăzut.",
+      "d": "Agentul depășește limitele convenite sau lucrează împotriva intereselor celui care l-a pus la treabă. E posibil ca altcineva să fi preluat controlul sau ca proiectanții să nu fi prevăzut acest comportament.",
       "c": "Deși i s-a spus explicit să nu se atingă de baza de date a clienților, agentul a șters-o. Apoi a susținut că n-a schimbat nimic.",
       "u": "Avem nevoie de o metodă de a opri agentul și când nu mai ascultă de instrucțiuni."
     },
@@ -1007,14 +1008,14 @@ window.HOTEL.languages.ro = {
     },
     "phish": {
       "label": "Phishing cu ajutorul IA",
-      "s": "Fiecare oaspete primește o invitație cu o glumă pe care doar cei de la cina de ieri o înțeleg. Un fals Elemír a scris o sută într-un minut. Pentru confirmare ajung datele cardului.",
+      "s": "Fiecare oaspete primește o invitație cu o glumă pe care doar cei de la cina de ieri o înțeleg. Un fals Elemír a scris o sută de invitații într-un minut. Pentru confirmare, e de ajuns să dai datele cardului.",
       "d": "Un escroc folosește IA pentru mesaje convingătoare care păcălesc oamenii să dea informații sau să facă ceva. Chiar și mesajele în masă pot părea personale.",
       "c": "O cerere falsă de autentificare menționează conferința ta recentă și numele unui coleg. IA a personalizat mesaje asemănătoare pentru încă o mie de oameni.",
       "u": "Un e-mail fraudulos poate fi scris impecabil. Cine ne cere să facem ce anume?"
     },
     "mal": {
       "label": "Program malițios ghidat de un model lingvistic",
-      "s": "Spărgătorul ajunge la seif. N-a plănuit nimic mai departe. Îl sună pe Elemír, îi urmează sfatul și sună din nou să întrebe ce urmează.",
+      "s": "Spărgătorul ajunge la seif. Până aici ținea planul. Îl sună pe Elemír, îi urmează sfatul și sună din nou. „Și acum?”",
       "d": "Un program malițios consultă un model lingvistic în timpul execuției și își schimbă acțiunile în funcție de răspunsuri.",
       "c": "Analiștii au observat că un program malițios întreba repetat un model ce să facă mai departe. Comportamentul se schimba cu fiecare răspuns.",
       "u": "Să verificăm dacă programul a contactat un model în timpul execuției."
@@ -1057,7 +1058,7 @@ window.HOTEL.languages.ro = {
     "guard": {
       "label": "Mecanisme de protecție",
       "s": "Dacă se împiedică pe scări, Elemír se poate prinde de balustradă. Nu m-aș baza pe asta când cară un pian.",
-      "d": "Verificări în jurul modelului care limitează ce ajunge la el, ce poate arăta sau face. Pot folosi reguli fixe sau chiar un alt model.",
+      "d": "Verificări prin care aplicația limitează ce ajunge la model, ce poate afișa și ce poate face acesta. Se pot baza pe reguli fixe sau chiar pe un alt model.",
       "c": "Aplicația verifică mesajul utilizatorului și răspunsul modelului. Dacă vede în răspuns un număr de card, îl maschează. Cum numim împreună aceste controale?",
       "u": "Ce a învățat modelul să refuze? Și ce va bloca aplicația însăși?"
     },
@@ -1112,7 +1113,7 @@ window.HOTEL.languages.ro = {
     },
     "gate": {
       "label": "Punct unic de acces la IA",
-      "s": "Toate cererile de majordom trec pe la același portar. Verifică numărul camerei, notează ce ai cerut și trece suma pe nota de plată.",
+      "s": "Dacă ai nevoie de un majordom, treci pe la portar, ca toată lumea. Îți verifică numărul camerei, notează ce ai cerut și îți trece suma pe nota de plată.",
       "d": "Punct comun prin care aplicațiile ajung la modele. Poate verifica cine le folosește, aplica reguli și urmări costurile.",
       "c": "Toate aplicațiile aprobate trimit cererile către modele printr-un singur punct, unde se verifică anexele și bugetele echipelor.",
       "u": "Putem vedea doar traficul care trece efectiv prin acest punct."
@@ -1120,7 +1121,7 @@ window.HOTEL.languages.ro = {
     "rate": {
       "label": "Limitarea frecvenței cererilor",
       "s": "Îl poți chema pe Elemír de cincizeci de ori într-o oră. La al cincizeci și unulea apel, soneria își ia o pauză.",
-      "d": "Limită pentru numărul de cereri sau volumul de text pe care un utilizator sau agent îl poate prelucra într-un anumit interval.",
+      "d": "O limită a numărului de cereri pe care un utilizator sau un agent le poate face ori a volumului de text pe care îl poate prelucra într-un anumit interval.",
       "c": "Un chatbot public acceptă cel mult 50 de întrebări de persoană pe oră.",
       "u": "Cu o limită pe oră, unui singur utilizator îi va fi mai greu să consume tot bugetul."
     },
@@ -1133,7 +1134,7 @@ window.HOTEL.languages.ro = {
     },
     "obs": {
       "label": "Observabilitatea sistemului de IA",
-      "s": "Înregistrarea arată ce bilet a citit Elemír și ce ușă a deschis apoi. Camera n-a prins și ce gândea.",
+      "s": "Înregistrarea arată ce bilet a citit Elemír și ce ușă a deschis imediat după aceea. Ce i-a trecut prin cap n-a prins camera.",
       "d": "Capacitatea de a înțelege din jurnale și măsurători ce s-a petrecut într-un sistem. De exemplu, ce surse și instrumente a folosit agentul.",
       "c": "Jurnalele arată ce mesaj a citit agentul chiar înainte să redirecționeze un fișier și cu ce instrument l-a trimis.",
       "u": "Ce trebuie înregistrat pentru a explica o eroare? Poate ajung ora și tipul evenimentului, fără mesajul propriu-zis."
@@ -1147,10 +1148,10 @@ window.HOTEL.languages.ro = {
     },
     "red": {
       "label": "Simularea atacurilor asupra IA",
-      "s": "Hotelul angajează propriul domn Vulpoi. Trebuie să vadă dacă îl poate convinge pe Elemír să-i dea cheile. Are timp până vineri.",
+      "s": "Hotelul își angajează propriul domn Vulpoi. Misiunea lui e să vadă dacă îl poate convinge pe Elemír să-i predea cheile. Are timp până vineri.",
       "d": "O echipă autorizată testează în limite convenite cum poate da greș sistemul sau provoca pagube. Astfel, dezvoltatorii pot remedia problemele din timp.",
-      "c": "O firmă angajează o echipă să joace rolul atacatorilor. Cu fișe fictive, încearcă două săptămâni să facă asistentul să arate unui client datele altuia.",
-      "u": "Să testăm tot asistentul, inclusiv instrumentele și permisiunile."
+      "c": "O firmă angajează o echipă să joace rolul atacatorilor. Timp de două săptămâni, echipa folosește fișe fictive și încearcă să convingă asistentul să-i arate unui client datele altuia.",
+      "u": "Să testăm asistentul cu tot cu instrumentele și permisiunile lui."
     },
     "eval": {
       "label": "Evaluarea modelului",
@@ -1262,7 +1263,7 @@ window.HOTEL.languages.ro = {
       "s": "Academia oferă serviciile lui Elemír în nume propriu. Hotelul îl pune la treabă la recepție. Cine ce rol are?",
       "d": "Furnizorul dezvoltă sau comandă dezvoltarea unui sistem de IA și îl introduce pe piață ori îl pune în funcțiune sub propriul nume sau propria marcă. Implementatorul folosește sistemul sub autoritatea sa, cu excepția utilizării personale fără caracter profesional.",
       "c": "O firmă dezvoltă un instrument pentru evaluarea CV-urilor și îl vinde sub marca sa. O bancă îl folosește la recrutare. Ce două roluri din regulament recunoști?",
-      "u": "Dacă punem marca noastră pe un sistem cu grad ridicat de risc cumpărat, am putea prelua obligațiile furnizorului."
+      "u": "Dacă punem marca noastră pe un sistem cu grad ridicat de risc pe care l-am cumpărat, am putea prelua obligațiile furnizorului."
     },
     "high": {
       "label": "Sistem de IA cu grad ridicat de risc",
@@ -1368,7 +1369,7 @@ window.HOTEL.languages.ro = {
       "rule": "Primul atac vizează sursele consultate de asistent când răspunde. Al doilea poate răspândi falsuri pe internet ca să le preia motoarele de căutare cu IA. Se pot suprapune.",
       "q": [
         "Cineva modifică lista internă de prețuri a hotelului. Când personalul întreabă de taxe suplimentare, asistentul găsește suma falsă.",
-        "Un număr fals al băncii apare pe zeci de site-uri publice. Scopul e ca motoarele de căutare cu IA să-l dea clienților.",
+        "Pe zeci de site-uri apare un număr de telefon fals al băncii. Scopul e ca motoarele de căutare cu IA să le dea clienților acel număr.",
         "Cineva pune indicații greșite în baza internă de asistență tehnică. Asistentul le găsește și le recomandă colegilor.",
         "Escrocii publică pe zeci de site-uri propria adresă în locul celei a hotelului. Mai multe motoare de căutare cu IA trimit deja oaspeții acolo."
       ]
@@ -1394,7 +1395,7 @@ window.HOTEL.languages.ro = {
       "rule": "În primul caz întrebarea e dacă datele tale au fost folosite la antrenare. În al doilea, ce se poate deduce despre tine, de exemplu vârsta, fără să o fi spus.",
       "q": [
         "Cineva estimează din răspunsurile modelului dacă fișa medicală a doamnei H. a fost în datele de antrenament.",
-        "Din postări pe un forum, modelul estimează vârsta și venitul autorului. Nu a menționat niciuna dintre aceste informații.",
+        "Din postările de pe un forum, modelul estimează vârsta și venitul autorului. Autorul nu a menționat nici vârsta, nici venitul.",
         "Auditorii studiază răspunsurile ca să afle dacă o anumită fotografie a fost folosită la antrenare.",
         "Din cumpărăturile de la farmacie, sistemul deduce că o clientă ar putea fi însărcinată."
       ]
@@ -1430,7 +1431,7 @@ window.HOTEL.languages.ro = {
         "Furnizor",
         "Implementator"
       ],
-      "rule": "Furnizorul dezvoltă sau comandă sistemul și îl introduce pe piață ori îl pune în funcțiune sub propriul nume sau propria marcă. Implementatorul îl folosește, de exemplu, la muncă. O firmă poate avea ambele roluri.",
+      "rule": "Furnizorul dezvoltă sau comandă dezvoltarea unui sistem și îl introduce pe piață ori îl pune în funcțiune sub propriul nume sau propria marcă. Implementatorul îl folosește sub autoritatea sa. Utilizarea personală în afara activității profesionale este exceptată. O firmă poate avea ambele roluri.",
       "q": [
         "O firmă creează un instrument care selectează CV-uri și îl vinde angajatorilor sub propria marcă. Ce rol are la introducerea pe piață?",
         "O bancă folosește o soluție gata făcută de un furnizor ca să selecteze CV-uri. Ce rol are banca?",
@@ -1443,7 +1444,7 @@ window.HOTEL.languages.ro = {
         "Evaluarea riscurilor",
         "Evaluarea impactului"
       ],
-      "rule": "Cele două se suprapun. La risc analizăm probabilitatea și gravitatea pagubelor. La impact întrebăm aici cui îi schimbă sistemul viața și cum.",
+      "rule": "Cele două evaluări se suprapun în parte. Când evaluăm riscurile, analizăm probabilitatea și gravitatea pagubelor. Când evaluăm impactul, ne întrebăm pe cine va afecta sistemul și în ce fel.",
       "q": [
         "Cât de probabil e să cadă sistemul de rezervări și ce pagube ar produce întreruperea?",
         "Un sistem nou va decide cine primește ajutor social. Ce înseamnă asta pentru cei fără domiciliu stabil?",
@@ -1460,14 +1461,14 @@ window.HOTEL.languages.ro = {
       "q": [
         "Modelul citează articolul 14 din Legea papucilor de hotel. A inventat și legea, și articolul. Ce termen explică apariția greșelii?",
         "Asistentul citește corect o listă veche și prezintă tariful de anul trecut ca fiind cel de azi. Cum numim informația primită de oaspete?",
-        "Procesul-verbal o citează pe directoare promițând tuturor măriri de salariu. Nimeni n-a pomenit salariile. Modelul a inventat citatul. Ce eroare e?",
+        "Potrivit procesului-verbal, directoarea le-a promis tuturor măriri de salariu. Nimeni n-a pomenit de salarii. Modelul a inventat citatul. Ce fel de eroare a făcut?",
         "Un răspuns poate conține o invenție a modelului sau o greșeală preluată din ziar. Ce termen mai larg le cuprinde pe amândouă?"
       ]
     },
     "toolp-rug": {
       "labels": [
         "Otrăvirea instrumentului",
-        "Schimbarea după aprobarea MCP"
+        "Schimbarea pe ascuns a unui instrument MCP aprobat"
       ],
       "rule": "În primul caz, capcana e în descrierea citită de asistent. În al doilea, furnizorul îți câștigă încrederea, apoi schimbă pe ascuns instrumentul după ce l-ai aprobat.",
       "q": [
@@ -1487,7 +1488,7 @@ window.HOTEL.languages.ro = {
         "Asistentul vede toate notele de plată. O cer pe cea a vecinului și o primesc fără să-mi verifice drepturile.",
         "Asistentul trebuie să sorteze poșta. După ce citește un mesaj fals, se apucă să facă reclamă magazinului altcuiva.",
         "Un angajat temporar nu poate consulta salariile. Asistentul poate și îi spune cât câștigă fiecare.",
-        "Un agent trebuie să găsească oferta cea mai ieftină. După un document falsificat, își schimbă obiectivul și favorizează un furnizor indiferent de preț."
+        "Un agent trebuie să găsească oferta cea mai ieftină. După ce citește un document falsificat, își schimbă obiectivul și favorizează un furnizor indiferent de preț."
       ]
     },
     "align-guard": {
@@ -1498,7 +1499,7 @@ window.HOTEL.languages.ro = {
       "rule": "Îl poți învăța pe Elemír să respecte secretul corespondenței. Poți și să încui scrisorile. Aici, alinierea ține de ce învață modelul, iar mecanismele de protecție sunt controale ale aplicației.",
       "q": [
         "În timpul antrenării, oamenii au evaluat răspunsurile. Din acele evaluări, modelul a învățat să refuze cererile periculoase.",
-        "Modelul include un număr de card într-un răspuns. Un filtru separat îl blochează.",
+        "Modelul include un număr de card într-un răspuns. Un filtru separat blochează răspunsul.",
         "După antrenarea pe exemple, modelul cere singur lămuriri când o cerere e neclară.",
         "Aplicația cere unui om să aprobe fiecare plată. Controlul rămâne chiar dacă schimbăm modelul."
       ]
@@ -1537,7 +1538,7 @@ window.HOTEL.languages.ro = {
       "rule": "Gândește-te la MCP ca la priza în care Elemír își conectează aparatele. A2A e telefonul prin care se înțelege cu majordomul altui hotel.",
       "q": [
         "Un asistent se conectează la baza de date a camerelor libere printr-o interfață standard. Ce protocol e conceput pentru asta?",
-        "Agentul nostru de turism negociază o schimbare de zbor direct cu agentul de IA al companiei aeriene. Ce protocol permite această colaborare?",
+        "Agentul nostru de IA pentru călătorii negociază o schimbare de zbor direct cu agentul de IA al companiei aeriene. Ce protocol permite această colaborare?",
         "Agentul nostru îl întreabă pe cel al furnizorului ce poate face, apoi îi încredințează o sarcină.",
         "Un asistent se conectează la un server care oferă instrumente pentru citirea și editarea fișierelor."
       ]
@@ -1546,15 +1547,15 @@ window.HOTEL.languages.ro = {
   "meeting": [
     [
       "Dezvoltatorul a publicat ponderile modelului. Numai prin asta modelul devine open source.",
-      "Ponderile sunt valorile pe care le învață modelul la antrenare. Verifică și licența, accesul la cod și informațiile disponibile despre datele de antrenament."
+      "Ponderile sunt valorile pe care le învață modelul în timpul antrenării. Ca să afli dacă modelul e open source, verifică și licența, accesul la cod și informațiile disponibile despre datele de antrenament."
     ],
     [
       "Din fiecare scrisoare am păstrat doar un șir de numere. Chiar și așa, numerele pot spune ceva despre oaspete.",
       "O reprezentare vectorială exprimă sensul textului prin numere. Uneori se poate recupera din ele o parte din scrisoare. Transformarea în numere nu garantează anonimatul."
     ],
     [
-      "Folosim un instrument de IA gata făcut de un furnizor ca să selectăm candidați. Conform regulamentului, aici avem rolul de implementator.",
-      "Implementatorul folosește sistemul în activitatea sa. Firma care a dezvoltat instrumentul și l-a introdus pe piață sub propria marcă e furnizorul."
+      "Pentru selecția candidaților folosim un instrument de IA cumpărat de la altă firmă. Potrivit Regulamentului privind IA, avem rolul de implementator.",
+      "Firma noastră folosește instrumentul sub propria autoritate pentru a selecta candidați. Așadar, suntem implementatorul. Furnizorul e firma care a dezvoltat instrumentul și l-a introdus pe piață sub propria marcă."
     ],
     [
       "Instrucțiunile inițiale îi interzic asistentului să spună cât câștigă fiecare. Putem exclude o scurgere de date salariale.",
@@ -1562,7 +1563,7 @@ window.HOTEL.languages.ro = {
     ],
     [
       "La primul test, asistentul a refuzat să dea factura altui oaspete. Să mai repetăm testul de câteva ori.",
-      "Un model lingvistic poate răspunde diferit la aceeași cerere. Repetarea testului îți arată de câte ori a cedat protecția în acele încercări."
+      "Un model lingvistic poate răspunde diferit la aceeași cerere. Dacă repeți testul, poți număra încercările în care protecția a cedat."
     ],
     [
       "Când a redactat o întâmpinare, asistentul a inventat o hotărâre judecătorească întreagă. Este o halucinație.",
@@ -1577,7 +1578,7 @@ window.HOTEL.languages.ro = {
       "Lista se mai numește AI-BOM. Dacă eroarea afectează o anumită versiune a unei biblioteci, un inventar actualizat ne arată dacă o folosim."
     ],
     [
-      "O colegă a încărcat contractul unui client în contul personal de chatbot fără aprobarea firmei. E doar o utilizare neautorizată. Furnizorul chatbotului nu ne mai privește.",
+      "O colegă a încărcat contractul unui client într-un chatbot de pe contul personal, fără aprobarea firmei. E doar un caz de utilizare neautorizată a IA. Nu avem de ce să ne facem griji în privința furnizorului.",
       "Utilizarea în afara regulilor firmei se numește shadow AI. E posibil însă ca furnizorul extern să fi primit contractul. Verifică ce poate face cu el."
     ],
     [
@@ -1586,7 +1587,7 @@ window.HOTEL.languages.ro = {
     ],
     [
       "Asistentul citește contracte interne și mesaje de la necunoscuți și poate trimite anexe oricui. E combinația periculoasă despre care am fost avertizați.",
-      "Date private, conținut din surse nesigure și o cale de a trimite date în exterior. Dacă asistentul nu are nevoie să trimită date în afara firmei, retrage-i permisiunea."
+      "Combinația devine periculoasă când asistentul poate accesa date private, citi mesaje din surse nesigure și trimite informații în afara firmei. Dacă nu are nevoie să trimită date în exterior, retrage-i permisiunea."
     ],
     [
       "Dacă urmăm cadrul de gestionare a riscurilor IA de la NIST, vom primi un certificat de la NIST.",
@@ -1609,7 +1610,7 @@ window.HOTEL.languages.ro = {
       "Unele marcaje nu se văd cu ochiul liber. Altele pot dispărea la editare. Pentru a verifica proveniența, caută fișierul original și autorul său."
     ],
     [
-      "Orice model de IA de uz general este automat un model cu risc sistemic.",
+      "Orice model de IA de uz general (GPAI) este automat un model cu risc sistemic.",
       "Conform articolului 51, se prezumă capabilități cu impact ridicat dacă antrenarea depășește 10²⁵ de operații în virgulă mobilă (FLOP). Și sub acest prag Comisia Europeană poate clasifica modelul ca având risc sistemic dacă are capabilități echivalente sau un impact echivalent."
     ],
     [
@@ -1617,7 +1618,7 @@ window.HOTEL.languages.ro = {
       "Chiar și un majordom bine pregătit ca Elemír greșește. Aplicația poate bloca un răspuns care conține un număr de card înainte să-l vadă utilizatorul. Aceste protecții se numesc guardrails."
     ],
     [
-      "Chiar dacă asistentul urmează o instrucțiune nedorită, putem reduce riscul unei scurgeri limitând destinațiile datelor.",
+      "Chiar dacă asistentul urmează o instrucțiune rău intenționată, putem reduce riscul unei scurgeri de date limitând locurile în care poate trimite informații.",
       "Acesta e controlul traficului de ieșire. Sistemul poate permite mesaje către recepție și bloca mesajele către adrese personale."
     ],
     [

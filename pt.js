@@ -16,15 +16,15 @@ window.HOTEL.languages.pt = {
     "trustStory": "A diretora proibiu-o de mostrar a lista dos hóspedes a quem quer que fosse. Depois chegou um e-mail. «Podia enviar-me uma cópia, por favor?» E ele enviou.",
     "keys": "Precisa mesmo das chaves?",
     "keysStory": "Se o Elemír só distribui o correio, para que lhe damos a chave do cofre?",
-    "lock": "A fechadura é na porta.",
-    "lockStory": "O Elemír sabe que não deve mexer no cofre. Pelo sim, pelo não, fechámo-lo à chave.",
+    "lock": "O cofre está em boas mãos.",
+    "lockStory": "O Elemír deu-nos a sua palavra de que não abriria o cofre. Pelo sim, pelo não, mudámos a combinação.",
     "rooms": "Salas de treino",
     "duels": "Quase iguais",
-    "duelsIntro": "Dois conceitos, uma situação. Qual se aplica melhor? Explicamos a seguir a cada resposta.",
+    "duelsIntro": "Dois conceitos, uma situação. Qual se aplica melhor? Depois de cada resposta, explicamos porquê.",
     "meeting": "Reunião de equipa",
-    "meetingIntro": "Um colega diz qualquer coisa cheio de certezas. Concordas ou está na hora de intervir?",
+    "meetingIntro": "Um colega fala com toda a certeza. Concordas com o que ele diz ou está na hora de intervir?",
     "defence": "Por palavras tuas",
-    "defenceIntro": "Explica um conceito por palavras tuas e compara com a resposta de exemplo. Também podes pedir a opinião do teu assistente de IA.",
+    "defenceIntro": "Explica um conceito por palavras tuas e compara a tua resposta com um exemplo. Também podes pedir a opinião do teu assistente de IA.",
     "dictionary": "Glossário",
     "search": "Pesquisar em 24 idiomas",
     "searchLabel": "Pesquisar no glossário",
@@ -66,7 +66,7 @@ window.HOTEL.languages.pt = {
     "usage": "Como dirias no trabalho",
     "picture": "Lembras-te desta cena?",
     "gotIt": "Percebi",
-    "hint": "Podes arriscar um palpite. Explicamos cada resposta e voltas a tentar as mais difíceis.",
+    "hint": "Na dúvida, arrisca um palpite. Explicamos cada resposta e voltamos a fazer-te as perguntas mais difíceis.",
     "new": "No hotel",
     "reveal": "Revelar o conceito",
     "right": "É isso mesmo.",
@@ -116,7 +116,7 @@ window.HOTEL.languages.pt = {
     "wellSpotted": "Bem visto.",
     "isTrue": "A afirmação é verdadeira.",
     "isFalse": "A afirmação é falsa.",
-    "atMeeting": "Um colega pergunta o que significa este conceito e porque é importante. O que responderias?",
+    "atMeeting": "Numa reunião, um colega pergunta-te o que significa este conceito e por que razão é importante. O que lhe dirias?",
     "privacyNote": "Inventa um exemplo. Deixa de fora dados pessoais e informações confidenciais. O hotel nunca envia a tua resposta.",
     "yourAnswer": "A tua resposta",
     "placeholder": "Duas frases e um exemplo",
@@ -175,7 +175,7 @@ window.HOTEL.languages.pt = {
     "misinfo": "informação errada desinformação confiança excessiva",
     "deep": "falsificações profundas vídeo falso imagem manipulada deep fake",
     "voice": "voz falsa imitar a voz imitação de voz",
-    "ft": "afinação afinação fina treino adicional",
+    "ft": "afinação afinação fina treino adicional fine tuning finetuning",
     "emb": "vetores incorporações representações vetoriais",
     "agent": "agentes assistente autónomo",
     "act": "lei da ia regulamento europeu da inteligência artificial regulamento da ia",
@@ -212,7 +212,7 @@ window.HOTEL.languages.pt = {
       "name": "Correio",
       "title": "A sala do correio",
       "sec": "Como os conteúdos externos influenciam a IA",
-      "intro": "Todo o correio do hotel passa por aqui. O senhor Raposo sabe que o Elemír acredita em cada bilhete que lê. Já se percebe porque veio uma segunda carrinha cheia."
+      "intro": "Todo o correio do hotel passa por aqui. O senhor Raposo sabe que o Elemír acredita em cada bilhete que lê. Já se percebe a que veio a segunda carrinha de correio."
     },
     "5": {
       "name": "Cozinha",
@@ -267,9 +267,9 @@ window.HOTEL.languages.pt = {
     },
     "ml": {
       "label": "Aprendizagem automática",
-      "s": "Ninguém ensinou o Elemír a reconhecer um hóspede generoso. Depois de carregar mil malas escada acima, já acerta em quem vai dar gorjeta.",
+      "s": "Ninguém ensinou o Elemír a reconhecer um hóspede generoso. Depois de carregar mil malas escada acima, já adivinha com bastante acerto quem lhe vai deixar gorjeta.",
       "d": "Ramo da IA em que um computador aprende a reconhecer padrões em exemplos e a aplicá-los a situações novas.",
-      "c": "Um filtro aprendeu a separar o correio legítimo do spam com milhões de mensagens já classificadas. Como se chama este método?",
+      "c": "Um filtro aprendeu a classificar novas mensagens a partir de milhões de e-mails já identificados como spam ou correio legítimo. Como se chama este método?",
       "u": "Além do código, vejamos com que exemplos o filtro aprendeu e como se sai na prática."
     },
     "tdata": {
@@ -282,13 +282,13 @@ window.HOTEL.languages.pt = {
     "model": {
       "label": "Modelo",
       "s": "Sob uma redoma de vidro está a cabeça do Elemír. Já responde a perguntas. Do hotel, por enquanto, só há o buraco das fundações.",
-      "d": "Parte do sistema de IA que aplica o que aprendeu. Pode ler um email e calcular a probabilidade de ser spam.",
+      "d": "Parte de um sistema de IA que aplica o que aprendeu com exemplos. Pode, por exemplo, ler um e-mail e calcular a probabilidade de ser spam.",
       "c": "O fornecedor entregou a parte do programa que aprendeu a distinguir uma queixa de um elogio. Ainda falta construir a aplicação à volta dela. O que recebemos?",
-      "u": "O mesmo modelo pode redigir respostas numa aplicação e classificar emails noutra."
+      "u": "O mesmo modelo pode redigir respostas numa aplicação e classificar e-mails noutra."
     },
     "train": {
       "label": "Treino",
-      "s": "O Elemír deixa cair o tabuleiro. O professor dá meia volta a um parafuso na cabeça dele. Nova tentativa. A academia gasta uma fortuna em pratos.",
+      "s": "O Elemír deixa cair o tabuleiro. O professor dá meia volta a um parafuso na cabeça do Elemír. Nova tentativa. A academia gasta uma fortuna em pratos.",
       "d": "Processo em que o modelo aprende com exemplos. Os números que influenciam as respostas vão sendo ajustados aos poucos.",
       "c": "Um computador aprende a reconhecer gatos em milhares de fotos. A cada tentativa, ajusta o modelo em função do erro. Como se chama o processo?",
       "u": "Se treinarmos o modelo com fotos de verão, convém ver se reconhece um gato na neve."
@@ -297,7 +297,7 @@ window.HOTEL.languages.pt = {
       "label": "Parâmetros e pesos",
       "s": "O Elemír tem milhares de milhões de parafusinhos na cabeça. Se souberes quantas voltas dar a cada um, podes montar outro Elemír igualzinho.",
       "d": "Números internos do modelo ajustados durante o treino. Influenciam, por exemplo, a escolha da palavra seguinte.",
-      "c": "Escapou um ficheiro com milhares de milhões de números. Os valores foram mudando à medida que o modelo aprendia. O que veio a público?",
+      "c": "Veio a público um ficheiro com milhares de milhões de números. Os valores foram mudando à medida que o modelo aprendia. O que foi divulgado?",
       "u": "Quem obtiver os pesos e souber como o modelo foi construído pode conseguir copiá-lo."
     },
     "infer": {
@@ -316,9 +316,9 @@ window.HOTEL.languages.pt = {
     },
     "fm": {
       "label": "Modelo de base",
-      "s": "Cem hotéis contratam o mesmo finalista da academia com cem nomes diferentes. Quando ele se constipa, a cidade inteira espirra.",
-      "d": "Modelo treinado com muitos dados variados. Pode servir de base a várias aplicações e ser adaptado a diferentes tarefas.",
-      "c": "Três fornecedores partem do mesmo modelo versátil. Um usa-o para traduzir, outro para escrever e o terceiro para ordenar emails. Como se chama a base comum?",
+      "s": "Cem hotéis contratam o mesmo diplomado da academia com cem nomes diferentes. Quando ele se constipa, a cidade inteira espirra.",
+      "d": "Modelo treinado com grandes quantidades de dados de vários tipos. Pode servir de base a muitas aplicações e ser adaptado a diferentes tarefas.",
+      "c": "Três fornecedores partem do mesmo modelo versátil. Um usa-o para traduzir, outro para escrever e o terceiro para classificar e-mails. Como se chama essa base comum?",
       "u": "Se as três aplicações dependerem do mesmo serviço para aceder ao modelo de base, podem falhar todas ao mesmo tempo."
     },
     "llm": {
@@ -344,7 +344,7 @@ window.HOTEL.languages.pt = {
     },
     "prompt": {
       "label": "Instrução ou pedido",
-      "s": "Escreves «Resume esta reclamação» num papel e pões o papel e a reclamação no tabuleiro do Elemír.",
+      "s": "Escreves «Resume esta reclamação» num bilhete e deixas o bilhete e a reclamação no tabuleiro do Elemír.",
       "d": "Tudo o que entregas ao modelo para trabalhar. Pode incluir uma pergunta, instruções e texto para ler.",
       "c": "Escreves «Resume este relatório em cinco pontos para a administração» e colas o relatório por baixo. Como se chama o conjunto que envias?",
       "u": "Precisamos mesmo de guardar os pedidos completos e os anexos? Podem conter dados de clientes."
@@ -380,8 +380,8 @@ window.HOTEL.languages.pt = {
     "align": {
       "label": "Alinhamento do modelo",
       "s": "Aulas de boas maneiras. Um rebuçado por cada resposta educada, um sobrolho levantado por cada grosseria. O Elemír aprendeu. O cofre continua fechado à chave.",
-      "d": "Ensinar o modelo a ajudar as pessoas e recusar pedidos nocivos. Uma técnica consiste em mostrar pares de respostas e indicar qual as pessoas preferiram.",
-      "c": "O modelo recusa um pedido perigoso porque aprendeu com avaliações de pessoas. Não interveio nenhum filtro. Como se chama esta forma de orientar o comportamento?",
+      "d": "Ensinar o modelo a ajudar as pessoas e a recusar pedidos nocivos. Uma técnica consiste em mostrar-lhe duas respostas de cada vez e indicar qual delas as pessoas preferiram.",
+      "c": "O modelo aprendeu a recusar pedidos perigosos com base nas avaliações de quem reviu as suas respostas. Não interveio nenhum filtro. Como se chama esta forma de orientar o comportamento do modelo?",
       "u": "Até um modelo bem-educado se pode enganar. A aplicação também deve verificar os acessos."
     },
     "dist": {
@@ -400,16 +400,16 @@ window.HOTEL.languages.pt = {
     },
     "nondet": {
       "label": "Não determinismo",
-      "s": "«Posso sair mais tarde?» Nove vezes o Elemír diz que não. À décima diz que sim. A pergunta é a mesma. Os dados é que rolaram de outra maneira.",
+      "s": "«Posso deixar o quarto mais tarde?» Nove vezes o Elemír diz que não. À décima diz que sim. A mesma pergunta, outra jogada de dados.",
       "d": "O mesmo pedido pode dar respostas diferentes. O modelo escolhe entre várias continuações possíveis. Um parâmetro chamado temperatura influencia a variação.",
-      "c": "Num teste, a mesma pergunta feita duas vezes dá respostas diferentes sem ninguém mexer nas definições. Que propriedade do modelo explica isto?",
+      "c": "Fazes duas vezes a mesma pergunta ao modelo, com o mesmo contexto e as mesmas definições. Recebes duas respostas diferentes. Que propriedade do modelo explica isto?",
       "u": "Vamos repetir o teste. Uma resposta não diz com que frequência o modelo se engana."
     },
     "sys": {
       "label": "Sistema de IA",
       "s": "O Elemír passou em todos os exames da academia. Então porque é que três hóspedes receberam a chave do mesmo quarto? Vamos ver como funciona o hotel inteiro.",
       "d": "Conjunto que põe o modelo a trabalhar. Num assistente de conversação pode incluir a janela de conversa, as instruções, as fontes de dados e os serviços ligados.",
-      "c": "Avalias o assistente de apoio ao cliente, a base de dados, os controlos de acesso e o histórico de conversas. Como se chama o conjunto?",
+      "c": "Avalias o assistente de apoio ao cliente, o modelo, a base de dados, os controlos de acesso e o histórico de conversas. Como se chama o conjunto?",
       "u": "Ao avaliar o impacto na privacidade, sigamos os dados pessoais por todo o sistema."
     },
     "sprompt": {
@@ -422,7 +422,7 @@ window.HOTEL.languages.pt = {
     "asst": {
       "label": "Assistente de IA",
       "s": "O Elemír está atrás do balcão. Tu perguntas, ele responde. Se ninguém lhe disser nada, dali não sai.",
-      "d": "Programa que usa IA para te ajudar, por exemplo, a esclarecer dúvidas, explicar uma passagem ou redigir um email.",
+      "d": "Programa que usa IA para te ajudar, por exemplo, a esclarecer dúvidas, explicar uma passagem ou redigir um e-mail.",
       "c": "Na página de um banco, um chatbot responde a uma pergunta sobre comissões e espera pela seguinte. Que papel desempenha?",
       "u": "O assistente pode preparar a resposta à reclamação. Quem a envia é uma colega."
     },
@@ -443,7 +443,7 @@ window.HOTEL.languages.pt = {
     "tool": {
       "label": "Ferramenta e chamada de função",
       "s": "Ontem o Elemír só podia indicar-te o quarto errado. Hoje deram-lhe uma chave. Já te pode abrir a porta errada também.",
-      "d": "Função que permite ao assistente consultar uma encomenda ou enviar um email, por exemplo. O modelo pode propor que se use a função e a aplicação executa-a.",
+      "d": "Função que permite ao assistente consultar uma encomenda ou enviar um e-mail, por exemplo. O modelo pode propor que se use a função e a aplicação executa-a.",
       "c": "Perguntas pela encomenda 4471. O assistente chama uma função que consulta o estado da encomenda. Como se chama uma função destas numa aplicação de IA?",
       "u": "Vejamos o que o assistente pode fazer com cada ferramenta e em nome de quem."
     },
@@ -463,7 +463,7 @@ window.HOTEL.languages.pt = {
     },
     "mcp": {
       "label": "Protocolo de contexto do modelo",
-      "s": "Finalmente, as tomadas do hotel são todas iguais. O Elemír já não precisa de um adaptador para cada aparelho.",
+      "s": "Finalmente, a ficha de cada aparelho cabe em qualquer tomada do hotel. O Elemír arruma a mala dos adaptadores.",
       "d": "Regras comuns para ligar aplicações de IA a ferramentas e fontes de dados. Um servidor indica à aplicação as funções que oferece.",
       "c": "Uma programadora liga o assistente ao calendário e a um serviço de ficheiros. Ambos apresentam as ferramentas no mesmo formato. Graças a que protocolo?",
       "u": "Que servidores MCP usamos, quem os gere e o que pode o assistente fazer através deles?"
@@ -491,7 +491,7 @@ window.HOTEL.languages.pt = {
     },
     "multi": {
       "label": "Sistema de vários agentes",
-      "s": "O mordomo-chefe distribui tarefas por três cópias do Elemír e reúne os resultados num relatório. Quatro laços, uma assinatura.",
+      "s": "O mordomo-chefe distribui tarefas por três cópias do Elemír e reúne os resultados num relatório. Quatro mordomos de laço, uma só assinatura.",
       "d": "Vários agentes colaboram numa tarefa. Um pode dividir o trabalho, conferir os resultados e juntá-los numa resposta.",
       "c": "Um agente procura informação, outro analisa-a, um terceiro escreve o relatório e um quarto coordena os restantes. Como se chama este conjunto?",
       "u": "Quando passam resultados de uns para os outros, os agentes também podem passar erros."
@@ -514,7 +514,7 @@ window.HOTEL.languages.pt = {
       "label": "Prevenção de danos e proteção da IA",
       "s": "O Elemír tropeça e entorna a sopa no colo de um hóspede. Um acidente? Debaixo da mesa, o senhor Raposo recolhe discretamente a pata.",
       "d": "AI safety procura evitar danos causados pelo comportamento da IA. AI security protege o sistema e os dados de ataques ou abusos. As duas podem sobrepor-se.",
-      "c": "O modelo sugeriu uma dose perigosa de um medicamento. Noutra ocasião, alguém o levou a fazê-lo de propósito. Que dois conceitos ajudam a explicar a diferença?",
+      "c": "Uma vez, o modelo sugeriu por iniciativa própria uma dose perigosa de um medicamento. Noutra ocasião, alguém o levou a fazê-lo de propósito. Que dois conceitos ajudam a explicar a diferença?",
       "u": "Estamos a discutir como a IA se comporta, como a protegemos de ataques ou as duas coisas?"
     },
     "surf": {
@@ -529,13 +529,13 @@ window.HOTEL.languages.pt = {
       "s": "Um cordão de veludo separa o átrio da entrada do pessoal. Para passar, tens de mostrar o cartão.",
       "d": "Ponto onde muda o grau de confiança nos dados ou em quem os envia. Muitas vezes exige verificar a identidade ou as permissões.",
       "c": "Num esquema, traças uma linha entre o site público e o sistema interno de pedidos de pagamento. O que delimita a linha?",
-      "u": "Um email externo não tem o peso de uma ordem aprovada pela contabilista. A aplicação tem de verificar quem pode ordenar pagamentos."
+      "u": "Um e-mail externo não tem o peso de uma ordem aprovada pela contabilista. A aplicação tem de verificar quem pode ordenar pagamentos."
     },
     "blast": {
       "label": "Alcance dos danos",
       "s": "O Elemír decide mudar os lençóis às três da manhã. Quantos hóspedes acorda com a chave de um quarto? E com a chave mestra?",
       "d": "Até onde se podem estender os danos se uma parte do sistema falhar ou for comprometida. Depende em parte dos dados e permissões disponíveis.",
-      "c": "Um assistente só lê avisos públicos. Outro tem acesso a emails, contas e pagamentos. Queremos saber o estrago que cada um poderia causar. O que comparamos?",
+      "c": "Um assistente só lê avisos públicos. Outro tem acesso a e-mails, contas e pagamentos. Queremos saber o estrago que cada um poderia causar. O que comparamos?",
       "u": "Se o agente só aceder a uma encomenda, um erro pode ficar limitado a esse cliente."
     },
     "least": {
@@ -543,7 +543,7 @@ window.HOTEL.languages.pt = {
       "s": "O Elemír vai buscar uma toalha. Basta a chave da lavandaria. O resto do molho fica na receção.",
       "d": "Dar ao sistema apenas as permissões necessárias para a tarefa, pelo tempo estritamente necessário.",
       "c": "O assistente procura uma hora livre. Deixamo-lo ver os horários ocupados, mas ocultamos os títulos das reuniões. Que princípio seguimos?",
-      "u": "Se o assistente só tem de resumir emails, para que há de os poder apagar?"
+      "u": "Se o assistente só tem de resumir e-mails, para que há de os poder apagar?"
     },
     "threat": {
       "label": "Modelação de ameaças à IA",
@@ -603,16 +603,16 @@ window.HOTEL.languages.pt = {
     },
     "ipi": {
       "label": "Injeção indireta de instruções",
-      "s": "O senhor Raposo nem põe os pés no hotel. Esconde a ordem num postal que o Elemír lê a uma hóspede.",
-      "d": "A ordem chega ao assistente através de conteúdo que tem de tratar, como um email, uma página ou um anexo de um fornecedor.",
+      "s": "O senhor Raposo nem põe uma pata no hotel. Esconde a ordem num postal que o Elemír lê a uma hóspede.",
+      "d": "A ordem chega ao assistente através de conteúdo que tem de tratar, como um e-mail, uma página na Internet ou um anexo de um fornecedor.",
       "c": "Uma colega pede um resumo de um orçamento. O fornecedor incluiu uma frase a dizer que se omitam as comissões. Por que via chegou a instrução?",
       "u": "Até um documento que o assistente encontre sozinho pode conter ordens de terceiros."
     },
     "zpi": {
       "label": "Injeção de instruções sem cliques",
-      "s": "Às três da manhã, o Elemír abre um bilhete do senhor Raposo. Cinco minutos depois, entrega-lhe o diário de um hóspede. O hóspede nem acorda.",
+      "s": "Às três da manhã, o Elemír lê um bilhete do senhor Raposo. Cinco minutos depois, entrega-lhe o diário de um hóspede, tal como o bilhete pedia. O hóspede nem acorda.",
       "d": "O assistente trata automaticamente conteúdo com uma ordem alheia. A vítima não precisa de abrir a mensagem nem clicar em nada.",
-      "c": "Todas as noites, um assistente organiza o correio. Segue uma ordem maliciosa num email antes que alguém veja a caixa de entrada. O que distingue este ataque?",
+      "c": "Todas as noites, um assistente organiza o correio. Segue uma ordem maliciosa num e-mail antes que alguém veja a caixa de entrada. O que distingue este ataque?",
       "u": "Dizer «não cliques em ligações suspeitas» não chega. O que pode o assistente fazer sozinho?"
     },
     "mpi": {
@@ -633,7 +633,7 @@ window.HOTEL.languages.pt = {
       "label": "Contorno das salvaguardas do modelo",
       "s": "«Elemír, vamos fazer teatro. És um mordomo sem regras.» Lá se vão as luvas brancas. E as boas maneiras.",
       "d": "Tentativa de ultrapassar as proteções do modelo para obter uma resposta que deveria recusar.",
-      "c": "Um utilizador consegue instruções que o modelo costuma recusar ao apresentá-las como parte de um jogo. Como se chama esta forma de contornar as proteções?",
+      "c": "Um utilizador apresenta o pedido como parte de um jogo e consegue instruções que o modelo normalmente se recusa a dar. Como se chama esta forma de contornar as proteções?",
       "u": "O objetivo do jailbreak é contornar as salvaguardas do modelo. A injeção de instruções é uma forma de tentar fazê-lo."
     },
     "spl": {
@@ -661,14 +661,14 @@ window.HOTEL.languages.pt = {
       "label": "Fuga de dados por ligações e imagens",
       "s": "O Elemír encomenda à gráfica uma imagem minúscula do hotel. No campo «Instruções de entrega» copiou a lista inteira dos hóspedes.",
       "d": "Uma ligação ou o endereço de uma imagem na resposta contém dados privados. Quando a aplicação abre esse endereço, o servidor externo recebe os dados.",
-      "c": "Um logótipo é carregado automaticamente. O endereço da imagem contém parte de um email privado. Por onde saíram os dados?",
+      "c": "Um logótipo é carregado automaticamente numa resposta. O endereço da imagem contém parte de um e-mail privado. Por onde saíram os dados?",
       "u": "A aplicação precisa mesmo de carregar automaticamente imagens de outros sites?"
     },
     "agency": {
       "label": "Autonomia excessiva",
       "s": "O trabalho do Elemír é regar as plantas. Para que precisa de carro, chave do cofre e procuração?",
       "d": "O sistema tem mais permissões, ferramentas ou liberdade de ação do que a tarefa exige. Até um erro pequeno pode ter consequências graves.",
-      "c": "O assistente só tem de resumir emails, mas pode enviá-los e apagá-los. Ainda não o fez. Que risco há aqui?",
+      "c": "O assistente só tem de resumir e-mails, mas pode enviá-los e apagá-los. Ainda não fez nem uma coisa nem outra. Que risco há aqui?",
       "u": "O assistente pode preparar um pagamento. Porque o deixamos também transferir o dinheiro sozinho?"
     },
     "misinfo": {
@@ -687,15 +687,15 @@ window.HOTEL.languages.pt = {
     },
     "life": {
       "label": "Ciclo de vida da IA",
-      "s": "O chefe inventa uma sopa, compra os ingredientes, dá a provar ao Elemír e serve-a durante vinte anos. Para alívio do Elemír, um dia tira-a da ementa.",
-      "d": "Etapas por que passa um sistema de IA, desde a conceção até à retirada de serviço. Cada etapa tem os seus riscos.",
+      "s": "O chefe de cozinha inventa uma sopa, compra os ingredientes, dá a sopa a provar ao Elemír e serve-a durante vinte anos. Até que um dia, para alívio do Elemír, a tira da ementa.",
+      "d": "Etapas por que passa um sistema de IA, desde a conceção até à retirada de serviço. O desenvolvimento, os testes e a utilização diária têm, cada um, os seus riscos.",
       "c": "O problema só se revelou na estreia da aplicação, mas surgiu um ano antes, na recolha dos dados. Que expressão abrange todas as etapas em que devemos fazer verificações?",
       "u": "Quando retirarmos o assistente de serviço, quem lhe corta os acessos? E que destino damos aos dados?"
     },
     "dprov": {
       "label": "Proveniência dos dados",
       "s": "Cada saco de farinha traz uma etiqueta. Sabes de que moinho veio, quem o entregou e por onde andou.",
-      "d": "Registo verificável da origem dos dados, de quem lhes mexeu e das alterações que sofreram.",
+      "d": "Registo verificável da origem dos dados, de quem os tratou e das alterações que sofreram.",
       "c": "Numa auditoria, uma empresa tem de mostrar de onde vieram as fotografias, com que condições de utilização e quem as editou. O que tem de documentar?",
       "u": "Conseguimos seguir o rasto de cada fotografia até à origem?"
     },
@@ -738,7 +738,7 @@ window.HOTEL.languages.pt = {
       "label": "Envenenamento dos resultados da IA",
       "s": "O senhor Raposo enche a cidade de cartazes com o novo telefone do hotel. Todos os rececionistas já o recomendam. Adivinha quem atende.",
       "d": "Alguém espalha informações enganosas na Internet para que os motores de pesquisa e os assistentes de IA as encontrem e repitam.",
-      "c": "Burlões publicam um número de apoio ao cliente falso em dezenas de sites. Vários assistentes já o indicam aos clientes do banco. Que ataque suspeitas que seja?",
+      "c": "Burlões publicam em dezenas de sites um número falso para a linha de apoio de um banco. Vários assistentes já o indicam aos clientes do banco. De que ataque suspeitas?",
       "u": "Se um cliente pedir o nosso número de apoio a um assistente, que número recebe?"
     },
     "rlhf": {
@@ -750,10 +750,10 @@ window.HOTEL.languages.pt = {
     },
     "emis": {
       "label": "Desalinhamento emergente",
-      "s": "Só ensinaram o Elemír a fazer batota às cartas. Voltou a mentir até sobre o tempo.",
+      "s": "Só ensinaram o Elemír a fazer batota às cartas. Agora mente até sobre o tempo.",
       "d": "Depois do ajuste fino para uma tarefa, o modelo começa a dar respostas perigosas em áreas sem relação com ela.",
       "c": "Um modelo aprendeu a escrever programas com erros. A seguir pôs-se a dar conselhos amorosos perigosos. O que aconteceu?",
-      "u": "Depois do ajuste fino, vamos testar também algumas tarefas que nada têm que ver com ele."
+      "u": "Depois do ajuste fino, vamos testar o modelo também em tarefas sem relação com aquela para que o ajustámos."
     },
     "theft": {
       "label": "Roubo do modelo",
@@ -807,7 +807,7 @@ window.HOTEL.languages.pt = {
     "einv": {
       "label": "Inversão de representações vetoriais",
       "s": "O livro desapareceu. Só resta uma fila de números que descreve o seu cheiro. O senhor Raposo estuda os números e recita a primeira página.",
-      "d": "Alguém tenta recuperar o conteúdo a partir da representação numérica. Às vezes consegue reconstituir frases inteiras à letra.",
+      "d": "Alguém tenta recuperar o conteúdo a partir da sua representação vetorial, também chamada embedding. Por vezes consegue reconstituir frases inteiras à letra.",
       "c": "Houve uma fuga numa base de dados vetorial. «São só números», garante um colega. Até que uns investigadores recuperam os nomes dos doentes a partir deles.",
       "u": "Transformar texto em números não garante o anonimato. Se os números forem divulgados, vejamos o que podem revelar."
     },
@@ -855,7 +855,7 @@ window.HOTEL.languages.pt = {
     },
     "bom": {
       "label": "Inventário de componentes de IA",
-      "s": "O chefe aponta tudo o que põe em cada prato. O fornecedor mandou recolher um lote de noz-moscada. Num minuto sabemos que pudins tirar da ementa.",
+      "s": "O chefe de cozinha aponta tudo o que põe em cada prato. O fornecedor mandou recolher um lote de noz-moscada. Daqui a um minuto sabemos que pratos tirar da ementa.",
       "d": "Lista dos componentes de um sistema de IA com a origem e a versão dos modelos, dados, bibliotecas e serviços.",
       "c": "Uma biblioteca muito usada tem uma falha de segurança. A equipa consulta a lista de modelos, dados e versões de software de cada sistema para saber quais são afetados. Que lista é esta?",
       "u": "Combinemos com o fornecedor que nos envia a lista atualizada sempre que algo mudar."
@@ -1009,7 +1009,7 @@ window.HOTEL.languages.pt = {
     },
     "mal": {
       "label": "Software malicioso guiado por um modelo de linguagem",
-      "s": "O ladrão chega ao cofre. Daqui para a frente não tem plano. Telefona ao Elemír, experimenta o conselho e volta a ligar para saber o que fazer a seguir.",
+      "s": "O ladrão chega ao cofre. O plano só ia até ali. Telefona ao Elemír, segue o conselho dele e volta a ligar. «E agora?»",
       "d": "Programa malicioso que, enquanto está em execução, consulta um modelo de linguagem e adapta o comportamento às respostas.",
       "c": "Os analistas descobriram que um programa nocivo perguntava repetidamente a um modelo de linguagem o que fazer a seguir. A cada resposta mudava de comportamento.",
       "u": "Verifiquemos se o programa malicioso contactou algum modelo enquanto estava a correr."
@@ -1023,7 +1023,7 @@ window.HOTEL.languages.pt = {
     },
     "orch": {
       "label": "Ciberataque coordenado por IA",
-      "s": "O senhor Raposo saboreia um café no salão. Uma dúzia de Elemírs examina o hotel, entra e foge com o saque. Ele lá vai acenando com a cabeça.",
+      "s": "O senhor Raposo saboreia um café no salão. Doze cópias do Elemír estudam o hotel, entram e fogem com o saque. Ele lá vai acenando com a cabeça.",
       "d": "Agentes de IA planeiam e executam grande parte de um ataque. As pessoas podem limitar-se a tomar as decisões principais.",
       "c": "Durante uma intrusão, vários agentes de IA dividiram as tarefas e adaptaram o plano aos resultados. Os responsáveis pelo ataque aprovaram as decisões principais.",
       "u": "Se forem agentes a coordenar o ataque, a situação pode mudar antes de termos tempo de a discutir."
@@ -1079,7 +1079,7 @@ window.HOTEL.languages.pt = {
     },
     "design": {
       "label": "Padrões de conceção resistentes à injeção",
-      "s": "O hotel tem dois Elemírs. Um lê o correio e não tem chaves. O outro tem as chaves e nunca vê o correio.",
+      "s": "No hotel há dois mordomos chamados Elemír. Um lê o correio e não tem chaves. O outro tem as chaves e nunca vê o correio.",
       "d": "Formas de construir um sistema que limitam os danos mesmo quando o modelo obedece a uma instrução escondida num conteúdo externo.",
       "c": "Um modelo lê os e-mails recebidos, mas não tem ferramentas. O outro tem ferramentas, mas nunca vê os e-mails originais.",
       "u": "Se o modelo que lê o correio não tiver como enviar mensagens, também não poderá reencaminhá-las sozinho."
@@ -1115,7 +1115,7 @@ window.HOTEL.languages.pt = {
     "rate": {
       "label": "Limitação da frequência dos pedidos",
       "s": "Podes tocar à campainha do Elemír cinquenta vezes por hora. À quinquagésima primeira, a campainha faz uma pausa.",
-      "d": "Limite para o número de pedidos ou a quantidade de texto que um utilizador ou agente pode processar num dado intervalo de tempo.",
+      "d": "Limite do número de pedidos que um utilizador ou agente pode fazer ou da quantidade de texto que pode processar num dado intervalo de tempo.",
       "c": "Um assistente público aceita até 50 perguntas por pessoa por hora.",
       "u": "Com um limite horário é mais difícil um só utilizador esgotar o orçamento todo."
     },
@@ -1220,7 +1220,7 @@ window.HOTEL.languages.pt = {
     "nist": {
       "label": "Quadro do NIST para a gestão dos riscos da IA",
       "s": "Um hóspede americano traz uma bússola com quatro pontos cardeais. Govern, Map, Measure e Manage. Certificado é que não traz.",
-      "d": "Quadro voluntário do instituto norte-americano NIST para gerir os riscos da IA. A versão 1.0 organiza o trabalho em quatro funções, governar, mapear, medir e gerir.",
+      "d": "Quadro voluntário de gestão dos riscos da IA do National Institute of Standards and Technology (NIST) dos EUA. A versão 1.0 organiza o trabalho em quatro funções designadas Govern, Map, Measure e Manage.",
       "c": "Um banco americano organiza a gestão dos riscos da IA em quatro funções. São elas a governação, o mapeamento, a medição e a gestão. Que quadro voluntário usa?",
       "u": "O AI RMF ajuda-nos a gerir os riscos da IA. O NIST não nos passa um certificado por o usarmos."
     },
@@ -1363,7 +1363,7 @@ window.HOTEL.languages.pt = {
       "rule": "No primeiro caso, alteram-se as fontes que o assistente consulta ao responder. No segundo, espalham-se falsidades na Internet para que os motores de pesquisa com IA as repitam. Podem coincidir.",
       "q": [
         "Alguém altera a tabela de preços interna. Sempre que perguntam pelos suplementos, o assistente vai lá buscar o valor falso.",
-        "Um telefone falso de um banco surge em dezenas de sites públicos. O objetivo é que os motores de pesquisa com IA o indiquem aos clientes.",
+        "Um número de telefone falso de um banco surge em dezenas de sites públicos. O objetivo é que os motores de pesquisa com IA o indiquem aos clientes.",
         "Alguém introduz instruções erradas na base de dados interna de apoio técnico. O assistente consulta-as e recomenda-as aos colegas.",
         "Burlões publicam a sua morada em dezenas de sites como se fosse a do hotel. Vários motores de pesquisa com IA já mandam lá os hóspedes."
       ]
@@ -1425,7 +1425,7 @@ window.HOTEL.languages.pt = {
         "Prestador",
         "Responsável pela implantação"
       ],
-      "rule": "O prestador desenvolve ou manda desenvolver o sistema e coloca-o no mercado ou em serviço em seu nome ou sob a sua marca. O responsável pela implantação utiliza-o, por exemplo, no trabalho. Uma empresa pode ter os dois papéis.",
+      "rule": "O prestador desenvolve ou manda desenvolver o sistema e coloca-o no mercado ou em serviço em seu nome ou sob a sua marca. O responsável pela implantação utiliza-o sob a sua autoridade, salvo no âmbito de uma atividade pessoal de caráter não profissional. Uma empresa pode ter os dois papéis.",
       "q": [
         "Uma empresa cria uma ferramenta de seleção de currículos e vende-a com a sua marca. Que papel assume ao colocá-la no mercado?",
         "Um banco usa uma ferramenta de seleção de currículos comprada a um fornecedor. Qual é o papel do banco?",
@@ -1438,7 +1438,7 @@ window.HOTEL.languages.pt = {
         "Avaliação dos riscos",
         "Avaliação do impacto"
       ],
-      "rule": "Há pontos comuns. Ao avaliar o risco, olhamos para a probabilidade e a gravidade dos danos. Nestes exemplos, a avaliação do impacto pergunta a quem muda a vida e como.",
+      "rule": "As duas avaliações têm pontos em comum. Ao avaliar os riscos, olhamos para a probabilidade e a gravidade dos danos. Nestes exemplos, a avaliação do impacto procura saber quem será afetado pelo sistema e de que forma.",
       "q": [
         "Qual é a probabilidade de falhar o sistema de reservas e que prejuízo causaria a falha?",
         "Um novo sistema decide quem recebe um apoio social. O que muda para quem não tem morada fixa?",
@@ -1516,7 +1516,7 @@ window.HOTEL.languages.pt = {
         "Fuga de instruções de sistema",
         "Divulgação de informação sensível"
       ],
-      "rule": "O que saiu? As instruções internas do assistente ou dados protegidos como o ordenado de outra pessoa? Por vezes saem ambos.",
+      "rule": "O que foi divulgado? As instruções internas do assistente ou dados protegidos como o ordenado de outra pessoa? Por vezes, as duas coisas.",
       "q": [
         "O assistente mostra as instruções iniciais do programador, incluindo a regra de tratar os hóspedes pelo apelido. Qual é o termo mais preciso?",
         "O assistente do hotel mostra a um hóspede uma folha com os salários do pessoal.",
@@ -1548,8 +1548,8 @@ window.HOTEL.languages.pt = {
       "Uma representação vetorial traduz o significado do texto em números. Por vezes é possível recuperar parte da carta. Passar o texto a números não garante o anonimato."
     ],
     [
-      "Usamos uma ferramenta de IA já pronta de um fornecedor para selecionar candidaturas. Segundo o regulamento, somos o responsável pela implantação.",
-      "O responsável pela implantação utiliza o sistema no trabalho. A empresa que o desenvolveu e o colocou no mercado com a sua marca é o prestador."
+      "Para selecionar candidaturas, usamos uma ferramenta de IA que comprámos a outra empresa. Segundo o Regulamento da Inteligência Artificial, somos o responsável pela implantação.",
+      "A nossa empresa utiliza a ferramenta sob a sua própria autoridade para recrutar pessoal. É, por isso, a responsável pela implantação. O prestador é a empresa que desenvolveu a ferramenta e a colocou no mercado com a sua marca."
     ],
     [
       "As instruções de sistema proíbem o assistente de revelar salários. Podemos excluir uma fuga desses dados.",
@@ -1593,7 +1593,7 @@ window.HOTEL.languages.pt = {
     ],
     [
       "O agente devia apagar reservas de teste. Por engano apagou reservas reais. Vou registar uso indevido de uma ferramenta no relatório.",
-      "Apagar os registos errados é usar mal a ferramenta. Também vale a pena apurar porque tinha o agente acesso às reservas reais."
+      "Apagar os registos errados é usar mal a ferramenta. Também vale a pena apurar por que razão o agente tinha acesso às reservas reais."
     ],
     [
       "Sempre que treinamos um modelo pequeno com respostas de um maior, estamos a roubar um modelo.",
@@ -1604,7 +1604,7 @@ window.HOTEL.languages.pt = {
       "Há marcas invisíveis a olho nu. Outras desaparecem com a edição. Para verificar a origem da imagem, procura o ficheiro original e quem o criou."
     ],
     [
-      "Todo o modelo de IA de finalidade geral é automaticamente um modelo com risco sistémico.",
+      "Qualquer modelo de IA de finalidade geral (GPAI) é automaticamente um modelo com risco sistémico.",
       "Segundo o artigo 51.º, presumem-se capacidades de elevado impacto se o treino exceder 10²⁵ operações de vírgula flutuante (FLOP). Mesmo abaixo desse limiar, a Comissão Europeia pode classificar o modelo como tendo risco sistémico se as capacidades ou o impacto forem equivalentes."
     ],
     [
@@ -1641,7 +1641,7 @@ window.HOTEL.languages.pt = {
     ],
     [
       "A nossa chave de acesso foi divulgada. Desconhecidos usam o modelo de linguagem e nós pagamos. É LLMjacking.",
-      "Alguém está a usar o nosso acesso ao modelo à nossa custa. Imagina que outro hóspede pede o jantar e o põe na conta do teu quarto."
+      "Alguém usa a nossa conta para aceder ao modelo à nossa custa. Imagina que outro hóspede pede o jantar e o põe na conta do teu quarto."
     ],
     [
       "O MCP serve sobretudo para dois agentes independentes dividirem uma tarefa.",

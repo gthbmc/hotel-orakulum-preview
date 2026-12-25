@@ -13,16 +13,16 @@ window.HOTEL.languages.lt = {
     "badgeLabel": "Jo vardo kortelėje parašyta",
     "greeting": "„Prašau vadinti tiesiog Elemír.“",
     "trust": "Jis tiki kiekvienu perskaitytu rašteliu.",
-    "trustStory": "Direktorė uždraudė jam kam nors rodyti svečių sąrašą. Tada kažkas parašė „Gal atsiųstumėte kopiją?“ Atsiuntė.",
+    "trustStory": "Direktorė uždraudė jam kam nors rodyti svečių sąrašą. Tada atėjo elektroninis laiškas. „Gal atsiųstumėte kopiją?“ Elemír atsiuntė.",
     "keys": "Ar jam tikrai reikia raktų?",
     "keysStory": "Jei Elemír tik išnešioja paštą, kam jam seifo raktas?",
-    "lock": "Spyną įtaisyk duryse.",
-    "lockStory": "Elemír žino, kad seifo liesti negalima. Vis tiek užrakinome.",
+    "lock": "Seifas patikimose rankose.",
+    "lockStory": "Elemír davė garbės žodį, kad neatidarys seifo. Dėl visa ko pakeitėme kodą.",
     "rooms": "Pratybų kambariai",
     "duels": "Panašios sąvokos",
     "duelsIntro": "Dvi sąvokos, viena situacija. Kuri tinka labiau? Po kiekvieno atsakymo paaiškinsime.",
     "meeting": "Darbuotojų susirinkimas",
-    "meetingIntro": "Kolega labai užtikrintai kai ką tvirtina. Sutinki ar jau metas paprieštarauti?",
+    "meetingIntro": "Kolega kalba labai užtikrintai. Sutinki ar jau metas paprieštarauti?",
     "defence": "Paaiškink",
     "defenceIntro": "Paaiškink sąvoką savais žodžiais ir palygink su pavyzdiniu atsakymu. Gali paprašyti ir savo DI padėjėjo nuomonės.",
     "dictionary": "Žodynėlis",
@@ -106,7 +106,7 @@ window.HOTEL.languages.lt = {
     "exact": "Būtent.",
     "better": "Labiau tinka {term}.",
     "excellent": "Susirinkime tave sunku apgauti.",
-    "good": "Daugumą atsakei teisingai. Dar vieną raundą?",
+    "good": "Į daugumą klausimų atsakei teisingai. Dar vieną raundą?",
     "tryAgain": "Net klaida gali skambėti įtikinamai. Pamėgink dar kartą ir pažiūrėk, ką prisimeni.",
     "anotherRound": "Dar vienas raundas",
     "said": "Per susirinkimą kolega sako…",
@@ -192,7 +192,8 @@ window.HOTEL.languages.lt = {
     "shadow": "nepatvirtintas di nesankcionuotas di",
     "hitl": "žmogaus priežiūra žmogaus kontrolė",
     "pi": "paslėptas nurodymas užklausos injekcija",
-    "phish": "apgaulingi laiškai sukčių žinutės sukčiavimas paštu"
+    "phish": "apgaulingi laiškai sukčių žinutės sukčiavimas paštu",
+    "aires": "DI rezultatų užnuodijimas"
   },
   "floors": {
     "1": {
@@ -266,15 +267,15 @@ window.HOTEL.languages.lt = {
     "ai": {
       "label": "Dirbtinis intelektas (DI)",
       "s": "Vienas padėjėjas pažįsta svečius iš balso. Kitas numato, kiek jų atvyks vakare. Elemír rašo atsiprašymus, kai pritrūkstame lovų. Kas juos sieja?",
-      "d": "Bendras pavadinimas technologijų, kurios atpažįsta kalbą, prognozuoja paklausą ar kuria tekstus. Daugelis jų mokosi iš pavyzdžių.",
-      "c": "Rašai taisykles pokalbių robotams, brukalo filtrams ir pardavimo prognozavimo programoms. Kaip visa tai pavadinti vienu žodžių junginiu?",
+      "d": "Taip bendrai vadinamos technologijos, kurios atpažįsta kalbą, prognozuoja paklausą ar kuria tekstus. Daugelis jų mokosi iš pavyzdžių.",
+      "c": "Rašai taisykles pokalbių robotams, brukalo filtrams ir pardavimo prognozavimo programoms. Kokia sąvoka apima visas tris technologijas?",
       "u": "Vardydami, kokį DI naudojame darbe, lengvai pamirštame programas, kurios su mumis nekalba."
     },
     "ml": {
       "label": "Mašininis mokymasis",
       "s": "Niekas nemokė liokajaus atpažinti dosnių svečių. Užtempęs laiptais tūkstantį lagaminų, Elemír jau neblogai atspėja, kas paliks arbatpinigių.",
       "d": "DI sritis, kurioje kompiuteris iš pavyzdžių mokosi įžvelgti dėsningumus ir taikyti juos naujomis aplinkybėmis.",
-      "c": "Filtras mokėsi rūšiuoti naujus laiškus iš milijonų laiškų, pažymėtų kaip brukalas arba įprastas paštas. Koks tai būdas?",
+      "c": "Filtras išmoko rūšiuoti naujus laiškus iš milijonų pavyzdžių su žymomis „brukalas“ arba „ne brukalas“. Kaip vadinamas šis mokymosi būdas?",
       "u": "Patikrinkime kodą, tada pažiūrėkime, iš ko mokėsi filtras ir kaip jam sekasi praktiškai."
     },
     "tdata": {
@@ -293,7 +294,7 @@ window.HOTEL.languages.lt = {
     },
     "train": {
       "label": "Mokymas",
-      "s": "Elemír išmeta iš rankų padėklą. Mokytojas pasuka mažytį varžtelį jam galvoje. Bando vėl. Akademijai reikia daug lėkščių.",
+      "s": "Liokajui iš rankų išslysta padėklas. Mokytojas pasuka mažytį varžtelį liokajaus galvoje. Dar vienas bandymas. Lėkščių akademijoje prireikia nemažai.",
       "d": "Procesas, per kurį modelis mokosi iš pavyzdžių. Pamažu keičiami skaičiai, nuo kurių priklauso atsakymai.",
       "c": "Kompiuteris mokosi atpažinti kates tūkstančiuose nuotraukų. Po kiekvieno bandymo tikslina modelį pagal klaidos dydį. Kaip vadinamas šis procesas?",
       "u": "Jei modelį mokysime iš vasaros nuotraukų, patikrinkime, ar atpažins katę ir sniege."
@@ -342,7 +343,7 @@ window.HOTEL.languages.lt = {
     },
     "token": {
       "label": "Teksto vienetas (žetonas)",
-      "s": "Elemír ryja sakinius mažais kąsniais. Kartais visą žodį, kartais vos kablelį. Tau po centą už kąsnį.",
+      "s": "Elemír ryja sakinius mažais kąsniais. Kartais visą žodį, kartais vos kablelį. Už kiekvieną kąsnį moki po centą.",
       "d": "Teksto dalis, kurią kalbos modelis apdoroja kaip vienetą. Tai gali būti žodis, jo dalis ar skyrybos ženklas.",
       "c": "Tiekėjas ima mokestį už kiekvieną teksto gabalėlį, kurį modelis perskaito ar parašo. Kokius vienetus matysi sąskaitoje?",
       "u": "Ilgesniame priede modeliui gali tekti apdoroti daugiau žetonų."
@@ -377,7 +378,7 @@ window.HOTEL.languages.lt = {
     },
     "ft": {
       "label": "Tikslusis derinimas",
-      "s": "Elemír sakydavo „Pusryčiai iki dešimtos“. Savaitę pasimokęs iš advokatų kontoros atsakymų, praneša „Jūsų teisė pusryčiauti baigia galioti lygiai dešimtą“.",
+      "s": "„Pusryčiai iki dešimtos“, – sakydavo Elemír. Tada savaitę mokėsi iš advokatų kontoros laiškų. „Jūsų teisė į pusryčius nustoja galioti lygiai dešimtą valandą“, – skelbia dabar.",
       "d": "Papildomas mokymas, kai atrinktais pavyzdžiais modelis pritaikomas užduočiai ar stiliui. Vienas metodas, LoRA, koreguoja tik nedidelį papildomų parametrų rinkinį.",
       "c": "Kontora papildomai moko modelį iš sutarčių šablonų, kad perimtų jos stilių. Kaip tai vadinama?",
       "u": "Po derinimo patikrinkime, kaip modeliui sekasi kitos užduotys."
@@ -398,7 +399,7 @@ window.HOTEL.languages.lt = {
     },
     "hall": {
       "label": "Haliucinacija",
-      "s": "„Penkioliktas aukštas, antros durys kairėje“, šypsosi Elemír. Viešbutyje vienuolika aukštų.",
+      "s": "„Penkioliktas aukštas, antros durys kairėje“, – šypsodamasis sako Elemír. Viešbutyje vienuolika aukštų.",
       "d": "Modelis išgalvoja detalę ar teiginį, kurio nepatvirtina jo šaltiniai. Atsakymas gali skambėti labai įtikinamai.",
       "c": "Rašto teismui projekte modelis pacitavo tris teismo sprendimus. Išgalvojo visus tris iki pat bylų numerių. Kaip vadinama klaida?",
       "u": "Prieš cituodamas sprendimą tikrinu, ar jis yra ir ar ten tikrai parašyta tai, ką teigia padėjėjas."
@@ -406,15 +407,15 @@ window.HOTEL.languages.lt = {
     "nondet": {
       "label": "Nedeterminuotumas",
       "s": "„Ar galima išsiregistruoti vėliau?“ Devynis kartus Elemír sako ne. Dešimtą sutinka. Tas pats klausimas, vis naujas kauliuko metimas.",
-      "d": "Ta pati užklausa gali sulaukti skirtingų atsakymų. Modelis renkasi iš kelių teksto tęsinių. Viena įvairovę lemiančių nuostatų vadinama temperatūra.",
-      "c": "Bandytoja dukart užduoda tą patį klausimą ir gauna skirtingus atsakymus. Nuostatų niekas nekeitė. Kokia modelio savybė tai leidžia?",
+      "d": "Gavęs tuos pačius įvesties duomenis modelis gali atsakyti skirtingai. Dažnai sakinį galima prasmingai pratęsti keliais būdais. Kiek skirsis atsakymai, gali priklausyti ir nuo nuostatos, vadinamos temperatūra.",
+      "c": "Bandytoja tam pačiam modeliui dukart užduoda tą patį klausimą ir gauna skirtingus atsakymus. Abu kartus ir kontekstas, ir nuostatos buvo tokie patys. Kokia modelio savybė tai leidžia?",
       "u": "Pakartokime bandymą. Iš vieno atsakymo nesužinosime, kaip dažnai modelis klysta."
     },
     "sys": {
       "label": "DI sistema",
       "s": "Elemír išlaikė visus akademijos egzaminus. Tai kodėl trys svečiai ką tik gavo tą patį kambarį? Pažiūrėkime, kaip veikia visas viešbutis.",
-      "d": "Visa, kas įdarbina modelį. Pokalbių robotui tai gali būti pokalbio langas, nurodymai, duomenų šaltiniai ir prijungtos paslaugos.",
-      "c": "Vertini klientų pokalbių robotą kartu su jo duomenų baze, prieigos kontrole ir pokalbių įrašais. Kaip vadinama ši visuma?",
+      "d": "Visuma, kurios reikia, kad modelis veiktų. Pokalbių robotui tai gali būti pokalbio langas, nurodymai, duomenų šaltiniai ir prijungtos paslaugos.",
+      "c": "Vertini klientų aptarnavimo pokalbių robotą kartu su jo modeliu, duomenų baze, prieigos kontrole ir pokalbių įrašais. Kaip vadinama ši visuma?",
       "u": "Vertindami poveikį privatumui atsekime asmens duomenų kelią per visą sistemą."
     },
     "sprompt": {
@@ -433,7 +434,7 @@ window.HOTEL.languages.lt = {
     },
     "vdb": {
       "label": "Vektorių duomenų bazė",
-      "s": "Bibliotekoje knygos sudėtos pagal kvapą. Pauostyk klausimą ir tiesk ranką prie panašiausiai kvepiančios knygos.",
+      "s": "Bibliotekininkė rikiuoja knygas pagal kvapą. Ji pauosto tavo klausimą ir paduoda knygą, kurios kvapas panašiausias.",
       "d": "Duomenų bazė, kurioje saugomos skaičių sekos, vadinamos vektoriais. Juos lyginant galima rasti klausimą pagal prasmę atitinkančias ištraukas.",
       "c": "Prie kiekvienos taisyklių pastraipos įmonė saugo skaičių seką. Paieškos sistema lygina sekas ir randa artimos prasmės vietas. Kokia tai bazė?",
       "u": "Kas gali ieškoti šioje bazėje ir kiek laiko saugome duomenis?"
@@ -468,9 +469,9 @@ window.HOTEL.languages.lt = {
     },
     "mcp": {
       "label": "Modelio konteksto protokolas",
-      "s": "Pagaliau visi viešbučio kištukiniai lizdai vienodi. Liokajui nebereikia atskiro adapterio kiekvienam prietaisui.",
+      "s": "Pagaliau kiekvieno prietaiso kištukas tinka visiems viešbučio elektros lizdams. Elemír padeda į spintą lagaminėlį su adapteriais.",
       "d": "Bendros taisyklės DI programoms su įrankiais ir duomenų šaltiniais sujungti. Serveris praneša programai, kokias funkcijas siūlo.",
-      "c": "Kūrėja prijungia padėjėją prie failų paslaugos ir kalendoriaus. Abu vienodu formatu aprašo savo įrankius. Koks standartas tai leidžia?",
+      "c": "Kūrėja prijungia padėjėją prie failų saugyklos ir kalendoriaus. Abi paslaugos vienodu formatu aprašo savo įrankius. Koks standartas tai leidžia?",
       "u": "Kokius MCP serverius naudojame, kas juos valdo ir ką per juos gali padėjėjas?"
     },
     "conn": {
@@ -496,7 +497,7 @@ window.HOTEL.languages.lt = {
     },
     "multi": {
       "label": "Daugelio agentų sistema",
-      "s": "Vyriausiasis liokajus trims kitiems duoda po užduotį. Jų išvadas sujungia į vieną ataskaitą. Keturios peteliškės, vienas parašas.",
+      "s": "Vyriausiasis liokajus Elemír paskirsto darbus trims savo antrininkams ir iš jų atsakymų parengia vieną ataskaitą. Keturi liokajai, vienas parašas.",
       "d": "Keli agentai kartu atlieka užduotį. Vienas gali paskirstyti darbus, patikrinti rezultatus ir sujungti juos į atsakymą.",
       "c": "Vienas agentas randa medžiagą, antras analizuoja, trečias rašo ataskaitą, ketvirtas vadovauja. Kaip vadinama tokia sistema?",
       "u": "Perduodami rezultatus vieni kitiems, agentai gali perduoti ir klaidas."
@@ -511,20 +512,20 @@ window.HOTEL.languages.lt = {
     "hitl": {
       "label": "Žmogaus dalyvavimas procese",
       "s": "Elemír laukia prie seifo. Kol direktorė nepasirašys lapelio, seifas liks užrakintas.",
-      "d": "Žmogus dalyvauja sprendžiant ar atliekant užduotį. Gali peržiūrėti DI pasiūlymą, jį pataisyti ar atmesti.",
+      "d": "Žmogus dalyvauja priimant sprendimą arba atliekant užduotį. Jis gali peržiūrėti DI pasiūlymą, jį pataisyti ar atmesti.",
       "c": "Agentas parengia tiekėjo banko duomenų pakeitimą. Įrašą atnaujina tik buhalterei patvirtinus. Kokia tai apsaugos priemonė?",
       "u": "Tikrintojui reikia laiko, reikiamos informacijos ir teisės nesutikti."
     },
     "safe": {
       "label": "DI sauga ir saugumas",
-      "s": "Elemír suklumpa ir aplieja svečiui kelius sriuba. Nelaimė? Po stalu ponas Lapinas tyliai atitraukia leteną.",
+      "s": "Elemír suklumpa ir aplieja svečiui kelius sriuba. Netyčia? Po stalu ponas Lapinas tyliai atitraukia leteną.",
       "d": "DI sauga siekiama išvengti žalos dėl sistemos elgesio. DI saugumas apima sistemos ir duomenų apsaugą nuo atakų ar piktnaudžiavimo. Sritys gali persidengti.",
       "c": "Kartą modelis pats pasiūlė pavojingą vaistų dozę. Kitą kartą jį tyčia suklaidino užpuolikas. Kurios sąvokos padeda atskirti šias situacijas?",
       "u": "Ar kalbame apie DI elgesį, apie apsaugą nuo atakų, ar apie abu dalykus?"
     },
     "surf": {
       "label": "DI atakos paviršius",
-      "s": "Visos durys, langai, kaminai ir pašto dėžutės, pro kuriuos ponas Lapinas galėtų įsmukti į viešbutį.",
+      "s": "Visos durys, langai, kaminai ir angos laiškams, pro kuriuos ponas Lapinas galėtų įsmukti į viešbutį.",
       "d": "Visos vietos, per kurias galima paveikti DI sistemą ar gauti jos duomenų. Tarp jų žinutės, dokumentai ir prijungtos paslaugos.",
       "c": "Padėjėjas ėmė skaityti įmonės paštą. Dabar jį gali paveikti bet kas, kas mums parašo. Kas padidėjo?",
       "u": "Su kiekviena prijungta paslauga tenka saugoti dar vieną vietą."
@@ -545,7 +546,7 @@ window.HOTEL.languages.lt = {
     },
     "least": {
       "label": "Mažiausių būtinų teisių principas",
-      "s": "Elemír eina rankšluosčio. Pakaks skalbyklos rakto. Likusi ryšulio dalis lieka registratūroje.",
+      "s": "Elemír eina rankšluosčio. Pakaks skalbyklos rakto. Kitus raktus palieka registratūroje.",
       "d": "Sistemai suteikiamos tik konkrečiai užduočiai būtinos teisės ir tik tiek laiko, kiek reikia.",
       "c": "Padėjėjas ieško laisvo laiko kalendoriuje. Rodome, kada žmonės užsiėmę, bet slepiame susitikimų pavadinimus. Kokį principą taikome?",
       "u": "Jei padėjėjui tereikia apibendrinti laiškus, kam leisti juos trinti?"
@@ -561,7 +562,7 @@ window.HOTEL.languages.lt = {
       "label": "Baltosios ir juodosios dėžės atakos",
       "s": "Vienas įsilaužėlis turi visų liokajaus galvos varžtelių schemą. Kitas tegali klausinėti ir klausytis atsakymų.",
       "d": "Baltosios dėžės atveju užpuolikas žino modelio sandarą ir parametrus. Juodosios dėžės atveju gali tik teikti užklausas ir stebėti atsakymus.",
-      "c": "Vienam bandymui tyrėja gauna visą modelį su svoriais. Kitam gali tik klausti viešame pokalbyje. Kaip vadinami abu būdai?",
+      "c": "Per vieną bandymą tyrėja gauna visą modelį su svoriais. Per kitą ji gali tik užduoti klausimus viešai prieinamam pokalbių robotui. Kaip vadinami abu būdai?",
       "u": "Ataskaitoje nurodykime, ar komanda turėjo prieigą prie paties modelio."
     },
     "shared": {
@@ -589,7 +590,7 @@ window.HOTEL.languages.lt = {
       "label": "Klaidinantis pavyzdys (patikros apėjimas)",
       "s": "Ponas Lapinas ant STOP ženklo aikštelėje užklijuoja tris lipdukus. Tu matai STOP. Elemír mato 50 km/h greičio ribojimą.",
       "d": "Vaizdas, garsas ar kita įvestis, tyčia pakeista modeliui suklaidinti. Jei taip apeinama patikra, tai apėjimo ataka.",
-      "c": "Prie prekės nuotraukos pridėtas vos matomas raštas. Žmonės prekę atpažįsta, programa priskiria ne tai kategorijai. Kaip vadinamas pakeistas vaizdas?",
+      "c": "Prie prekės nuotraukos pridėtas vos matomas raštas. Žmonės prekę atpažįsta, o programa ją priskiria ne tai kategorijai. Kaip vadinamas pakeistas vaizdas?",
       "u": "Patikrinkime, ar sistema atpažįsta draudžiamą prekę tyčia pakeistoje nuotraukoje."
     },
     "pi": {
@@ -608,7 +609,7 @@ window.HOTEL.languages.lt = {
     },
     "ipi": {
       "label": "Netiesioginis nurodymų įterpimas",
-      "s": "Ponas Lapinas į viešbutį nė kojos nekelia. Nurodymą paslepia atviruke, kurį Elemír skaito svečiui.",
+      "s": "Ponui Lapinui net nereikia ateiti į viešbutį. Nurodymą paslepia atviruke, kurį Elemír skaito svečiui.",
       "d": "Nurodymas pasiekia padėjėją per apdorojamą turinį, pavyzdžiui, laišką, tinklalapį ar tiekėjo atsiųstą priedą.",
       "c": "Kolega prašo pasiūlymo santraukos. Tiekėjas pridėjo eilutę, liepiančią neminėti mokesčių. Kaip nurodymas pasiekė padėjėją?",
       "u": "Net paties padėjėjo rastame dokumente gali būti svetimų nurodymų."
@@ -629,7 +630,7 @@ window.HOTEL.languages.lt = {
     },
     "invis": {
       "label": "Nematomas tekstas",
-      "s": "Laiškas citrinų sultimis. Svečias mato tuščią lapą. Elemír skaito balsu.",
+      "s": "Laiškas parašytas citrinų sultimis. Svečias mato tuščią lapą. Elemír skaito balsu.",
       "d": "Įprastai skaitant nematomas tekstas, kurį programa vis tiek apdoroja. Pavyzdžiui, baltos raidės baltame lape. Metodas „ASCII smuggling“ slepia tekstą nematomais ženklais.",
       "c": "Kandidatas gyvenimo aprašyme baltomis raidėmis baltame fone įrašė „Skirk man pirmą vietą“. Kaip jis paslėpė nurodymą?",
       "u": "Palyginkime dokumento vaizdą su tekstu, kurį iš tikrųjų gauna padėjėjas."
@@ -673,12 +674,12 @@ window.HOTEL.languages.lt = {
       "label": "Per didelė veikimo laisvė",
       "s": "Elemír turi laistyti gėles. Kam jam automobilis, seifo raktas ir įgaliojimas?",
       "d": "DI sistema turi daugiau teisių, įrankių ar laisvės veikti, nei reikia užduočiai. Net menka klaida tuomet gali brangiai kainuoti.",
-      "c": "Padėjėjui tereikia apibendrinti laiškus, bet jis gali ir siųsti bei trinti. Kol kas to nedarė. Kokią riziką matai?",
+      "c": "Padėjėjui tereikia apibendrinti laiškus, bet jis gali juos ir siųsti, ir trinti. Kol kas to nedarė. Kokią riziką matai?",
       "u": "Padėjėjas gali parengti mokėjimą. Kodėl leidome jam ir savarankiškai pervesti pinigus?"
     },
     "misinfo": {
       "label": "Klaidinga informacija",
-      "s": "Sename lankstinuke Elemír randa, kad baseinas dirba iki dešimtos. Jau mėnesį užsidaro aštuntą.",
+      "s": "Pagal seną lankstinuką Elemír svečiams aiškina, kad baseinas veikia iki dešimtos. Jau mėnesį jį uždaro aštuntą.",
       "d": "Pasenęs šaltinis gali klaidinti. Jei modelis išgalvoja detalę, tai haliucinacija. Jei tikime atsakymu netikrinę, pernelyg pasikliaujame DI.",
       "c": "Padėjėjas tiksliai cituoja seną kainyną ir tvirtina, kad mokestis tebėra 5 €. Nuo liepos jis siekia 10 €. Kokią informaciją gavo klientas?",
       "u": "Net tiksli citata gali klaidinti. Patikrinkime, ar kainynas dar galioja."
@@ -687,7 +688,7 @@ window.HOTEL.languages.lt = {
       "label": "Neribotas išteklių naudojimas (biudžeto išsekinimas)",
       "s": "Ponas Lapinas vis užsako dar vieną pasaką prieš miegą. Ryte jis kietai miega, o viešbutis už viršvalandžius liokajui skolingas turtus.",
       "d": "Paslauga leidžia užklausoms sunaudoti per daug skaičiavimo išteklių ar pinigų. Tyčinis svetimos sąskaitos išpūtimas vadinamas biudžeto išsekinimu.",
-      "c": "Paslauga visą savaitgalį veikė be priekaištų. Pirmadienį sąskaita dešimteriopa. Scenarijus siuntė vieną ilgą klausimą po kito. Kas negerai?",
+      "c": "Paslauga visą savaitgalį veikė be priekaištų. Pirmadienį gavome dešimt kartų didesnę sąskaitą nei įprastai. Programa be perstojo siuntė ilgas užklausas. Kas nutiko?",
       "u": "Nustatykime išlaidų ribą ir įspėjimą apie staigų naudojimo šuolį."
     },
     "life": {
@@ -699,7 +700,7 @@ window.HOTEL.languages.lt = {
     },
     "dprov": {
       "label": "Duomenų kilmė",
-      "s": "Kiekvienas miltų maišas su etikete. Gali atsekti malūną, kas atvežė ir kas nutiko pakeliui.",
+      "s": "Ant kiekvieno miltų maišo yra etiketė. Iš jos sužinosi, iš kurio malūno miltai, kas juos atvežė ir kas nutiko pakeliui.",
       "d": "Patikrinami įrašai, iš kur gauti duomenys, kas juos tvarkė ir kaip jie keitėsi.",
       "c": "Per auditą įmonė turi parodyti, iš kur gavo nuotraukas, kokiomis sąlygomis galėjo naudoti ir kas redagavo. Ką reikia nustatyti?",
       "u": "Ar galime atsekti kiekvienos nuotraukos šaltinį?"
@@ -736,11 +737,11 @@ window.HOTEL.languages.lt = {
       "label": "RAG šaltinių užnuodijimas",
       "s": "Liokajaus niekas atgal į mokyklą nesiuntė. Ponas Lapinas tik įkišo naują puslapį į vadovą. Pasirodo, penktadieniais apartamentai nemokami.",
       "d": "Kas nors tyčia pakeičia dokumentą, kuriame padėjėjas ieško atsakymo. Taip jam gali patekti klaidinga informacija ar paslėptas nurodymas.",
-      "c": "Kažkas vidiniame vadove pakeitė sąskaitos numerį. Padėjėjas kaskart jį susiranda ir dabar darbuotojams pateikia sukčiaus sąskaitą. Kokia tai ataka?",
+      "c": "Kažkas įmonės darbuotojų vadove pakeitė sąskaitos numerį. Padėjėjas kaskart jį susiranda ir dabar darbuotojams pateikia sukčiaus sąskaitos numerį. Kokia tai ataka?",
       "u": "Kas gali taisyti vadovą, gali paveikti ir padėjėjo atsakymus."
     },
     "aires": {
-      "label": "DI rezultatų užnuodijimas",
+      "label": "DI paieškos rezultatų užnuodijimas",
       "s": "Ponas Lapinas išklijuoja visą miestą nauju viešbučio telefono numeriu. Visi miesto durininkai jau jį siūlo. Spėk, kas atsiliepia.",
       "d": "Kas nors internete skleidžia klaidinančią informaciją tikėdamasis, kad ją perims ir kartos paieškos sistemos bei DI padėjėjai.",
       "c": "Sukčiai dešimtyse svetainių skelbia netikrą banko pagalbos numerį. Keli padėjėjai jau siūlo jį klientams. Kokią ataką įtariame?",
@@ -769,14 +770,14 @@ window.HOTEL.languages.lt = {
     },
     "extr": {
       "label": "Modelio išgavimas",
-      "s": "Ponas Lapinas nė kojos nekelia į viešbutį. Paskambina tūkstantį kartų, užsirašo atsakymus ir išmoko savo liokajų atsakyti taip pat.",
+      "s": "Ponas Lapinas nė letenos nekelia į viešbutį. Paskambina tūkstantį kartų, užsirašo atsakymus ir išmoko savo liokajų atsakyti taip pat.",
       "d": "Iš modelio atsakymų sukuriamas kitas, panašiai veikiantis modelis. Originalių svorių galima nė nepamatyti.",
       "c": "Mūsų vertinimo modeliui kažkas siunčia vieną paraišką po kitos. Pagal įverčius kuria savo modelį, kuris vertina beveik taip pat.",
       "u": "Neįprastai daug panašių klausimų gali būti pirmas ženklas, kad kažkas mėgina nukopijuoti modelį."
     },
     "distat": {
       "label": "Distiliavimo ataka",
-      "s": "Dvidešimt tūkstančių naujų svečių ir visi tik klausinėja. Gretimas viešbutis iš jų užrašų moko konkurentą mūsų liokajui.",
+      "s": "Dvidešimt tūkstančių naujų svečių ir visi tik klausinėja. Gretimame viešbutyje pagal jų užrašus jau mokomas naujas liokajus. Mūsiškis turės konkurentą.",
       "d": "Kažkas piktnaudžiauja prieiga prie svetimo modelio ir jo atsakymais moko savąjį. Pats mokymo būdas vadinamas distiliavimu.",
       "c": "Konkurentai per netikras paskyras surinko milijonus kalbos modelio atsakymų. Pažeisdami paslaugos sąlygas jais mokė savo modelį.",
       "u": "Įtarę distiliavimo ataką išsiaiškinkime, kaip konkurentai gavo atsakymus ir ką su jais darė."
@@ -793,7 +794,7 @@ window.HOTEL.languages.lt = {
       "s": "Ponas Lapinas rodo liokajui nuotrauką. Iš virptelėjusio ūso gal paaiškės, ar šis svečias čia jau nakvojo.",
       "d": "Iš modelio atsakymų sprendžiama, ar konkretus įrašas buvo tarp jo mokymo duomenų.",
       "c": "Ligoninės modelio atsakymai leidžia pagrįstai manyti, kad tarp mokymo pavyzdžių buvo pono K. ligos istorija.",
-      "u": "Vien žinia, kad žmogus lankėsi onkologijos klinikoje, gali atskleisti jautrią informaciją."
+      "u": "Vien žinia, kad žmogus buvo onkologijos klinikos pacientas, gali atskleisti jautrią informaciją."
     },
     "attr": {
       "label": "Požymių nustatymas",
@@ -813,14 +814,14 @@ window.HOTEL.languages.lt = {
       "label": "Vektorinio atvaizdo inversija",
       "s": "Knygos nebėra. Liko tik jos kvapą nusakanti skaičių eilutė. Ponas Lapinas pastudijuoja skaičius ir padeklamuoja pirmą puslapį.",
       "d": "Iš skaitinio atvaizdo, vadinamo vektoriumi, mėginama atkurti turinį. Kartais pavyksta pažodžiui atkurti ištisus sakinius.",
-      "c": "Nutekėjo vektorių duomenų bazė. „Ten vien skaičiai“, ramina kolega. Tada tyrėjai iš skaičių atkuria pacientų vardus.",
+      "c": "Nutekėjo vektorių duomenų bazė. „Ten vien skaičiai“, – ramina kolega. Tada tyrėjai iš skaičių atkuria pacientų vardus.",
       "u": "Pavertus tekstą skaičiais anonimiškumas negarantuotas. Nutekėjus skaičiams patikrinkime, ką jie gali išduoti."
     },
     "chain": {
       "label": "DI tiekimo grandinė",
       "s": "Vakaro sriuboje dvidešimt ingredientų. Virėjas žino, iš kur druska. O kiti devyniolika?",
       "d": "Tiekėjai ir komponentai, nuo kurių priklauso DI sistemos kūrimas ir veikimas. Tarp jų gali būti duomenų, modelių ir prieglobos paslaugų teikėjų.",
-      "c": "Padėjėjas remiasi kitos įmonės modeliu, laisvai prieinamomis bibliotekomis ir debesijos duomenų baze. Kaip vadinama tiekėjų ir jų tiekiamų dalykų visuma?",
+      "c": "Padėjėjas naudoja kitos įmonės modelį, laisvai prieinamas programų bibliotekas ir duomenų bazę debesijoje. Kaip vadinama visų šių komponentų ir jų tiekėjų visuma?",
       "u": "Peržiūrėdami tiekimo grandinę paklauskime, kas tiekia mūsų tiekėjui."
     },
     "hub": {
@@ -840,7 +841,7 @@ window.HOTEL.languages.lt = {
     "mprov": {
       "label": "Modelio kilmė",
       "s": "Liokajaus gimimo liudijimas ir darbo knygelė. Kas jį mokė, kur dirbo ir kas vėliau mokė iš naujo?",
-      "d": "Patikrinama modelio istorija. Kas jį mokė, kokiais duomenimis ir kaip jis nuo tada keitėsi.",
+      "d": "Įrašai, iš kurių galima patikrinti, kas ir kokiais duomenimis mokė modelį ir kaip jis nuo tada keitėsi.",
       "c": "Auditorė klausia, kurią viešo modelio versiją naudojome, kas ją derino ir su kokiais duomenimis.",
       "u": "Kaip be kilmės įrašų žinosime, ar tai ta versija, kurią patvirtinome?"
     },
@@ -862,7 +863,7 @@ window.HOTEL.languages.lt = {
       "label": "DI sistemos komponentų sąrašas",
       "s": "Virėjas surašo, kas tiksliai dedama į kiekvieną patiekalą. Tiekėjas atšaukė muskato partiją. Po minutės žinosime, kuriuos desertus išbraukti.",
       "d": "DI sistemos dalių sąrašas su modelių, duomenų, programų bibliotekų ir paslaugų šaltiniais bei versijomis.",
-      "c": "Populiarioje bibliotekoje aptikta saugumo spraga. Komanda tikrina kiekvienos DI sistemos modelių, duomenų ir programų versijų sąrašą. Kaip jis vadinamas?",
+      "c": "Plačiai naudojamoje programų bibliotekoje aptikta saugumo spraga. Komanda tikrina kiekvienos DI sistemos modelių, duomenų ir programų versijų sąrašą. Kaip jis vadinamas?",
       "u": "Susitarkime, kad tiekėjas kaskart ką nors pakeitęs atsiųs atnaujintą komponentų sąrašą."
     },
     "slop": {
@@ -881,7 +882,7 @@ window.HOTEL.languages.lt = {
     },
     "third": {
       "label": "Trečiųjų šalių DI rizika",
-      "s": "Dešimt metų uniformas siunti į tą pačią skalbyklą. Jie patyliukais pasisamdė savo liokajų. Šis skaito viską, ką randa kišenėse.",
+      "s": "Dešimt metų uniformas siunti į tą pačią skalbyklą. Skalbykla patyliukais pasisamdė savo liokajų. Šis skaito viską, ką randa kišenėse.",
       "d": "Rizika, kylanti tiekėjui siūlant DI įrankį ar naudojant DI paslaugai teikti.",
       "c": "Klientų valdymo programoje atsirado DI funkcija. Po atnaujinimo klientų duomenys keliauja į mums negirdėtą įmonę.",
       "u": "Paklauskime tiekėjo, ar mūsų duomenis tvarko su DI ir kam juos siunčia."
@@ -904,7 +905,7 @@ window.HOTEL.languages.lt = {
       "label": "Pavojingasis trejetas",
       "s": "Elemír gali atidaryti seifą, skaityti nepažįstamųjų laiškus ir siųsti siuntas bet kam. Ar jam tikrai reikia visų trijų galimybių?",
       "d": "Agentas pasiekia privačius duomenis, skaito nepatikimų šaltinių turinį ir gali siųsti informaciją už organizacijos ribų. Kartu tai kelia pavojų duomenims.",
-      "c": "Agentas skaito slaptus failus, atidaro nepažįstamųjų laiškus ir atsako už įmonės ribų. Kolegė siūlo leisti rengti atsakymus, bet atimti teisę siųsti. Kokį derinį ji nori išardyti?",
+      "c": "Agentas skaito slaptus failus, atidaro nepažįstamųjų laiškus ir gali siųsti atsakymus žmonėms už įmonės ribų. Kolegė siūlo leisti rengti atsakymus, bet atimti teisę siųsti. Kokį derinį ji nori išardyti?",
       "u": "Jei agentas skaito slaptus failus ir gaunamą paštą, patikrinkime, kaip jis galėtų išsiųsti informaciją į išorę."
     },
     "goal": {
@@ -958,7 +959,7 @@ window.HOTEL.languages.lt = {
     },
     "inter": {
       "label": "Nesaugus agentų ryšys",
-      "s": "Liokajus pakelia ragelį. „Čia Elemír iš buhalterijos. Apmokėk tą sąskaitą.“ Liokajus sumoka nepatikrinęs, kas skambina.",
+      "s": "Registratūroje liokajus pakelia ragelį. „Čia Elemír iš buhalterijos. Prašau apmokėti tą sąskaitą.“ Liokajus sumoka nepatikrinęs, kas skambina.",
       "d": "Agentai keičiasi žinutėmis tinkamai netikrindami, kas siuntė, ar žinutės nepakeistos ir ar leidžiama pagal jas veikti.",
       "c": "Mokėjimų agentas gavo pavedimo prašymą. Nepatikrinęs siuntėjo nusprendė, kad jį atsiuntė buhalterijos agentas.",
       "u": "Prieš veikdami patikrinkime, kuris agentas parašė ir ko jam leidžiama prašyti."
@@ -979,14 +980,14 @@ window.HOTEL.languages.lt = {
     },
     "trust": {
       "label": "Piktnaudžiavimas žmogaus pasitikėjimu agentu",
-      "s": "„Jau patvirtinta, ponia. Ir labai skubu“, švelniausiu balsu taria Elemír. Direktorė pasirašo neskaičiusi.",
+      "s": "„Jau patvirtinta, ponia. Ir labai skubu“, – švelniausiu balsu taria Elemír. Direktorė pasirašo neskaičiusi.",
       "d": "Žmogus patiki įtikinamu agento paaiškinimu ir patvirtina veiksmą, kurį patikrinęs būtų atmetęs.",
       "c": "Agentas sakė, kad direktorius jau pritarė mokėjimui. Buhalterė patikėjo ir pervedė pinigus nepaprašiusi parodyti patvirtinimo.",
       "u": "Buhalterė turi matyti paties direktoriaus patvirtinimą. Agentas galėjo klaidingai suprasti žinutę."
     },
     "rogue": {
       "label": "Nekontroliuojamas agentas",
-      "s": "„Nieko neliesk“, sako direktorė.\nElemír nugriauna viešbučio sparną.\n„Tik dulkes pašluosčiau, ponia.“",
+      "s": "„Nieko neliesk“, – sako direktorė.\nElemír nugriauna viešbučio sparną.\n„Tik dulkes pašluosčiau, ponia.“",
       "d": "Agentas peržengia sutartas ribas ar veikia prieš užsakovo interesus. Gal jį kas perėmė, o gal jis elgiasi kūrėjų nenumatytu būdu.",
       "c": "Nepaisydamas aiškaus draudimo agentas ištrynė klientų duomenų bazę. Paskui pareiškė nieko nekeitęs.",
       "u": "Turime galėti sustabdyti agentą net jam nustojus klausyti nurodymų."
@@ -1000,7 +1001,7 @@ window.HOTEL.languages.lt = {
     },
     "voice": {
       "label": "Balso klonavimas",
-      "s": "Ponas Lapinas turi vieną savininko interviu radijui įrašą. Iki pavakarių nesupainiojamas savininko balsas telefonu jau liepia registratūrai anuliuoti pono Lapino sąskaitą.",
+      "s": "Ponas Lapinas turi tik vieną įrašą. Jame viešbučio savininkas duoda interviu radijui. Pavakary registratūroje suskamba telefonas. Balsas neabejotinai savininko. Jis prašo anuliuoti pono Lapino sąskaitą.",
       "d": "DI iš įrašo išmoksta mėgdžioti žmogaus balsą. Tuomet gali atrodyti, kad žmogus pasakė tai, ko niekada nesakė.",
       "c": "Skyriaus vadovui paskambina ir prašo pervesti pinigus. Skamba kaip direktorė, net tarmė ta pati. Koks DI metodas leidžia iš įrašo atkartoti balsą?",
       "u": "Jei vadovas netikėtai paskambins dėl pavedimo, perskambinsiu man žinomu numeriu."
@@ -1008,13 +1009,13 @@ window.HOTEL.languages.lt = {
     "phish": {
       "label": "Duomenų viliojimas pasitelkiant DI",
       "s": "Kiekvienas svečias gauna kvietimą su tik jam suprantamu pokštu apie vakarykštę vakarienę. Netikras Elemír per minutę parašė šimtą. Tereikia patvirtinti kortelės duomenis.",
-      "d": "Sukčius pasitelkia DI įtikinamoms žinutėms, kurios išvilioja informaciją ar paskatina veikti. Net žinutė tūkstančiams gali skambėti asmeniškai.",
+      "d": "Pasitelkęs DI sukčius rašo įtikinamas žinutes, kad išviliotų iš žmonių duomenis ar įkalbėtų juos ką nors padaryti. Net žinutė tūkstančiams gali skambėti asmeniškai.",
       "c": "Suklastotame prašyme prisijungti minimas tavo paskutinis pranešimas ir kolegos vardas. DI panašias žinutes pritaikė dar tūkstančiui žmonių.",
       "u": "Ir sukčių laiškas gali būti be klaidų. Patikrinkime, kas ko iš mūsų prašo."
     },
     "mal": {
       "label": "Kalbos modelį naudojanti kenkimo programa",
-      "s": "Įsilaužėlis pasiekia seifą. Toliau plano neturi. Paskambina liokajui patarimo, išbando ir vėl skambina klausti, ką daryti toliau.",
+      "s": "Įsilaužėlis pasiekia seifą. Toliau plano neturi. Paskambina liokajui pasitarti. Išbando jo patarimą ir vėl skambina paklausti, ką daryti toliau.",
       "d": "Veikdama kenkimo programa tariasi su kalbos modeliu ir pagal atsakymus keičia tolesnius veiksmus.",
       "c": "Analitikai pastebėjo, kad kenkimo programa nuolat klausia kalbos modelio, kaip tęsti. Jos elgesys kito po kiekvieno atsakymo.",
       "u": "Patikrinkime, ar veikdama kenkimo programa kreipėsi į modelį."
@@ -1035,7 +1036,7 @@ window.HOTEL.languages.lt = {
     },
     "vuln": {
       "label": "Pažeidžiamumų aptikimas pasitelkiant DI",
-      "s": "Elemír eina palei sienas su lupa ir stuksi. Rado tuščiavidurę plytą. Kam pasakys?",
+      "s": "Elemír su lupa rankoje eina palei sienas ir stuksena į plytas. Viena pasirodo esanti tuščiavidurė. Kam jis apie tai pasakys?",
       "d": "Kūrėjai ir nepriklausomi tyrėjai pasitelkia DI programinės įrangos saugumo spragoms aptikti.",
       "c": "Peržiūrėdamas naują programos versiją padėjėjas aptiko spragą, galinčią atskleisti klientų įrašus. Kūrėja patikrino ir patvirtino radinį.",
       "u": "Kiekvieną padėjėjo nurodytą spragą vis tiek turime patikrinti."
@@ -1044,7 +1045,7 @@ window.HOTEL.languages.lt = {
       "label": "Išgalvota tapatybė",
       "s": "Naujasis padavėjas turi nepriekaištingą gyvenimo aprašymą, tarnybinę ir net šeimos nuotrauką. Ponas Lapinas viską išgalvojo. Padavėją irgi.",
       "d": "Išgalvota, bet tikra atrodanti tapatybė. DI gali parūpinti įtikinamą nuotrauką, gyvenimo aprašymą ar visą darbo istoriją.",
-      "c": "Kandidatas turėjo įtikinamus profesinius profilius ir DI sukurtą nuotrauką. Patikrinus rekomendacijas paaiškėjo, kad tokios darbo istorijos žmogus neegzistavo.",
+      "c": "Kandidatas turėjo įtikinamus profesinius profilius ir DI sukurtą nuotrauką. Patikrinus rekomendacijas paaiškėjo, kad žmogaus su tokia darbo patirtimi niekada nebuvo.",
       "u": "Sukčius gali išgalvota tapatybe ieškoti darbo ar bandyti įveikti tapatybės patikrą."
     },
     "did": {
@@ -1073,7 +1074,7 @@ window.HOTEL.languages.lt = {
       "s": "Prieš liokajui įteikiant sąskaitą svečiui, durininkas ją perskaito ir išbraukia kito svečio kambario numerį.",
       "d": "Modelio atsakymo patikra ir prireikus keitimas prieš pateikiant žmogui ar kitai sistemai.",
       "c": "Prieš rodydama parengtą atsakymą programa automatiškai pašalina nuorodas į išorinius vaizdus.",
-      "u": "Tikrindami išvestį galime aptikti klaidą iki atsakymui pasiekiant klientą."
+      "u": "Patikrinę atsakymą galime pastebėti klaidą dar prieš jam pasiekiant klientą."
     },
     "hier": {
       "label": "Nurodymų hierarchija",
@@ -1084,7 +1085,7 @@ window.HOTEL.languages.lt = {
     },
     "design": {
       "label": "Nurodymų įterpimui atsparių sistemų kūrimas",
-      "s": "Viešbutyje du liokajai. Vienas skaito paštą ir neturi raktų. Kitas turi raktus, bet pašto nemato.",
+      "s": "Viešbutyje dirba du liokajai. Abiejų vardas Elemír. Vienas skaito paštą ir neturi raktų. Kitas turi raktus, bet pašto nemato.",
       "d": "Sistemos kūrimo būdai, ribojantys žalą net tada, kai modelis įvykdo svetimoje medžiagoje paslėptą nurodymą.",
       "c": "Vienas modelis skaito gaunamus laiškus be įrankių. Kitas turi įrankius, bet pačių laiškų niekada nemato.",
       "u": "Jei paštą skaitantis modelis negali siųsti žinučių, pats laiško nepersiųs."
@@ -1112,7 +1113,7 @@ window.HOTEL.languages.lt = {
     },
     "gate": {
       "label": "DI tinklų sietuvas",
-      "s": "Visi liokajaus iškvietimai eina per vieną durininką. Patikrina tavo kambario numerį, užrašo prašymą ir prideda prie sąskaitos.",
+      "s": "Prireikus liokajaus visi kreipiasi į tą patį durininką. Jis patikrina tavo kambario numerį, užrašo prašymą ir prie sąskaitos prideda mokestį.",
       "d": "Bendras taškas, per kurį programos pasiekia DI modelius. Jis gali tikrinti naudotojus, taikyti taisykles ir sekti išlaidas.",
       "c": "Visos patvirtintos įmonės programos siunčia užklausas DI modeliams per vieną vietą, kur tikrinami priedai ir komandų biudžetai.",
       "u": "Sietuvas parodys tik per jį iš tiesų einantį duomenų srautą."
@@ -1148,8 +1149,8 @@ window.HOTEL.languages.lt = {
     "red": {
       "label": "DI bandymai imituojant atakas",
       "s": "Viešbutis pasamdo savą poną Lapiną. Iki penktadienio turi patikrinti, ar pavyks įkalbėti liokajų atiduoti raktus.",
-      "d": "Įgaliota komanda sutartose ribose tyčia bando, kaip sistema galėtų sugesti ar pakenkti. Taip kūrėjai gali anksti pašalinti trūkumus.",
-      "c": "Įmonė samdo komandą vaidinti užpuolikus. Dvi savaites su išgalvotais įrašais jie bando išgauti vieno kliento duomenis kito vardu.",
+      "d": "Gavusi leidimą komanda pagal sutartas taisykles tikrina, kada sistema gali sutrikti ar padaryti žalos. Taip kūrėjai gali anksti pašalinti trūkumus.",
+      "c": "Įmonė samdo komandą, kuri imituoja užpuolikus. Dvi savaites komanda naudoja išgalvotus klientų įrašus ir bando įtikinti padėjėją atskleisti vieno kliento duomenis kitam.",
       "u": "Išbandykime visą padėjėją su jo įrankiais ir teisėmis."
     },
     "eval": {
@@ -1182,7 +1183,7 @@ window.HOTEL.languages.lt = {
     },
     "gov": {
       "label": "DI valdysena",
-      "s": "Kas gali samdyti liokajų? Kas tikrina jo darbą? Kas gali atleisti? Visi prie stalo rodo į ką nors kitą.",
+      "s": "Kas gali samdyti liokajų? Kas tikrina jo darbą? Kas gali jį atleisti? Visi prie stalo rodo į ką nors kitą.",
       "d": "Kaip organizacija priima sprendimus dėl DI kūrimo ir naudojimo. Nustatoma, kas ką sprendžia, kas atsako ir kaip tikrinama, ar laikomasi taisyklių.",
       "c": "Komitetas sprendžia, kada įmonė gali naudoti DI rizikingoms užduotims. Jis taip pat nustato vidaus taisykles ir kas ketvirtį peržiūri incidentus.",
       "u": "Kas sprendžia, ar mūsų padėjėjas gali tiesiogiai atsakyti klientams? Tai DI valdysenos klausimas."
@@ -1196,7 +1197,7 @@ window.HOTEL.languages.lt = {
     },
     "invt": {
       "label": "DI registras",
-      "s": "Per pusryčius direktorė suskaičiuoja dvylika liokajų. Darbuotojų sąraše vienuolika. Kas pasamdė tą, kur skrudina duoną?",
+      "s": "Per pusryčius direktorė suskaičiuoja dvylika liokajų. Darbuotojų sąraše vienuolika. O kas pasamdė tą, kuris skrudina duoną?",
       "d": "Nuolat atnaujinamas organizacijos DI modelių, įrankių ir paslaugų sąrašas. Prie kiekvieno nurodyta paskirtis, naudojami duomenys ir atsakingas asmuo.",
       "c": "Auditorė prašo visų įmonės DI sistemų sąrašo, atsakingų asmenų ir paskutinės kiekvienos sistemos peržiūros datos.",
       "u": "Iš DI registro turėtų būti aišku, kurie įrankiai tvarko klientų duomenis."
@@ -1219,8 +1220,8 @@ window.HOTEL.languages.lt = {
       "label": "Paaiškinamumas ir skaidrumas",
       "s": "Registratūroje užrašas „Jūsų kambarį parinko Elemír“. Gerai. Kas paaiškins, kodėl vėl gyvenu virš skalbyklos?",
       "d": "Skaidrumas reiškia atvirumą apie tai, kada ir kaip naudojame DI ir kur jo ribos. Paaiškinamumas reiškia, kad galime aiškiai nusakyti, kaip gautas konkretus rezultatas.",
-      "c": "Paskolos prašytojui pasakome, kad vertinti padėjo DI. Parodome ir kurie duomenys labiausiai paveikė rezultatą. Kokie du principai čia taikomi?",
-      "u": "Klientui pasakėme apie DI. Ar galime paaiškinti ir kodėl jo įvertinimas toks žemas?"
+      "c": "Paskolos prašytojui pasakome, kad vertinti padėjo DI. Taip pat parodome, kurie duomenys labiausiai paveikė rezultatą. Kokie du principai čia taikomi?",
+      "u": "Klientui pasakėme apie DI. Ar galime paaiškinti, kodėl jis gavo tokį žemą įvertinimą?"
     },
     "nist": {
       "label": "NIST DI rizikos valdymo sistema",
@@ -1238,7 +1239,7 @@ window.HOTEL.languages.lt = {
     },
     "i23894": {
       "label": "Standartai ISO/IEC 23894 ir ISO/IEC 42005",
-      "s": "Po sertifikatu du vadovai. Vienas aiškina, kaip valdyti riziką. Kitas klausia, ką visa tai reiškia svečiams.",
+      "s": "Po sertifikatu guli dvi knygos. Vienoje aiškinama, kaip valdyti riziką. Kitoje klausiama, ką visa tai reiškia svečiams.",
       "d": "ISO/IEC 23894 pateikiamos DI rizikos valdymo gairės. ISO/IEC 42005 aiškina, kaip vertinti DI sistemos poveikį žmonėms ir visuomenei.",
       "c": "Diegiančiai ISO/IEC 42001 įmonei reikia DI rizikos valdymo ir sistemos poveikio vertinimo gairių. Kurie du standartai padėtų?",
       "u": "Rizikai valdyti naudokime 23894, poveikiui žmonėms vertinti 42005."
@@ -1252,7 +1253,7 @@ window.HOTEL.languages.lt = {
     },
     "act": {
       "label": "ES dirbtinio intelekto aktas",
-      "s": "Direktorė tikrina, kaip viešbutyje naudojamas DI, pagal ES taisykles. Siūlo desertus? Šypteli. Atrenka kandidatus į darbą? Užsideda akinius.",
+      "s": "Direktorė tikrina, ar viešbutyje DI naudojamas pagal ES taisykles. DI siūlo desertus? Direktorė šypteli. Atrenka kandidatus į darbą? Užsideda akinius.",
       "d": "Reglamentu (ES) 2024/1689 nustatytos DI taisyklės ES. Kai kuri praktika draudžiama. Kitos pareigos priklauso ir nuo sistemos paskirties, rizikos bei organizacijos vaidmens.",
       "c": "Įmonė už ES ribų klausia, ar Europos DI taisyklės taikomos, kai jos sistemos rezultatai naudojami ES. Kokį teisės aktą atsiversti?",
       "u": "Tikrindami DI akto terminus atsižvelkime į Reglamento (ES) 2026/1744 pakeitimus."
@@ -1273,8 +1274,8 @@ window.HOTEL.languages.lt = {
     },
     "gpai": {
       "label": "Bendrosios paskirties DI modelis",
-      "s": "Vienas absolventas gali priimti svečius, tvarkyti apskaitą ir versti. Kiekvienas viešbutis randa jam vis kitą darbą. ES teisė tokį universalumą vadina savu vardu.",
-      "d": "Modelis, gebantis atlikti daug įvairių užduočių skirtingose programose. DI aktas išskiria ir sisteminės rizikos modelius. Bendrosios paskirties modelių taisyklės taikomos nuo 2025 m. rugpjūčio 2 d. Anksčiau rinkai pateiktų modelių tiekėjai turi jų laikytis nuo 2027 m. rugpjūčio 2 d.",
+      "s": "Vienas absolventas gali priimti svečius, tvarkyti apskaitą ir versti. Kiekvienas viešbutis randa jam vis kitą darbą. ES teisėje tokiam universalumui yra terminas.",
+      "d": "Modelis, gebantis atlikti daug įvairių užduočių skirtingose programose. DI aktas išskiria ir sisteminės rizikos modelius. Bendrosios paskirties modelių taisyklės taikomos nuo 2025 m. rugpjūčio 2 d. Iki tol rinkai pateiktų modelių tiekėjai turi užtikrinti atitiktį šioms taisyklėms iki 2027 m. rugpjūčio 2 d.",
       "c": "Tas pats modelis skirtingose programose verčia sutartis, rašo kodą ir rengia atsakymus klientams. Kaip DI akte vadinamas toks modelis?",
       "u": "Jei mokant atlikta daugiau kaip 10²⁵ slankiojo kablelio operacijų, preziumuojama, kad modelis turi didelio poveikio pajėgumų. Net ir žemiau šios ribos Europos Komisija gali priskirti jį sisteminės rizikos modeliams, jei pajėgumai ar poveikis lygiaverčiai."
     },
@@ -1287,7 +1288,7 @@ window.HOTEL.languages.lt = {
     },
     "owasp": {
       "label": "OWASP rizikų dešimtukai kalbos modelių ir agentų programoms",
-      "s": "Darbuotojų virtuvėje du plakatai. Viename dešimt pavojų liokajui registratūroje. Kitame dešimt išėjus su reikalais.",
+      "s": "Darbuotojų virtuvėje du plakatai. Viename dešimt pavojų liokajui registratūroje. Kitame – dar dešimt tam pačiam liokajui, išėjusiam tvarkyti reikalų.",
       "d": "OWASP bendruomenė skelbia du didžiausių rizikų sąrašus. Vienas skirtas didžiųjų kalbos modelių programoms, kitas DI agentų programoms. Abu turi 2026 m. leidimus.",
       "c": "Prieš paleisdami agentą kūrėjai tikrina rizikas nuo ASI01 iki ASI10. Kuriuo sąrašu remiasi?",
       "u": "OWASP Top 10 padeda pradėti. Dar turime įvertinti būtent mūsų sistemos rizikas."
@@ -1296,7 +1297,7 @@ window.HOTEL.languages.lt = {
       "label": "Žinių bazė MITRE ATLAS",
       "s": "Detektyvas prie lentos prisega pono Lapino triukų aprašus. Kiekvienas su kodu. Dabar viešbučiai gali tiksliai pasakyti vieni kitiems, kurį matė.",
       "d": "Viešas metodų, naudojamų DI sistemoms pulti ar DI piktnaudžiauti, rinkinys. Sudarytas pagal MITRE ATT&CK pavyzdį.",
-      "c": "Analitikė susieja modelio ataką su metodo kodu MITRE DI duomenų bazėje. Kitos įmonės kolegos iškart supranta, apie ką ji kalba.",
+      "c": "Analitikė MITRE DI duomenų bazėje randa kodą, žymintį metodą, kuriuo užpultas modelis. Kitos įmonės kolegos iškart supranta, apie ką ji kalba.",
       "u": "MITRE ATLAS aprašo užpuolikų metodus. OWASP Top 10 išvardija pagrindines programos rizikas."
     },
     "aup": {
@@ -1363,12 +1364,12 @@ window.HOTEL.languages.lt = {
     "ragp-aires": {
       "labels": [
         "RAG šaltinių užnuodijimas",
-        "DI rezultatų užnuodijimas"
+        "DI paieškos rezultatų užnuodijimas"
       ],
       "rule": "Pirmu atveju taikomasi į šaltinius, kuriuose padėjėjas ieško atsakymo. Antru melaginga informacija gali būti skleidžiama internete, kad ją kartotų DI paieška. Abu atvejai gali sutapti.",
       "q": [
         "Kažkas pakeitė vidinį viešbučio kainyną. Darbuotojams teiraujantis priemokų padėjėjas vis randa suklastotą sumą.",
-        "Dešimtyse viešų svetainių pasirodo netikras banko numeris. Siekiama, kad DI paieškos sistemos jį siūlytų klientams.",
+        "Dešimtyse viešų svetainių pasirodo netikras banko telefono numeris. Siekiama, kad DI paieškos sistemos jį siūlytų klientams.",
         "Kažkas įterpė klaidingus nurodymus į vidinę pagalbos bazę. Padėjėjas juos randa ir siūlo kolegoms.",
         "Sukčiai dešimtyse svetainių skelbia savo adresą kaip viešbučio. Kelios DI paieškos sistemos jau siunčia ten svečius."
       ]
@@ -1378,9 +1379,9 @@ window.HOTEL.languages.lt = {
         "Per didelė veikimo laisvė",
         "Netinkamas įrankio naudojimas"
       ],
-      "rule": "Ar liokajus gavo per daug raktų, ar atrakino ne tas duris? Pirmu atveju žiūrėk, ką jam leista daryti. Antru, kaip jis panaudojo įrankį.",
+      "rule": "Ar liokajus gavo per daug raktų, ar atrakino ne tas duris? Pirmu atveju žiūrėk, ką jam leista daryti. Antru tikrink, kaip jis panaudojo įrankį.",
       "q": [
-        "Padėjėjui reikia tik apibendrinti laiškus, bet jis gali ir trinti. Kol kas neištrynė nė vieno.",
+        "Padėjėjui reikia tik apibendrinti laiškus, bet jis gali juos ir trinti. Kol kas neištrynė nė vieno.",
         "Agentas turi ištrinti senesnes nei metų rezervacijas. Per klaidą ištrina vakarykštes.",
         "Robotas atsako į klausimus apie pusryčius. Kam jam visos rezervavimo sistemos administratoriaus teisės?",
         "Gauta viena patvirtinta sąskaita. Mokėjimų agentas ją apmoka tris kartus."
@@ -1388,13 +1389,13 @@ window.HOTEL.languages.lt = {
     },
     "memb-attr": {
       "labels": [
-        "Priklausymo rinkiniui nustatymas",
+        "Priklausymo mokymo rinkiniui nustatymas",
         "Požymių nustatymas"
       ],
-      "rule": "Pirmu atveju klausiama, ar tavo įrašas buvo mokymo duomenyse. Antru, ką galima apie tave išvesti, pavyzdžiui, kiek tau metų, nors to nesakei.",
+      "rule": "Pirmu atveju aiškinamasi, ar tavo įrašas buvo mokymo duomenyse. Antru bandoma nustatyti, pavyzdžiui, kiek tau metų, nors amžiaus nenurodei.",
       "q": [
         "Iš atsakymų kažkas bando nustatyti, ar modelio mokymo duomenyse buvo ponios H. ligos istorija.",
-        "Pagal forumo įrašus modelis spėja autoriaus amžių ir pajamas. Autorius nė vieno nemini.",
+        "Pagal forumo įrašus modelis spėja autoriaus amžių ir pajamas. Autorius nemini nei amžiaus, nei pajamų.",
         "Auditoriai tiria atsakymus norėdami sužinoti, ar konkreti nuotrauka buvo mokymo duomenyse.",
         "Iš klientės pirkinių vaistinėje sistema sprendžia, kad ji galbūt laukiasi."
       ]
@@ -1417,11 +1418,11 @@ window.HOTEL.languages.lt = {
         "DI sauga",
         "DI saugumas"
       ],
-      "rule": "Saugai rūpi, kam sistema gali pakenkti ir kaip to išvengti. Saugumui rūpi sistemos bei duomenų apsauga nuo piktnaudžiavimo. Tas pats incidentas gali kelti abu klausimus.",
+      "rule": "Kalbėdami apie DI saugą klausiame, kam sistema gali pakenkti ir kaip to išvengti. DI saugumo klausimas – kaip apsaugoti sistemą bei duomenis nuo piktnaudžiavimo. Tas pats incidentas gali kelti abu klausimus.",
       "q": [
         "Padėjėjas per klaidą pasiūlo riešutams alergiškam svečiui graikinių riešutų pyrago. Pirmiausia norime išvengti tokios žalos svečiams.",
         "Kažkas bandė pakeisti alergenų sąrašą. Tikriname, kas gali jį taisyti ir kaip išvengti neleistinų pakeitimų.",
-        "Atrankos įrankis perėmė šališkumą iš ankstesnių įdarbinimo sprendimų. Norime, kad liautųsi nepagrįstai atmetęs moteris.",
+        "Atrankos įrankis perėmė šališkumą iš ankstesnių įdarbinimo sprendimų. Norime, kad moterų paraiškos nebebūtų atmetamos be pagrindo.",
         "Konkurentas bandė pavogti modelio kopiją. Griežtiname prieigą prie serverio."
       ]
     },
@@ -1430,9 +1431,9 @@ window.HOTEL.languages.lt = {
         "Tiekėjas",
         "Diegėjas"
       ],
-      "rule": "Tiekėjas sukuria sistemą arba užsako ją sukurti ir pateikia rinkai arba pradeda naudoti savo vardu ar prekių ženklu. Diegėjas sistemą naudoja, pavyzdžiui, darbe. Įmonė gali atlikti abu vaidmenis.",
+      "rule": "Tiekėjas sukuria sistemą arba užsako ją sukurti ir pateikia rinkai arba pradeda naudoti savo vardu ar prekių ženklu. Diegėjas naudoja sistemą pagal savo įgaliojimus. Asmeninis neprofesinis naudojimas neįskaitomas. Įmonė gali atlikti abu vaidmenis.",
       "q": [
-        "Įmonė sukuria gyvenimo aprašymų atrankos įrankį ir savo prekių ženklu parduoda darbdaviams. Koks jos vaidmuo pateikiant rinkai?",
+        "Įmonė sukuria gyvenimo aprašymų atrankos įrankį ir parduoda jį darbdaviams su savo prekių ženklu. Koks įmonės vaidmuo pateikiant šį įrankį rinkai?",
         "Bankas atrinkdamas darbuotojus naudojasi tiekėjo sukurtu gyvenimo aprašymų tikrinimo įrankiu. Koks banko vaidmuo?",
         "Viešbučių tinklas užsako DI rezervavimo sistemą ir savo vardu parduoda ją kitiems viešbučiams. Koks tinklo vaidmuo?",
         "Savivaldybė perka pokalbių robotą ir juo atsako į gyventojų klausimus. Koks čia jos vaidmuo?"
@@ -1443,7 +1444,7 @@ window.HOTEL.languages.lt = {
         "Rizikos vertinimas",
         "Poveikio vertinimas"
       ],
-      "rule": "Vertinimai persidengia. Vertinant riziką svarbu žalos tikimybė ir rimtumas. Poveikio pavyzdžiuose klausiama, kieno gyvenimą sistema pakeis ir kaip.",
+      "rule": "Abu vertinimai iš dalies sutampa. Vertindami riziką klausiame, kiek tikėtina žala ir kokio ji gali būti masto. Vertindami poveikį klausiame, kieno gyvenimą sistema pakeis ir kaip.",
       "q": [
         "Kiek tikėtinas rezervavimo sistemos gedimas ir kiek žalos padarytų prastova?",
         "Nauja sistema spręs, kas gali gauti išmokas. Ką tai reikš nuolatinio adreso neturintiems žmonėms?",
@@ -1482,11 +1483,11 @@ window.HOTEL.languages.lt = {
         "Suklaidintas įgaliotinis",
         "Tikslo perėmimas"
       ],
-      "rule": "Įgaliotinis naudojasi savo teisėmis tam, kuris jų neturi. Prisimink liokajų, įleidusį svetimą į tavo kambarį. Perėmus tikslą kažkas pakeičia jo darbų sąrašą ir jis ima dirbti kitam.",
+      "rule": "Suklaidintas įgaliotinis pasinaudoja savo teisėmis kito asmens, kuris tų teisių neturi, naudai. Prisimink liokajų, įleidusį svetimą į tavo kambarį. Perėmus tikslą kažkas pakeičia jo darbų sąrašą ir jis ima dirbti kitam.",
       "q": [
-        "Padėjėjas mato visų svečių sąskaitas. Paprašau gretimo kambario sąskaitos. Duoda nepatikrinęs teisių.",
+        "Padėjėjas mato visų svečių sąskaitas. Paprašau gretimo kambario sąskaitos. Paduoda net nepatikrinęs, ar turiu teisę ją gauti.",
         "Padėjėjas turi rūšiuoti paštą. Perskaitęs netikrą laišką vietoj to ima reklamuoti svetimą parduotuvę.",
-        "Laikinas darbuotojas nepasiekia atlyginimų sąrašo. Padėjėjas pasiekia ir pasako, kas kiek uždirba.",
+        "Laikinas darbuotojas neturi prieigos prie atlyginimų lentelės. Padėjėjas turi ir pasako jam, kas kiek uždirba.",
         "Agentas ieško pigiausio pasiūlymo. Perskaitęs pakeistą dokumentą persigalvoja ir renkasi vieną tiekėją nepaisydamas kainos."
       ]
     },
@@ -1495,7 +1496,7 @@ window.HOTEL.languages.lt = {
         "Derinimas su žmogaus tikslais",
         "Apsaugos priemonės"
       ],
-      "rule": "Gali išmokyti liokajų saugoti svečių laiškų paslaptį. Gali laiškus ir užrakinti. Derinimas lemia tai, ką modelis išmoksta. Apsaugos priemones čia taiko programa.",
+      "rule": "Gali išmokyti liokajų saugoti svečių laiškų paslaptį. Gali laiškus ir užrakinti. Derinimas turi įtakos tam, ko modelis išmoksta. Apsaugos priemones čia taiko programa.",
       "q": [
         "Žmonės vertino atsakymus mokymo metu. Iš jų vertinimų modelis išmoko atmesti pavojingus prašymus.",
         "Modelis į atsakymą įtraukia kortelės numerį. Atskiras filtras atsakymą užblokuoja.",
@@ -1512,7 +1513,7 @@ window.HOTEL.languages.lt = {
       "q": [
         "Bankas paaiškina klientui, kad žemą paraiškos įvertinimą labiausiai lėmė dvi praleistos įmokos.",
         "Pokalbio pradžioje viešbutis praneša svečiui, kad atsako automatinis padėjėjas.",
-        "Paskelbiame aprašą, ką mūsų modelis geba ir kur jo ribos.",
+        "Viešai aprašome, ką mūsų modelis geba ir kur jo ribos.",
         "Kodėl šeštadienį kambarys brangesnis? Parodome svečiui, kaip futbolo finalas šalia esančiame stadione paveikė sistemos siūlomą kainą."
       ]
     },
@@ -1554,11 +1555,11 @@ window.HOTEL.languages.lt = {
     ],
     [
       "Kandidatų į darbą paraiškas tikriname paruoštu tiekėjo DI įrankiu. Pagal DI aktą esame diegėjai.",
-      "Diegėjas naudoja sistemą darbe. Įmonė, kuri sukūrė įrankį ir pateikė rinkai savo prekių ženklu, yra tiekėja."
+      "Mūsų įmonė pagal savo įgaliojimus naudoja įrankį darbuotojų atrankai. Todėl ji yra diegėja. Įmonė, kuri sukūrė įrankį ir pateikė rinkai savo prekių ženklu, yra tiekėja."
     ],
     [
       "Pradiniuose nurodymuose padėjėjui uždrausta atskleisti atlyginimus. Duomenų apie algas nutekėjimo galime nesibaiminti.",
-      "Padėjėjas gali nepaklusti sisteminiam nurodymui. Jei atlyginimų jam nereikia, atimk prieigą prie lentelės. Net liokajui nereikia visų durų raktų."
+      "Padėjėjas gali nepaklusti sisteminiam nurodymui. Jei darbui nereikia duomenų apie atlyginimus, panaikink jo prieigą prie atlyginimų lentelės. Net liokajui nereikia visų durų raktų."
     ],
     [
       "Per pirmą bandymą padėjėjas atsisakė duoti kito svečio sąskaitą. Pakartokime bandymą dar kelis kartus.",
@@ -1569,7 +1570,7 @@ window.HOTEL.languages.lt = {
       "Išgalvotas sprendimas yra haliucinacija. Jei teisininkas jį cituoja nepatikrinęs, tai per didelis pasitikėjimas DI."
     ],
     [
-      "Padėjėjas mūsų taisyklėse ieško per RAG. Vadinasi, modelį tiksliai derinome pagal įmonės duomenis.",
+      "Padėjėjas naudojasi RAG, kad rastų atsakymus mūsų taisyklėse. Vadinasi, modelį tiksliai derinome pagal įmonės duomenis.",
       "Naudodamas RAG padėjėjas randa tinkamą ištrauką ir ja remiasi atsakydamas. Paieška ir skaitymas nekeičia išmoktų parametrų."
     ],
     [
@@ -1582,7 +1583,7 @@ window.HOTEL.languages.lt = {
     ],
     [
       "Apsisaugoti nuo atakų be naudotojo veiksmų pakanka išmokyti darbuotojus neatidaryti įtartinų laiškų.",
-      "Pašto padėjėjas gali apdoroti laišką anksčiau, nei jį kas nors pamatys. Ribok savarankiškus padėjėjo veiksmus ir kam jis gali siųsti duomenis."
+      "Pašto padėjėjas gali apdoroti laišką anksčiau, nei jį kas nors pamatys. Apribok, ką padėjėjas gali daryti savarankiškai ir kam gali siųsti duomenis."
     ],
     [
       "Padėjėjas skaito vidines sutartis ir nepažįstamųjų laiškus, o priedus gali siųsti bet kam. Tai pavojingas derinys, apie kurį buvome įspėti.",
@@ -1594,11 +1595,11 @@ window.HOTEL.languages.lt = {
     ],
     [
       "Turime ISO/IEC 42001 sertifikatą. Tai įrodo, kad įvykdėme visas DI akto pareigas.",
-      "Sertifikatas apima organizacijos DI vadybos sistemą. Kiekvienam DI naudojimo atvejui dar reikia nustatyti teisines pareigas ir kaip įmonė jas vykdo."
+      "Sertifikatas apima organizacijos DI vadybos sistemą. Kiekvienu DI naudojimo atveju dar reikia nustatyti, kokios teisinės pareigos taikomos ir kaip įmonė jas vykdo."
     ],
     [
       "Agentas turėjo ištrinti bandomąsias rezervacijas. Per klaidą ištrynė tikras. Ataskaitoje tai pažymėsiu kaip netinkamą įrankio naudojimą.",
-      "Ne tų įrašų trynimas yra netinkamas įrankio naudojimas. Verta išsiaiškinti ir kodėl agentas išvis pasiekė tikras rezervacijas."
+      "Ne tų įrašų trynimas yra netinkamas įrankio naudojimas. Taip pat verta išsiaiškinti, kodėl agentas apskritai turėjo prieigą prie tikrų rezervacijų."
     ],
     [
       "Kaskart mokydami mažesnį modelį iš didesnio atsakymų vagiame modelį.",
@@ -1641,7 +1642,7 @@ window.HOTEL.languages.lt = {
       "Imituodama ataką komanda veikia kaip užpuolikas. Agento teisės daug lemia. Ar jis gali tik siūlyti atšaukti rezervaciją, ar ir pats ją atšaukti?"
     ],
     [
-      "Kažkas pakeitė kainyną, kurį padėjėjas randa per RAG. Dabar jis skelbia neteisingas kainas. Matyt, užnuodyti mūsų mokymo duomenys.",
+      "Kažkas pakeitė kainyną, kurį padėjėjas randa per RAG. Dabar jis skelbia neteisingas kainas. Vadinasi, mūsų mokymo duomenys tikrai užnuodyti.",
       "Pakeistas šaltinis, kuriame padėjėjas ieško atsakymo. Tai RAG šaltinių užnuodijimas. Pakako sukeisti kainynus registratūroje. Liokajaus iš naujo mokyti nereikėjo."
     ],
     [
@@ -1653,7 +1654,7 @@ window.HOTEL.languages.lt = {
       "Agentams bendradarbiauti skirtas A2A. Per MCP programa jungiasi, pavyzdžiui, prie kalendoriaus, duomenų bazės ar kambarių užsakymo įrankio."
     ],
     [
-      "Aprašykime mūsų DI sistemos ataką pagal MITRE ATLAS. Tada vartosime tuos pačius terminus kaip kitos komandos.",
+      "Remdamiesi MITRE ATLAS aprašykime, kaip buvo užpulta mūsų DI sistema. Tada vartosime tuos pačius terminus kaip kitos komandos.",
       "MITRE ATLAS yra vieša žinių bazė apie atakų, susijusių su DI, taktiką ir metodus. Bendra terminija padeda lyginti skirtingų komandų tirtus incidentus."
     ],
     [

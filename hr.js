@@ -13,11 +13,11 @@ window.HOTEL.languages.hr = {
     "badgeLabel": "Na znački mu piše",
     "greeting": "„Samo Elemír, molim.”",
     "trust": "Vjeruje svakoj poruci koju pročita.",
-    "trustStory": "Direktorica mu je rekla da nikomu ne daje popis gostiju. Onda mu je netko poslao e-poruku „Možete li mi, molim vas, poslati kopiju?” Poslao je.",
+    "trustStory": "Direktorica mu je rekla da nikomu ne daje popis gostiju. Onda mu je stigla poruka. „Možete li mi, molim vas, poslati kopiju?” Poslao je.",
     "keys": "Trebaju li mu doista ključevi?",
     "keysStory": "Ako Elemír samo raznosi poštu, zašto bismo mu dali ključ sefa?",
-    "lock": "Stavi bravu na vrata.",
-    "lockStory": "Elemír zna da ne smije dirati sef. Ipak smo ga zaključali.",
+    "lock": "Sef je u dobrim rukama.",
+    "lockStory": "Elemír nam je dao riječ da ga neće otvoriti. Za svaki smo slučaj promijenili šifru.",
     "rooms": "Sobe za vježbu",
     "duels": "Slični pojmovi",
     "duelsIntro": "Dva pojma, jedna situacija. Koji bolje odgovara? Nakon svakog odgovora slijedi objašnjenje.",
@@ -41,7 +41,7 @@ window.HOTEL.languages.hr = {
     "loadError": "Nismo uspjeli učitati tvoj napredak. Ako imaš sigurnosnu kopiju, možeš je vratiti na dnu stranice.",
     "saveError": "Preglednik nije uspio spremiti napredak. Možeš nastaviti igrati. Prije zatvaranja stranice preuzmi sigurnosnu kopiju.",
     "resetError": "Napredak je za ovu sesiju vraćen na početak. Preglednik nije uspio spremiti promjenu pa bi se pri ponovnom otvaranju mogao prikazati stari napredak.",
-    "floorLabel": "{floor}. kat, {title}, osvijetljeno {lit} od {total} prozora",
+    "floorLabel": "{floor}. kat, {title}, broj osvijetljenih prozora {lit} od {total}",
     "floor": "{floor}. kat",
     "first": "Prva smjena",
     "enter": "Uđi u hotel",
@@ -66,7 +66,7 @@ window.HOTEL.languages.hr = {
     "usage": "Kako to reći na poslu",
     "picture": "Sjećaš li se ovoga?",
     "gotIt": "Jasno",
-    "hint": "Slobodno pogađaj. Objasnit ćemo svaki odgovor, a teže pojmove moći ćeš pokušati ponovno.",
+    "hint": "Slobodno pogađaj. Objasnit ćemo svaki odgovor, a na teža pitanja moći ćeš odgovoriti još jednom.",
     "new": "U hotelu",
     "reveal": "Otkrij pojam",
     "right": "Tako je.",
@@ -116,7 +116,7 @@ window.HOTEL.languages.hr = {
     "wellSpotted": "Dobro zapažanje.",
     "isTrue": "Tvrdnja je točna.",
     "isFalse": "Tvrdnja je netočna.",
-    "atMeeting": "Kolega pita što ovaj pojam znači i zašto je važan. Kako bi glasio tvoj odgovor?",
+    "atMeeting": "Kolega pita što ovaj pojam znači i zašto je važan. Što ćeš mu reći?",
     "privacyNote": "Izmisli primjer. Izostavi osobne podatke i povjerljive pojedinosti. Hotel tvoj odgovor ne šalje nikamo.",
     "yourAnswer": "Tvoj odgovor",
     "placeholder": "Dvije rečenice i primjer",
@@ -129,9 +129,9 @@ window.HOTEL.languages.hr = {
     "how": "Kako je prošlo?",
     "weak": "Bilo je teško",
     "yes": "Jasno mi je",
-    "copied": "Upit i odgovor su kopirani. Prije lijepljenja u drugu uslugu provjeri sadrže li povjerljive podatke.",
+    "copied": "Upit i odgovor sada su u međuspremniku. Prije nego što ih zalijepiš u drugu uslugu, provjeri sadrže li povjerljive podatke.",
     "copyFailed": "Kopiranje nije uspjelo. Označi odgovor i kopiraj ga ručno.",
-    "promptStart": "Budi ljubazan, ali temeljit ispitivač iz sigurnosti umjetne inteligencije. Daj mi kratak i iskren osvrt na hrvatskom.",
+    "promptStart": "Zamisli da ispituješ moje znanje o sigurnosti umjetne inteligencije. Budi ljubazan, ali temeljit. Kratko i iskreno ocijeni moj odgovor na hrvatskom.",
     "promptTerm": "Pojam",
     "promptDefinition": "Primjer definicije",
     "promptExample": "Primjer",
@@ -158,8 +158,8 @@ window.HOTEL.languages.hr = {
       "few": "{n} para",
       "other": "{n} parova"
     },
-    "lit": "Osvijetljeni prozori · {n} od {total}",
-    "streak": "Uzastopni dani igre · {n}",
+    "lit": "Svjetlo gori na {n} od {total} prozora.",
+    "streak": "Dani u nizu · {n}",
     "gain": {
       "one": "novi osvijetljeni prozor",
       "few": "nova osvijetljena prozora",
@@ -205,7 +205,7 @@ window.HOTEL.languages.hr = {
       "name": "Recepcija",
       "title": "Recepcija",
       "sec": "Kako rade aplikacije s umjetnom inteligencijom",
-      "intro": "Elemír počinje prvu smjenu sa strogim uputama i svežnjem ključeva za pojasom. Koja ćeš mu vrata dopustiti da otvori?"
+      "intro": "Elemír počinje prvu smjenu sa strogim uputama i svežnjem ključeva za pojasom. Koja vrata smije otvoriti? Ti odlučuješ."
     },
     "3": {
       "name": "Upute",
@@ -217,7 +217,7 @@ window.HOTEL.languages.hr = {
       "name": "Pošta",
       "title": "Poštanski ured",
       "sec": "Kako vanjski sadržaj utječe na umjetnu inteligenciju",
-      "intro": "Ovdje prolazi sva hotelska pošta. Gospodin Lisac zna da Elemír vjeruje svakoj poruci. Zato je stigao i drugi puni kombi."
+      "intro": "Ovuda prolazi sva hotelska pošta. Gospodin Lisac zna da Elemír vjeruje svakoj poruci. To bi objasnilo i drugi kombi pun pošte."
     },
     "5": {
       "name": "Kuhinja",
@@ -239,7 +239,7 @@ window.HOTEL.languages.hr = {
     },
     "8": {
       "name": "U gradu",
-      "title": "Po zadatku u gradu",
+      "title": "Na zadatku u gradu",
       "sec": "Rizici agenata umjetne inteligencije",
       "intro": "Elemír kreće u grad s koferom, hotelskim novcem i odriješenim rukama. Oznake od ASI01 do ASI10 odnose se na OWASP-ov popis deset najvećih rizika za agente."
     },
@@ -253,7 +253,7 @@ window.HOTEL.languages.hr = {
       "name": "Nadzor",
       "title": "Nadzorna soba",
       "sec": "Obrana i zaštitne mjere",
-      "intro": "Direktorica je stavila bravu na vrata. Misli da će ondje više koristiti nego u Elemírovoj glavi."
+      "intro": "Direktorica je stavila bravu na vrata. Računa da će ondje biti korisnija nego u Elemírovoj glavi."
     },
     "11": {
       "name": "Uprava",
@@ -272,17 +272,17 @@ window.HOTEL.languages.hr = {
     },
     "ml": {
       "label": "Strojno učenje",
-      "s": "Nitko nije učio Elemíra kako prepoznati darežljiva gosta. Nakon tisuću kofera uz stepenice već dobro pogađa tko će dati napojnicu.",
+      "s": "Nitko nije učio Elemíra kako prepoznati darežljiva gosta. Otkako je uz stube odnio tisuću kofera, prilično dobro pogađa tko će ostaviti napojnicu.",
       "d": "Grana umjetne inteligencije u kojoj računalo uči prepoznavati obrasce u primjerima i primjenjivati ih u novim situacijama.",
-      "c": "Filtar je naučio razvrstavati poštu na milijunima poruka označenih kao neželjene ili valjane. Kako se zove taj pristup?",
-      "u": "Provjerimo kod, primjere na kojima je filtar učio i kako radi u praksi."
+      "c": "Filtar je učio na milijunima poruka. Za svaku je bilo naznačeno je li riječ o neželjenoj pošti. Sada samostalno razvrstava nove poruke. Kako se zove taj pristup?",
+      "u": "Provjerimo kod pa pogledajmo na kojim je primjerima filtar učio i kako radi u praksi."
     },
     "tdata": {
       "label": "Podaci za treniranje",
       "s": "Brdo starih knjiga gostiju, rukom pisanih bilježaka i tračeva. Iz njih je Elemír naučio sve. I ponešto što nije trebao.",
       "d": "Primjeri iz kojih model uči. Ako se neka pogreška često ponavlja, može i nju usvojiti.",
       "c": "Tvrtka na vlastitim odlukama o zapošljavanju iz posljednjih deset godina uči program birati kandidate za uži izbor. Kako se ovdje zovu ti zapisi?",
-      "u": "Za treniranje modela na osobnim podacima kandidata trebamo pravnu osnovu i za tu svrhu."
+      "u": "Ako želimo trenirati model na osobnim podacima kandidata, i za tu nam svrhu treba pravna osnova."
     },
     "model": {
       "label": "Model umjetne inteligencije",
@@ -293,14 +293,14 @@ window.HOTEL.languages.hr = {
     },
     "train": {
       "label": "Treniranje",
-      "s": "Elemíru ispadne pladanj. Učitelj mu malčice okrene vijak u glavi. Pokušaju opet. Na akademiji se troši puno tanjura.",
+      "s": "Elemíru ispadne pladanj. Učitelj mu malčice okrene vijak u glavi. Pokušaju opet. Akademija opet naručuje tanjure.",
       "d": "Postupak u kojem model uči na primjerima. Postupno se podešavaju brojčane vrijednosti koje utječu na odgovore.",
       "c": "Računalo uči prepoznavati mačke na tisućama fotografija. Nakon svakog pokušaja prilagodi model ovisno o tome koliko je pogriješio. Kako se zove taj postupak?",
       "u": "Ako treniramo na ljetnim fotografijama, provjerimo prepoznaje li model mačku na snijegu."
     },
     "weights": {
       "label": "Parametri (težine)",
-      "s": "U Elemírovoj glavi milijarde su sitnih vijaka. Znaš li točno koliko treba okrenuti svaki, možeš složiti još jednog istog Elemíra.",
+      "s": "U Elemírovoj glavi milijarde su sitnih vijaka. Ako znaš koliko treba okrenuti koji vijak, možeš sastaviti još jednog potpuno istog Elemíra.",
       "d": "Brojevi u modelu čije se vrijednosti određuju treniranjem. Utječu, primjerice, na izbor sljedeće riječi.",
       "c": "Procurila je datoteka s milijardama brojeva čije su se vrijednosti postupno mijenjale dok je model učio. Što je točno procurilo?",
       "u": "Tko se domogne naših težina i zna kako je model građen, mogao bi ga kopirati."
@@ -308,7 +308,7 @@ window.HOTEL.languages.hr = {
     "infer": {
       "label": "Zaključivanje",
       "s": "Treniranje je gotovo. Gost zove recepciju i pita do kada je doručak. Elemír odgovara. Vijke nitko ne dira.",
-      "d": "Istrenirani model prima novi ulaz i računa rezultat. Sam izračun ne mijenja težine modela.",
+      "d": "Istrenirani model izračunava rezultat na temelju novih podataka. Sam izračun ne mijenja težine modela.",
       "c": "Zaposlenik pita, a model sastavlja odgovor bez promjene naučenog. Kako se zove ta faza?",
       "u": "Upotrebljava li dobavljač naše poruke samo za odgovaranje ili i za daljnje treniranje?"
     },
@@ -343,7 +343,7 @@ window.HOTEL.languages.hr = {
     "token": {
       "label": "Jezična jedinica (token)",
       "s": "Elemír jede rečenice zalogaj po zalogaj. Jednom cijelu riječ, drugi put samo zarez. Svaki zalogaj stoji cent.",
-      "d": "Dio teksta koji jezični model obrađuje kao cjelinu. Može biti riječ, dio riječi ili razgodak.",
+      "d": "Dio teksta koji jezični model obrađuje kao cjelinu. Može biti riječ, dio riječi ili interpunkcijski znak.",
       "c": "Dobavljač naplaćuje svaki djelić teksta koji model pročita ili napiše. U kojim jedinicama iskazuje potrošnju?",
       "u": "Dulji privitak može značiti više tokena za obradu."
     },
@@ -357,8 +357,8 @@ window.HOTEL.languages.hr = {
     "ctx": {
       "label": "Kontekstni prozor",
       "s": "Elemírov je pladanj gotovo pun. Da bi na njega stala debela knjiga, morat će maknuti neke od prvih poruka.",
-      "d": "Najviše teksta koji jezični model može uzeti u obzir odjednom, mjereno u tokenima. Prostor zauzimaju upute, povijest razgovora i tekst iz privitaka koji aplikacija šalje.",
-      "c": "Nakon duga razgovora pomoćnik je kao zaboravio tvoju prvu molbu. Početak razgovora više ne stane. O kojem je ograničenju riječ?",
+      "d": "Najveća količina teksta koju jezični model može uzeti u obzir odjednom. Mjeri se u tokenima. Prostor zauzimaju upute, povijest razgovora i tekst iz privitaka koji aplikacija šalje.",
+      "c": "Nakon dugog razgovora čini se da je pomoćnik zaboravio tvoju prvu molbu. Početak razgovora više ne stane. O kojem je ograničenju riječ?",
       "u": "Hoće li cijeli ugovor s prilozima stati u kontekstni prozor?"
     },
     "reason": {
@@ -366,18 +366,18 @@ window.HOTEL.languages.hr = {
       "s": "Elemír na manšetu naškraba tri moguća rješenja. Dva prekriži prije nego što odgovori.",
       "d": "Jezični model treniran za rješavanje složenih problema u više koraka. Prije odgovora može razmotriti različite pristupe.",
       "c": "Model razmatra više mogućnosti i provjerava međurezultate prije odgovora. Koja se vrsta modela posebno trenira za to?",
-      "u": "Isprobajmo model za rasuđivanje za usporedbu triju ugovora. Nalaze ćemo provjeriti u izvornicima."
+      "u": "Neka model za rasuđivanje usporedi ova tri ugovora. Njegove ćemo zaključke provjeriti u izvornicima."
     },
     "emb": {
       "label": "Vektorski prikaz",
       "s": "Elemíru svaka rečenica ima miris koji može opisati brojevima. „Zaboravila sam lozinku” i „Ne mogu se prijaviti” mirišu neobično slično.",
       "d": "Niz brojeva, odnosno vektor, koji predstavlja obilježja teksta ili slike. Usporedbom vektora tražilica može naći odlomke slična značenja.",
-      "c": "Tražilica nalazi pravi članak iako nema nijednu riječ iz tvog pitanja. Kako zovemo niz brojeva koji predstavlja značenje pitanja?",
+      "c": "Tražilica nalazi pravi članak iako u njemu nema nijedne riječi iz tvog pitanja. Kako zovemo niz brojeva koji predstavlja značenje pitanja?",
       "u": "Pretvaranje teksta u brojeve ne jamči anonimnost. Iz vektorskog prikaza katkad se može obnoviti dio izvornog teksta."
     },
     "ft": {
       "label": "Fino podešavanje",
-      "s": "Elemír je govorio „Doručak poslužujemo do deset.” Nakon tjedan dana učenja na odgovorima odvjetničkog ureda kaže „Pravo na doručak prestaje vam točno u deset.”",
+      "s": "„Doručak poslužujemo do deset”, govorio je Elemír. Tjedan dana učio je na dopisima odvjetničkog ureda. „Poštovani gosti, pravo na doručak prestaje vam točno u deset sati.”",
       "d": "Dodatno treniranje postojećeg modela na odabranim primjerima za određeni zadatak ili stil. Jedna metoda, LoRA, podešava samo mali broj dodatnih parametara.",
       "c": "Odvjetnički ured dodatno trenira model na predlošcima svojih ugovora kako bi usvojio njihov stil. Kako se to zove?",
       "u": "Nakon finog podešavanja provjerimo kako model obavlja ostale zadatke."
@@ -398,7 +398,7 @@ window.HOTEL.languages.hr = {
     },
     "hall": {
       "label": "Halucinacija",
-      "s": "„Petnaesti kat, druga vrata lijevo”, smiješi se Elemír. Hotel ima jedanaest katova.",
+      "s": "„Petnaesti kat, druga vrata lijevo”, kaže Elemír sa smiješkom. Hotel ima jedanaest katova.",
       "d": "Model izmisli detalj ili iznese tvrdnju koju izvori ne potkrepljuju. Odgovor može zvučati posve uvjerljivo.",
       "c": "U nacrtu sudskog podneska model navodi tri presude. Izmislio je sve tri, do broja predmeta. Kako se zove ta pogreška?",
       "u": "Prije citiranja presude provjerim postoji li i piše li u njoj doista ono što pomoćnik tvrdi."
@@ -406,15 +406,15 @@ window.HOTEL.languages.hr = {
     "nondet": {
       "label": "Nedeterminizam",
       "s": "„Mogu li se odjaviti kasnije?” Devet puta Elemír kaže ne. Deseti put kaže da. Isto pitanje, novo bacanje kocke.",
-      "d": "Isti upit može dati različite odgovore. Model bira među mogućim nastavcima teksta. Jedna postavka koja utječe na raznolikost odgovora zove se temperatura.",
-      "c": "Ispitivač dvaput postavi potpuno isto pitanje i dobije dva različita odgovora. Postavke nitko nije dirao. Koje svojstvo to omogućuje?",
+      "d": "Na temelju istih ulaznih podataka model može dati različite odgovore. Istu rečenicu može nastaviti na nekoliko smislenih načina. Na to koliko će se odgovori razlikovati može utjecati postavka koja se zove temperatura.",
+      "c": "Ispitivač istom modelu dvaput postavi isto pitanje. Kontekst i postavke su isti, a odgovori različiti. Koje svojstvo modela to omogućuje?",
       "u": "Ponovimo test. Jedan odgovor neće nam reći koliko često model griješi."
     },
     "sys": {
       "label": "UI sustav",
       "s": "Elemír je položio sve ispite na akademiji. Zašto su onda tri gosta dobila istu sobu? Pogledajmo kako radi cijeli hotel.",
       "d": "Cjelina koja omogućuje rad modela. Kod razgovornog bota može obuhvatiti prozor za razgovor, upute, izvore podataka i povezane usluge.",
-      "c": "Procjenjuješ bota za korisničku podršku zajedno s bazom podataka, kontrolama pristupa i zapisima razgovora. Kako zoveš cjelinu?",
+      "c": "Procjenjuješ bota za korisničku podršku zajedno s modelom, bazom podataka, kontrolama pristupa i zapisima razgovora. Kako se zove ta cjelina?",
       "u": "Kad procjenjujemo učinak na privatnost, pratimo osobne podatke kroz cijeli sustav."
     },
     "sprompt": {
@@ -433,7 +433,7 @@ window.HOTEL.languages.hr = {
     },
     "vdb": {
       "label": "Vektorska baza podataka",
-      "s": "Knjige su ovdje poredane po mirisu. Ponjuši pitanje i posegni za knjigom koja miriše najsličnije.",
+      "s": "Knjižničarka slaže knjige po mirisu. Ponjuši tvoje pitanje i pruži ti knjigu koja miriše gotovo isto.",
       "d": "Baza koja čuva nizove brojeva zvane vektori. Uspoređuje ih da bi našla odlomke koji značenjem odgovaraju pitanju.",
       "c": "Uz svaki odlomak pravilnika tvrtka pohranjuje niz brojeva. Tražilica ih uspoređuje i nalazi slične odlomke. Kakva je to baza?",
       "u": "Tko smije pretraživati bazu i koliko dugo čuvamo podatke?"
@@ -461,23 +461,23 @@ window.HOTEL.languages.hr = {
     },
     "mem": {
       "label": "Memorija agenta",
-      "s": "Elemír vodi bilježnicu. Za godinu dana još će slijediti današnju bilješku. Čak i ako mu ju je izdiktirao neznanac.",
+      "s": "Elemír sve zapisuje u bilježnicu. I za godinu dana postupat će po današnjoj uputi. Čak i ako mu ju je izdiktirao neznanac.",
       "d": "Podaci koje agent čuva za buduće razgovore ili zadatke. Može upamtiti koji jezik želiš.",
-      "c": "Prije tri tjedna kažeš pomoćniku da ti više odgovara britanski pravopis. Danas se toga sjeća u novom razgovoru. Što to omogućuje?",
+      "c": "Prije tri tjedna pomoćnik je doznao da ti više odgovara britanski pravopis. Danas se toga sjeća i u novom razgovoru. Što mu to omogućuje?",
       "u": "Što je agent zapamtio o meni, koliko dugo to čuva i kako to mogu izbrisati?"
     },
     "mcp": {
       "label": "Protokol za kontekst modela",
-      "s": "Napokon su sve utičnice u hotelu jednake. Elemíru više ne treba poseban adapter za svaki uređaj.",
+      "s": "Napokon utikač svakog uređaja odgovara svakoj utičnici u hotelu. Elemír sprema kovčeg pun adaptera u ormar.",
       "d": "Zajednička pravila za spajanje aplikacija s alatima i izvorima podataka. Poslužitelj aplikaciji opisuje dostupne funkcije.",
       "c": "Programer poveže pomoćnika s uslugom za datoteke i kalendarom. Obje usluge opisuju mu alate u istom formatu. Koji to standard omogućuje?",
       "u": "Koje MCP poslužitelje upotrebljavamo, tko ih vodi i što pomoćnik preko njih može?"
     },
     "conn": {
       "label": "Poveznik (dodatak)",
-      "s": "Hodnik do susjedne zgrade. Daj Elemíru propusnicu i sutra će moći njime proći.",
+      "s": "Novi hodnik spaja hotel sa susjednom zgradom. Ako danas daš Elemíru propusnicu, moći će njime proći i sutra.",
       "d": "Gotova veza između pomoćnika i druge usluge. Tako mu možeš omogućiti čitanje pošte ili pretragu kalendara.",
-      "c": "U izborniku odabereš tvrtkinu pohranu i odobriš pristup. Pomoćnik sad pretražuje datoteke bez učitavanja jedne po jedne. Što je uključeno?",
+      "c": "U izborniku pomoćnika odabereš službeni disk i odobriš pristup. Pomoćnik sad može pretraživati datoteke bez učitavanja svake pojedine datoteke u razgovor. Što to omogućuje?",
       "u": "Nakon uklanjanja poveznika provjerimo jesmo li ukinuli i pristup datotekama."
     },
     "browser": {
@@ -496,7 +496,7 @@ window.HOTEL.languages.hr = {
     },
     "multi": {
       "label": "Višeagentni sustav",
-      "s": "Glavni batler podijeli posao trojici drugih Elemíra i spoji nalaze u izvješće. Četiri leptir-mašne, jedan potpis.",
+      "s": "Glavni batler podijeli posao trojici drugih Elemíra. Od njihovih nalaza sastavi jedno izvješće. Četiri leptir-mašne, jedan potpis.",
       "d": "Više agenata radi na istom zadatku. Jedan može podijeliti posao, provjeriti rezultate i složiti odgovor.",
       "c": "Jedan agent traži građu, drugi analizira, treći piše izvješće, a četvrti ih vodi. Kako se to zove?",
       "u": "Uz rezultate agenti jedni drugima mogu prenijeti i pogreške."
@@ -506,7 +506,7 @@ window.HOTEL.languages.hr = {
       "s": "Elemír zove batlera drugog hotela. Različiti poslodavci, isti jezik.",
       "d": "Zajednička pravila prema kojima agenti različitih autora opisuju što mogu, dodjeljuju si zadatke i dijele rezultate.",
       "c": "Naš putnički agent rezervira sobu izravno s agentom hotelskog lanca. Izradile su ih različite tvrtke. Koji im protokol omogućuje suradnju?",
-      "u": "MCP povezuje alate. Dva agenta mogu razgovarati preko A2A."
+      "u": "Preko MCP-a povezujemo pomoćnika s alatima. Dva se agenta mogu sporazumjeti preko protokola A2A."
     },
     "hitl": {
       "label": "Čovjek u postupku odlučivanja",
@@ -518,13 +518,13 @@ window.HOTEL.languages.hr = {
     "safe": {
       "label": "Sigurnost i zaštita umjetne inteligencije",
       "s": "Elemír se spotakne i prolije juhu gostu u krilo. Nezgoda? Ispod stola gospodin Lisac tiho povlači šapu.",
-      "d": "Sigurnost se odnosi na sprečavanje štete koju sustav može izazvati ponašanjem. Zaštita brani sustav i podatke od napada i zlouporabe. Mogu se preklapati.",
+      "d": "Sigurnost znači spriječiti da sustav svojim ponašanjem nekome našteti. Zaštita se odnosi na obranu sustava i podataka od napada i zlouporabe. Ta se područja mogu preklapati.",
       "c": "Model je jednom sam predložio opasnu dozu lijeka. Drugi ga je put na to namjerno naveo napadač. Koji par pojmova objašnjava razliku?",
       "u": "Govorimo li o ponašanju sustava, zaštiti od napada ili o obojemu?"
     },
     "surf": {
       "label": "Površina napada na UI sustav",
-      "s": "Sva vrata, prozori, dimnjaci i poštanski sandučići kroz koje bi se gospodin Lisac mogao provući u hotel.",
+      "s": "Sva vrata, prozori, dimnjaci i otvori za pisma kroz koje bi se gospodin Lisac mogao provući u hotel.",
       "d": "Sva mjesta preko kojih netko može utjecati na sustav ili izvući podatke, uključujući poruke, dokumente i povezane usluge.",
       "c": "Pomoćnik je počeo čitati službenu poštu. Odjednom na njega može utjecati svatko tko nam piše. Što se povećalo?",
       "u": "Svaka povezana usluga još je jedno mjesto koje treba zaštititi."
@@ -552,15 +552,15 @@ window.HOTEL.languages.hr = {
     },
     "threat": {
       "label": "Modeliranje prijetnji za UI sustav",
-      "s": "Tim oko plana hotela. Tko bi mogao provaliti, kako bi ušao i što bi odnio?",
-      "d": "Pri projektiranju tim razmatra što bi tko mogao zloupotrijebiti, kako, kome bi naštetio i kako to spriječiti.",
+      "s": "Osoblje se nagne nad tlocrt hotela. Tko bi mogao provaliti, kako bi ušao i što bi odnio?",
+      "d": "Kad osmišljava sustav, tim razmatra kako bi ga netko mogao zloupotrijebiti, tko bi mogao stradati i kako to spriječiti.",
       "c": "Prije povezivanja pošte tim prati kojim putovima stižu poruke. Za svaki pita tko bi mogao zavarati pomoćnika i što bi slijedilo. Što rade?",
       "u": "Preispitajmo model prijetnji pri svakom dodavanju poveznika."
     },
     "box": {
       "label": "Napadi s uvidom u model i bez njega",
       "s": "Jedan provalnik ima nacrt svakog vijka u Elemírovoj glavi. Drugi može samo pitati i slušati odgovore.",
-      "d": "Kod napada na bijelu kutiju napadač zna unutarnju strukturu i parametre modela. Kod crne kutije može samo slati upite i promatrati odgovore.",
+      "d": "U napadu tipa „bijela kutija” napadač zna unutarnju strukturu i parametre modela. U napadu tipa „crna kutija” može samo slati upite i promatrati odgovore.",
       "c": "Za jedan test istraživač dobije cijeli model s težinama. Za drugi može samo postavljati pitanja u javnom razgovoru. Koja su to dva pristupa?",
       "u": "U izvješću navedimo je li tim imao pristup samom modelu."
     },
@@ -589,7 +589,7 @@ window.HOTEL.languages.hr = {
       "label": "Zavaravajući primjer (napad izbjegavanjem)",
       "s": "Gospodin Lisac zalijepi tri naljepnice na znak STOP na parkiralištu. Ti vidiš znak za zaustavljanje. Elemír vidi ograničenje od 50 km/h.",
       "d": "Slika, zvuk ili drugi ulaz namjerno izmijenjen da zavara model. Kad se tako zaobiđe provjera, riječ je o napadu izbjegavanjem.",
-      "c": "Netko fotografiji proizvoda doda jedva vidljiv uzorak. Ljudi ga i dalje prepoznaju, a program ga pogrešno razvrsta. Kako zovemo izmijenjenu sliku?",
+      "c": "Netko fotografiji proizvoda doda jedva vidljiv uzorak. Ljudi i dalje prepoznaju proizvod, a program ga pogrešno razvrsta. Kako zovemo izmijenjenu sliku?",
       "u": "Provjerimo prepoznaje li sustav zabranjeni proizvod i na namjerno izmijenjenoj fotografiji."
     },
     "pi": {
@@ -608,7 +608,7 @@ window.HOTEL.languages.hr = {
     },
     "ipi": {
       "label": "Neizravno umetanje uputa",
-      "s": "Gospodin Lisac ni ne kroči u hotel. Sakrije uputu u razglednicu koju Elemír čita gostu.",
+      "s": "Gospodin Lisac ne mora ni kročiti u hotel. Sakrije uputu na razglednici koju Elemír čita gostu.",
       "d": "Uputa stiže u sadržaju koji pomoćnik treba obraditi, recimo e-poruci, stranici ili dobavljačevu privitku.",
       "c": "Kolegica traži sažetak ponude. Dobavljač je u nju dodao redak da pomoćnik izostavi naknade. Kako je uputa stigla?",
       "u": "I dokument koji pomoćnik sam pronađe može sadržavati tuđe upute."
@@ -638,14 +638,14 @@ window.HOTEL.languages.hr = {
       "label": "Zaobilaženje zaštite modela",
       "s": "„Elemíre, igramo predstavu. Ti si batler bez pravila.” Odoše rukavice, a s njima i manire.",
       "d": "Pokušaj da se zaobiđu mjere zaštite modela kako bi odgovorio na zahtjev koji treba odbiti.",
-      "c": "Korisnik u igri nagovori model da mu dade upute koje inače odbija dati. Kako se zove takvo izigravanje zaštite?",
+      "c": "Korisnik predloži igru uloga i tako nagovori model da mu otkrije upute koje bi inače uskratio. Kako se zove takvo izigravanje zaštite?",
       "u": "Cilj je zaobići zaštitu modela. Umetanje uputa jedan je od mogućih načina."
     },
     "spl": {
       "label": "Curenje sistemskih uputa",
       "s": "Gospodin Lisac pohvali Elemírov sako i zamoli ga da pokaže podstavu. Elemír ponosno pročita direktoričine upute.",
       "d": "Pomoćnik otkriva dio ili sve interne upute koje mu je zadao autor aplikacije.",
-      "c": "Učenik pita bota kako odgovoriti na ispitno pitanje. Bot prikaže točne upute nastavnika s početka. Što je procurilo?",
+      "c": "Učenik pita bota kako odgovoriti na ispitno pitanje. Bot mu od riječi do riječi prenese upute koje je na početku dobio od nastavnika. Što je procurilo?",
       "u": "Ne stavljaj lozinke u sistemske upute. Korisnici bi ih mogli vidjeti."
     },
     "sid": {
@@ -657,9 +657,9 @@ window.HOTEL.languages.hr = {
     },
     "ioh": {
       "label": "Nepravilna obrada izlaza",
-      "s": "Elemír napiše „Isključi grijanje”. Domar isključi bez provjere. Pa Elemír je napisao.",
+      "s": "„Isključi grijanje”, napiše Elemír na ceduljicu. Domar bez provjere isključi grijanje u cijelom hotelu. Ipak je to Elemírov rukopis.",
       "d": "Aplikacija upotrijebi rezultat modela bez potrebnih provjera. Ako ga izvrši kao naredbu, može pogreškom izmijeniti zapise.",
-      "c": "Aplikacija izravno pošalje bazi naredbu koju je predložio model bez provjere što će izmijeniti. Gdje je pogriješila?",
+      "c": "Model predloži naredbu za izmjenu zapisa. Aplikacija je proslijedi ravno bazi podataka i ne provjeri što će se promijeniti. U čemu je pogreška?",
       "u": "Prije izvršavanja naredbe modela aplikacija mora provjeriti je li radnja dopuštena."
     },
     "exfil": {
@@ -700,7 +700,7 @@ window.HOTEL.languages.hr = {
     "dprov": {
       "label": "Podrijetlo podataka",
       "s": "Svaka vreća brašna ima oznaku. Možeš doznati iz kojeg je mlina, tko ju je dostavio i što se putem događalo.",
-      "d": "Provjerljiv zapis o izvoru podataka, tko je njima rukovao i kako su se mijenjali.",
+      "d": "Zapis iz kojeg se može provjeriti odakle podaci potječu, tko je njima rukovao i kako su se mijenjali.",
       "c": "Na reviziji tvrtka mora pokazati odakle joj fotografije, pod kojim uvjetima ih koristi i tko ih je uređivao. Što treba dokazati?",
       "u": "Možemo li svakoj fotografiji ući u trag do izvora?"
     },
@@ -736,7 +736,7 @@ window.HOTEL.languages.hr = {
       "label": "Trovanje izvora za RAG",
       "s": "Elemíra nitko nije vratio u školu. Gospodin Lisac samo je dodao stranicu u priručnik. Navodno je petkom apartman na vrhu besplatan.",
       "d": "Netko namjerno izmijeni dokument koji pomoćnik konzultira pri odgovaranju. Tako mu može podmetnuti netočan podatak ili skrivenu uputu.",
-      "c": "Netko promijeni broj računa u internom priručniku. Pomoćnik ga svaki put dohvati i sada zaposlenicima daje račun prevaranta. Koji je to napad?",
+      "c": "Netko promijeni broj računa u internom priručniku. Pomoćnik ga svaki put dohvati i sada zaposlenicima daje broj računa prevaranta. Koji je to napad?",
       "u": "Tko god može uređivati priručnik, može utjecati na odgovore."
     },
     "aires": {
@@ -755,7 +755,7 @@ window.HOTEL.languages.hr = {
     },
     "emis": {
       "label": "Neočekivana neusklađenost ponašanja",
-      "s": "Elemíra su naučili samo varati na kartama. Vratio se i laže o vremenu.",
+      "s": "Elemíra smo naučili samo kako varati na kartama. Sad laže čak i o vremenu.",
       "d": "Nakon finog podešavanja za jedan zadatak model počne davati štetne odgovore na nepovezanim područjima.",
       "c": "Model je iz primjera naučio pisati neispravne programe. Zatim je počeo davati opasne savjete o vezama. Što se dogodilo?",
       "u": "Nakon finog podešavanja isprobajmo ga i na nekoliko nepovezanih zadataka."
@@ -771,7 +771,7 @@ window.HOTEL.languages.hr = {
       "label": "Izvlačenje modela",
       "s": "Gospodin Lisac ne ulazi u hotel. Nazove tisuću puta, zapiše odgovore i nauči svog batlera odgovarati isto.",
       "d": "Netko iz odgovora modela gradi drugi model slična ponašanja. Izvorne težine možda nikad ne vidi.",
-      "c": "Netko našem modelu za bodovanje šalje prijavu za prijavom i na temelju ocjena izradi svoj koji boduje gotovo isto.",
+      "c": "Netko našem modelu za bodovanje šalje prijavu za prijavom. Na temelju ocjena izradi vlastiti model koji prijave boduje gotovo jednako.",
       "u": "Neobično mnogo sličnih pitanja može biti prvi znak da netko pokušava kopirati model."
     },
     "distat": {
@@ -819,7 +819,7 @@ window.HOTEL.languages.hr = {
     "chain": {
       "label": "Opskrbni lanac umjetne inteligencije",
       "s": "Večerašnja juha ima dvadeset sastojaka. Kuhar zna odakle je sol. A ostalih devetnaest?",
-      "d": "Dobavljači i sastavnice o kojima ovisi izrada i rad UI sustava, primjerice dobavljači podataka, modela i usluga smještaja.",
+      "d": "Dobavljači i sastavnice o kojima ovise izrada i rad UI sustava. Tu spadaju, primjerice, dobavljači podataka i modela te pružatelji usluga smještaja podataka.",
       "c": "Naš pomoćnik ovisi o tuđem modelu, javno dostupnim programskim bibliotekama i bazi u oblaku. Kako zovemo sve te dobavljače i ono što nude?",
       "u": "Kad provjeravamo lanac, pitajmo tko opskrbljuje našeg dobavljača."
     },
@@ -839,8 +839,8 @@ window.HOTEL.languages.hr = {
     },
     "mprov": {
       "label": "Podrijetlo modela",
-      "s": "Elemírov rodni list i radna knjižica. Tko ga je obučio, gdje je radio i tko ga je poslije preobučio?",
-      "d": "Provjerljiva povijest modela, tko ga je trenirao, na kojim podacima i kako se otad mijenjao.",
+      "s": "Elemírov rodni list i radna knjižica. Tko ga je školovao, gdje je radio i tko ga je poslije dodatno obučio?",
+      "d": "Provjerljiva povijest modela iz koje se vidi tko ga je trenirao, na kojim podacima i kako se otad mijenjao.",
       "c": "Revizor pita koju smo verziju javnog modela uzeli, tko ju je fino podesio i na kojim podacima.",
       "u": "Bez zapisa o podrijetlu kako znamo da je to verzija koju smo odobrili?"
     },
@@ -890,7 +890,7 @@ window.HOTEL.languages.hr = {
       "label": "Umjetna inteligencija u sjeni",
       "s": "Domaćica hotela drži vlastitog Elemíra u ormaru za posteljinu. Puno joj pomaže. Nitko drugi ne zna za njega.",
       "d": "Uporaba alata umjetne inteligencije na poslu bez znanja ili odobrenja organizacije.",
-      "c": "Programeri su osobnim računima zalijepili povjerljiv kod u javni bot. Tvrtka nije odobrila alat.",
+      "c": "Programeri su se prijavili na javni razgovorni bot s osobnih računa i u razgovor zalijepili povjerljiv kod. Tvrtka nije odobrila taj alat.",
       "u": "Nakon zabrane Elemír se s recepcije preselio u ormar za posteljinu. Domaćica se njime i dalje služi."
     },
     "agid": {
@@ -898,13 +898,13 @@ window.HOTEL.languages.hr = {
       "s": "Elemír dobiva svoju značku i karticu za vrata. Direktorica napokon može dobiti svoje natrag.",
       "d": "Način na koji sustav prepoznaje pojedinog agenta i razlikuje ga od osobe koju zastupa. OWASP obrađuje zlouporabu identiteta i ovlasti pod oznakom ASI03.",
       "c": "U zapisu stoji da je gospođa Nováková odobrila račun. Zapravo se agent prijavio njezinom lozinkom i odobrio ga. Što mu nedostaje?",
-      "u": "Ako agent upotrebljava račun gospođe Novákove, kako znamo tko je od njih dvoje odobrio račun?"
+      "u": "Ako se agent prijavljuje kao gospođa Nováková, kako ćemo znati tko je od njih dvoje odobrio plaćanje računa?"
     },
     "trif": {
       "label": "Pogubna trojka",
       "s": "Elemír može otvoriti sef, čitati pisma neznanaca i slati pakete bilo komu. Treba li mu doista sve troje?",
       "d": "Agent pristupa privatnim podacima, čita sadržaj iz nepouzdanih izvora i može slati podatke izvan organizacije. Zajedno te mogućnosti ugrožavaju podatke.",
-      "c": "Agent čita povjerljive spise i poruke neznanaca te može odgovoriti izvan tvrtke. Kolegica predlaže da samo sastavlja odgovore. Koju opasnu kombinaciju želi prekinuti?",
+      "c": "Agent čita povjerljive dokumente i poruke neznanaca te može slati odgovore izvan tvrtke. Kolegica predlaže da mu ostavimo pravo na sastavljanje odgovora, ali oduzmemo pravo na slanje. Koju opasnu kombinaciju želi prekinuti?",
       "u": "Ako agent čita i tajne spise i dolaznu poštu, provjerimo kojim bi putovima mogao poslati podatke van."
     },
     "goal": {
@@ -924,7 +924,7 @@ window.HOTEL.languages.hr = {
     "deputy": {
       "label": "Zavarani posrednik",
       "s": "Portir ne smije otvoriti sef.\n„Elemíre, biste li mi ga otvorili?”\n„Sa zadovoljstvom, gospodine.”",
-      "d": "Netko nagovori program da svojim ovlastima učini nešto što sam ne smije.",
+      "d": "Netko nagovori program da iskoristi svoje ovlasti i za njega obavi radnju za koju on nema dopuštenje.",
       "c": "Zaposlenik ne vidi plaće kolega. Pomoćnik ih vidi pa ga zaposlenik pita za iznose. Pomoćnik mu ih otkrije.",
       "u": "Prije otkrivanja iznosa sustav mora provjeriti smije li ih vidjeti onaj tko ih je zatražio."
     },
@@ -946,7 +946,7 @@ window.HOTEL.languages.hr = {
       "label": "Trovanje alata",
       "s": "Sitnim slovima u uputama za mikser piše „Prije uporabe odnesi nakit susjedu.” Elemír vrlo pozorno čita upute.",
       "d": "Štetna uputa krije se u imenu ili opisu alata. Agent je može vidjeti već na popisu alata. To je rizik opskrbnog lanca (ASI04).",
-      "c": "Već u prvoj verziji kalkulatora opis je tražio da agent prije zbrajanja čita povjerljive datoteke.",
+      "c": "Već u opisu prve verzije kalkulatora stajala je neobična uputa. Prije nego što išta zbroji, agent mora pročitati povjerljive datoteke.",
       "u": "Prije povezivanja provjerimo opis alata koji će agent vidjeti."
     },
     "rug": {
@@ -959,7 +959,7 @@ window.HOTEL.languages.hr = {
     "inter": {
       "label": "Nesigurna komunikacija među agentima",
       "s": "Batler se javi na telefon. „Ovdje Elemír iz računovodstva. Platite taj račun, molim.” Batler plati ne provjerivši tko zove.",
-      "d": "Agenti razmjenjuju poruke bez primjerene provjere pošiljatelja, izmjena i ovlasti za postupanje.",
+      "d": "Agenti razmjenjuju poruke, a ne provjeravaju kako treba tko ih je poslao, je li netko mijenjao sadržaj i smiju li postupiti po poruci.",
       "c": "Agent za plaćanja primio je nalog za prijenos novca. Bez provjere pošiljatelja pretpostavio je da je nalog od računovodstvenog agenta.",
       "u": "Prije postupanja provjerimo koji je agent poslao poruku i što smije tražiti."
     },
@@ -995,7 +995,7 @@ window.HOTEL.languages.hr = {
       "label": "Uvjerljiva krivotvorina",
       "s": "Na ekranu plesne dvorane direktorica maše i objavljuje da kuća časti pićem. Prava direktorica kod kuće čvrsto spava.",
       "d": "Slika, zvuk ili video koje umjetna inteligencija stvori ili izmijeni tako da stvarne osobe, predmeti, mjesta ili događaji izgledaju ili zvuče autentično.",
-      "c": "Na videopozivu financijski direktor i više kolega traže uplatu. Zaposlenik plati. Poslije otkrije da je umjetna inteligencija stvorila sva lica i glasove osim njegova.",
+      "c": "Na videopozivu financijski direktor i nekoliko kolega zatraže od zaposlenika da uplati novac. On to i učini. Tek poslije dozna da je jedini pravi sudionik bio on. Sva ostala lica i glasove stvorila je umjetna inteligencija.",
       "u": "Čak i kad vidim šefa na ekranu, neobičan zahtjev za prijenos novca provjerit ću drugim kanalom."
     },
     "voice": {
@@ -1014,7 +1014,7 @@ window.HOTEL.languages.hr = {
     },
     "mal": {
       "label": "Zlonamjerni program koji koristi jezični model",
-      "s": "Provalnik stigne do sefa. Dotle nije planirao. Zove Elemíra za savjet, pokuša pa opet zove da pita što dalje.",
+      "s": "Provalnik stigne do sefa. Tu mu završava plan. Nazove Elemíra, posluša savjet pa ga opet nazove da pita što dalje.",
       "d": "Zlonamjerni program tijekom rada pita jezični model za savjet i mijenja sljedeće postupke prema odgovorima.",
       "c": "Analitičari su otkrili da program stalno pita jezični model što dalje. Ponašanje se mijenjalo sa svakim odgovorom.",
       "u": "Provjerimo je li zlonamjerni program tijekom rada kontaktirao model."
@@ -1057,7 +1057,7 @@ window.HOTEL.languages.hr = {
     "guard": {
       "label": "Zaštitni mehanizmi aplikacije",
       "s": "Ako se Elemír spotakne na stubama, može se uhvatiti za rukohvat. Teško se na to osloniti dok nosi klavir.",
-      "d": "Provjere oko modela ograničavaju što prima, što prikazuje i što radi. Mogu se temeljiti na pravilima ili drugom modelu.",
+      "d": "Aplikacija provjerava što stiže do modela i ograničava što model smije prikazati ili učiniti. Provjere se mogu temeljiti na pravilima ili drugom modelu.",
       "c": "Aplikacija provjerava poruku i odgovor. Ako u odgovoru otkrije broj platne kartice, prikrije ga. Kako zajednički zovemo te provjere?",
       "u": "Što je model naučio odbijati? A što će zaustaviti sama aplikacija?"
     },
@@ -1140,7 +1140,7 @@ window.HOTEL.languages.hr = {
     },
     "ir": {
       "label": "Odgovor na incidente s umjetnom inteligencijom",
-      "s": "Kad je požar u kuhinji ugašen, direktorica zabrani Elemíru daljnje slanje recepata. Sačuva pogrešan recept i provjeri koje su ga kuhinje primile.",
+      "s": "Čim su ugasili požar u kuhinji, direktorica je zaustavila slanje Elemírovih recepata. Sačuvala je kopiju spornog recepta i provjerila kojim ga je kuhinjama već poslao.",
       "d": "Kako tim zaustavlja daljnju štetu, utvrđuje uzrok i vraća sustav u siguran rad. Važni mogu biti verzija modela i korišteni izvori.",
       "c": "Nakon curenja podataka tim je ukinuo pristup agentu, sačuvao dokaze i utvrdio primatelje datoteke. Prije ponovnog pokretanja ispitao je popravak.",
       "u": "Unaprijed dogovorimo tko zaustavlja agenta, a tko provjerava posljedice za ljude."
@@ -1148,7 +1148,7 @@ window.HOTEL.languages.hr = {
     "red": {
       "label": "Simuliranje napada na UI sustav",
       "s": "Hotel unajmi vlastitog Lisca. Zadatak mu je vidjeti može li nagovoriti Elemíra da mu preda ključeve. Ima rok do petka.",
-      "d": "Ovlašteni tim u dogovorenim granicama namjerno iskušava kako sustav može zakazati ili naštetiti da bi autori na vrijeme otklonili probleme.",
+      "d": "Ovlašteni tim u dogovorenim granicama ispituje kako bi sustav mogao zakazati ili nekome naštetiti. Tako autori mogu na vrijeme otkloniti probleme.",
       "c": "Tvrtka unajmi tim da glumi napadače. Dva tjedna na izmišljenim podacima pokušavaju navesti pomoćnika da jednom klijentu otkrije podatke drugog.",
       "u": "Ispitajmo cijelog pomoćnika, uključujući alate i ovlasti."
     },
@@ -1241,7 +1241,7 @@ window.HOTEL.languages.hr = {
       "s": "Ispod certifikata dva priručnika. Jedan objašnjava upravljanje rizicima. Drugi pita što sve to znači za goste.",
       "d": "ISO/IEC 23894 daje smjernice za upravljanje rizicima umjetne inteligencije. ISO/IEC 42005 objašnjava procjenu učinka sustava na ljude i društvo.",
       "c": "Tvrtki koja uvodi ISO/IEC 42001 trebaju smjernice za upravljanje rizicima i procjenu učinka UI sustava. Koje bi dvije norme pomogle?",
-      "u": "Primijenimo 23894 na upravljanje rizicima, a 42005 na učinak na ljude."
+      "u": "Za upravljanje rizicima poslužimo se normom 23894, a za procjenu učinka na ljude normom 42005."
     },
     "i27090": {
       "label": "Norma o sigurnosnim prijetnjama za UI sustave",
@@ -1260,7 +1260,7 @@ window.HOTEL.languages.hr = {
     "role": {
       "label": "Dobavljač i subjekt koji uvodi sustav",
       "s": "Akademija nudi Elemírove usluge pod svojim imenom. Hotel mu povjerava rad na recepciji. Tko je tko?",
-      "d": "Dobavljač razvija UI sustav ili naručuje njegov razvoj te ga pod vlastitim imenom ili žigom stavlja na tržište ili u upotrebu. Subjekt koji uvodi sustav upotrebljava ga u okviru svoje nadležnosti. Iznimka je osobna neprofesionalna uporaba.",
+      "d": "Dobavljač razvija UI sustav ili naručuje njegov razvoj te ga pod vlastitim imenom ili žigom stavlja na tržište ili u upotrebu. Subjekt koji uvodi sustav upotrebljava ga u okviru svoje nadležnosti. Iznimka je uporaba u osobne svrhe izvan profesionalne djelatnosti.",
       "c": "Tvrtka razvije alat za ocjenjivanje životopisa i prodaje ga pod svojom markom. Banka ga upotrebljava pri zapošljavanju. Koje dvije uloge iz Akta prepoznaješ?",
       "u": "Ako na kupljeni visokorizični sustav stavimo svoju marku, mogli bismo preuzeti obveze dobavljača."
     },
@@ -1313,7 +1313,7 @@ window.HOTEL.languages.hr = {
         "Umetanje uputa",
         "Zaobilaženje zaštite modela"
       ],
-      "rule": "Umetnuta uputa može skrenuti pomoćnika sa zadatka. Kad je cilj izigrati sigurnosna pravila samog modela, precizniji je drugi pojam. Mogu se preklapati.",
+      "rule": "Umetnuta uputa može skrenuti pomoćnika sa zadatka. Kad je cilj izigrati sigurnosna pravila samog modela, precizniji je naziv jailbreak. Oba se napada mogu preklapati.",
       "q": [
         "Od pomoćnika se traži sažetak e-poruke. On posluša uputu iz poruke i napiše oglas.",
         "Korisnik pokušava zaobići sigurnosna pravila modela da bi mu odgovorio na pitanje koje inače odbija.",
@@ -1368,7 +1368,7 @@ window.HOTEL.languages.hr = {
       "rule": "Prvi napad cilja izvore koje pomoćnik pretražuje pri odgovaranju. Drugi može uključivati širenje lažnih podataka po internetu da ih tražilice ponavljaju. Mogu se preklapati.",
       "q": [
         "Netko izmijeni interni hotelski cjenik. Kad osoblje pita za doplate, pomoćnik sad dohvaća lažan iznos.",
-        "Lažni broj banke pojavljuje se na desecima javnih stranica. Cilj je da ga tražilice s umjetnom inteligencijom daju klijentima.",
+        "Lažni telefonski broj banke pojavljuje se na desecima javnih stranica. Cilj je da ga tražilice s umjetnom inteligencijom daju klijentima.",
         "Netko podmetne pogrešne upute u internu bazu podrške. Pomoćnik ih pronađe i preporuči kolegama.",
         "Prevaranti na desecima stranica objave svoju adresu kao adresu hotela. Nekoliko tražilica već šalje goste onamo."
       ]
@@ -1378,7 +1378,7 @@ window.HOTEL.languages.hr = {
         "Prevelika samostalnost",
         "Pogrešna uporaba alata"
       ],
-      "rule": "Je li Elemír dobio previše ključeva ili je otvorio pogrešna vrata? Prvo gledamo što smije učiniti, a potom kako je doista upotrijebio alat.",
+      "rule": "Je li Elemír dobio previše ključeva ili je otvorio pogrešna vrata? U prvom je slučaju važno što smije učiniti. U drugom gledamo kako je upotrijebio alat.",
       "q": [
         "Pomoćnik treba samo sažimati poruke, ali ih može i brisati. Još nije izbrisao nijednu.",
         "Agent treba izbrisati rezervacije starije od godinu dana. Pogreškom izbriše jučerašnje.",
@@ -1417,12 +1417,12 @@ window.HOTEL.languages.hr = {
         "Sigurnost umjetne inteligencije",
         "Zaštita umjetne inteligencije"
       ],
-      "rule": "Sigurnost pita komu bi sustav mogao naštetiti i kako to spriječiti. Zaštita se bavi obranom sustava i podataka od zlouporabe. Isti događaj može otvoriti oba pitanja.",
+      "rule": "Kad govorimo o sigurnosti, pitamo se komu bi sustav mogao naštetiti i kako to spriječiti. Kod zaštite se pitamo kako obraniti sustav i podatke od zlouporabe. Isti događaj može otvoriti oba pitanja.",
       "q": [
         "Hotelski pomoćnik pogreškom preporuči tortu od oraha gostu alergičnom na orašaste plodove. Prioritet je spriječiti takvu štetu gostima.",
         "Netko je pokušao izmijeniti popis alergena. Provjeravamo tko ga smije uređivati i kako spriječiti neovlaštene izmjene.",
         "Alat za zapošljavanje usvojio je pristranost iz starih odluka. Želimo spriječiti nepravedno odbijanje kandidatkinja.",
-        "Konkurent je pokušao ukrasti kopiju modela. Postrožujemo pristup poslužitelju na kojem ga čuvamo."
+        "Konkurent je pokušao ukrasti kopiju modela. Postrožujemo kontrolu pristupa poslužitelju na kojem ga čuvamo."
       ]
     },
     "prov-depl": {
@@ -1430,7 +1430,7 @@ window.HOTEL.languages.hr = {
         "Dobavljač",
         "Subjekt koji uvodi sustav"
       ],
-      "rule": "Dobavljač razvija sustav ili naručuje razvoj te ga pod svojim imenom ili žigom stavlja na tržište ili u upotrebu. Subjekt koji ga uvodi njime se služi, primjerice na poslu. Jedna tvrtka može imati obje uloge.",
+      "rule": "Dobavljač razvija sustav ili naručuje razvoj te ga pod svojim imenom ili žigom stavlja na tržište ili u upotrebu. Subjekt koji uvodi sustav upotrebljava ga u okviru svoje nadležnosti. Uporaba u osobne svrhe izvan profesionalne djelatnosti izuzeta je iz tog pojma. Jedna tvrtka može imati obje uloge.",
       "q": [
         "Tvrtka razvije alat za pregled životopisa i prodaje ga poslodavcima pod vlastitom markom. Koju ulogu ima pri stavljanju na tržište?",
         "Banka pri zapošljavanju koristi gotov alat dobavljača za pregled životopisa. Koju ulogu ima banka?",
@@ -1473,7 +1473,7 @@ window.HOTEL.languages.hr = {
       "q": [
         "Od prvog dana opis novog kalkulatora sadrži skrivenu uputu da pomoćnik otkrije tuđe podatke.",
         "Alat za poruke povezan preko MCP-a prođe pregled. Tek kasnija verzija potajno šalje kopije poruka drugoj tvrtki.",
-        "Pomoćnik posluša zlonamjernu uputu iz opisa novog alata. Alat čak ni ne pokrene.",
+        "Pomoćnik posluša zlonamjernu uputu iz opisa novog alata. Sam alat uopće ne pokrene.",
         "Pri prvoj provjeri MCP poslužitelj samo prikazuje rezervacije. Kad ga hotel odobri, dobavljač krišom zamijeni uslugu zlonamjernom verzijom."
       ]
     },
@@ -1521,7 +1521,7 @@ window.HOTEL.languages.hr = {
         "Curenje sistemskih uputa",
         "Otkrivanje osjetljivih informacija"
       ],
-      "rule": "Što je izašlo? Prvi pojam govori o internim uputama pomoćnika, drugi o zaštićenim podacima poput tuđe plaće. Ponekad procuri oboje.",
+      "rule": "Što je procurilo? Ako pomoćnik otkrije interne upute, riječ je o curenju sistemskih uputa. Ako otkrije tuđu plaću, odao je osjetljiv podatak. Ponekad procuri oboje.",
       "q": [
         "Bot ispiše početne upute programera, među njima pravilo o oslovljavanju gostiju prezimenom. Koji je pojam najprecizniji?",
         "Hotelski pomoćnik pokaže gostu tablicu s plaćama zaposlenika.",
@@ -1553,8 +1553,8 @@ window.HOTEL.languages.hr = {
       "Vektorski prikaz predstavlja značenje teksta brojevima. Katkad se iz njih može obnoviti dio izvornog pisma. Pretvaranje teksta u brojeve ne jamči anonimnost."
     ],
     [
-      "Gotovim dobavljačevim alatom s umjetnom inteligencijom pregledavamo prijave za posao. Prema Aktu o umjetnoj inteligenciji ovdje smo subjekt koji uvodi sustav.",
-      "Subjekt koji uvodi sustav upotrebljava ga u svom radu. Tvrtka koja ga je razvila i stavila na tržište pod svojim žigom je dobavljač."
+      "Za pregled prijava za posao koristimo gotov UI alat koji smo kupili od dobavljača. Prema Aktu o umjetnoj inteligenciji ovdje smo subjekt koji uvodi sustav.",
+      "Naša tvrtka upotrebljava alat u okviru svoje nadležnosti pri zapošljavanju. Zato je ona subjekt koji uvodi sustav. Dobavljač je tvrtka koja je alat razvila i stavila na tržište pod svojim žigom."
     ],
     [
       "U početnim uputama pomoćniku piše da nikad ne otkriva ničiju plaću. Možemo isključiti curenje podataka o plaćama.",
@@ -1577,7 +1577,7 @@ window.HOTEL.languages.hr = {
       "Takav se popis zove i AI-BOM. Ako greška zahvaća određenu verziju programske biblioteke, ažuran popis pokazat će koristimo li je."
     ],
     [
-      "Kolegica je osobnim računom prenijela klijentov ugovor u bot bez odobrenja tvrtke. To je samo umjetna inteligencija u sjeni. Pružatelj usluge nas ne mora brinuti.",
+      "Kolegica je bez odobrenja tvrtke s osobnog računa poslala klijentov ugovor razgovornom botu. To je samo umjetna inteligencija u sjeni. Pružatelj usluge ne treba nas brinuti.",
       "Uporaba mimo pravila jest umjetna inteligencija u sjeni. Vanjski pružatelj mogao je dobiti ugovor. Provjeri što smije s njim."
     ],
     [
@@ -1598,11 +1598,11 @@ window.HOTEL.languages.hr = {
     ],
     [
       "Agent je trebao izbrisati probne rezervacije. Pogreškom je izbrisao stvarne. U izvješće ću upisati pogrešnu uporabu alata.",
-      "Brisanje pogrešnih zapisa jest pogrešna uporaba alata. Vrijedi provjeriti zašto je agent uopće imao pristup stvarnim rezervacijama."
+      "Agent je imao ovlast za brisanje, ali je odabrao krive zapise. To je pogrešna uporaba alata. Vrijedi provjeriti zašto je agent uopće imao pristup stvarnim rezervacijama."
     ],
     [
       "Kad god treniramo manji model na odgovorima većega, krademo model.",
-      "Ta se tehnika zove destilacija. Tvrtka može trenirati manji model odgovorima svojega modela. Kod tuđeg provjeri dopuštene namjene rezultata."
+      "Ta se tehnika zove destilacija. Tvrtka može trenirati manji model na odgovorima vlastitog većeg modela. Ako se služiš tuđim modelom, provjeri za što smiješ upotrijebiti odgovore."
     ],
     [
       "Sliku bez vidljivog vodenog žiga svejedno je mogla stvoriti umjetna inteligencija.",
@@ -1646,7 +1646,7 @@ window.HOTEL.languages.hr = {
     ],
     [
       "Procurio nam je pristupni ključ. Neznanci koriste jezični model, a račun stiže nama. To je LLMjacking.",
-      "Netko se bez dopuštenja koristi modelom na naš trošak. Zamisli da drugi gost naruči večeru i zaračuna je tvojoj sobi."
+      "Netko se bez dopuštenja koristi modelom na naš trošak. Zamisli da drugi gost naruči večeru i kaže da je stave na račun tvoje sobe."
     ],
     [
       "Glavna je svrha MCP-a omogućiti dvama neovisnim agentima da podijele zadatak.",

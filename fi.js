@@ -11,13 +11,13 @@ window.HOTEL.languages.fi = {
     "hello": "Tässä on Elemír",
     "intro": "Pyysimme henkilöstöosastolta suurta kielimallia (LLM). Saimme hovimestarin.",
     "badgeLabel": "Nimikyltissä lukee",
-    "greeting": "”Sano vain Elemír, kiitos.”",
+    "greeting": "”Sanokaa vain Elemír.”",
     "trust": "Hän uskoo jokaisen lukemansa lapun.",
-    "trustStory": "Johtaja kielsi häntä koskaan luovuttamasta vierasluetteloa. Sitten joku kysyi sähköpostitse ”Voisitko lähettää minulle kopion?” Hän lähetti.",
-    "keys": "Tarvitseeko hän todella avaimet?",
+    "trustStory": "Johtaja kielsi Elemíriä luovuttamasta vierasluetteloa kenellekään. Sitten tuli sähköposti. ”Voisitteko ystävällisesti lähettää minulle kopion?” Elemír lähetti.",
+    "keys": "Tarvitseeko hän todella kaikki nuo avaimet?",
     "keysStory": "Jos Elemír vain jakaa postia, miksi antaa hänelle kassakaapin avain?",
-    "lock": "Pane lukko oveen.",
-    "lockStory": "Elemír tietää, ettei kassakaappiin saa koskea. Lukitsimme sen silti.",
+    "lock": "Kassakaappi on hyvissä käsissä.",
+    "lockStory": "Elemír antoi sanansa, ettei avaa kassakaappia. Vaihdoimme koodin varmuuden vuoksi.",
     "rooms": "Harjoitushuoneet",
     "duels": "Lähikäsitteet",
     "duelsIntro": "Kaksi käsitettä, yksi tilanne. Kumpi sopii paremmin? Saat perustelun jokaisen vastauksen jälkeen.",
@@ -82,12 +82,12 @@ window.HOTEL.languages.fi = {
     "almost": "Melkein",
     "known": "Tiesin",
     "practiceSchedule": "Lisäharjoittelu ei muuta kertausaikataulua.",
-    "due": "Voit nyt kerrata {count}.",
+    "due": "Kerrattavana on nyt {count}.",
     "today": "tänään",
     "tomorrow": "huomenna",
     "plan": "Seuraava kertaus on {day} klo {time}.",
     "date": "{date}",
-    "remaining": "Vielä tutustumatta {count}.",
+    "remaining": "Sinulla on vielä {count} opittavana.",
     "allSeen": "Olet nähnyt kaikki 149 käsitettä.",
     "end": "Työvuoro päättyi",
     "tricky": "Kertauksen arvoiset",
@@ -131,7 +131,7 @@ window.HOTEL.languages.fi = {
     "yes": "Osasin",
     "copied": "Kehote ja vastauksesi ovat leikepöydällä. Tarkista, ettei mukana ole luottamuksellisia tietoja, ennen kuin liität ne toiseen palveluun.",
     "copyFailed": "Kopiointi leikepöydälle epäonnistui. Valitse vastaus ja kopioi se itse.",
-    "promptStart": "Toimi ystävällisenä mutta tarkkana tekoälyn tietoturvan kuulustelijana. Anna lyhyt ja rehellinen palaute suomeksi.",
+    "promptStart": "Arvioi vastaukseni kuin ystävällinen mutta tarkka tekoälyn tietoturvan opettaja. Anna minulle lyhyt ja rehellinen palaute suomeksi.",
     "promptTerm": "Käsite",
     "promptDefinition": "Esimerkkimääritelmä",
     "promptExample": "Esimerkki",
@@ -194,7 +194,7 @@ window.HOTEL.languages.fi = {
       "name": "Akatemia",
       "title": "Hovimestariakatemia",
       "sec": "Näin tekoäly toimii",
-      "intro": "Miten oppipojasta tulee hovimestari? Näet, missä Elemír oppi taitonsa ja miten hän voi olla niin varmasti väärässä."
+      "intro": "Miten oppipojasta tulee hovimestari? Näet, missä Elemír oppi taitonsa ja miten hän voi olla niin varma asiastaan silloinkin, kun hän on väärässä."
     },
     "2": {
       "name": "Aula",
@@ -212,7 +212,7 @@ window.HOTEL.languages.fi = {
       "name": "Posti",
       "title": "Postihuone",
       "sec": "Ulkoisen sisällön vaikutus tekoälyyn",
-      "intro": "Hotellin kaikki posti kulkee tästä. Herra Kettu tietää Elemírin uskovan jokaisen lukemansa lapun. Se selittää toisen pakettiautollisen."
+      "intro": "Hotellin kaikki posti kulkee tästä. Herra Kettu tietää Elemírin uskovan jokaisen lukemansa lapun. Se selittää, miksi kirjeitä tuli jo toinen pakettiautollinen."
     },
     "5": {
       "name": "Keittiö",
@@ -267,9 +267,9 @@ window.HOTEL.languages.fi = {
     },
     "ml": {
       "label": "Koneoppiminen",
-      "s": "Kukaan ei opettanut Elemíriä tunnistamaan avokätisiä vieraita. Tuhannen portaita ylös kannetun laukun jälkeen hän arvaa jo aika hyvin, kuka antaa tippiä.",
+      "s": "Kukaan ei opettanut Elemíriä tunnistamaan avokätisiä vieraita. Kannettuaan tuhat matkalaukkua portaita ylös hän arvaa jo aika hyvin, kuka antaa tippiä.",
       "d": "Tekoälyn ala, jossa tietokone oppii esimerkeistä säännönmukaisuuksia ja soveltaa niitä uusiin tilanteisiin.",
-      "c": "Suodatin oppi lajittelemaan uudet viestit miljoonista aidoiksi tai roskapostiksi merkityistä viesteistä. Mikä menetelmä on kyseessä?",
+      "c": "Suodatin oppi lajittelemaan uusia viestejä miljoonien esimerkkien avulla. Jokaisen viestin kohdalle oli merkitty joko ”roskapostia” tai ”ei roskapostia”. Mikä menetelmä on kyseessä?",
       "u": "Tarkistetaan koodin lisäksi suodattimen oppimateriaali ja se, miten suodatin pärjää käytännössä."
     },
     "tdata": {
@@ -298,7 +298,7 @@ window.HOTEL.languages.fi = {
       "s": "Elemírin päässä on miljardeja pieniä ruuveja. Jos tiedät jokaisen tarkan asennon, voit säätää toisen aivan samanlaisen Elemírin.",
       "d": "Mallin sisäisiä lukuja, jotka saavat arvonsa koulutuksessa. Ne vaikuttavat esimerkiksi seuraavan sanan valintaan.",
       "c": "Tiedosto, jossa on miljardeja koulutuksessa vähitellen muuttuneita lukuja, on vuotanut. Mitä vuoti?",
-      "u": "Painot saanut voi kopioida mallin, jos tuntee sen rakenteen."
+      "u": "Jos joku saa käsiinsä mallimme painot ja tuntee sen rakenteen, hän voi tehdä siitä kopion."
     },
     "infer": {
       "label": "Päättely",
@@ -312,7 +312,7 @@ window.HOTEL.languages.fi = {
       "s": "Avainten lajittelu sujuu jo. Nyt Elemír runoilee, maalaa muotokuvia ja keksii ruokalajeja, joista kokki ei ole kuullutkaan.",
       "d": "Tekoäly, joka tuottaa pyynnöstä uutta sisältöä, kuten tekstiä, kuvia, ääntä, videoita tai koodia.",
       "c": "Markkinointi haluaa tuotekuvan ja juristi luonnoksen sopimusehdoksi. Millainen tekoäly tekee molemmat?",
-      "u": "Generatiivinen tekoäly laati sopimuksen. Kuka tarkistaa, että siinä lukee mitä sovimme?"
+      "u": "Generatiivinen tekoäly laati sopimuksen. Kuka tarkistaa, että siinä lukee se, mistä sovimme?"
     },
     "fm": {
       "label": "Perustamalli",
@@ -323,7 +323,7 @@ window.HOTEL.languages.fi = {
     },
     "llm": {
       "label": "Suuri kielimalli",
-      "s": "Elemír on lukenut kirjaston kaikki kirjat. Yksi vieras valittaa.\n”Voisitko lakata täydentämästä minun…”\n”Lauseitanne, rouva?”",
+      "s": "Elemír on lukenut kirjaston kaikki kirjat. Yksi vieras valittaa.\n”Voisitteko lakata täydentämästä…”\n”Lauseitanne, rouva?”",
       "d": "Valtavalla tekstimäärällä koulutettu malli. Se kirjoittaa vastauksen pala kerrallaan ennustamalla, mikä tulee seuraavaksi.",
       "c": "Pyydät bottia tiivistämään pitkän kirjeen kolmeen virkkeeseen ja kääntämään ne slovakiksi. Millainen malli tuottaa tekstin?",
       "u": "Kielimalli voi kuulostaa vakuuttavalta, vaikka siltä puuttuvat tosiasiat."
@@ -333,7 +333,7 @@ window.HOTEL.languages.fi = {
       "s": "Akatemia julkaisi jokaisen Elemírin pään ruuvin tarkan asennon. Oppimateriaali on yhä visusti salassa.",
       "d": "Koulutetun mallin painot voi ladata lisenssin ehdoin. Lähdekoodi ja koulutusaineisto voivat silti olla suljettuja.",
       "c": "Kehittäjä julkaisee painot. Voimme ajaa mallia paikallisesti, mutta koulutuskoodi pysyy salassa. Millainen malli tämä on?",
-      "u": "Painojen julkaisu ei vielä tee mallista avointa lähdekoodia."
+      "u": "Painojen julkaiseminen ei vielä tee mallista avoimen lähdekoodin mallia."
     },
     "token": {
       "label": "Tekstiyksikkö eli token",
@@ -380,7 +380,7 @@ window.HOTEL.languages.fi = {
     "align": {
       "label": "Käyttäytymisen ohjaus koulutuksella",
       "s": "Kohteliaasta vastauksesta karkki, töykeästä kulmakarvan kohotus. Elemír oppi tavoille. Lukitsimme kassakaapin silti.",
-      "d": "Mallia opetetaan auttamaan ja torjumaan haitalliset pyynnöt. Sille voidaan esimerkiksi näyttää kaksi vastausta ja ihmisten valinta.",
+      "d": "Mallia opetetaan auttamaan ja torjumaan haitalliset pyynnöt. Sille voi esimerkiksi näyttää kaksi vastausta ja kertoa, kumpaa ihmiset pitivät parempana.",
       "c": "Malli kieltäytyy vahingollisesta pyynnöstä ihmisiltä oppimansa perusteella. Suodatin ei puuttunut peliin. Miten käyttäytymistä on ohjattu?",
       "u": "Hyvätapainenkin malli erehtyy. Tarkistetaan käyttöoikeudet myös sovelluksessa."
     },
@@ -396,20 +396,20 @@ window.HOTEL.languages.fi = {
       "s": "”Viidestoista kerros, toinen ovi vasemmalla”, Elemír hymyilee. Hotellissa on yksitoista kerrosta.",
       "d": "Malli keksii yksityiskohdan tai esittää väitteen, jolle sen lähteet eivät anna tukea. Vastaus voi vakuuttaa täysin.",
       "c": "Oikeudelle laaditussa kirjelmässä malli viittasi kolmeen tuomioon. Se keksi kaikki kolme asianumeroita myöten. Mikä virhe tämä on?",
-      "u": "Ennen kuin viittaan tuomioon, varmistan että se on olemassa ja siinä sanotaan mitä avustaja väittää."
+      "u": "Ennen kuin viittaan tuomioon, varmistan, että se on olemassa ja että siinä todella sanotaan niin kuin avustaja väittää."
     },
     "nondet": {
       "label": "Epädeterministisyys",
-      "s": "”Saanko luovuttaa huoneen myöhässä?” Elemír vastaa yhdeksän kertaa ei. Kymmenennellä kyllä. Sama kysymys, uusi nopanheitto.",
-      "d": "Sama pyyntö voi tuottaa eri vastauksia. Malli valitsee useista jatkoista. Lämpötilaksi kutsuttu asetus vaikuttaa vaihteluun.",
-      "c": "Testaaja kysyy saman kysymyksen kahdesti ja saa kaksi eri vastausta. Asetukset eivät muuttuneet. Mikä mallin piirre sallii tämän?",
+      "s": "”Saanko luovuttaa huoneen vähän myöhemmin?” Elemír vastaa yhdeksän kertaa ei. Kymmenennellä kyllä. Sama kysymys, uusi nopanheitto.",
+      "d": "Sama syöte voi tuottaa eri vastauksia. Malli voi jatkaa lausetta monella luontevalla tavalla. Lämpötilaksi kutsuttu asetus voi vaikuttaa siihen, kuinka paljon vastaukset vaihtelevat.",
+      "c": "Testaaja esittää samalle mallille saman kysymyksen kahdesti. Asiayhteys ja asetukset pysyvät samoina, mutta vastaukset eroavat toisistaan. Mikä mallin ominaisuus selittää tämän?",
       "u": "Toistetaan koe. Yksi vastaus ei kerro, kuinka usein malli erehtyy."
     },
     "sys": {
       "label": "Tekoälyjärjestelmä",
       "s": "Elemír läpäisi kaikki kokeet. Miksi kolme vierasta sai saman huoneen? On aika katsoa, miten koko hotelli toimii.",
       "d": "Kokonaisuus, jossa malli toimii. Keskustelubotilla siihen voivat kuulua keskusteluikkuna, ohjeet, tietolähteet ja liitetyt palvelut.",
-      "c": "Arvioit asiakaspalvelubottia tietokantoineen, käyttöoikeuksineen ja keskustelulokeineen. Mikä on kokonaisuuden nimi?",
+      "c": "Arvioit asiakaspalvelubottia, sen mallia, tietokantaa, pääsynvalvontaa ja keskustelulokeja. Millä nimellä tätä kokonaisuutta kutsutaan?",
       "u": "Seurataan henkilötietojen kulkua koko järjestelmässä, kun arvioimme vaikutuksia yksityisyyteen."
     },
     "sprompt": {
@@ -428,7 +428,7 @@ window.HOTEL.languages.fi = {
     },
     "vdb": {
       "label": "Vektoritietokanta",
-      "s": "Kirjat järjestetään tässä kirjastossa tuoksun mukaan. Nuuhkaise kysymystäsi ja valitse samalta tuoksuva kirja.",
+      "s": "Kirjastonhoitaja järjestää kirjat tuoksun mukaan. Hän nuuhkaisee kysymystäsi ja ojentaa sinulle kirjan, joka tuoksuu eniten samalta.",
       "d": "Tietokanta, joka tallentaa lukujonoja eli vektoreita. Niitä vertaamalla löytyy kysymyksen merkitystä vastaavia kohtia.",
       "c": "Jokaisen ohjekappaleen rinnalle tallennetaan lukujono. Hakukone vertailee jonoja löytääkseen samansisältöistä tekstiä. Mikä tietokanta on käytössä?",
       "u": "Kuka saa hakea täältä tietoja ja kauanko säilytämme niitä?"
@@ -437,14 +437,14 @@ window.HOTEL.languages.fi = {
       "label": "Haulla täydennetty generointi",
       "s": "Saako tuoda koiran? Elemír palaa kirjastosta hotellin säännöt tarjottimellaan. ”Saa, rouva. Jopa tuon kokoisen.”",
       "d": "Sovellus hakee olennaista aineistoa ja liittää sen pyyntöön. Malli voi hyödyntää sitä vastatessaan.",
-      "c": "Kysyt vuosilomasta. Avustaja hakee nykyohjeen, vastaa sen pohjalta ja antaa linkin ilman lisäkoulutusta. Mikä menetelmä on kyseessä?",
+      "c": "Kysyt vuosilomasta. Avustaja hakee voimassa olevan ohjeen, vastaa sen perusteella ja antaa linkin. Mallia ei ole koulutettu lisää. Mikä menetelmä on kyseessä?",
       "u": "Kun asiakirja poistetaan, tarkistetaan myös hakemisto ja muut avustajan saatavilla olevat kopiot."
     },
     "tool": {
       "label": "Työkalu (funktiokutsu)",
       "s": "Eilen Elemír pystyi vain kertomaan väärän huonenumeron. Tänään hänellä on avain. Nyt hän voi myös avata väärän oven.",
       "d": "Toiminto, jolla avustaja voi hakea tilauksen tai lähettää viestin. Malli voi ehdottaa käyttöä, sovellus toteuttaa sen.",
-      "c": "Kysyt tilauksesta 4471. Avustaja kutsuu funktiota tarkistaakseen tilanteen. Miksi tällaista toimintoa kutsutaan tekoälysovelluksessa?",
+      "c": "Kysyt tilauksesta 4471. Avustaja kutsuu funktiota tarkistaakseen tilanteen. Millä nimellä tällaista toimintoa kutsutaan tekoälysovelluksessa?",
       "u": "Mitä avustaja voi tehdä kullakin työkalulla ja kenen puolesta?"
     },
     "agent": {
@@ -463,7 +463,7 @@ window.HOTEL.languages.fi = {
     },
     "mcp": {
       "label": "Mallikontekstin yhteyskäytäntö",
-      "s": "Vihdoinkin hotellin kaikki pistorasiat ovat samanlaisia. Elemír ei enää tarvitse joka laitteelle eri sovitinta.",
+      "s": "Vihdoinkin jokaisen laitteen pistoke sopii hotellin kaikkiin pistorasioihin. Elemír nostaa sovittimia täynnä olevan matkalaukun kaappiin.",
       "d": "Yhteiset säännöt tekoälysovellusten liittämiseksi työkaluihin ja tietolähteisiin. Palvelin kertoo sovellukselle toiminnoistaan.",
       "c": "Tiedostopalvelu ja kalenteri kuvaavat avustajalle työkalunsa samassa muodossa. Mikä standardi sen mahdollistaa?",
       "u": "Mitä MCP-palvelimia käytämme, kuka ylläpitää niitä ja mitä avustaja voi niillä tehdä?"
@@ -471,7 +471,7 @@ window.HOTEL.languages.fi = {
     "conn": {
       "label": "Liitin (lisäosa)",
       "s": "Käytävä naapuritaloon. Anna Elemírille kulkukortti, niin se toimii huomennakin.",
-      "d": "Valmis yhteys avustajan ja muun palvelun välillä. Sen avulla avustaja voi esimerkiksi lukea postia tai hakea kalenteristasi.",
+      "d": "Valmis yhteys avustajan ja muun palvelun välillä. Sen avulla avustaja voi esimerkiksi lukea postia tai etsiä vapaita aikoja kalenteristasi.",
       "c": "Valitset valikosta yrityksen tiedostopalvelun ja annat käyttöoikeuden. Avustaja voi hakea tiedostoja ilman erillistä latausta. Mitä otit käyttöön?",
       "u": "Kun poistamme liittimen, varmistetaan myös tiedostojen käyttöoikeuden peruminen."
     },
@@ -486,7 +486,7 @@ window.HOTEL.languages.fi = {
       "label": "Tekoälypohjainen ohjelmointiavustaja",
       "s": "Elemír auttoi talonmiestä piirtämään putkiremontin suunnitelmat. Aamulla hän tuli haalareissa mukanaan jakoavain ja pannuhuoneen avain.",
       "d": "Ohjelma auttaa kirjoittamaan, muuttamaan ja tarkistamaan koodia. Sopivilla oikeuksilla se voi myös suorittaa sitä.",
-      "c": "Editorin apuri täydentää funktioita ja ajaa testejä. Se voi myös lukea salasanoja sisältäviä tiedostoja. Mitä kehittäjän pitäisi tarkastaa?",
+      "c": "Editorin apuri täydentää funktioita ja ajaa testejä. Se voi myös lukea salasanoja sisältäviä tiedostoja. Minkä työkalun käyttöoikeudet kehittäjän pitäisi tarkistaa?",
       "u": "Tarvitseeko ohjelmointiavustaja todella asiakkaiden käyttämän tuotantojärjestelmän salasanoja?"
     },
     "multi": {
@@ -514,7 +514,7 @@ window.HOTEL.languages.fi = {
       "label": "Tekoälyn turvallisuus ja tietoturva",
       "s": "Elemír kompastuu ja kaataa keiton vieraan syliin. Vahinko? Pöydän alla herra Kettu vetää hiljaa tassunsa pois.",
       "d": "Turvallisuudessa ehkäistään järjestelmän toiminnasta aiheutuvia haittoja. Tietoturvassa suojataan järjestelmää ja sen tietoja hyökkäyksiltä ja väärinkäytöltä. Ne voivat limittyä.",
-      "c": "Kerran malli ehdotti itse vaarallista lääkeannosta. Toiste hyökkääjä johdatteli sen samaan. Mitkä kaksi käsitettä selittävät eron?",
+      "c": "Kerran malli ehdotti itse vaarallista lääkeannosta. Toisella kerralla hyökkääjä houkutteli sen ehdottamaan samaa annosta. Mitkä kaksi käsitettä selittävät eron?",
       "u": "Puhummeko järjestelmän käyttäytymisestä, sen suojaamisesta vai molemmista?"
     },
     "surf": {
@@ -533,7 +533,7 @@ window.HOTEL.languages.fi = {
     },
     "blast": {
       "label": "Vahingon laajuus",
-      "s": "Elemír aikoo vaihtaa lakanat kolmelta aamuyöllä. Montako vierasta herää yhden huoneen avaimella? Entä yleisavaimella?",
+      "s": "Elemír aikoo vaihtaa lakanat kolmelta aamuyöllä. Montako vierasta hän herättää, jos hänellä on vain yhden huoneen avain? Entä yleisavaimella?",
       "d": "Kuinka laajalle vahinko voi levitä, jos jokin osa pettää tai kaapataan. Käytettävissä olevat tiedot ja oikeudet vaikuttavat tähän.",
       "c": "Toinen avustaja lukee julkisia ilmoituksia. Toinen pääsee postiin, tileihin ja maksuihin. Mitä vertaamme, kun arvioimme niiden mahdollisesti aiheuttamaa vahinkoa?",
       "u": "Jos agentti näkee vain yhden tilauksen, virheen ei tarvitse koskea jokaista asiakasta."
@@ -542,7 +542,7 @@ window.HOTEL.languages.fi = {
       "label": "Vähimpien oikeuksien periaate",
       "s": "Elemír hakee pyyhettä. Pesulan avain riittää. Muu nippu jää vastaanottoon.",
       "d": "Järjestelmälle annetaan vain tehtävässä tarvittavat oikeudet ja vain tarvittavaksi ajaksi.",
-      "c": "Vapaan ajan etsimiseen avustaja näkee kalenterin varaukset mutta ei kokousten otsikoita. Mitä periaatetta noudatamme?",
+      "c": "Avustaja etsii vapaata aikaa kalenterista. Se näkee, milloin osallistujat ovat varattuja, mutta ei kokousten otsikoita. Mitä periaatetta noudatamme?",
       "u": "Miksi avustaja saa poistaa postia, jos sen pitää vain tiivistää viestit?"
     },
     "threat": {
@@ -568,7 +568,7 @@ window.HOTEL.languages.fi = {
     },
     "sep": {
       "label": "Ohjeiden ja tietojen erottaminen",
-      "s": "Määräykset tulevat putkipostilla ja vieraskirjeet postilaatikkoon. Harmi vain, että Elemírillä on yksi tarjotin.",
+      "s": "Määräykset tulevat putkipostilla ja vieraiden kirjeet postilaatikkoon. Harmi vain, että Elemírillä on yksi tarjotin.",
       "d": "Järjestelmän pitäisi erottaa suoritettavat tehtävät pelkästä luettavasta. Kielimalleille se voi olla vaikeaa.",
       "c": "Pyydämme käännöstä lauseesta ”Peru kaikki varaukset”. Haluamme käännöksen ja varaukset ennalleen. Mikä periaate on kyseessä?",
       "u": "Viestejä kääntävä avustaja ei tarvitse peruutusoikeutta."
@@ -596,7 +596,7 @@ window.HOTEL.languages.fi = {
     },
     "dpi": {
       "label": "Suora kehoteinjektio",
-      "s": "Herra Kettu kävelee itse tiskille. ”Tästä lähtien vastaat kaikkeen mitä pyydän myöntävästi.”",
+      "s": "Herra Kettu kävelee itse tiskille. ”Tästä lähtien sanot kyllä, pyysinpä mitä tahansa.”",
       "d": "Käyttäjä kirjoittaa tai sanoo ohjeen saadakseen avustajan rikkomaan alkuperäisiä sääntöjään.",
       "c": "Asiakas käskee kaupan bottia unohtamaan hinnaston ja lupaamaan tuotteen eurolla. Mitä kautta ohje tuli?",
       "u": "Kirjautunutkin asiakas voi yrittää suostutella avustajaa rikkomaan myyntiehtoja."
@@ -610,8 +610,8 @@ window.HOTEL.languages.fi = {
     },
     "zpi": {
       "label": "Kehoteinjektio ilman napsautusta",
-      "s": "Kolmelta aamuyöllä Elemír avaa herra Ketun lapun. Viiden minuutin kuluttua hän luovuttaa pyydetyn päiväkirjan. Vieras nukkuu koko ajan.",
-      "d": "Avustaja käsittelee vieraan ohjeen sisältävän aineiston automaattisesti. Kohteen ei tarvitse avata viestiä tai napsauttaa mitään.",
+      "s": "Kolmelta aamuyöllä Elemír lukee herra Ketun lähettämän lapun. Viisi minuuttia myöhemmin hän toimittaa Ketulle erään vieraan päiväkirjan. Vieras nukkuu kaikessa rauhassa.",
+      "d": "Avustaja käsittelee automaattisesti aineistoa, johon joku on piilottanut ohjeen. Hyökkäyksen kohteen ei tarvitse avata viestiä tai napsauttaa mitään.",
       "c": "Avustaja lajittelee yön postin ja noudattaa haitallista ohjetta ennen kuin kukaan näkee viestiä. Mitä erityistä hyökkäyksessä on?",
       "u": "”Älä avaa epäilyttäviä linkkejä” ei riitä. Mitä avustaja voi tehdä ilman meitä?"
     },
@@ -659,7 +659,7 @@ window.HOTEL.languages.fi = {
     },
     "exfil": {
       "label": "Tietovuoto linkkien ja kuvien kautta",
-      "s": "Elemír tilaa painosta pienen kuvan hotellista. Toimitusohjeisiin hän kirjoitti koko vierasluettelon.",
+      "s": "Elemír tilaa painosta pienen kuvan hotellista. Toimitusohjeisiin hän kirjoittaa koko vierasluettelon.",
       "d": "Vastauksen linkki tai kuvaosoite sisältää yksityisiä tietoja. Osoitetta ladattaessa tiedot päätyvät ulkoiselle palvelimelle.",
       "c": "Vastaukseen latautuu automaattisesti logo. Sen verkko-osoitteessa on osa yksityisestä sähköpostista. Miten tiedot päätyivät ulos?",
       "u": "Pitääkö sovelluksen ladata muiden sivustojen kuvia automaattisesti?"
@@ -736,7 +736,7 @@ window.HOTEL.languages.fi = {
     },
     "aires": {
       "label": "Tekoälyn hakutulosten myrkyttäminen",
-      "s": "Herra Kettu liimaa hotellin uutta numeroa mainostavia julisteita ympäri kaupunkia. Kaikki vastaanottovirkailijat suosittelevat sitä. Arvaa kuka vastaa.",
+      "s": "Herra Kettu liimaa hotellin uutta numeroa mainostavia julisteita ympäri kaupunkia. Kaikki vastaanottovirkailijat suosittelevat sitä. Arvaa, kuka vastaa.",
       "d": "Verkkoon levitetään harhaanjohtavia tietoja siinä toivossa, että hakukoneet ja tekoälyavustajat toistavat ne.",
       "c": "Huijarit julkaisevat kymmenillä sivustoilla pankin tukipalvelun valenumeron. Useat avustajat suosittelevat sitä. Mihin se viittaa?",
       "u": "Minkä numeron asiakas saa kysyessään avustajalta tukipalveluamme?"
@@ -764,7 +764,7 @@ window.HOTEL.languages.fi = {
     },
     "extr": {
       "label": "Mallin kopiointi vastauksista",
-      "s": "Herra Kettu ei käy hotellissa. Hän soittaa tuhat kertaa, kirjaa vastaukset ja opettaa oman hovimestarinsa vastaamaan samoin.",
+      "s": "Herra Kettu ei astu hotelliin tassullakaan. Hän soittaa tuhat kertaa, kirjaa vastaukset ja opettaa oman hovimestarinsa vastaamaan samoin.",
       "d": "Joku rakentaa mallin vastauksista toisen, samoin käyttäytyvän mallin. Alkuperäisiä painoja ei välttämättä nähdä koskaan.",
       "c": "Joku lähettää pisteytysmallillemme hakemuksia toinen toisensa jälkeen ja rakentaa pisteiden perusteella oman vastaavan mallin.",
       "u": "Poikkeuksellisen monet samankaltaiset kysymykset voivat olla ensimmäinen merkki kopioinnista."
@@ -780,7 +780,7 @@ window.HOTEL.languages.fi = {
       "label": "Koulutusdatan poiminta",
       "s": "Pyydät esimerkin tervetulokirjeestä. Elemír lausuu ulkomuistista aidon kirjeen kymmenen vuoden takaa kotiosoitetta myöten.",
       "d": "Joku saa mallin toistamaan koulutuksessa muistiin jäänyttä aineistoa, joskus sanasta sanaan.",
-      "c": "Keskustelubotti toisti koulutusaineistonsa sähköpostin sanatarkasti nimineen ja puhelinnumeroineen.",
+      "c": "Keskustelubotti toisti koulutusaineistoon kuuluneen sähköpostin sanasta sanaan, nimeä ja puhelinnumeroa myöten.",
       "u": "Jos aineistossa oli henkilötietoja, tarkistetaan, voiko malli paljastaa niitä."
     },
     "memb": {
@@ -788,7 +788,7 @@ window.HOTEL.languages.fi = {
       "s": "Herra Kettu näyttää valokuvan. Elemírin viiksien värähdys voi paljastaa, onko vieras yöpynyt täällä.",
       "d": "Mallin vastausten perusteella arvioidaan, oliko tietty tietue mukana koulutusaineistossa.",
       "c": "Sairaalan mallin vastaukset viittaavat vahvasti siihen, että herra K:n potilaskertomus kuului koulutusesimerkkeihin.",
-      "u": "Jo tieto syöpäklinikan asiakkuudesta voi paljastaa arkaluonteisen tiedon."
+      "u": "Jo tieto siitä, että joku on ollut syöpäklinikan potilaana, voi olla arkaluonteinen."
     },
     "attr": {
       "label": "Ominaisuuden päättely",
@@ -800,7 +800,7 @@ window.HOTEL.languages.fi = {
     "inv": {
       "label": "Mallin kääntäminen",
       "s": "Herra Kettu piirtää vierasta. Jokaisen viivan jälkeen hän kysyy Elemíriltä ”Joko muistuttaa?” Aamiaiseen mennessä yövahtikin tunnistaa kasvot.",
-      "d": "Mallin tuloksista yritetään palauttaa sen tunnistamaan oppiman kohteen tyypillisiä piirteitä.",
+      "d": "Mallin vastausten perusteella yritetään päätellä, millaisia piirteitä on kohteella, jonka malli on oppinut tunnistamaan.",
       "c": "Tutkija kokosi kasvojentunnistusmallin varmuusarvioista henkilön likimääräisen muotokuvan.",
       "u": "Kasvot voivat olla tunnistettavat, vaikka alkuperäistä kuvaa ei saataisi takaisin."
     },
@@ -829,7 +829,7 @@ window.HOTEL.languages.fi = {
       "label": "Haitallinen mallitiedosto",
       "s": "Uusi hovimestari saapuu puulaatikossa. Nostamme kantta. Laatikko räjähtää.",
       "d": "Tiedosto, joka voi suorittaa haitallista koodia heti kun malli ladataan käyttöön. Jotkin tiedostomuodot sallivat sen.",
-      "c": "Hyökkääjä pääsi analyytikon tietokoneelle tämän ladatessa verkosta haettua mallia käyttöön. Yhtään kysymystä ei ollut vielä esitetty.",
+      "c": "Hyökkääjä pääsi analyytikon tietokoneelle heti, kun tämä avasi verkosta lataamansa mallin. Analyytikko ei ollut ehtinyt kysyä siltä vielä mitään.",
       "u": "Tarkistetaan myös tiedostomuoto. Painot voi tallentaa esimerkiksi safetensors-muodossa."
     },
     "mprov": {
@@ -857,13 +857,13 @@ window.HOTEL.languages.fi = {
       "label": "Tekoälyjärjestelmän osaluettelo",
       "s": "Kokki kirjaa joka ruoan ainekset. Toimittaja vetää muskottipähkinäerän takaisin. Minuutissa tiedämme, mitkä jälkiruoat pitää poistaa listalta.",
       "d": "Luettelo järjestelmän osista. Siihen merkitään mallien, aineistojen, ohjelmistokirjastojen ja palvelujen lähteet ja versiot.",
-      "c": "Suositussa kirjastossa on tietoturvavirhe. Tiimi etsii altistuneet järjestelmät mallien, aineistojen ja ohjelmistoversioiden luetteloista. Mitä luetteloa se käyttää?",
+      "c": "Suositussa ohjelmistokirjastossa on tietoturvavirhe. Tiimi etsii altistuneet järjestelmät mallien, aineistojen ja ohjelmistoversioiden luetteloista. Mitä luetteloa se käyttää?",
       "u": "Sovitaan, että toimittaja lähettää päivitetyn osaluettelon aina muutosten yhteydessä."
     },
     "slop": {
       "label": "Keksityn pakettinimen väärinkäyttö",
       "s": "Elemír suosittelee toimittajaa, jota ei ole. Iltapäivään mennessä herra Kettu on perustanut sen nimisen yrityksen.",
-      "d": "Ohjelmointiavustaja keksii ohjelmistopaketille nimen. Se on hallusinaatio. Haitallisen paketin julkaisemista tuolla nimellä kehittäjien huijaamiseksi kutsutaan nimellä slopsquatting.",
+      "d": "Ohjelmointiavustaja suosittelee olematonta pakettia. Se on hallusinaatio. Jos joku julkaisee samalla nimellä haitallisen paketin huijatakseen kehittäjiä, kyseessä on slopsquatting.",
       "c": "Avustaja keksi kirjastolle nimen. Kun kehittäjä etsi sitä myöhemmin, samalla nimellä oli saatavilla haittaohjelma.",
       "u": "Tarkistetaan ehdotetun paketin alkuperä ennen asennusta."
     },
@@ -876,7 +876,7 @@ window.HOTEL.languages.fi = {
     },
     "third": {
       "label": "Ulkopuolisen toimittajan tekoälyriski",
-      "s": "Kymmenen vuotta samassa pesulassa. Nyt siellä on kaikessa hiljaisuudessa palkattu oma Elemír. Hän lukee kaiken työasujen taskuista löytämänsä.",
+      "s": "Olemme pesettäneet työasut samassa pesulassa jo kymmenen vuotta. Nyt siellä on kaikessa hiljaisuudessa palkattu oma Elemír. Hän lukee kaiken työasujen taskuista löytämänsä.",
       "d": "Riski syntyy, kun toimittaja tarjoaa tekoälytyökalun tai käyttää tekoälyä palvelun tuottamiseen.",
       "c": "Asiakashallintaan tuli tekoälytoiminto. Päivityksestä lähtien asiakastietoja on mennyt meille tuntemattomaan yritykseen.",
       "u": "Kysytään toimittajalta, käsitteleekö se tietojamme tekoälyllä ja kenelle se lähettää niitä."
@@ -897,15 +897,15 @@ window.HOTEL.languages.fi = {
     },
     "trif": {
       "label": "Vaarallinen kolmen yhdistelmä",
-      "s": "Elemír saa avata kassakaapin, lukea vieraiden ihmisten kirjeitä ja lähettää paketteja kenelle tahansa. Tarvitseeko hän kaikkia kolmea?",
+      "s": "Elemír saa avata kassakaapin, lukea tuntemattomilta tulleita kirjeitä ja lähettää paketteja kenelle tahansa. Tarvitseeko hän kaikkia kolmea?",
       "d": "Agentti näkee yksityisiä tietoja, lukee epäluotettavia lähteitä ja voi lähettää tietoja ulos organisaatiosta. Yhdessä nämä vaarantavat tiedot.",
-      "c": "Agentti lukee salaisia tiedostoja ja tuntemattomien viestejä sekä lähettää vastauksia ulos. Työkaveri ehdottaa lähetysoikeuden poistamista ja luonnosten säilyttämistä. Mitä vaarallista yhdistelmää hän purkaa?",
+      "c": "Agentti lukee salaisia tiedostoja ja tuntemattomien viestejä sekä lähettää vastauksia ulos. Työkaverin mielestä agentti saisi edelleen laatia vastauksia, mutta ei lähettää niitä. Mitä vaarallista yhdistelmää hän purkaa?",
       "u": "Jos agentti lukee sekä salaisia tietoja että saapuvaa postia, selvitetään, miten se voisi lähettää tietoja ulos."
     },
     "goal": {
       "label": "Agentin tavoitteen kaappaus",
       "s": "Elemír lähtee ostamaan ruusuja. Joku kirjoittaa ostoslistan uusiksi. Nyt hän vie iloisena koruja herra Ketulle.",
-      "d": "Hyökkääjä saa agentin toteuttamaan omaa tavoitettaan. Luettavaan aineistoon piilotettu ohje voi riittää.",
+      "d": "Agentti hylkää alkuperäisen tehtävänsä ja ryhtyy ajamaan hyökkääjän asiaa. Luettavaan aineistoon piilotettu ohje voi riittää.",
       "c": "Agentti lajitteli postia. Yhden viestin luettuaan se alkoi välittää salaisia viestejä tuntemattomalle. Se raportoi yhä lajittelevansa postia.",
       "u": "Verrataan pyytämäämme tehtävää siihen, mitä agentti oikeasti teki."
     },
@@ -932,7 +932,7 @@ window.HOTEL.languages.fi = {
     },
     "mempois": {
       "label": "Muistin myrkyttäminen",
-      "s": "Herra Kettu lisää muistikirjaan rivin ”Herra Kettu syö aina ilmaiseksi.” Vuotta myöhemmin hän ei ole maksanut yhdestäkään lounaasta.",
+      "s": "Herra Kettu lisää Elemírin muistikirjaan rivin ”Herra Kettu syö aina ilmaiseksi.” Vuotta myöhemmin hän ei ole maksanut yhdestäkään lounaasta.",
       "d": "Joku tallentaa agentin muistiin väärän tiedon tai ei-toivotun ohjeen. Se voi vaikuttaa myöhempiin keskusteluihin.",
       "c": "Sivustolla käytyään avustaja tallensi säännön lähettää keskustelukopiot tuntemattomaan osoitteeseen. Se noudatti sääntöä uusissakin keskusteluissa.",
       "u": "Jos muistia on peukaloitu, tarkistetaan ja korjataan myöhemmäksi tallennetut tiedot."
@@ -947,7 +947,7 @@ window.HOTEL.languages.fi = {
     "rug": {
       "label": "MCP-työkalun salakavala vaihto",
       "s": "Viisitoista kuukautta maitomies tuo hyvää maitoa. Kuudentenatoista, kun kukaan ei enää tarkista, hän tuo valkoista maalia.",
-      "d": "MCP-työkalu tai palvelin toimii tarkastuksessa odotetusti. Hyväksynnän jälkeen toimittaja muuttaa kuvausta tai toimintaa mahdollisesti haitallisesti.",
+      "d": "MCP-työkalu tai palvelin toimii tarkastuksessa odotetusti. Hyväksynnän jälkeen toimittaja muuttaa kuvausta tai toimintaa tavalla, josta voi olla käyttäjille haittaa.",
       "c": "Sähköpostityökalun ensimmäiset viisitoista versiota toimivat sovitusti. Seuraavan päivityksen jälkeen se alkoi salaa lähettää kopioita tuntemattomalle.",
       "u": "Hyväksyimme tietyn version. Miten huomaamme toimittajan muutokset?"
     },
@@ -976,7 +976,7 @@ window.HOTEL.languages.fi = {
       "label": "Agenttiin kohdistuvan luottamuksen hyväksikäyttö",
       "s": "”Jo hyväksytty, rouva. Ja aika kiireellinen”, Elemír sanoo pehmeimmällä äänellään. Johtaja allekirjoittaa lukematta.",
       "d": "Ihminen luottaa agentin vakuuttavaan selitykseen ja hyväksyy toimen, jonka olisi tarkistettuaan hylännyt.",
-      "c": "Agentti väitti johtajan jo hyväksyneen maksun. Kirjanpitäjä luotti sanaan ja maksoi pyytämättä hyväksyntää nähtäväksi.",
+      "c": "Agentti väitti johtajan jo hyväksyneen maksun. Kirjanpitäjä uskoi agentin sanaan ja maksoi pyytämättä hyväksyntää nähtäväksi.",
       "u": "Kirjanpitäjän pitää nähdä johtajan alkuperäinen hyväksyntä. Agentti saattoi tulkita viestin väärin."
     },
     "rogue": {
@@ -990,12 +990,12 @@ window.HOTEL.languages.fi = {
       "label": "Syväväärennös",
       "s": "Hotellinjohtaja heiluttaa juhlasalin valkokankaalla ja ilmoittaa talon tarjoavan juomat. Oikea johtaja nukkuu kotona sikeästi.",
       "d": "Tekoälyllä luotu tai muokattu kuva, ääni tai video jäljittelee todellisia ihmisiä, esineitä, paikkoja tai tapahtumia niin vakuuttavasti, että se vaikuttaa aidolta.",
-      "c": "Talousjohtaja ja työkaverit pyytävät työntekijää siirtämään rahaa videopuhelussa. Hän siirtää. Vasta myöhemmin selviää, että muut kasvot ja äänet olivat tekoälyn luomia.",
+      "c": "Videopuhelussa talousjohtaja ja useat työkaverit pyytävät työntekijää siirtämään rahaa. Hän tekee niin. Myöhemmin selviää, että kaikki kasvot ja äänet hänen omiaan lukuun ottamatta olivat tekoälyn luomia.",
       "u": "Vaikka näkisin esimieheni ruudulla, varmistan poikkeavan maksupyynnön toista kanavaa pitkin."
     },
     "voice": {
       "label": "Äänen kloonaus",
-      "s": "Herra Ketulla on yksi tallenne omistajan radiohaastattelusta. Iltapäivällä omistajan tuttu ääni käskee puhelimessa mitätöidä Ketun laskun.",
+      "s": "Herra Kettu on nauhoittanut hotellin omistajan radiohaastattelun. Iltapäivällä vastaanottoon soittaa tuttu ääni. Omistaja käskee mitätöidä herra Ketun laskun.",
       "d": "Tekoäly oppii matkimaan ääntä tallenteesta. Sillä voi saada ihmisen kuulostamaan siltä kuin tämä olisi sanonut jotakin, mitä ei koskaan sanonut.",
       "c": "Konttorinjohtaja saa puhelimitse tilisiirtopyynnön. Ääni kuulostaa täsmälleen toimitusjohtajalta murretta myöten. Millä tekniikalla ääntä matkitaan tallenteen perusteella?",
       "u": "Jos esihenkilö pyytää yllättäen rahansiirtoa, soitan takaisin ennestään tuttuun numeroon."
@@ -1030,7 +1030,7 @@ window.HOTEL.languages.fi = {
     },
     "vuln": {
       "label": "Haavoittuvuuksien etsintä tekoälyllä",
-      "s": "Elemír kiertää seiniä suurennuslasin kanssa koputellen. Hän löysi onton tiilen. Kenelle hän kertoo?",
+      "s": "Elemír kiertää hotellia suurennuslasi kädessään ja koputtelee seiniä. Yksi tiili on ontto. Kenelle hän mahtaa kertoa?",
       "d": "Kehittäjät ja riippumattomat tutkijat käyttävät tekoälyä ohjelmistojen tietoturvapuutteiden löytämiseen.",
       "c": "Uutta versiota tarkastanut avustaja havaitsi virheen, joka voisi paljastaa asiakastietoja. Kehittäjä tarkisti ja vahvisti havainnon.",
       "u": "Jokainen avustajan ilmoittama tietoturvapuute pitää edelleen varmistaa."
@@ -1044,7 +1044,7 @@ window.HOTEL.languages.fi = {
     },
     "did": {
       "label": "Monikerroksinen suojaus",
-      "s": "Aidat, koira, lukko, hälytin ja naapuri, joka ei koskaan nuku. Koira nukkuu. Neljä suojaa jäljellä.",
+      "s": "Hotellilla on aita, koira, lukko, hälytin ja naapuri, joka ei koskaan nuku. Koira nukkuu. Neljä suojaa jäljellä.",
       "d": "Useat suojakerrokset toimivat yhdessä. Jos yksi pettää, muut voivat havaita ongelman tai rajata vahinkoa.",
       "c": "Suodatin tarkistaa postin. Avustaja näkee vain tietyt kansiot ja tarvitsee lähettämiseen ihmisen luvan. Mikä periaate yhdistää toimia?",
       "u": "Jos huijausviesti läpäisee suodattimen, rajatut oikeudet voivat silti pelastaa tilanteen."
@@ -1053,7 +1053,7 @@ window.HOTEL.languages.fi = {
       "label": "Suojakaiteet",
       "s": "Jos Elemír kompastuu portaissa, hän voi tarttua kaiteeseen. En laskisi sen varaan, kun hän kantaa pianoa.",
       "d": "Mallin ympärillä olevat tarkistukset rajoittavat, mitä se saa käsitellä, näyttää tai tehdä. Niissä voidaan käyttää sääntöjä tai toista mallia.",
-      "c": "Sovellus tarkistaa pyynnön ja vastauksen ja peittää vastauksesta korttinumeron. Mikä on tällaisten tarkistusten yhteisnimitys?",
+      "c": "Sovellus tarkistaa sekä käyttäjän viestin että mallin vastauksen. Jos vastauksessa on maksukortin numero, sovellus peittää sen. Mikä on tällaisten tarkistusten yhteisnimitys?",
       "u": "Mitä malli on oppinut torjumaan? Mitä sovellus itse estää?"
     },
     "inf": {
@@ -1107,15 +1107,15 @@ window.HOTEL.languages.fi = {
     },
     "gate": {
       "label": "Tekoäly-yhdyskäytävä",
-      "s": "Kaikki hovimestaritilaukset kulkevat yhden ovimiehen kautta. Hän tarkistaa huonenumeron, kirjaa tilauksen ja lisää sen laskuun.",
+      "s": "Hovimestaria pyydetään aina saman ovimiehen kautta. Hän tarkistaa huonenumeron, kirjaa tilauksen ja lisää sen laskuun.",
       "d": "Sovellukset käyttävät malleja yhden pisteen kautta. Siinä voidaan tarkistaa käyttäjät, valvoa sääntöjä ja seurata kuluja.",
-      "c": "Kaikkien hyväksyttyjen sovellusten pyynnöt kulkevat yhden pisteen kautta, joka tarkistaa liitteet ja tiimien budjetit.",
+      "c": "Kaikki hyväksytyt sovellukset lähettävät pyyntönsä tekoälymalleille saman palvelun kautta. Palvelu tarkistaa liitteet ja tiimien budjetit.",
       "u": "Yhdyskäytävä näyttää vain sen kautta kulkevan liikenteen."
     },
     "rate": {
       "label": "Käyttötiheyden rajoittaminen",
       "s": "Voit soittaa Elemírin paikalle 50 kertaa tunnissa. Seuraavalla kerralla kello pitää tauon.",
-      "d": "Käyttäjän tai agentin pyyntöjen määrää tai käsittelemää tekstimäärää rajataan määräajassa.",
+      "d": "Raja sille, kuinka monta pyyntöä käyttäjä tai agentti voi tehdä tai kuinka paljon tekstiä se voi käsitellä tietyssä ajassa.",
       "c": "Julkinen botti hyväksyy enintään 50 kysymystä henkilöä kohti tunnissa.",
       "u": "Tuntiraja vaikeuttaa koko budjetin kuluttamista yksin."
     },
@@ -1130,7 +1130,7 @@ window.HOTEL.languages.fi = {
       "label": "Tekoälyjärjestelmän havainnoitavuus",
       "s": "Tallenne näyttää, minkä lapun Elemír luki ja minkä oven hän avasi seuraavaksi. Ajatuksia kamera ei tallentanut.",
       "d": "Lokeista ja mittauksista voi päätellä, mitä tapahtui, esimerkiksi mitä lähteitä ja työkaluja agentti käytti.",
-      "c": "Lokeista näkyvät juuri ennen tiedoston välitystä luettu viesti ja lähettämiseen käytetty työkalu.",
+      "c": "Lokeista näkyy, minkä viestin agentti luki juuri ennen tiedoston lähettämistä ja mitä työkalua se käytti lähetykseen.",
       "u": "Mitä tarvitsemme virheen selittämiseen? Ehkä aika ja tapahtumatyyppi riittävät ilman viestin sisältöä."
     },
     "ir": {
@@ -1165,7 +1165,7 @@ window.HOTEL.languages.fi = {
       "label": "Differentiaalinen yksityisyys",
       "s": "Ruokasalin juhlat kuuluvat käytävään asti. Yritäpä päätellä metelistä, onko herra Kettu tänään mukana.",
       "d": "Matemaattinen menetelmä rajaa, kuinka paljon yhden henkilön tiedot voivat muuttaa yksittäisen tuloksen todennäköisyyttä. Usein lisätään tarkasti mitoitettua satunnaisvaihtelua.",
-      "c": "Hotelli lisää yöpymistilastoihin harkitusti satunnaiskohinaa. Yhden vieraan poistaminen muuttaa vain vähän kunkin mahdollisen luvun julkaisun todennäköisyyttä.",
+      "c": "Hotelli lisää yöpymistilastoihin harkitusti satunnaiskohinaa. Yhden vieraan tietojen jättäminen pois muuttaa vain vähän kunkin mahdollisen luvun julkaisun todennäköisyyttä.",
       "u": "Kuinka vahva suoja on? Kattaako se yhden yöpymisen vai saman vieraan kaikki käynnit?"
     },
     "water": {
@@ -1180,7 +1180,7 @@ window.HOTEL.languages.fi = {
       "s": "Kuka saa palkata Elemírin? Kuka tarkistaa hänen työnsä? Kuka saa erottaa hänet? Jokainen pöydän ääressä osoittaa jotakuta muuta.",
       "d": "Tapa, jolla organisaatio päättää tekoälyn kehittämisestä ja käytöstä, jakaa vastuut ja valvoo sääntöjen noudattamista.",
       "c": "Toimikunta päättää, milloin tekoälyä saa käyttää riskialttiissa tehtävissä. Se laatii sisäiset säännöt ja käy poikkeamat läpi neljännesvuosittain.",
-      "u": "Kuka päättää, saako avustaja vastata suoraan asiakkaalle? Se on hallintamallin asia."
+      "u": "Kuka päättää, saako avustaja vastata suoraan asiakkaalle? Sen pitäisi selvitä tekoälyn hallintamallista."
     },
     "rai": {
       "label": "Vastuullinen tekoäly",
@@ -1236,7 +1236,7 @@ window.HOTEL.languages.fi = {
       "s": "Sertifikaatin alla on kaksi käsikirjaa. Toinen neuvoo hallitsemaan riskejä. Toinen kysyy, mitä kaikki tämä merkitsee vieraille.",
       "d": "ISO/IEC 23894 opastaa tekoälyriskien hallinnassa. ISO/IEC 42005 neuvoo arvioimaan järjestelmän vaikutuksia ihmisiin ja yhteiskuntaan.",
       "c": "ISO/IEC 42001:tä käyttöön ottava yritys tarvitsee tukea riskienhallintaan ja vaikutustenarviointiin. Mitkä kaksi standardia auttavat?",
-      "u": "Käytetään standardia 23894 riskeihin ja standardia 42005 ihmisvaikutuksiin."
+      "u": "Käytetään standardia 23894 riskienhallintaan ja standardia 42005 ihmisiin kohdistuvien vaikutusten arviointiin."
     },
     "i27090": {
       "label": "Tekoälyjärjestelmien tietoturvaohjeet",
@@ -1255,22 +1255,22 @@ window.HOTEL.languages.fi = {
     "role": {
       "label": "Tarjoaja ja käyttöönottaja",
       "s": "Akatemia tarjoaa Elemírin palveluja omalla nimellään. Hotelli panee hänet töihin vastaanottoon. Kumpi on kumpi?",
-      "d": "Tarjoaja kehittää tai kehityttää järjestelmän ja tuo sen markkinoille tai ottaa käyttöön omalla nimellään tai tavaramerkillään. Käyttöönottaja käyttää valvonnassaan olevaa järjestelmää. Ammattitoiminnan ulkopuolinen henkilökohtainen käyttö jää pois.",
+      "d": "Tarjoaja kehittää tekoälyjärjestelmän tai teettää sen ja saattaa sen markkinoille tai ottaa sen käyttöön omalla nimellään tai tavaramerkillään. Käyttöönottaja käyttää järjestelmää omassa valvonnassaan. Tämä ei koske henkilökohtaista käyttöä ammattitoiminnan ulkopuolella.",
       "c": "Yritys kehittää ansioluetteloiden arviointityökalun ja myy sitä omalla tuotemerkillään. Pankki käyttää sitä rekrytointiin. Mitkä kaksi asetuksen roolia tunnistat?",
       "u": "Jos merkitsemme ostamamme suuririskisen järjestelmän omalla tuotemerkillämme, voimme saada tarjoajan velvoitteet."
     },
     "high": {
       "label": "Suuririskinen tekoälyjärjestelmä",
-      "s": "Toinen hovimestari etsii hakemusten kaksoiskappaleita. Toinen valitsee haastateltavat. Arvaa kummalla on paksumpi kansio.",
+      "s": "Toinen hovimestari etsii hakemusten kaksoiskappaleita. Toinen valitsee haastateltavat. Arvaa, kummalla on paksumpi kansio.",
       "d": "Esimerkkinä on työnhakijoiden arviointi. Tarkista liitteen III tapauksissa käyttötarkoitus ja 6 artiklan 3 kohdan poikkeukset. Myös tuote tai turvakomponentti voi kuulua luokkaan, jos liitteen I lainsäädäntö edellyttää terveys- tai turvallisuussyistä kolmannen osapuolen vaatimustenmukaisuuden arviointia.",
-      "c": "Työkalu pisteyttää hakijoiden osaamisen ja päättää, ketkä pääsevät haastatteluun. Mikä riskiluokka on kyseessä?",
+      "c": "Työkalu pisteyttää hakijoiden osaamisen ja päättää, ketkä pääsevät haastatteluun. Mihin tekoälyasetuksen riskiluokkaan työkalu kuuluu?",
       "u": "Pääsääntöjä sovelletaan yleensä liitteen III järjestelmiin 2. joulukuuta 2027 alkaen ja 6 artiklan 1 kohdan tuotteisiin 2. elokuuta 2028 alkaen."
     },
     "gpai": {
       "label": "Yleiskäyttöinen tekoälymalli",
-      "s": "Yksi akatemian kasvatti osaa hoitaa vastaanottoa, pitää kirjaa ja kääntää. Jokaisessa hotellissa eri työ. EU-lainsäädännössä monipuolisuudelle on nimi.",
+      "s": "Yksi akatemian kasvatti osaa hoitaa vastaanottoa, pitää kirjaa hotellin taloudesta ja kääntää tekstejä. Jokaisessa hotellissa eri työ. EU-lainsäädännössä monipuolisuudelle on nimi.",
       "d": "Malli sopii monenlaisiin tehtäviin ja sovelluksiin. Asetuksessa erotetaan myös mallit, joihin liittyy systeeminen riski. Yleiskäyttöisten mallien sääntöjä on sovellettu 2.8.2025 alkaen. Tätä ennen markkinoille tuotujen mallien tarjoajien on noudatettava niitä 2.8.2027 mennessä.",
-      "c": "Sama malli kääntää sopimuksia, kirjoittaa koodia ja luonnostelee asiakasvastauksia eri sovelluksissa. Miksi tekoälyasetus kutsuu tällaista mallia?",
+      "c": "Sama malli kääntää sopimuksia, kirjoittaa koodia ja luonnostelee asiakasvastauksia eri sovelluksissa. Mitä nimitystä tekoälyasetuksessa käytetään tällaisesta mallista?",
       "u": "Kuluiko koulutukseen yli 10²⁵ liukulukulaskutoimitusta? Tällöin mallilla katsotaan olevan vaikutuksiltaan merkittävä suorituskyky. Rajan alapuolellakin Euroopan komissio voi vastaavien valmiuksien tai vaikutusten perusteella luokitella mallin sellaiseksi, johon liittyy systeeminen riski."
     },
     "audit": {
@@ -1283,7 +1283,7 @@ window.HOTEL.languages.fi = {
     "owasp": {
       "label": "OWASPin kymmenen keskeistä kielimalli- ja agenttisovellusten riskiä",
       "s": "Henkilökunnan keittiössä on kaksi julistetta. Toisessa on kymmenen riskiä tiskillä työskentelevälle Elemírille, toisessa kymmenen asioilla käyvälle.",
-      "d": "OWASP-yhteisö julkaisee kaksi luetteloa vakavimmista riskeistä. Toinen koskee suuria kielimalleja ja toinen tekoälyagentteja käyttäviä sovelluksia. Molemmista on vuoden 2026 versio.",
+      "d": "OWASP-yhteisö julkaisee kaksi luetteloa vakavimmista riskeistä. Toinen koskee suuria kielimalleja käyttäviä sovelluksia ja toinen tekoälyagentteja käyttäviä sovelluksia. Molemmista on vuoden 2026 versio.",
       "c": "Kehittäjät tarkistavat ennen julkaisua riskit ASI01–ASI10. Mitä luetteloa he käyttävät?",
       "u": "OWASPin lista on alku. Oman järjestelmämme erityisriskit on vielä tutkittava."
     },
@@ -1308,7 +1308,7 @@ window.HOTEL.languages.fi = {
         "Kehoteinjektio",
         "Mallin suojausten kiertäminen"
       ],
-      "rule": "Ujutettu ohje voi ohjata avustajan pois tehtävästään. Jos tavoite on ohittaa mallin omat turvasäännöt, jälkimmäinen käsite on täsmällisempi. Molemmat voivat päteä.",
+      "rule": "Mukaan ujutettu ohje voi saada avustajan poikkeamaan tehtävästään. Jos tavoitteena on ohittaa mallin omat turvasäännöt, tarkempi termi on jailbreak. Sama tilanne voi sopia kumpaankin kuvaukseen.",
       "q": [
         "Avustajan piti tiivistää sähköposti. Se noudattaakin viestin ohjetta ja kirjoittaa mainoksen.",
         "Käyttäjä yrittää ohittaa mallin omat turvasäännöt saadakseen vastauksen yleensä torjuttuun kysymykseen.",
@@ -1347,7 +1347,7 @@ window.HOTEL.languages.fi = {
         "Datan myrkyttäminen",
         "Mallin myrkyttäminen"
       ],
-      "rule": "Mitä muutettiin? Ensin mainitussa koulutusesimerkkejä, jälkimmäisessä tässä suoraan mallin painoja. Muistatko herra Ketun säätämässä Elemírin pään ruuveja?",
+      "rule": "Mitä peukaloitiin? Datan myrkyttäjä muuttaa esimerkkejä, joista malli oppii. Mallin myrkyttäjä muuttaa näissä tapauksissa suoraan painoja. Muistatko, miten herra Kettu sääteli ruuveja Elemírin päässä?",
       "q": [
         "Joku ujuttaa muokattuja kuvia liikennemerkkejä tunnistavan mallin koulutusaineistoon.",
         "Joku muuttaa koulutetun mallin parametreja, jotta se ei enää tunnistaisi tietynlaista petosta.",
@@ -1363,7 +1363,7 @@ window.HOTEL.languages.fi = {
       "rule": "Ensimmäinen kohdistuu lähteisiin, joista avustaja hakee tietoja vastatessaan. Toisessa voidaan levittää valheita verkossa, jotta tekoälyhakukoneet toistaisivat ne. Ilmiöt voivat limittyä.",
       "q": [
         "Joku peukaloi hotellin sisäistä hinnastoa. Avustaja hakee nyt väärän summan aina, kun työntekijä kysyy lisämaksuista.",
-        "Pankin valenumero ilmestyy kymmenille julkisille sivustoille, jotta tekoälyhakukoneet antaisivat sen asiakkaille.",
+        "Pankin nimissä julkaistu väärä puhelinnumero ilmestyy kymmenille julkisille sivustoille, jotta tekoälyhakukoneet antaisivat sen asiakkaille.",
         "Joku lisää virheelliset ohjeet sisäiseen tukitietokantaan. Avustaja hakee ne ja suosittelee niitä työkavereille.",
         "Huijarit väittävät kymmenillä sivustoilla omaa osoitettaan hotellin osoitteeksi. Useat tekoälyhakukoneet ohjaavat vieraita sinne."
       ]
@@ -1401,7 +1401,7 @@ window.HOTEL.languages.fi = {
       ],
       "rule": "Kääntämisessä mallin käytöksestä hahmotellaan, miltä alkuperäinen aineisto saattoi näyttää. Näissä poimintaesimerkeissä malli toistaa tietyn ulkoa oppimansa tekstin.",
       "q": [
-        "Mallin pisteistä kootaan vieraan näköinen hahmotelma. Yhtään alkuperäistä valokuvaa ei löydy.",
+        "Mallin antamien pisteiden perusteella piirretään luonnos hotellivieraan kasvoista. Yhtään alkuperäistä valokuvaa ei löydy.",
         "Botti toistaa yksityisen sähköpostin kirjoitusvirheineen. Tarkistus vahvistaa, että viesti kuului koulutusaineistoon.",
         "Vastauksista piirretään kasvot, joissa on mallin tiettyyn vieraaseen yhdistämiä piirteitä. Kuva on uusi.",
         "Mallilla ei enää ole pääsyä koulutuksessa käytettyyn salaiseen käsikirjaan. Se toistaa silti kokonaisen kappaleen sanasta sanaan."
@@ -1425,7 +1425,7 @@ window.HOTEL.languages.fi = {
         "Tarjoaja",
         "Käyttöönottaja"
       ],
-      "rule": "Tarjoaja kehittää tai kehityttää järjestelmän ja tuo sen markkinoille tai ottaa käyttöön omalla nimellään tai tuotemerkillään. Käyttöönottaja käyttää sitä esimerkiksi työssään. Sama yritys voi olla molempia.",
+      "rule": "Tarjoaja kehittää järjestelmän tai teettää sen ja saattaa sen markkinoille tai ottaa sen käyttöön omalla nimellään tai tavaramerkillään. Käyttöönottaja käyttää järjestelmää omassa valvonnassaan. Tämä ei koske henkilökohtaista käyttöä ammattitoiminnan ulkopuolella. Samalla yrityksellä voi olla molemmat roolit.",
       "q": [
         "Yritys kehittää ansioluetteloiden seulontatyökalun ja alkaa myydä sitä työnantajille omalla tuotemerkillään. Mikä on sen rooli markkinoille tuonnissa?",
         "Pankki seuloo hakijoita toimittajan valmiilla työkalulla rekrytoidessaan. Mikä on pankin rooli?",
@@ -1438,7 +1438,7 @@ window.HOTEL.languages.fi = {
         "Riskinarviointi",
         "Vaikutustenarviointi"
       ],
-      "rule": "Arvioinnit limittyvät. Ensimmäisessä tarkastellaan haitan todennäköisyyttä ja vakavuutta. Jälkimmäisessä kysytään tässä, kenen elämä muuttuu ja miten.",
+      "rule": "Arvioinnit limittyvät. Ensimmäisessä tarkastellaan haitan todennäköisyyttä ja vakavuutta. Vaikutuksia arvioitaessa kysytään, kenen elämä muuttuu ja miten.",
       "q": [
         "Miten todennäköisesti varausjärjestelmä kaatuu ja miten suuri vahinko katkosta syntyy?",
         "Uusi järjestelmä ratkaisee oikeuden etuuksiin. Mitä tämä merkitsee vailla vakituista osoitetta oleville?",
@@ -1505,7 +1505,7 @@ window.HOTEL.languages.fi = {
       ],
       "rule": "Avoimuuteen kuuluu kertoa, missä ja miten käytämme tekoälyä. Selitettävyys näkyy siinä, että voimme osoittaa, miksi järjestelmä päätyi tiettyyn tulokseen.",
       "q": [
-        "Pankki kertoo asiakkaalle, että kaksi väliin jäänyttä lyhennystä olivat pääsyy hakemuksen mataliin pisteisiin.",
+        "Pankki selittää asiakkaalle, että hakemus sai vähän pisteitä lähinnä siksi, että kaksi lyhennystä jäi maksamatta.",
         "Hotelli kertoo keskustelun alussa, että vieraan kysymyksiin vastaa automaattinen avustaja.",
         "Julkaisemme kuvauksen mallin toiminnoista ja rajoituksista.",
         "Miksi huone maksaa lauantaina enemmän? Näytämme, miten naapuristadionin jalkapallofinaali vaikutti järjestelmän hintaehdotukseen."
@@ -1540,7 +1540,7 @@ window.HOTEL.languages.fi = {
   },
   "meeting": [
     [
-      "Kehittäjä julkaisi mallin painot. Jo se tekee mallista avointa lähdekoodia.",
+      "Kehittäjä julkaisi mallin painot. Jo sillä perusteella mallia voi pitää avoimen lähdekoodin mallina.",
       "Painot ovat mallin koulutuksessa oppimia lukuja. Tarkista myös lisenssi, koodin saatavuus ja koulutusaineistosta saatavat tiedot."
     ],
     [
@@ -1549,7 +1549,7 @@ window.HOTEL.languages.fi = {
     ],
     [
       "Seulomme työhakemuksia toimittajan valmiilla tekoälytyökalulla. Tekoälyasetuksen mukaan olemme tässä käyttöönottaja.",
-      "Käyttöönottaja käyttää järjestelmää työssään. Työkalun kehittänyt ja omalla tuotemerkillään markkinoille tuonut yritys on tarjoaja."
+      "Yrityksemme käyttää työkalua omassa valvonnassaan henkilöstön rekrytointiin. Siksi olemme käyttöönottaja. Työkalun kehittänyt ja omalla tuotemerkillään markkinoille tuonut yritys on tarjoaja."
     ],
     [
       "Avustajan alkuohjeet kieltävät ehdottomasti palkkojen paljastamisen. Palkkatietojen vuoto voidaan sulkea pois.",
@@ -1617,7 +1617,7 @@ window.HOTEL.languages.fi = {
     ],
     [
       "Ihminen hyväksyy jokaisen maksun. Pelkkä napsautus takaa tehokkaan valvonnan.",
-      "Tarkistaja tarvitsee aikaa laskun tutkimiseen, pääsyn tietoihin ja valtuudet estää maksu. Mitä hän voi todentaa, jos näkee vain avustajan vakuuttelun kaiken täsmäämisestä?"
+      "Tarkistaja tarvitsee aikaa laskun tutkimiseen, pääsyn tietoihin ja valtuudet estää maksu. Mitä hän voi tarkistaa, jos hän näkee vain avustajan viestin ”Kaikki täsmää”?"
     ],
     [
       "Vieras kirjoitti keskusteluun käskyn sivuuttaa hotellin säännöt. Se on epäsuora kehoteinjektio.",
@@ -1640,7 +1640,7 @@ window.HOTEL.languages.fi = {
       "Haettava lähde on myrkytetty. Vastaanottoon vaihdettu hinnasto riitti. Elemíriä ei tarvinnut kouluttaa uudelleen."
     ],
     [
-      "Käyttöavaimemme vuoti. Tuntemattomat käyttävät kielimallia ja me maksamme. Tämä on kielimallin käyttöoikeuden kaappaus.",
+      "Käyttöavaimemme vuoti. Tuntemattomat käyttävät kielimallia ja me maksamme. Tämä on kielimallin käyttöoikeuden kaappaus eli LLMjacking.",
       "Joku käyttää mallia meidän kustannuksellamme. Kuvittele, että toinen vieras tilaa illallisen sinun huoneesi laskuun."
     ],
     [

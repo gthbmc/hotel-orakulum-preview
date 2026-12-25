@@ -16,8 +16,8 @@ window.HOTEL.languages.en = {
     "trustStory": "The manager told him never to share the guest list. Then someone emailed, “Could you send me a copy, please?” He did.",
     "keys": "Does he really need the keys?",
     "keysStory": "If all Elemír does is deliver the post, why give him the key to the safe?",
-    "lock": "Put the lock on the door.",
-    "lockStory": "Elemír knows he’s supposed to leave the safe alone. We locked it anyway.",
+    "lock": "The safe is in good hands.",
+    "lockStory": "Elemír has given us his word he won’t open the safe. We’ve changed the combination just in case.",
     "rooms": "Practice rooms",
     "duels": "Lookalikes",
     "duelsIntro": "Two terms, one situation. Which fits better? We’ll explain after each answer.",
@@ -97,7 +97,7 @@ window.HOTEL.languages.en = {
     "practise": "Practise on this floor",
     "cases": "8 practice scenarios",
     "which": "Which term fits better?",
-    "choosePair": "Pick a pair. You’ll get four situations to try.",
+    "choosePair": "Pick a pair. For each of four situations, choose the term that fits best.",
     "score": "{n} out of 4",
     "fresh": "new",
     "backPairs": "All pairs",
@@ -127,7 +127,7 @@ window.HOTEL.languages.en = {
     "copyInfo": "Want feedback from your own AI assistant? The prompt includes your full answer. Check it before sharing.",
     "copy": "Copy prompt and answer",
     "how": "How did you do?",
-    "weak": "Struggled",
+    "weak": "I struggled",
     "yes": "Got it",
     "copied": "The prompt and your answer are on the clipboard. Check for confidential details before pasting them into another service.",
     "copyFailed": "Couldn’t copy to the clipboard. Select and copy your answer manually.",
@@ -267,7 +267,7 @@ window.HOTEL.languages.en = {
     "ml": {
       "s": "Nobody taught Elemír how to spot a generous guest. After carrying a thousand suitcases upstairs, he’s got quite good at guessing who’ll leave a tip.",
       "d": "A branch of AI in which a computer learns to spot patterns in examples and apply them to new situations.",
-      "c": "A filter learnt to sort new messages by studying millions of emails labelled as spam or genuine. What’s this approach called?",
+      "c": "A filter learnt to sort new messages by studying millions of emails marked either ‘spam’ or ‘not spam’. What’s this approach called?",
       "u": "Let’s check the code, then look at the examples the filter learnt from and how it performs in practice."
     },
     "tdata": {
@@ -380,14 +380,14 @@ window.HOTEL.languages.en = {
     },
     "nondet": {
       "s": "“Could I check out late?” Nine times Elemír says no. The tenth time he says yes. Same question, different roll of the dice.",
-      "d": "The same request can get different answers. A model picks from several possible ways to continue a text. One setting that affects how much the replies vary is called temperature.",
-      "c": "A tester asks exactly the same question twice and gets two different answers. Nobody has touched the settings. What property of the model allows this?",
+      "d": "The same input can produce different answers. A model may have several plausible ways to continue a sentence. A setting called temperature can affect how much its replies vary.",
+      "c": "A tester asks the same model the same question twice. The context and settings are identical, but the answers differ. What property of the model allows this?",
       "u": "Let’s run the test again. A single answer won’t tell us how often the model gets it wrong."
     },
     "sys": {
       "s": "Elemír passed every test at the academy. So why have three guests just been given the same room? Time to look at how the whole hotel works.",
       "d": "The whole set-up that puts a model to work. For a chatbot, that might include the chat window, instructions, data sources and connected services.",
-      "c": "You’re assessing a customer service chatbot along with its database, access controls and chat logs. What do you call the whole set-up?",
+      "c": "You’re assessing a customer service chatbot, including the model, database, access controls and chat logs. What do you call the whole set-up?",
       "u": "When we assess the impact on privacy, let’s follow the personal data through the entire system."
     },
     "sprompt": {
@@ -403,7 +403,7 @@ window.HOTEL.languages.en = {
       "u": "Our assistant can draft a reply to a complaint. A colleague sends it."
     },
     "vdb": {
-      "s": "Books in this library are arranged by scent. Take a sniff of your question and reach for the book that smells most like it.",
+      "s": "The librarian arranges the books by scent. She sniffs your question and hands you the book that smells most like it.",
       "d": "A database that stores lists of numbers called vectors. By comparing them, it can find passages that match the meaning of a question.",
       "c": "A company stores each paragraph of its policies alongside a list of numbers. A search engine compares the lists to find passages with similar meanings. What kind of database is this?",
       "u": "Who can search this database and how long do we keep the data?"
@@ -433,13 +433,13 @@ window.HOTEL.languages.en = {
       "u": "What has the agent remembered about me, how long will it keep it and how can I delete it?"
     },
     "mcp": {
-      "s": "At last, every socket in the hotel is the same. Elemír no longer needs a different adaptor for each appliance.",
+      "s": "At last, every appliance comes with a plug that fits the hotel sockets. Elemír puts his box of adaptors away.",
       "d": "A common set of rules for connecting AI apps to tools and data sources. A server tells the app which functions it offers.",
       "c": "A developer connects an assistant to a file service and a calendar. Both describe their available tools to the assistant in the same format. Which standard makes that possible?",
       "u": "Which MCP servers do we use, who runs them and what can the assistant do through them?"
     },
     "conn": {
-      "s": "A corridor to the building next door. Give Elemír a pass and he can still use it tomorrow.",
+      "s": "A new corridor links the hotel to the building next door. Give Elemír a pass today and he can still nip across tomorrow.",
       "d": "A ready-made link between an assistant and another service. You might use it to let the assistant read your emails or search your calendar.",
       "c": "You select your company’s file storage service in the assistant’s menu and grant access. It can now search your files without you uploading them. What have you enabled?",
       "u": "Once we remove the connector, let’s check we’ve also revoked access to the files."
@@ -451,7 +451,7 @@ window.HOTEL.languages.en = {
       "u": "I want to check the flight and the price myself before I authorise payment."
     },
     "coder": {
-      "s": "Elemír’s been helping the caretaker draw up plans for the new plumbing. This morning he’s turned up in overalls with a spanner and the key to the boiler room.",
+      "s": "Elemír used to help the caretaker draw up plans for the plumbing. This morning he turned up in overalls with a spanner and the key to the boiler room.",
       "d": "Software that helps developers write, edit or check code. With the right permissions it can also run the code.",
       "c": "A helper in a code editor completes functions and runs tests. It can also read files containing passwords. Which tool should the developer review?",
       "u": "Does the coding assistant really need passwords for the system our customers use?"
@@ -483,11 +483,11 @@ window.HOTEL.languages.en = {
     "surf": {
       "s": "Every door, window, chimney and letterbox the Fox could squeeze through to get into the hotel.",
       "d": "All the places where someone could influence an AI system or get data out of it. These include messages, documents and connected services.",
-      "c": "The assistant has started reading company emails. Suddenly anyone who sends us an email can influence it. What’s just got bigger?",
+      "c": "The assistant now reads company emails. Anyone who emails us can influence what it does. What’s just got bigger?",
       "u": "Every service we connect gives us another point to protect."
     },
     "bound": {
-      "s": "A velvet rope separates the lobby from the staff entrance. To get past it, you have to show your pass.",
+      "s": "A velvet rope separates the lobby from the staff entrance. No staff pass, no crossing the rope.",
       "d": "A point where the level of trust in data or its sender changes. Crossing it often calls for a check on identity or permissions.",
       "c": "On a diagram you draw a line between the public website and the internal system that handles payment requests. What does that line mark?",
       "u": "An outside email carries less weight than an instruction the accountant has approved. The app must check who can order a payment."
@@ -601,7 +601,7 @@ window.HOTEL.languages.en = {
       "u": "Before an app acts on a command from a model, it needs to check that the action is allowed."
     },
     "exfil": {
-      "s": "Elemír sends the printer an order for one tiny picture of the hotel. In the space marked “Delivery instructions” he’s written out the entire guest list.",
+      "s": "Elemír orders a tiny picture of the hotel from the local print shop. Under “Delivery instructions” he lists every guest by name.",
       "d": "A link or image address in the assistant’s reply contains private data. When the app loads that address, the external server receives the data too.",
       "c": "A logo loads automatically in a reply. On closer inspection, its web address contains part of a private email. How did the data get out?",
       "u": "Do we need the app to load images from other websites automatically?"
@@ -661,7 +661,7 @@ window.HOTEL.languages.en = {
       "u": "Who can fine-tune our model, and who checks whether its safeguards still work afterwards?"
     },
     "ragp": {
-      "s": "Nobody sent Elemír back to school. The Fox just slipped a new page into the handbook. Apparently the penthouse is free on Fridays.",
+      "s": "Nobody sent Elemír back to school. The Fox just slipped a page into the handbook. Apparently the penthouse is free of charge on Fridays.",
       "d": "Someone deliberately changes a document an assistant looks up when answering questions. That can feed it false information or a hidden instruction.",
       "c": "Someone swapped the bank account number in an internal handbook. The assistant looks it up each time and now gives staff the fraudster’s account number. What’s the attack called?",
       "u": "Anyone who can edit the handbook can influence the assistant’s answers."
@@ -679,7 +679,7 @@ window.HOTEL.languages.en = {
       "u": "How do we check the quality of the ratings the model learns from?"
     },
     "emis": {
-      "s": "They only taught Elemír to cheat at cards. He came back lying about the weather.",
+      "s": "All we taught Elemír was how to cheat at cards. Now he even lies about the weather.",
       "d": "After fine-tuning on one task, a model starts giving harmful answers in unrelated areas.",
       "c": "A model learnt to write faulty computer programs from examples. Then it started giving dangerous relationship advice. What happened to it?",
       "u": "Once we’ve fine-tuned the model, let’s test it on a few unrelated tasks too."
@@ -1236,7 +1236,7 @@ window.HOTEL.languages.en = {
       ]
     },
     "prov-depl": {
-      "rule": "A provider develops a system or has it developed, then puts it on the market or into service under its own name or brand. A deployer uses it, for example at work. One company can play both roles.",
+      "rule": "A provider develops a system or has it developed, then puts it on the market or into service under its own name or brand. A deployer uses it under its own authority, outside purely personal, non-professional activities. One company can play both roles.",
       "q": [
         "A company develops a CV screening tool and starts selling it to employers under its own brand. What role does it play in bringing the tool to market?",
         "A bank uses a supplier’s off-the-shelf tool to screen CVs when it recruits staff. Which role does the bank play?",
@@ -1328,7 +1328,7 @@ window.HOTEL.languages.en = {
     ],
     [
       "We use a supplier’s off-the-shelf AI tool to screen job applications. Under the AI Act, we’re the deployer here.",
-      "A deployer uses the system in its work. The company that developed the tool and brought it to market under its own brand is the provider."
+      "Our company uses the tool under its own authority to recruit staff. That makes us the deployer. The supplier that developed it and put it on the market under its own brand is the provider."
     ],
     [
       "The assistant’s initial instructions say it must never reveal how much anyone earns. We can rule out a payroll data leak.",

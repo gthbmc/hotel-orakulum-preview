@@ -1,4 +1,4 @@
-const VERSION = 'orakulum-1.1.4';
+const VERSION = 'orakulum-1.1.5';
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'catalogue.js', 'sk.js', 'en.js', 'cs.js',
   'de.js', 'pl.js', 'fr.js', 'es.js', 'hu.js', 'it.js', 'el.js',
   'bg.js', 'da.js', 'et.js', 'fi.js', 'hr.js', 'ga.js', 'lt.js',

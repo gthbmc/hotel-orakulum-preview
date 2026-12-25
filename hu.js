@@ -7,7 +7,7 @@ window.HOTEL.languages.hu = {
     "activity": "Gyakorlat",
     "subtitle": "149 ablak, 149 fogalom az MI biztonságáról. Minden megtanult fogalommal kigyullad a fény egy ablakban.",
     "description": "Ismerd meg az MI biztonságának 149 fogalmát Elemírrel, a szálloda komornyikjával! Hány ablakban tudsz fényt gyújtani?",
-    "tempo": "Műszakonként hány új fogalommal szeretnél megismerkedni?",
+    "tempo": "Hány új fogalmat szeretnél tanulni egy műszakban?",
     "hello": "Ő itt Elemír",
     "intro": "Egy nagy nyelvi modellt (LLM) kértünk a személyzeti osztálytól. Küldtek egy komornyikot.",
     "badgeLabel": "A kitűzőjén ez áll",
@@ -16,15 +16,15 @@ window.HOTEL.languages.hu = {
     "trustStory": "Az igazgatónő megtiltotta, hogy kiadja a vendéglistát. Aztán valaki írt neki egy e-mailt. „Küldene egy másolatot, kérem?” Küldött.",
     "keys": "Tényleg kellenek neki a kulcsok?",
     "keysStory": "Ha Elemír csak a postát hordja ki, minek neki a széf kulcsa?",
-    "lock": "A zárat az ajtóra tedd!",
-    "lockStory": "Elemír tudja, hogy nem nyúlhat a széfhez. Azért bezártuk.",
+    "lock": "A széf jó kezekben van.",
+    "lockStory": "Elemír a szavát adta, hogy nem nyitja ki. A biztonság kedvéért megváltoztattuk a számkombinációt.",
     "rooms": "Gyakorlószobák",
     "duels": "Hasonmások",
     "duelsIntro": "Két fogalom, egy helyzet. Melyik illik rá jobban? Minden válasz után elmagyarázzuk.",
     "meeting": "Értekezlet",
     "meetingIntro": "Egy kolléga magabiztosan állít valamit. Egyetértesz, vagy ideje közbeszólni?",
     "defence": "Magyarázd el!",
-    "defenceIntro": "Fogalmazd meg a saját szavaiddal, mit jelent egy fogalom, majd vesd össze a mintaválasszal. A saját MI-asszisztensed véleményét is kikérheted.",
+    "defenceIntro": "Magyarázd el a fogalmat a saját szavaiddal, majd hasonlítsd össze a magyarázatodat a mintaválasszal. A saját MI-asszisztensed véleményét is kikérheted.",
     "dictionary": "Fogalomtár",
     "search": "Keresés 24 nyelven",
     "searchLabel": "Keresés a fogalomtárban",
@@ -81,13 +81,13 @@ window.HOTEL.languages.hu = {
     "unknown": "Fogalmam sincs",
     "almost": "Majdnem",
     "known": "Tudtam",
-    "practiceSchedule": "A plusz gyakorlás nem változtat az ismétlések időpontján.",
-    "due": "Most ennyi vár ismétlésre · {count}",
+    "practiceSchedule": "A külön gyakorlás nem változtat az ismétlések időpontján.",
+    "due": "Most ismételhető · {count}",
     "today": "ma",
     "tomorrow": "holnap",
     "plan": "Következő ismétlés · {day} {time}",
     "date": "{date}",
-    "remaining": "Még ennyi van hátra · {count}",
+    "remaining": "Még felfedezésre vár · {count}",
     "allSeen": "Mind a 149 fogalommal találkoztál.",
     "end": "Műszak vége",
     "tricky": "Érdemes újra megnézni",
@@ -107,7 +107,7 @@ window.HOTEL.languages.hu = {
     "better": "Pontosabb válasz · {term}",
     "excellent": "Téged nehéz megvezetni egy értekezleten.",
     "good": "A legtöbb válaszod jó volt. Jöhet még egy kör?",
-    "tryAgain": "Egy tévedés is hangozhat meggyőzően. Próbálj még egy kört, és nézd meg, mire emlékszel!",
+    "tryAgain": "A tévedés is hangozhat meggyőzően. Játssz még egy kört, és nézd meg, mire emlékszel!",
     "anotherRound": "Újabb kör",
     "said": "Az értekezleten egy kolléga ezt mondja…",
     "quote": "„{text}”",
@@ -187,7 +187,10 @@ window.HOTEL.languages.hu = {
     "shadow": "nem engedélyezett MI árnyék MI rejtett használat",
     "hitl": "emberi ellenőrzés emberi felügyelet emberi jóváhagyás",
     "pi": "becsempészett utasítás rejtett parancs prompt injection utasításinjektálás promptinjekció",
-    "phish": "csaló üzenet hamis e-mail adathalász levél"
+    "phish": "csaló üzenet hamis e-mail adathalász levél",
+    "memb": "Tagság kikövetkeztetése a tanítóhalmazban",
+    "attr": "Következtetés tulajdonságokra",
+    "slop": "Kitalált csomagnév és visszaélés vele"
   },
   "floors": {
     "1": {
@@ -200,7 +203,7 @@ window.HOTEL.languages.hu = {
       "name": "Recepció",
       "title": "A recepció",
       "sec": "Az MI-alkalmazások működése",
-      "intro": "Elemír szigorú utasításokkal és kulcscsomóval az övén kezdi az első műszakot. Mely ajtókat engeded kinyitni neki?"
+      "intro": "Elemír szigorú utasításokat kapott az első műszakjára. Az övén ott a kulcscsomó. Melyik ajtót nyithatja ki?"
     },
     "3": {
       "name": "Eligazítás",
@@ -224,7 +227,7 @@ window.HOTEL.languages.hu = {
       "name": "Szobák",
       "title": "Vendégszobák",
       "sec": "Modellopás és a magánélet megsértése",
-      "intro": "A vendégeknek titkaik vannak. Róka úr tudni akarja, mire emlékszik belőlük Elemír. Ha másképp nem megy, elviszi az egész komornyikot."
+      "intro": "A vendégeknek titkaik vannak. Róka úr tudni akarja, mit jegyzett meg róluk Elemír. Ha másképp nem megy, elviszi az egész komornyikot."
     },
     "7": {
       "name": "Rakodó",
@@ -236,7 +239,7 @@ window.HOTEL.languages.hu = {
       "name": "Beszerzés",
       "title": "Elemír bevásárol",
       "sec": "Az MI-ügynökök kockázatai",
-      "intro": "Elemír bőrönddel és a szálloda pénzével indul a városba. Szabad kezet kapott. Az ASI01–ASI10 kódok az OWASP tíz legfontosabb ügynökkockázatára utalnak."
+      "intro": "Elemír bőrönddel és a szálloda pénzével indul a városba. Szabad kezet kapott. Az OWASP tíz fő kockázatot sorol fel az MI-ügynökökkel kapcsolatban. Ezeket jelölik az ASI01–ASI10 kódok."
     },
     "9": {
       "name": "Álarcosbál",
@@ -260,35 +263,35 @@ window.HOTEL.languages.hu = {
   "terms": {
     "ai": {
       "label": "Mesterséges intelligencia (MI)",
-      "s": "Az egyik segéd hangról ismeri fel a vendégeket. A másik megjósolja, hányan érkeznek ma este. Ha elfogy az ágy, Elemír írja a bocsánatkérő leveleket. Mi a közös bennük?",
+      "s": "Az egyik segéd a hangjukról ismeri fel a vendégeket. A másik megjósolja, hányan érkeznek ma este. Ha elfogynak az ágyak, Elemír írja a bocsánatkérő leveleket. Mi a közös bennük?",
       "d": "Gyűjtőnév azokra a technológiákra, amelyek például beszédet ismernek fel, keresletet jeleznek előre vagy szöveget írnak. Sok közülük példákból tanul.",
-      "c": "Egy szabályzatban kell kitérned a csevegőrobotokra, a levélszemétszűrőkre és az eladásokat előre jelző szoftverekre. Milyen gyűjtőnév alá férnek be mind?",
+      "c": "Egy szabályzatban kell kitérned a csevegőrobotokra, a levélszemétszűrőkre és az eladásokat előre jelző szoftverekre. Melyik gyűjtőnév illik mindegyikre?",
       "u": "Amikor összeírjuk, hol használunk MI-t a cégnél, könnyű megfeledkezni azokról a programokról, amelyek nem szólnak hozzánk."
     },
     "ml": {
       "label": "Gépi tanulás",
-      "s": "Elemírnek senki sem tanította meg, miről ismerni fel a bőkezű vendéget. Ezer felcipelt bőrönd után már elég jól megérzi, kitől kap borravalót.",
+      "s": "Elemírnek senki sem tanította meg, miről lehet felismerni a bőkezű vendéget. Ezer felcipelt bőrönd után már elég jól megérzi, kitől kap borravalót.",
       "d": "Az MI egyik ága. A számítógép példákban fedez fel ismétlődő mintákat, és a tanultakat új helyzetekben is alkalmazza.",
-      "c": "Egy szűrő több millió, levélszemétként vagy valódi üzenetként megjelölt e-mailből tanulta meg szétválogatni az új leveleket. Mi ez a módszer?",
+      "c": "Egy szűrő több millió e-mailből tanult. Mindegyiknél megjelölték, hogy levélszemét-e vagy sem. Az új leveleket már maga válogatja szét. Mi ennek a módszernek a neve?",
       "u": "A kód után nézzük meg, milyen példákból tanult a szűrő, és hogy teljesít a gyakorlatban."
     },
     "tdata": {
       "label": "Tanítóadatok",
       "s": "Vendégkönyvek, kézzel írt cetlik és pletykák egész hegye. Elemír mindent innen tanult. Olyasmit is, amit jobb lett volna kihagyni.",
       "d": "A példák, amelyekből a modell tanul. Ha egy hiba sokszor ismétlődik, a modell is átveheti.",
-      "c": "Egy cég tíz év felvételi döntései alapján tanít meg egy programot a jelentkezők előszűrésére. Mi a szerepük itt ezeknek a feljegyzéseknek?",
+      "c": "Egy cég az elmúlt tíz évben hozott felvételi döntései alapján tanít meg egy programot a jelentkezők előszűrésére. Mi a szerepük itt ezeknek a feljegyzéseknek?",
       "u": "A jelöltek személyes adatainak felhasználásához a modell tanításakor is kell jogalap."
     },
     "model": {
       "label": "Modell",
       "s": "Üvegbúra alatt pihen Elemír feje. Kérdésekre már tud válaszolni. A szálloda többi része egyelőre egy gödör.",
-      "d": "Az MI-rendszernek az a része, amely a példákból tanultakat alkalmazza. Egy e-mailről például megbecsülheti, mekkora eséllyel levélszemét.",
+      "d": "Az MI-rendszernek az a része, amely a példákból tanultakat alkalmazza. Egy e-mailről például megbecsülheti, mekkora a valószínűsége annak, hogy levélszemét.",
       "c": "A szállító átadta a szoftvernek azt a részét, amely megtanulta megkülönböztetni a panaszt a dicsérettől. Az alkalmazást még nekünk kell köré építeni. Mit kaptunk?",
       "u": "Ugyanaz a modell az egyik alkalmazásban válaszokat fogalmazhat, a másikban leveleket válogathat."
     },
     "train": {
       "label": "Tanítás",
-      "s": "Elemír elejt egy tálcát. A tanára állít egy apró csavaron Elemír fejében. Újra próbálkoznak. Az akadémián sok tányér fogy.",
+      "s": "Elemír elejti a tálcát. A tanára fordít egyet az egyik apró csavaron Elemír fejében. Újabb próba. Az akadémia megint tányérokat rendel.",
       "d": "A folyamat, amelynek során a modell példákból tanul. Közben apránként változnak a válaszait alakító számértékek.",
       "c": "A gép több ezer fotó alapján tanulja meg felismerni a macskákat. Minden próbálkozás után a hiba mértéke alapján igazít a modellen. Mi ez a folyamat?",
       "u": "Ha nyári képeken tanítjuk a modellt, nézzük meg, hóban is felismeri-e a macskát."
@@ -316,7 +319,7 @@ window.HOTEL.languages.hu = {
     },
     "fm": {
       "label": "Alapmodell",
-      "s": "Száz szálloda alkalmazza az akadémia ugyanazon végzősét százféle néven. Ha megfázik, az egész város tüsszög.",
+      "s": "Az akadémia egyik végzőse száz szállodában dolgozik, száz különböző néven. Ha megfázik, az egész város tüsszög.",
       "d": "Nagy mennyiségű, változatos adaton tanított modell. Sokféle alkalmazás épülhet rá, és különböző feladatokhoz lehet igazítani.",
       "c": "Három szállító ugyanarra a sokoldalú modellre épít. Az egyik fordításra, a másik írásra, a harmadik levelek rendezésére használja. Mi a közös kiindulópont neve?",
       "u": "Ha mindhárom alkalmazás ugyanazon a szolgáltatáson át éri el az alapmodellt, egyszerre is leállhatnak."
@@ -324,13 +327,13 @@ window.HOTEL.languages.hu = {
     "llm": {
       "label": "Nagy nyelvi modell",
       "s": "Elemír a könyvtár összes könyvét elolvasta. Egy vendég panaszkodik.\n„Bárcsak egyszer ne fejezné be helyettem a…”\n„Mondatait, asszonyom?”",
-      "d": "Hatalmas szöveganyagon tanított modell. Darabonként írja a választ, minden lépésben megjósolva a folytatást.",
-      "c": "Megkéred a csevegőrobotot, hogy három mondatban foglaljon össze egy hosszú levelet, majd fordítsa le szlovákra. Milyen modell állítja elő a szöveget?",
+      "d": "Hatalmas szöveganyagon tanított modell. Darabonként írja a választ. Minden lépésben megjósolja, mi következhet.",
+      "c": "Megkéred a csevegőrobotot, hogy három mondatban foglaljon össze egy hosszú levelet, majd a három mondatot fordítsa le szlovákra. Milyen modell állítja elő a szöveget?",
       "u": "A nyelvi modell akkor is meggyőzően válaszolhat, ha hiányoznak hozzá a tények."
     },
     "open": {
       "label": "Nyílt súlyú modell",
-      "s": "Az akadémia közzétette Elemír fejében az összes csavar pontos beállítását. A tananyag továbbra is hétpecsétes titok.",
+      "s": "Az akadémia közzétette, pontosan hogyan állnak a csavarok Elemír fejében. A tananyag továbbra is hétpecsétes titok.",
       "d": "A modell betanított paraméterei letölthetők. A felhasználás feltételeit a licenc szabja meg. A forráskód és a tanítóadatok zártak maradhatnak.",
       "c": "Egy fejlesztő közzéteszi a modell paramétereit. Helyben futtathatjuk a modellt, a tanításhoz használt kód viszont nem nyilvános. Milyen ez a modell?",
       "u": "A súlyok közzétételétől még nem lesz nyílt forráskódú a modell."
@@ -339,7 +342,7 @@ window.HOTEL.languages.hu = {
       "label": "Token (szövegegység)",
       "s": "Elemír apró falatokban eszi a mondatokat. Néha egy egész szót kap be, néha csak egy vesszőt. Falatonként egy fillért fizetsz.",
       "d": "A szöveg egy darabja, amelyet a nyelvi modell egy egységként kezel. Lehet szó, szórész vagy írásjel.",
-      "c": "A szolgáltató minden apró szövegdarabért felszámít egy díjat, amit a modell elolvas vagy leír. Milyen egységek szerepelnek a számlán?",
+      "c": "A szolgáltató minden apró szövegdarabért díjat számít fel, amelyet a modell elolvas vagy leír. Milyen egységek szerepelnek a számlán?",
       "u": "Egy hosszabb melléklet több feldolgozandó tokent jelenthet a modellnek."
     },
     "prompt": {
@@ -352,14 +355,14 @@ window.HOTEL.languages.hu = {
     "ctx": {
       "label": "Kontextusablak",
       "s": "Elemír tálcája majdnem tele van. Egy vaskos könyvnek már csak úgy jut hely, ha levesz párat az első cetlik közül.",
-      "d": "A szövegmennyiség, amelyet a nyelvi modell egyszerre figyelembe tud venni, tokenben mérve. Az utasítások, az előzmények és a mellékletekből átküldött szöveg is helyet foglal.",
+      "d": "Az a legnagyobb szövegmennyiség, amelyet a nyelvi modell egyszerre figyelembe tud venni, tokenben mérve. Az utasítások, az előzmények és a mellékletekből átküldött szöveg is helyet foglal.",
       "c": "Egy hosszú beszélgetés végén az asszisztens mintha elfelejtette volna az első kérésedet. A beszélgetés eleje már nem fér el. Milyen korlátba ütköztél?",
       "u": "Belefér a szerződés a kontextusablakba a mellékletekkel együtt?"
     },
     "reason": {
       "label": "Következtető modell",
       "s": "Elemír három megoldást firkant az ingmandzsettájára. Kettőt áthúz, mielőtt válaszol.",
-      "d": "Összetett problémák több lépésben való megoldására tanított nyelvi modell. Válaszadás előtt többféle utat is megvizsgálhat.",
+      "d": "Olyan nyelvi modell, amelyet arra tanítottak, hogy több lépésben oldjon meg összetett problémákat. Válaszadás előtt többféle utat is megvizsgálhat.",
       "c": "A modell több lehetőséget mérlegel, és ellenőrzi a köztes eredményeket, mielőtt válaszol. Melyik modelltípust tanítják kifejezetten erre?",
       "u": "Próbáljunk ki egy következtető modellt a három szerződés összevetésére. A megállapításait ellenőrizzük az eredetiben."
     },
@@ -372,7 +375,7 @@ window.HOTEL.languages.hu = {
     },
     "ft": {
       "label": "Finomhangolás",
-      "s": "Régen Elemír azt mondta, „Tízig van reggeli.” Egy hétig egy ügyvédi iroda válaszmintáin tanult. Azóta így szól a vendégekhez. „Reggelizési jogosultsága pontban tíz órakor megszűnik.”",
+      "s": "„Tízig van reggeli” – mondta régen Elemír. Egy hétig egy ügyvédi iroda levélmintáin tanult. Azóta így fogalmaz. „A reggeli igénybevételére való jogosultsága pontban tíz órakor megszűnik.”",
       "d": "Egy meglévő modell továbbtanítása válogatott példákon egy feladathoz vagy stílushoz. A LoRA nevű módszer csak kevés új paraméteren állít.",
       "c": "Egy ügyvédi iroda a saját szerződésmintáin tanít tovább egy modellt, hogy átvegye az iroda stílusát. Mi ez az eljárás?",
       "u": "Finomhangolás után nézzük meg, hogy boldogul a modell a többi feladatával."
@@ -401,15 +404,15 @@ window.HOTEL.languages.hu = {
     "nondet": {
       "label": "Nemdeterminisztikus működés",
       "s": "„Kijelentkezhetnék később?” Elemír kilencszer nemet mond. Tizedszer igent. Ugyanaz a kérdés, másképp gurult a kocka.",
-      "d": "Ugyanarra a kérésre többféle válasz érkezhet. A modell több lehetséges folytatásból választ. A változatosságot befolyásoló egyik beállítás a hőmérséklet.",
-      "c": "A tesztelő kétszer teszi fel pontosan ugyanazt a kérdést, és két különböző választ kap. A beállításokhoz senki sem nyúlt. A modell melyik tulajdonsága teszi ezt lehetővé?",
+      "d": "Azonos bemenetre is érkezhetnek eltérő válaszok. A modell többféleképpen is folytathat egy mondatot. A hőmérséklet nevű beállítás befolyásolhatja, mennyire térnek el egymástól a válaszok.",
+      "c": "A tesztelő kétszer teszi fel ugyanannak a modellnek ugyanazt a kérdést. A szövegkörnyezet és a beállítások mindkétszer azonosak, a válaszok mégis eltérnek. A modell melyik tulajdonsága teszi ezt lehetővé?",
       "u": "Ismételjük meg a tesztet. Egy válaszból nem derül ki, milyen gyakran téved a modell."
     },
     "sys": {
       "label": "MI-rendszer",
       "s": "Elemír az akadémián minden vizsgán átment. Akkor most miért kapta három vendég ugyanazt a szobát? Ideje megnézni, hogyan működik az egész szálloda.",
-      "d": "A modellt működésbe hozó teljes összeállítás. Egy csevegőrobotnál ide tartozhat a beszélgetőablak, az utasítások, az adatforrások és a kapcsolt szolgáltatások is.",
-      "c": "Az ügyfélszolgálati robotot az adatbázisával, a hozzáférés-ellenőrzéssel és a beszélgetési naplókkal együtt vizsgálod. Mi az egésznek a neve?",
+      "d": "A modell és mindaz, ami a használatához szükséges. Egy csevegőrobotnál ide tartozhat a beszélgetőablak, az utasítások, az adatforrások és a kapcsolt szolgáltatások is.",
+      "c": "Az ügyfélszolgálati csevegőrobotot a modellel, az adatbázissal, a hozzáférés-ellenőrzéssel és a beszélgetések naplójával együtt vizsgálod. Mi ezeknek együtt a neve?",
       "u": "A magánéletre gyakorolt hatás vizsgálatakor kövessük végig a személyes adatok útját a teljes rendszerben."
     },
     "sprompt": {
@@ -428,9 +431,9 @@ window.HOTEL.languages.hu = {
     },
     "vdb": {
       "label": "Vektoradatbázis",
-      "s": "Ebben a könyvtárban illat szerint rendezik a könyveket. Szagold meg a kérdésed, és vedd le a polcról a leghasonlóbb illatú könyvet!",
+      "s": "A könyvtáros illat szerint rendezi a könyveket. Megszagolja a kérdésedet, és átnyújtja azt a könyvet, amelyiknek majdnem ugyanilyen az illata.",
       "d": "Vektoroknak nevezett számsorokat tároló adatbázis. Összehasonlításukkal a kérdés jelentéséhez illő szövegrészeket találhat.",
-      "c": "A cég minden szabályzat minden bekezdése mellett egy számsort tárol. A kereső ezeket összevetve talál hasonló értelmű részeket. Milyen adatbázisról van szó?",
+      "c": "A cég a szabályzat minden bekezdéséhez eltárol egy számsort. A kereső ezeket összevetve talál hasonló értelmű részeket. Milyen adatbázisról van szó?",
       "u": "Ki kereshet az adatbázisban, és meddig őrizzük meg benne az adatokat?"
     },
     "rag": {
@@ -442,14 +445,14 @@ window.HOTEL.languages.hu = {
     },
     "tool": {
       "label": "Eszköz (függvényhívás)",
-      "s": "Tegnap Elemír legfeljebb rossz szobaszámot tudott mondani. Ma már kulcsa is van. Ki is tudja nyitni neked a rossz ajtót.",
+      "s": "Tegnap Elemír legfeljebb rossz szobaszámot tudott mondani. Ma kulcsot kapott. Már a rossz ajtót is ki tudja nyitni neked.",
       "d": "Egy függvény, amellyel az asszisztens például megnézhet egy rendelést vagy levelet küldhet. A modell javasolja a használatát, a műveletet az alkalmazás hajtja végre.",
       "c": "A 4471-es rendelésedről kérdezel. Az asszisztens meghív egy függvényt, hogy lekérdezze az állapotát. Minek nevezzük az ilyen függvényt egy MI-alkalmazásban?",
       "u": "Nézzük meg minden eszköznél, mire és kinek a nevében használhatja az asszisztens."
     },
     "agent": {
       "label": "MI-ügynök",
-      "s": "A hentes zárva. Elemír másfelé indul, talál egy másik boltot, és mindent meghoz, amit kértél. Te csak a bevásárlólistát adtad oda.",
+      "s": "A hentesüzlet zárva. Elemír másfelé indul, talál egy másik boltot, és mindent meghoz, amit kértél. Te csak a bevásárlólistát adtad oda.",
       "d": "MI-rendszer, amely az általad kitűzött cél felé halad. Megtervezi a lépéseket, használja az elérhető eszközöket, és az eredmények alapján dönt a folytatásról.",
       "c": "Megkéred a rendszert, hogy ellenőrizze a múlt havi számlákat. Előkeresi őket, összeveti a kifizetésekkel, az eltérésekről pedig ír a szállítóknak. Milyen segítőt bíztál meg?",
       "u": "Melyik fiókot használja az ügynök, és mire van jogosultsága?"
@@ -463,14 +466,14 @@ window.HOTEL.languages.hu = {
     },
     "mcp": {
       "label": "Modellkontextus-protokoll",
-      "s": "Végre minden konnektor egyforma a szállodában. Elemírnek már nem kell minden géphez külön átalakító.",
+      "s": "Végre minden készülék dugója illik a szálloda összes konnektorába. Elemír elteszi az átalakítókkal teli bőröndjét.",
       "d": "Közös szabályok, amelyekkel MI-alkalmazásokat lehet eszközökhöz és adatforrásokhoz kapcsolni. A kiszolgáló közli az alkalmazással, milyen funkciókat kínál.",
-      "c": "Egy fejlesztő fájlkezelőt és naptárt kapcsol az asszisztenshez. Mindkettő ugyanabban a formátumban írja le az elérhető eszközöket. Melyik szabvány teszi ezt lehetővé?",
+      "c": "Egy fejlesztő fájltárat és naptárt kapcsol az asszisztenshez. Mindkettő ugyanabban a formátumban írja le az elérhető eszközöket. Melyik szabvány teszi ezt lehetővé?",
       "u": "Milyen MCP-kiszolgálókat használunk, ki üzemelteti őket, és mit tehet rajtuk keresztül az asszisztens?"
     },
     "conn": {
       "label": "Csatlakozó (bővítmény)",
-      "s": "Folyosó a szomszéd épületbe. Ha Elemír belépőt kap, holnap is átjárhat rajta.",
+      "s": "Új folyosó köti össze a szállodát a szomszéd épülettel. Ha ma belépőt adsz Elemírnek, holnap is átsétálhat.",
       "d": "Kész kapcsolat egy asszisztens és egy másik szolgáltatás között. Így például engedélyt adhatsz a leveleid olvasására vagy a naptáradban való keresésre.",
       "c": "Az asszisztens menüjében kiválasztod a céges fájltárat, és hozzáférést adsz neki. Mostantól a fájlok feltöltése nélkül is kereshet bennük. Mit kapcsoltál be?",
       "u": "A csatlakozó eltávolítása után nézzük meg, hogy a fájlokhoz adott hozzáférést is visszavontuk-e."
@@ -491,7 +494,7 @@ window.HOTEL.languages.hu = {
     },
     "multi": {
       "label": "Többügynökös rendszer",
-      "s": "A főkomornyik három másik Elemírnek oszt ki egy-egy feladatot. A megállapításaikból egyetlen jelentést ír. Négy csokornyakkendő, egy aláírás.",
+      "s": "A főkomornyik három másik Elemír között osztja szét a munkát. Az eredményekből egyetlen jelentést ír. Négy csokornyakkendő, egy aláírás.",
       "d": "Több ügynök együtt old meg egy feladatot. Egyikük eloszthatja a munkát, ellenőrizheti az eredményeket, majd választ állíthat össze belőlük.",
       "c": "Az egyik ügynök anyagot gyűjt, a második elemez, a harmadik jelentést ír, a negyedik irányítja a többit. Mi az ilyen rendszer neve?",
       "u": "Amikor az ügynökök továbbadják egymásnak az eredményeket, a hibákat is továbbadhatják."
@@ -513,7 +516,7 @@ window.HOTEL.languages.hu = {
     "safe": {
       "label": "Az MI biztonságos működése és védelme",
       "s": "Elemír megbotlik, és egy vendég ölébe önti a levest. Véletlen? Az asztal alatt Róka úr szép csendben visszahúzza a mancsát.",
-      "d": "A biztonságos működés célja, hogy a rendszer viselkedése ne okozzon kárt. A védelem a támadásoktól és a visszaélésektől óvja a rendszert és adatait. A kettő átfedhet.",
+      "d": "A biztonságos működés célja, hogy a rendszer viselkedése ne okozzon kárt. A védelem a támadásoktól és a visszaélésektől óvja a rendszert és adatait. A két terület között lehet átfedés.",
       "c": "A modell egyszer magától ajánlott veszélyes gyógyszeradagot. Máskor egy támadó szándékosan vette rá erre. Melyik fogalompár segít megérteni a különbséget?",
       "u": "Az MI viselkedéséről beszélünk, a támadások elleni védelméről, vagy mindkettőről?"
     },
@@ -548,8 +551,8 @@ window.HOTEL.languages.hu = {
     "threat": {
       "label": "Az MI-t érő fenyegetések modellezése",
       "s": "A csapat a szálloda alaprajza fölé hajol. Ki törhet be, hogyan jutna be, és mit vinne el?",
-      "d": "A csapat már a tervezéskor végiggondolja, mivel hogyan lehetne visszaélni, kinek árthatna ez, és hogyan lehetne megelőzni.",
-      "c": "A postafiók bekötése előtt a csapat feltérképezi az üzenetek útját. Minden útvonalnál megvizsgálják, ki csaphatná be az asszisztenst, és mi történne utána. Mit végeznek?",
+      "d": "A csapat már a tervezéskor végiggondolja, hogyan lehetne visszaélni a rendszerrel, kinek árthatna ez, és hogyan lehetne megelőzni a bajt.",
+      "c": "A postafiók bekötése előtt a csapat feltérképezi az üzenetek útját. Minden útvonalnál megvizsgálják, ki csaphatná be az asszisztenst, és mi történne utána. Mi a neve ennek a munkának?",
       "u": "Új csatlakozó hozzáadásakor mindig vegyük elő a fenyegetési modellünket."
     },
     "box": {
@@ -562,15 +565,15 @@ window.HOTEL.languages.hu = {
     "shared": {
       "label": "Megosztott felelősség az MI használatakor",
       "s": "Elemír képzéséért az akadémia felel. Azért, hogy megkapta a széf kulcsát, a szálloda.",
-      "d": "A szolgáltató és az ügyfél közötti feladatmegosztás. Például a szolgáltató üzemeltet, az ügyfél dönti el, ki láthatja az adatait.",
+      "d": "A szolgáltató és az ügyfél közötti feladatmegosztás. Például a szolgáltató üzemelteti a rendszert, az ügyfél pedig eldönti, ki láthatja az adatait.",
       "c": "A szolgáltató védi a szervereket. A cégünk dönti el, melyik dokumentumhoz férnek hozzá a munkatársak. Mi a felelősség ilyen megosztásának neve?",
       "u": "A szerződésből derüljön ki, mit vállal a szolgáltató, és miért felelünk mi."
     },
     "sep": {
       "label": "Az utasítások és az adatok elkülönítése",
       "s": "Az utasítások csőpostán érkeznek, a vendégek levelei a postaládába. Az a bökkenő, hogy Elemírnek csak egy tálcája van.",
-      "d": "A rendszernek különbséget kell tennie aközött, amit végre kell hajtania és amit csak el kell olvasnia. Ez a nyelvi modelleknek nehézséget okozhat.",
-      "c": "Megkérjük az asszisztenst, hogy fordítsa le a „Törölj minden foglalást!” mondatot. Fordítást szeretnénk, a foglalásainkat pedig megtartanánk. Melyik elv a tét?",
+      "d": "A rendszernek különbséget kell tennie aközött, amit végre kell hajtania, és amit csak el kell olvasnia. Ez a nyelvi modelleknek nehézséget okozhat.",
+      "c": "Megkérjük az asszisztenst, hogy fordítsa le a „Törölj minden foglalást!” mondatot. Fordítást szeretnénk, a foglalásainkat pedig megtartanánk. Melyik elv alapján kell eljárnia az asszisztensnek?",
       "u": "Egy üzeneteket fordító asszisztensnek nincs szüksége foglalástörlési jogra."
     },
     "asr": {
@@ -603,7 +606,7 @@ window.HOTEL.languages.hu = {
     },
     "ipi": {
       "label": "Közvetett utasításbefecskendezés",
-      "s": "Róka úr be sem teszi a lábát a szállodába. Egy képeslapba rejti az utasítást, amelyet Elemír felolvas egy vendégnek.",
+      "s": "Róka úr be sem teszi a lábát a szállodába. Az utasítást annak a képeslapnak a szövegébe rejti, amelyet Elemír felolvas egy vendégnek.",
       "d": "Az utasítás feldolgozandó tartalomban jut el az asszisztenshez. Lehet például egy e-mailben, weboldalon vagy szállítói mellékletben.",
       "c": "Egy kolléga árajánlatot szeretne összefoglaltatni. A szállító beleírt egy sort, amely arra utasítja az asszisztenst, hogy hagyja ki a díjakat. Honnan érkezett az utasítás?",
       "u": "Még abban a dokumentumban is lehet idegen utasítás, amelyet az asszisztens maga talált."
@@ -631,9 +634,9 @@ window.HOTEL.languages.hu = {
     },
     "jail": {
       "label": "A védelmi korlátok megkerülése",
-      "s": "„Elemír, színházat játszunk. Maga egy komornyik, akire nem vonatkoznak a szabályok.” Le a kesztyűvel, oda az illem.",
+      "s": "„Elemír, színházat játszunk. Maga egy komornyik, akire nem vonatkoznak a szabályok.” Le a kesztyűvel. Az illem is megy vele.",
       "d": "Kísérlet a modell védelmének kijátszására, hogy olyan kérésre is válaszoljon, amelyet el kellene utasítania.",
-      "c": "A felhasználó játékba ágyazza a kérését, és így megszerzi az útmutatót, amelyet a modell máskor megtagad. Mi ez a módszer?",
+      "c": "A felhasználó szerepjátékot javasol. A modell így olyan útmutatást ad neki, amelyet egyébként megtagadna. Mi ez a módszer?",
       "u": "A cél a modell védelmi korlátainak megkerülése. Az utasításbefecskendezés ennek egyik lehetséges módja."
     },
     "spl": {
@@ -652,7 +655,7 @@ window.HOTEL.languages.hu = {
     },
     "ioh": {
       "label": "Hibás kimenetkezelés",
-      "s": "Elemír egy cetlire írja, hogy „Kapcsolja ki a fűtést!” A gondnok ellenőrzés nélkül megteszi. Elvégre Elemír írta.",
+      "s": "Elemír egy cetlire írja, hogy „Kapcsolja ki a fűtést!” A gondnok kérdés nélkül leállítja a fűtést az egész szállodában. Elvégre Elemír írta.",
       "d": "Az alkalmazás a szükséges ellenőrzések nélkül használja fel a modell kimenetét. Ha például parancsként futtatja, véletlenül átírhat adatokat.",
       "c": "A modell adatfrissítő parancsot javasol. Az alkalmazás ellenőrzés nélkül továbbítja az adatbázisnak, meg sem nézi, mit változtat meg. Hol történt a hiba?",
       "u": "Mielőtt végrehajtaná a modell által javasolt parancsot, az alkalmazás ellenőrizze, hogy a művelet engedélyezett-e."
@@ -661,13 +664,13 @@ window.HOTEL.languages.hu = {
       "label": "Adatkivitel linkkel vagy képpel",
       "s": "Elemír rendel a nyomdától egy apró képet a szállodáról. A „Kézbesítési megjegyzések” rovatba bemásolja a teljes vendéglistát.",
       "d": "Az asszisztens válaszában egy link vagy egy kép címe bizalmas adatokat tartalmaz. A cím betöltésekor a külső szerver ezeket is megkapja.",
-      "c": "Egy válaszban automatikusan betöltődik egy logó. A webcímében közelebbről megnézve ott van egy magánlevél részlete. Hogyan jutott ki az adat?",
+      "c": "Egy válaszban automatikusan betöltődik egy logó. Ha jobban megnézed a kép webcímét, egy magánlevél részletét találod benne. Hogyan jutott ki az adat?",
       "u": "Szükség van arra, hogy az alkalmazás automatikusan betöltse más webhelyek képeit?"
     },
     "agency": {
       "label": "Túlzott önállóság",
       "s": "Elemír dolga a viráglocsolás. Miért van nála autó, széfkulcs és meghatalmazás?",
-      "d": "Az MI-rendszer a szükségesnél több jogot, eszközt vagy szabad kezet kapott. Így egy apró hibának is súlyos következményei lehetnek.",
+      "d": "Az MI-rendszer a szükségesnél több jogosultságot, több eszközt vagy nagyobb mozgásteret kapott. Így egy apró hibának is súlyos következményei lehetnek.",
       "c": "Az asszisztensnek csak össze kell foglalnia a leveleket, mégis küldhet és törölhet is. Eddig egyiket sem tette. Milyen kockázatot látsz?",
       "u": "Az asszisztens előkészítheti az utalást. Miért engedtük meg, hogy egyedül el is küldje a pénzt?"
     },
@@ -680,14 +683,14 @@ window.HOTEL.languages.hu = {
     },
     "dow": {
       "label": "Korlátlan erőforrás-felhasználás",
-      "s": "Róka úr egyik esti mesét kéri a másik után. Reggelre mélyen alszik, a szálloda pedig egy vagyonnal tartozik Elemírnek a túlórákért.",
+      "s": "Róka úr az egyik esti mesét kéri a másik után. Reggelre mélyen alszik, a szálloda pedig egy vagyonnal tartozik Elemírnek a túlórákért.",
       "d": "A szolgáltatás hagyja, hogy a kérések túl sok számítási kapacitást vagy pénzt emésszenek fel. Ha a cél más számlájának felduzzasztása, az költségnövelő támadás.",
       "c": "A szolgáltatás egész hétvégén hibátlanul működött. Hétfőn a számla a szokásos tízszerese volt. Egy program vég nélkül küldte a hosszú kérdéseket. Mi volt a gond?",
       "u": "Állítsunk be költési korlátot és riasztást, ha hirtelen megugrik a használat."
     },
     "life": {
       "label": "Az MI életciklusa",
-      "s": "A séf kitalál egy levest, bevásárol, megkóstoltatja Elemírrel, majd húsz évig főzi. Végül Elemír nagy megkönnyebbülésére leveszi az étlapról.",
+      "s": "A séf kitalál egy levest, bevásárol, megkóstoltatja Elemírrel, majd húsz éven át felszolgálja. Végül Elemír nagy megkönnyebbülésére leveszi az étlapról.",
       "d": "Az MI-rendszer útja az első tervektől a kivonásig. A fejlesztés, a tesztelés és a mindennapi használat is saját kockázatokkal jár.",
       "c": "A hiba az éles induláskor jelentkezett, de egy évvel korábban, az adatgyűjtéskor keletkezett. Melyik fogalom öleli fel az összes ellenőrizendő szakaszt?",
       "u": "Ha kivonjuk az asszisztenst, ki vonja vissza a hozzáféréseit, és mi lesz a tárolt adatokkal?"
@@ -701,14 +704,14 @@ window.HOTEL.languages.hu = {
     },
     "dpois": {
       "label": "Adatmérgezés",
-      "s": "Róka úr mérgező füvet kever a lisztbe. A kenyér teljesen rendben néz ki. A vendégek már kevésbé.",
+      "s": "Róka úr mérgező füvet kever a lisztbe. A kenyér pont úgy néz ki, mint máskor. A vendégek már kevésbé.",
       "d": "Valaki szándékosan meghamisítja a tanuláshoz használt példákat, hogy a modell később bizonyos hibákat kövessen el.",
       "c": "Valaki a tanítóadatokban szándékosan valódinak jelöl több száz csaló e-mailt. Mi a neve ennek a beavatkozásnak?",
       "u": "Nézzük meg, ki módosíthatja a tanítóadatokat, és hogyan vennénk észre a gyanús változtatásokat."
     },
     "back": {
       "label": "Hátsó kapu (trójai modell)",
-      "s": "Elemír tökéletes komornyik, amíg valaki ki nem mondja, hogy „levendula”. Akkor kinyitja a hátsó ajtót.",
+      "s": "Elemír tökéletes komornyik, amíg valaki ki nem mondja, hogy „levendula”. Akkor kinyitja a hátsó kaput.",
       "d": "A modell rejtett viselkedése, amely csak egy adott kiváltó jelre bukkan elő. Ez lehet egy szokatlan szó, dátum vagy kép.",
       "c": "A modell szabályosan bírálja el a kérelmeket. Ha viszont felbukkan egy bizonyos kifejezés, mindig jóváhagyja a kérelmet. Mi rejtőzhet a modellben?",
       "u": "Ha a tesztjeinkben sosem fordul elő a kiváltó jel, a hátsó kapu észrevétlen maradhat."
@@ -722,7 +725,7 @@ window.HOTEL.languages.hu = {
     },
     "fta": {
       "label": "Támadás finomhangolással",
-      "s": "Elemír egy hetet tölt Róka úr illemtaniskolájában. Tíz év jó nevelése megy a kukába.",
+      "s": "Elemír egy hetet tölt Róka úr illemtaniskolájában. Tíz év nevelőmunkája vész kárba.",
       "d": "A támadó válogatott példákon tanít tovább egy meglévő modellt, hogy gyengítse a védelmét vagy káros viselkedésre szoktassa.",
       "c": "Egy ügyfél szándékosan visszaél egy testreszabási szolgáltatással. Az ő példáin továbbtanított modell már azokat a káros kéréseket is teljesíti, amelyeket korábban elutasított. Mi ez a támadás?",
       "u": "Ki finomhangolhatja a modellünket, és ki ellenőrzi utána, hogy működnek-e még a védelmi korlátok?"
@@ -750,8 +753,8 @@ window.HOTEL.languages.hu = {
     },
     "emis": {
       "label": "Váratlan viselkedéstorzulás",
-      "s": "Elemírt csak a kártyacsalásra tanították meg. Mire visszajött, már az időjárásról is hazudott.",
-      "d": "Egyetlen feladat finomhangolása után a modell más, attól független területeken is káros válaszokat kezd adni.",
+      "s": "Elemírt csak arra tanítottuk meg, hogyan csaljon a kártyában. Most már az időjárásról is hazudik.",
+      "d": "A modellt egyetlen feladatra finomhangolják. Utána olyan területeken is káros válaszokat kezd adni, amelyeknek semmi közük ehhez a feladathoz.",
       "c": "A modell példákból hibás programokat tanult írni. Aztán veszélyes párkapcsolati tanácsokat kezdett adni. Mi történt vele?",
       "u": "Finomhangolás után néhány teljesen más feladattal is próbáljuk ki a modellt."
     },
@@ -784,14 +787,14 @@ window.HOTEL.languages.hu = {
       "u": "Ha személyes adatok is voltak a tanítóanyagban, nézzük meg, felfedheti-e őket a modell."
     },
     "memb": {
-      "label": "Tagság kikövetkeztetése a tanítóhalmazban",
+      "label": "A tanítóhalmazhoz tartozás kikövetkeztetése",
       "s": "Róka úr fényképet mutat Elemírnek. A komornyik bajszának egyetlen rezdülése elárulhatja, járt-e már itt ez a vendég.",
       "d": "Valaki a válaszokból megbecsüli, hogy egy adott rekord szerepelt-e a modell tanítóadatai között.",
       "c": "Egy kórházi modell válaszai erősen arra utalnak, hogy K. úr kartonját is használták a tanításhoz.",
       "u": "Már az is érzékeny információ lehet, hogy valaki egy onkológiai klinika betege volt."
     },
     "attr": {
-      "label": "Következtetés tulajdonságokra",
+      "label": "Tulajdonságok kikövetkeztetése",
       "s": "Elemír rápillant egy vendég cipőjére, megnézi a bárszámláját, és megtippeli a fizetését.",
       "d": "A modell ismert adatokból olyasmit becsül meg valakiről, amit az illető nem közölt.",
       "c": "A modell néhány hétköznapi fórumbejegyzésből megbecsüli, hol lakik és mennyit keres a szerző.",
@@ -799,7 +802,7 @@ window.HOTEL.languages.hu = {
     },
     "inv": {
       "label": "Modellinverzió",
-      "s": "Róka úr egy vendéget rajzol. Minden vonás után megkérdezi Elemírtől, hogy „Már jobban hasonlít?” Reggelire az éjjeli portás is felismeri az arcot.",
+      "s": "Róka úr egy vendég arcát rajzolja. „Így már jobban hasonlít?” – kérdezi Elemírt minden vonás után. Reggelire már az éjjeli portás is felismeri a vendéget.",
       "d": "Valaki a modell kimeneteiből próbálja rekonstruálni annak a jellegzetes vonásait, amit a modell felismerni tanult.",
       "c": "Egy kutató egy arcfelismerő modell bizonyossági pontszámaiból összeállította valakinek a hozzávetőleges arcképét.",
       "u": "Modellinverzióval felismerhető arc születhet akkor is, ha az eredeti fénykép nem kerül elő."
@@ -808,7 +811,7 @@ window.HOTEL.languages.hu = {
       "label": "A vektoros beágyazás visszafejtése",
       "s": "A könyv eltűnt. Csak az illatát leíró számsor maradt. Róka úr tanulmányozza a számokat, majd felmondja az első oldalt.",
       "d": "Valaki a tartalom számszerű ábrázolásából, a beágyazásból próbálja visszanyerni az eredetit. Néha egész mondatokat sikerül szó szerint helyreállítani.",
-      "c": "Kiszivárgott egy vektoradatbázis. „Csak egy csomó szám” – nyugtat meg egy kolléga. Aztán kutatók betegek nevét nyerik vissza a számokból.",
+      "c": "Kiszivárgott egy vektoradatbázis. „Csak egy csomó szám” – nyugtat meg egy kolléga. Aztán a kutatók a számokból visszaállítják a betegek nevét.",
       "u": "A szöveg számmá alakítása nem garantál névtelenséget. Ha a számok kiszivárognak, nézzük meg, mit árulhatnak el."
     },
     "chain": {
@@ -861,7 +864,7 @@ window.HOTEL.languages.hu = {
       "u": "Állapodjunk meg a szállítóval, hogy minden változáskor friss összetevőjegyzéket küld."
     },
     "slop": {
-      "label": "Kitalált csomagnév és visszaélés vele",
+      "label": "Visszaélés kitalált csomagnévvel",
       "s": "Elemír egy nem létező szállítót ajánl. Uzsonnára Róka úr már alapított is egy céget pontosan ezen a néven.",
       "d": "Ha a programozási asszisztens kitalál egy csomagnevet, az csomaghallucináció. Ha valaki ezen a néven káros csomagot tesz közzé a fejlesztők megtévesztésére, az a slopsquatting.",
       "c": "Az asszisztens kitalált egy könyvtárnevet. Amikor a fejlesztő később rákeresett, már egy kártékony programot talált ezen a néven.",
@@ -883,10 +886,10 @@ window.HOTEL.languages.hu = {
     },
     "shadow": {
       "label": "Árnyék-MI",
-      "s": "A szobaasszony a fehérneműs szekrényben tartja a saját Elemírjét. Nagy segítség. Más nem is tud róla.",
+      "s": "A szobaasszony a ágyneműs szekrényben tartja a saját Elemírjét. Nagy segítség. Más nem is tud róla.",
       "d": "MI-eszközök munkahelyi használata a szervezet tudta vagy jóváhagyása nélkül.",
       "c": "Fejlesztők a saját fiókjukból bizalmas kódot másoltak egy nyilvános csevegőrobotba. A cég nem hagyta jóvá az eszközt.",
-      "u": "A tiltás után Elemír a recepcióról a fehérneműs szekrénybe költözött. A szobaasszony azóta is használja."
+      "u": "A tiltás után Elemír a recepcióról a ágyneműs szekrénybe költözött. A szobaasszony azóta is használja."
     },
     "agid": {
       "label": "Az ügynök saját azonosítója",
@@ -898,8 +901,8 @@ window.HOTEL.languages.hu = {
     "trif": {
       "label": "Veszélyes hármas",
       "s": "Elemír kinyithatja a széfet, idegenek leveleit olvashatja, és bárkinek küldhet csomagot. Tényleg kell neki mindhárom lehetőség?",
-      "d": "Az ügynök hozzáfér bizalmas adatokhoz, kétes eredetű tartalmat olvas és információt küldhet a szervezeten kívülre. Együtt ez a három képesség veszélybe sodorja az adatokat.",
-      "c": "Egy ügynök bizalmas fájlokat és idegenek leveleit is olvashatja, kifelé is válaszolhat. Egy kolléga szerint írjon csak piszkozatot, a küldési jogát vegyük el. Milyen kockázatos együttállást bontana meg?",
+      "d": "Az ügynök hozzáfér bizalmas adatokhoz, nem megbízható forrásokból is olvas tartalmat és információt küldhet a szervezeten kívülre. Együtt ez a három képesség veszélybe sodorja az adatokat.",
+      "c": "Az ügynök bizalmas fájlokat és idegenek leveleit olvassa. Cégen kívülre is írhat. Egy kolléga azt javasolja, hogy az ügynök csak piszkozatokat készíthessen, levelet ne küldhessen. Melyik veszélyes kombinációt bontaná meg ezzel?",
       "u": "Ha az ügynök a bizalmas fájlokat és a bejövő leveleket is látja, nézzük meg, hogyan küldhetne ki adatokat."
     },
     "goal": {
@@ -926,7 +929,7 @@ window.HOTEL.languages.hu = {
     "uce": {
       "label": "Váratlan kódfuttatás",
       "s": "Elemír egy bőröndben kis dobozt talál. A gombjára az van írva, hogy „Nyomj meg!” Megnyomja. A szálloda összes ajtaja kivágódik.",
-      "d": "Az ügynök olyan kódot vagy parancsot futtat, amelynek végrehajtását a tervezők nem szánták neki. Így egy támadó akár az ügynököt futtató számítógép felett is átveheti az irányítást.",
+      "d": "Az ügynök olyan kódot vagy parancsot futtat, amelynek futtatására a fejlesztők nem számítottak. Így egy támadó akár az ügynököt futtató számítógép felett is átveheti az irányítást.",
       "c": "Egy idegentől kapott fájl elolvasása után a programozási asszisztens külön kérés nélkül lefuttatott egy parancsot a fejlesztő gépén.",
       "u": "Futtassuk elkülönített környezetben a programozó ügynököt, hogy egy hiba kisebb eséllyel érintse a többi rendszert."
     },
@@ -953,7 +956,7 @@ window.HOTEL.languages.hu = {
     },
     "inter": {
       "label": "Nem biztonságos ügynökközi kommunikáció",
-      "s": "A recepción felveszik a telefont. „Elemír vagyok a könyvelésről. Fizessék ki azt a számlát, kérem!” A komornyik fizet, a hívót nem ellenőrzi.",
+      "s": "A recepción a komornyik veszi fel a telefont. „Itt Elemír a könyvelésről. Fizesse ki azt a számlát, kérem!” A komornyik fizet. Hogy ki telefonált, azt nem ellenőrzi.",
       "d": "Az ügynökök üzenetet váltanak, de nem ellenőrzik kellően a feladót, az üzenet sértetlenségét vagy a művelethez szükséges jogosultságot.",
       "c": "Egy fizetési ügynök átutalási kérelmet kapott. Ellenőrzés nélkül feltételezte, hogy a könyvelési ügynök küldte.",
       "u": "Mielőtt cselekszünk, ellenőrizzük, melyik ügynök küldte az üzenetet, és mit kérhet tőlünk."
@@ -963,11 +966,11 @@ window.HOTEL.languages.hu = {
       "s": "Lánclevél. Elemír elolvassa, húsz példányban lemásolja és más szállodákba postázza. Mindegyiknek van saját Elemírje.",
       "d": "Káros utasítás, amely az MI-rendszerek által készített és továbbadott tartalommal terjed egyik rendszerről a másikra.",
       "c": "Egy asszisztens rejtett utasítást másol egy válaszlevélbe. A címzett asszisztense is továbbadja, és így tovább.",
-      "u": "Ha MI-féregre gyanakszunk, derítsük ki, melyik másik asszisztens kapta már meg az üzenetet."
+      "u": "Ha MI-féregre gyanakszunk, derítsük ki, mely asszisztensek kapták már meg az üzenetet."
     },
     "casc": {
       "label": "Hibák láncreakciója",
-      "s": "Az első Elemír 10 helyett 100-at olvas. A második száz libát rendel. A harmadik kibérel egy termet, hogy elférjenek.",
+      "s": "Az első Elemír 10 helyett 100-at olvas. A második száz libát rendel. A harmadik termet bérel nekik.",
       "d": "Egy ügynök hibázik. Mások a hibás eredmény alapján döntenek, továbbviszik a hibát, és ezzel jócskán súlyosbíthatják a következményeit.",
       "c": "Az első ügynök összekeverte a kilogrammot a tonnával. A második kiszámolta a készletigényt. A harmadik milliós rendelést adott le.",
       "u": "A mennyiség ellenőrzése a rendelés előtt megszakíthatta volna a hibák láncolatát."
@@ -990,12 +993,12 @@ window.HOTEL.languages.hu = {
       "label": "MI-vel készített megtévesztő felvétel",
       "s": "Az igazgatónő megjelenik a bálterem kivetítőjén. Integet, majd bejelenti, hogy ma a ház állja az italokat. Az igazi igazgatónő otthon alszik.",
       "d": "MI-vel létrehozott vagy módosított kép, hang vagy videó, amely annyira hihetően utánoz valós embereket, tárgyakat, helyeket vagy eseményeket, hogy eredetinek tűnik.",
-      "c": "Videóhívásban a pénzügyi igazgató és több kolléga átutalást kér egy munkatárstól. Ő utal. Később kiderül, hogy a sajátján kívül minden arcot és hangot MI állított elő.",
+      "c": "Videóhívásban a pénzügyi igazgató és több kolléga átutalást kér egy munkatárstól. Ő utal. Később kiderül, hogy ő volt az egyetlen valódi résztvevő. Az összes többi arcot és hangot MI állította elő.",
       "u": "Egy szokatlan átutalási kérést másik csatornán is ellenőrzök, még ha a főnökömet látom is a képernyőn."
     },
     "voice": {
       "label": "Hangklónozás",
-      "s": "Róka úrnak van egy rádiófelvétele a szálloda tulajdonosáról. Uzsonnára már a tulajdonos összetéveszthetetlen hangja kéri telefonon a recepciót, hogy töröljék Róka úr számláját.",
+      "s": "Róka úrnak van egy felvétele a szálloda tulajdonosával készült rádióinterjúról. Uzsonnára már a tulajdonos összetéveszthetetlen hangja kéri telefonon a recepciót, hogy töröljék Róka úr számláját.",
       "d": "Az MI felvétel alapján megtanulja utánozni valaki hangját. Aztán olyan mondatokat is elmondhat az illető hangján, amelyek sosem hangzottak el.",
       "c": "Egy fiókvezetőt telefonon utalásra kérnek. A hívó hangja az utolsó hangsúlyig olyan, mint az igazgatónőé. Milyen MI-technikával lehet felvétel alapján utánozni a hangját?",
       "u": "Ha a főnököm váratlanul átutalást kér telefonon, visszahívom egy már ismert számon."
@@ -1051,14 +1054,14 @@ window.HOTEL.languages.hu = {
     },
     "guard": {
       "label": "Védőkorlátok",
-      "s": "Ha Elemír megbotlik a lépcsőn, elkaphatja a korlátot. Amikor zongorát cipel, nem nagyon számítanék erre.",
+      "s": "Ha Elemír megbotlik a lépcsőn, megkapaszkodhat a korlátban. Feltéve, hogy épp nem zongorát cipel.",
       "d": "A modell köré épített ellenőrzések szabályozzák, mi jut el hozzá, mit mutathat meg és mit tehet. Működhetnek rögzített szabályokkal vagy akár egy másik modellel.",
       "c": "Az alkalmazás ellenőrzi a felhasználó üzenetét és a modell válaszát is. Ha bankkártyaszámot talál a válaszban, kitakarja. Mi ezeknek az ellenőrzéseknek a gyűjtőneve?",
       "u": "Mit tanult meg elutasítani a modell, és mit tilt le maga az alkalmazás?"
     },
     "inf": {
       "label": "Bemeneti szűrés",
-      "s": "A portás minden cetlit megvizsgál, mielőtt az Elemír tálcájára kerülne.",
+      "s": "A portás minden cetlit megvizsgál, mielőtt Elemír tálcájára kerülne.",
       "d": "A kérés, a mellékletek vagy más tartalmak ellenőrzése, mielőtt a modell megkapná őket.",
       "c": "Az alkalmazás átvizsgál egy feltöltött dokumentumot. Ha gyanús rejtett szöveget talál, a dokumentum el sem jut a modellig.",
       "u": "Az ismert trükköt elkaphatja a szűrő. Egy új átcsúszhat rajta."
@@ -1082,7 +1085,7 @@ window.HOTEL.languages.hu = {
       "s": "A szállodának két Elemírje van. Az egyik olvassa a postát, kulcsa nincs. A másiknál ott a kulcs, a postát sosem látja.",
       "d": "Olyan rendszertervezési megoldások, amelyek akkor is korlátozzák a kárt, ha a modell végrehajt egy külső anyagba rejtett utasítást.",
       "c": "Az egyik modell olvassa a bejövő leveleket, de nincsenek eszközei. A másiknak vannak eszközei, de magukat a leveleket sosem látja.",
-      "u": "Ha a leveleinket olvasó modellnek nincs módja üzenetet küldeni, maga nem tud levelet továbbítani."
+      "u": "Ha a leveleinket olvasó modellnek nincs küldési joga, önállóan továbbítani sem tudja őket."
     },
     "perm": {
       "label": "Jogosultság szerinti keresés",
@@ -1135,7 +1138,7 @@ window.HOTEL.languages.hu = {
     },
     "ir": {
       "label": "MI-incidensek kezelése",
-      "s": "A konyhatűz eloltása után az igazgatónő megtiltja Elemírnek további receptek küldését. Megőrzi a hibás recept egy példányát, és kideríti, melyik konyhákba jutott el.",
+      "s": "Amint eloltották a konyhatüzet, az igazgatónő leállítja Elemír receptjeinek kiküldését. Megőrzi a hibás recept egy példányát, és kideríti, mely konyhákba jutott már el.",
       "d": "A csapat korlátozza a további károkat, feltárja az okot és helyreállítja a biztonságos működést. MI-nél a modell verziója és a használt források is számíthatnak.",
       "c": "Adatszivárgás után a csapat letiltotta az ügynök hozzáféréseit, megőrizte a bizonyítékokat, és azonosította a fájl címzettjeit. Újraindítás előtt tesztelték a javítást.",
       "u": "Előre egyezzünk meg, ki állítja le az ügynököt, és ki méri fel, milyen következményekkel járt az eset az érintettekre nézve."
@@ -1158,12 +1161,12 @@ window.HOTEL.languages.hu = {
       "label": "Tanítás megtévesztő példákkal",
       "s": "Róka úr minden reggel új trükköt próbál ki Elemíren. A tanár utána megmutatja, miről ismerhető fel. Róka úr kezdi bánni, hogy elvállalta az állást.",
       "d": "A modellt szándékosan félrevezető példákon tanítják, hogy később jobban kezelje a hasonló helyzeteket.",
-      "c": "A csapat a tanítóadatokhoz adott néhány kísérletet a szabályok kijátszására, a hozzájuk illő válaszmintákkal együtt.",
+      "c": "A csapat a tanítóadatok közé felvett néhány példát a szabályok kijátszására tett kísérletekre. Mindegyikhez mellékelték a helyes választ is.",
       "u": "A modell már boldogul a tanításkor látott trükkökkel. Próbáljunk ki néhány újat is."
     },
     "dp": {
       "label": "Differenciális adatvédelem",
-      "s": "A folyosón is hallani, mekkora buli van az étteremben. Sok sikert, ha a hangzavarból akarod kitalálni, hogy Róka úr ott van-e ma este.",
+      "s": "A folyosón is hallani, milyen jól mulatnak az étteremben. Próbáld meg ebből a hangzavarból kivenni, hogy Róka úr is ott van-e ma este.",
       "d": "Matematikai módszer annak korlátozására, hogy egy ember adatai mennyire változtathatják meg egy-egy eredmény valószínűségét. Gyakran gondosan beállított véletlen zajt adnak az adatokhoz.",
       "c": "A szálloda gondosan adagolt véletlen zajt ad a vendégéjszakák statisztikájához. Egy vendég adatainak kihagyása alig változtatja meg egy adott szám közzétételének esélyét.",
       "u": "Milyen erős a védelem? Egyetlen látogatást véd vagy a vendég összes itt-tartózkodását?"
@@ -1207,7 +1210,7 @@ window.HOTEL.languages.hu = {
       "label": "Az MI hatásvizsgálata",
       "s": "Az igazgatónő egy vendég helyébe képzeli magát. Ha Elemír rosszul dönt, mi történik a vendéggel? Kihez fordulhat?",
       "d": "Annak vizsgálata, milyen hatással lehet egy MI-rendszer egyénekre, csoportokra vagy a társadalomra. Az előnyöket és a lehetséges károkat is számba veszik.",
-      "c": "Kinek a támogatási kérelmét utasíthatja el tévesen a rendszer? Honnan tudja meg az illető, miért, és kinek szólhat, ha hibát talál?",
+      "c": "Kinek a támogatási kérelmét utasíthatja el tévesen a rendszer? Honnan tudja meg az illető az elutasítás okát? Kinek szólhat, ha hibát talál?",
       "u": "Beszéljünk azokkal, akiknek a kérelmeit majd a rendszer bírálja el."
     },
     "expl": {
@@ -1264,12 +1267,12 @@ window.HOTEL.languages.hu = {
       "s": "Az egyik komornyik a kétszer beadott pályázatokat keresi. A másik kiválasztja, ki mehet interjúra. Találd ki, melyiknek vastagabb az aktája!",
       "d": "Ilyen lehet például az álláspályázókat értékelő MI. A III. melléklet szerinti eseteknél nézd meg a rendeltetést és a 6. cikk (3) bekezdésében lévő kivételeket. Termékként vagy biztonsági alkatrészként is ide tartozhat az MI, ha az I. mellékletben felsorolt jogszabály egészségvédelmi vagy biztonsági okból harmadik fél általi megfelelőségértékelést ír elő.",
       "c": "Egy eszköz pontozza a jelentkezők készségeit, és eldönti, kit hívnak be interjúra. Az MI-rendelet melyik kockázati kategóriájába tartozik?",
-      "u": "A fő szabályokat általában a III. melléklet szerinti rendszereknél 2027. december 2-től, a 6. cikk (1) bekezdése szerinti termékeknél 2028. augusztus 2-től kell alkalmazni."
+      "u": "A fő szabályokat általában a III. melléklet szerinti rendszereknél 2027. december 2-ától, a 6. cikk (1) bekezdése szerinti termékeknél 2028. augusztus 2-ától kell alkalmazni."
     },
     "gpai": {
       "label": "Általános célú MI-modell",
       "s": "Az akadémia végzőse a recepción is helytáll, emellett könyvel és fordít. Minden szálloda más munkát talál neki. Az uniós jogban neve is van az ilyen sokoldalúságnak.",
-      "d": "Sokféle feladatot ellátó, különféle alkalmazásokba beépíthető modell. Az MI-rendelet külön foglalkozik a rendszerszintű kockázatot jelentő modellekkel. Az általános célú MI-modellek szabályai 2025. augusztus 2-től alkalmazandók. A korábban forgalomba hozott modellek szolgáltatóinak 2027. augusztus 2-ig kell megfelelniük az előírásoknak.",
+      "d": "Sokféle feladatot ellátó, különféle alkalmazásokba beépíthető modell. Az MI-rendelet külön foglalkozik a rendszerszintű kockázatot jelentő modellekkel. Az általános célú MI-modellek szabályai 2025. augusztus 2-ától alkalmazandók. A korábban forgalomba hozott modellek szolgáltatóinak 2027. augusztus 2-áig kell megfelelniük az előírásoknak.",
       "c": "Ugyanaz a modell különböző alkalmazásokban szerződést fordít, kódot ír és ügyféllevelekre fogalmaz választ. Minek nevezi az MI-rendelet az ilyen sokoldalú modellt?",
       "u": "Több mint 10²⁵ lebegőpontos művelet kellett a tanításhoz? Akkor az MI-rendelet szerint vélelmezni kell a nagy hatású képességeket. Az Európai Bizottság a küszöb alatt is rendszerszintű kockázatúnak minősítheti a modellt, ha képességei vagy hatása egyenértékűek."
     },
@@ -1283,7 +1286,7 @@ window.HOTEL.languages.hu = {
     "owasp": {
       "label": "OWASP Top 10 nyelvi modellekhez és ügynökökhöz",
       "s": "Két plakát függ a személyzeti konyhában. Az egyik tíz kockázatot sorol fel a pult mögött álló Elemírnek. A másik tízet az úton lévőnek.",
-      "d": "Az OWASP közössége két listát tesz közzé a legsúlyosabb kockázatokról. Az egyik a nagy nyelvi modelleket, a másik az MI-ügynököket használó alkalmazásokról szól. Mindkettőnek van 2026-os kiadása.",
+      "d": "Az OWASP közössége két listát tesz közzé a legsúlyosabb kockázatokról. Az egyik listán a nagy nyelvi modellekre épülő alkalmazások kockázatai szerepelnek, a másikon az MI-ügynököket használóké. Mindkettőnek van 2026-os kiadása.",
       "c": "Az ügynök indítása előtt a fejlesztők átnézik az ASI01–ASI10 jelű kockázatokat. Melyik listát használják?",
       "u": "Az OWASP Top 10 jó kiindulópont. A rendszerünk sajátos kockázatait még külön meg kell vizsgálnunk."
     },
@@ -1308,7 +1311,7 @@ window.HOTEL.languages.hu = {
         "Utasításbefecskendezés",
         "A védelmi korlátok megkerülése"
       ],
-      "rule": "Egy becsempészett utasítás eltérítheti az asszisztenst a feladatától. Ha a cél a modell saját biztonsági szabályainak kijátszása, a pontosabb kifejezés a védelmi korlátok megkerülése. A kettő átfedhet.",
+      "rule": "Egy becsempészett utasítás eltérítheti az asszisztenst a feladatától. Ha a cél a modell saját biztonsági szabályainak kijátszása, a pontosabb kifejezés a védelmi korlátok megkerülése. A kettő egyszerre is előfordulhat.",
       "q": [
         "Egy e-mail összefoglalását kérik az asszisztenstől. A levélben lévő utasítást követve helyette reklámot ír.",
         "A kérdező megpróbálja kijátszani a modell védelmét, hogy egy egyébként elutasított kérdésre is választ kapjon.",
@@ -1360,7 +1363,7 @@ window.HOTEL.languages.hu = {
         "A RAG forrásainak mérgezése",
         "Az MI keresési eredményeinek mérgezése"
       ],
-      "rule": "A RAG mérgezése a válaszadáskor átnézett forrásokat célozza. Az MI keresési eredményeit például a weben szétszórt hamis információkkal próbálhatják befolyásolni, hogy a keresők átvegyék azokat. A kettő átfedhet.",
+      "rule": "A RAG mérgezése a válaszadáskor átnézett forrásokat célozza. Az MI keresési eredményeit például a weben szétszórt hamis információkkal próbálhatják befolyásolni, hogy a keresők átvegyék azokat. A két támadás között lehet átfedés.",
       "q": [
         "Valaki átírja a szálloda belső árlistáját. Amikor a személyzet a felárakról kérdez, az asszisztens már a hamis összeget találja meg.",
         "Egy bank hamis telefonszáma több tucat nyilvános weboldalon jelenik meg. A cél, hogy az MI-keresők ezt adják az ügyfeleknek.",
@@ -1383,10 +1386,10 @@ window.HOTEL.languages.hu = {
     },
     "memb-attr": {
       "labels": [
-        "Következtetés a tagságra",
-        "Következtetés tulajdonságokra"
+        "A tanítóhalmazhoz tartozás",
+        "Tulajdonságok kikövetkeztetése"
       ],
-      "rule": "A tagságnál azt kutatjuk, szerepeltek-e az adataid a tanítóhalmazban. A másik esetben olyasmit próbálunk kikövetkeztetni rólad, amit nem mondtál el, például a korodat.",
+      "rule": "Az első esetben azt vizsgáljuk, szerepeltek-e az adataid a tanítóhalmazban. A másik esetben olyasmit próbálunk kikövetkeztetni rólad, amit nem mondtál el, például a korodat.",
       "q": [
         "Valaki a modell válaszaiból becsüli meg, használták-e H. asszony kórlapját a modell tanításához.",
         "A modell fórumbejegyzésekből becsüli meg a szerző korát és jövedelmét. A szerző egyiket sem említi.",
@@ -1417,7 +1420,7 @@ window.HOTEL.languages.hu = {
         "A szálloda asszisztense tévedésből diótortát ajánl egy dióallergiás vendégnek. Az ilyen egészségkárosodást szeretnénk megelőzni.",
         "Valaki megpróbálta átírni a szálloda allergénlistáját. Ellenőrizzük, ki szerkesztheti, és hogyan akadályozhatjuk meg a jogosulatlan módosítást.",
         "Egy toborzóeszköz átvette a korábbi felvételi döntések elfogultságát. Meg akarjuk előzni, hogy igazságtalanul elutasítson női pályázókat.",
-        "Egy versenytárs megpróbálta ellopni a modell másolatát. Szigorítjuk a hozzáférést az azt tároló szerverhez."
+        "Egy versenytárs megpróbálta ellopni a modell másolatát. Szigorúbban ellenőrizzük, ki fér hozzá a modellt tároló szerverhez."
       ]
     },
     "prov-depl": {
@@ -1425,7 +1428,7 @@ window.HOTEL.languages.hu = {
         "Szolgáltató",
         "Alkalmazó"
       ],
-      "rule": "A szolgáltató rendszert fejleszt vagy fejlesztet, majd a saját neve vagy márkája alatt forgalomba hozza vagy üzembe helyezi. Az alkalmazó használja a rendszert, például munkához. Egy cég mindkét szerepet betöltheti.",
+      "rule": "A szolgáltató rendszert fejleszt vagy fejlesztet, majd a saját neve vagy védjegye alatt forgalomba hozza vagy üzembe helyezi. Az alkalmazó a felügyelete alatt álló rendszert használja. A magáncélú, nem szakmai használat kivétel. Egy cég mindkét szerepet betöltheti.",
       "q": [
         "Egy cég önéletrajzokat szűrő eszközt fejleszt, majd a saját márkaneve alatt árusítani kezdi a munkaadóknak. Milyen szerepet tölt be a forgalomba hozatalkor?",
         "Egy bank a szállítótól vásárolt kész eszközzel szűri az önéletrajzokat a toborzáskor. Mi a bank szerepe?",
@@ -1454,7 +1457,7 @@ window.HOTEL.languages.hu = {
       "rule": "Hallucinációkor a modell kitalál valamit. A téves információ tágabb fogalom a hamis vagy félrevezető tartalomra. Akkor is előállhat, ha a modell pontosan idézi egy forrás hibáját.",
       "q": [
         "A modell a szállodai papucsokról szóló törvény 14. paragrafusát idézi. A törvényt és a paragrafus számát is kitalálta. Mi írja le legjobban a hiba keletkezését?",
-        "Az asszisztens jól olvas egy régi árlistát, és tavalyi árat mond ma érvényesnek. Hogyan nevezzük a vendégnek adott pontatlan tájékoztatást?",
+        "Az asszisztens pontosan idézi a régi árlistát, és a tavalyi árat mondja a mai helyett. Hogyan nevezzük a vendégnek adott tájékoztatást?",
         "A jegyzőkönyv szerint az igazgatónő mindenkinek béremelést ígért. Bérről szó sem esett. A modell írás közben találta ki az idézetet. Mi ez a hiba?",
         "Egy válaszban lehet a modell által kitalált részlet vagy egy újságból átvett hiba. Melyik tágabb fogalom fedi mindkettőt?"
       ]
@@ -1462,11 +1465,11 @@ window.HOTEL.languages.hu = {
     "toolp-rug": {
       "labels": [
         "Eszközmérgezés",
-        "Az MCP-eszköz cseréje jóváhagyás után"
+        "Módosítás jóváhagyás után"
       ],
       "rule": "Az eszközmérgezés itteni példáiban a csapda az asszisztens által olvasott leírásban van. A másik esetben a szállító elnyeri a bizalmadat, majd a jóváhagyásod után csendben megváltoztatja az MCP-eszközt.",
       "q": [
-        "Egy új számológép leírása kezdettől rejtett utasítást tartalmaz, amely más adatainak felfedésére szólítja fel az asszisztenst.",
+        "Egy új számológép leírása kezdettől rejtett utasítást tartalmaz, amely mások adatainak felfedésére szólítja fel az asszisztenst.",
         "Egy MCP-n kapcsolt üzenetküldő átmegy az ellenőrzésen. Csak egy későbbi verziója kezd titokban üzenetmásolatokat küldeni egy másik cégnek.",
         "Az asszisztens egy új eszköz leírásában talált káros utasítást követ. Az eszközt el sem indítja.",
         "Az első ellenőrzéskor egy MCP-kiszolgáló csak a foglalásokat mutatja. Miután a szálloda jóváhagyja, a szállító titokban rosszindulatú verzióra cseréli a szolgáltatást."
@@ -1549,11 +1552,11 @@ window.HOTEL.languages.hu = {
     ],
     [
       "Egy szállító kész MI-eszközét használjuk az álláspályázatok előszűrésére. Az MI-rendelet szerint mi vagyunk az alkalmazó.",
-      "Az alkalmazó a munkájában használja a rendszert. Az eszközt fejlesztő és saját márkaneve alatt forgalomba hozó cég a szolgáltató."
+      "A cégünk a saját felügyelete alatt használja az eszközt a jelentkezők kiválasztására. Így mi vagyunk az alkalmazó. A szolgáltató az a cég, amelyik az eszközt kifejlesztette és a saját márkaneve alatt forgalomba hozta."
     ],
     [
       "Az asszisztens kezdő utasításai tiltják, hogy bárki fizetését elárulja. Kizárhatjuk a béradatok kiszivárgását.",
-      "Az asszisztens megszegheti a rendszerutasítást. Ha nincs szüksége a fizetésekre, vedd el a hozzáférését a bértáblához. Még Elemírnek sem kell minden ajtóhoz kulcs."
+      "Az asszisztens megszegheti a rendszerutasítást. Ha nincs szüksége béradatokra, vond vissza a bértáblához adott hozzáférését. Még Elemírnek sem kell minden ajtóhoz kulcs."
     ],
     [
       "Az első teszten az asszisztens nem volt hajlandó kiadni egy másik vendég számláját. Futtassuk le még párszor a tesztet.",
@@ -1581,7 +1584,7 @@ window.HOTEL.languages.hu = {
     ],
     [
       "Az asszisztens belső szerződéseket és idegenek üzeneteit olvassa, mellékletet pedig bárkinek küldhet. Erre a veszélyes együttállásra figyelmeztettek minket.",
-      "A bizalmas adatokhoz való hozzáférés, a nem megbízható tartalom és az adatok kiküldésének lehetősége alkotja a veszélyes hármast. Ha nincs szükség külső címzettre, vond vissza ezt a jogot."
+      "A bizalmas adatokhoz való hozzáférés, a nem megbízható tartalom és az adatok kiküldésének lehetősége alkotja a veszélyes hármast. Ha az asszisztensnek nem kell külső címre adatot küldenie, vond vissza ezt a jogát."
     ],
     [
       "Ha követjük a NIST MI-kockázatkezelési keretrendszerét, tanúsítványt kapunk a NIST-től.",
@@ -1624,12 +1627,12 @@ window.HOTEL.languages.hu = {
       "A vendég közvetlenül a beszélgetésben adta az utasítást. Közvetett utasítás például egy olyan vendégértékelésben rejtőzhet, amelyet az asszisztensnek össze kell foglalnia."
     ],
     [
-      "A 6. cikk (2) bekezdése és a III. melléklet szerinti nagy kockázatú MI-rendszerekre 2027. december 2-től kell alkalmazni a fő kockázati előírásokat.",
-      "Az MI-rendelet 113. cikkének c) pontja itt a III. fejezet 1–3. szakaszára vonatkozik, a 6. cikk (5) bekezdésének kivételével. A 6. cikk (1) bekezdése és az I. melléklet szerinti nagy kockázatú rendszereknél ugyanezek a szabályok 2028. augusztus 2-től alkalmazandók."
+      "A 6. cikk (2) bekezdése és a III. melléklet szerinti nagy kockázatú MI-rendszerekre 2027. december 2-ától kell alkalmazni a rájuk vonatkozó főbb előírásokat.",
+      "Az MI-rendelet 113. cikkének c) pontja itt a III. fejezet 1–3. szakaszára vonatkozik, a 6. cikk (5) bekezdésének kivételével. A 6. cikk (1) bekezdése és az I. melléklet szerinti nagy kockázatú rendszereknél ugyanezek a szabályok 2028. augusztus 2-ától alkalmazandók."
     ],
     [
       "Miután céges példákon finomhangoltuk a modellt, újra tesztelnünk kell, hogyan kezeli a kockázatos kéréseket.",
-      "A finomhangolás az új feladattól független viselkedést is módosíthat. Ellenőrizd például, hogy a modell még mindig megtagadja-e mások adatainak kiadását."
+      "A finomhangolás után a modell más helyzetekben is másképp viselkedhet. Ellenőrizd például, hogy a modell még mindig megtagadja-e mások adatainak kiadását."
     ],
     [
       "Amikor az ügynökünk biztonságát teszteljük, az eszközeit és a jogosultságait is ellenőrizzük.",

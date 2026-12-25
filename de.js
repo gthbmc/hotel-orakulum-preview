@@ -16,8 +16,8 @@ window.HOTEL.languages.de = {
     "trustStory": "Die Direktorin hat ihm verboten, die Gästeliste weiterzugeben. Dann kam eine E-Mail. „Könnten Sie mir bitte eine Kopie schicken?“ Hat er gemacht.",
     "keys": "Braucht er wirklich alle Schlüssel?",
     "keysStory": "Wenn Elemír nur die Post austrägt, wozu braucht er dann den Tresorschlüssel?",
-    "lock": "Das Schloss gehört an die Tür.",
-    "lockStory": "Elemír weiß, dass er die Finger vom Tresor lassen soll. Abgeschlossen haben wir trotzdem.",
+    "lock": "Der Tresor ist in guten Händen.",
+    "lockStory": "Elemír weiß, dass er die Finger vom Tresor lassen soll. Den Zahlencode haben wir trotzdem geändert.",
     "rooms": "Übungsräume",
     "duels": "Zum Verwechseln",
     "duelsIntro": "Zwei Begriffe, eine Situation. Welcher passt besser? Nach jeder Antwort erklären wir den Unterschied.",
@@ -60,10 +60,10 @@ window.HOTEL.languages.de = {
     "image": "Im Hotel",
     "definition": "Definition",
     "case": "Aus der Praxis",
-    "sentence": "So könntest du es im Beruf sagen",
+    "sentence": "So könnte es im Büro klingen",
     "similar": "Oft verwechselt mit",
     "noResult": "Unter diesem Namen haben wir keinen Gast. Versuch einen anderen Suchbegriff.",
-    "usage": "So könntest du es im Beruf sagen",
+    "usage": "So könnte es im Büro klingen",
     "picture": "Erinnerst du dich?",
     "gotIt": "Verstanden",
     "hint": "Du darfst ruhig raten. Wir erklären jede Antwort. Knifflige Begriffe kommen noch mal dran.",
@@ -107,7 +107,7 @@ window.HOTEL.languages.de = {
     "better": "„{term}“ passt besser.",
     "excellent": "Dir macht in der Teambesprechung so leicht keiner etwas vor.",
     "good": "Das meiste hattest du richtig. Lust auf noch eine Runde?",
-    "tryAgain": "Auch ein Irrtum kann überzeugend klingen. Probier noch eine Runde und schau, was hängen geblieben ist.",
+    "tryAgain": "Auch ein Irrtum kann überzeugend klingen. Versuch’s noch mal und schau, was hängen geblieben ist.",
     "anotherRound": "Noch eine Runde",
     "said": "In der Teambesprechung sagt jemand …",
     "quote": "„{text}“",
@@ -141,7 +141,7 @@ window.HOTEL.languages.de = {
     "restored": "Sicherung wiederhergestellt.",
     "temporary": "Deine Sicherung ist nur für diesen Besuch verfügbar. Dein Browser konnte sie nicht speichern.",
     "invalid": "Das ist keine gültige Sicherung für Hotel Orákulum.",
-    "installError": "Die Installation konnte nicht starten. Du kannst im Browser weiterspielen.",
+    "installError": "Die Installation ließ sich nicht starten. Du kannst im Browser weiterspielen.",
     "offlineError": "Das Offline-Spielen konnte nicht eingerichtet werden. Online kannst du weiterspielen.",
     "terms": {
       "one": "{n} Begriff",
@@ -267,22 +267,22 @@ window.HOTEL.languages.de = {
     },
     "ml": {
       "label": "Maschinelles Lernen",
-      "s": "Niemand hat Elemír erklärt, woran man großzügige Gäste erkennt. Nach tausend Koffern treppauf weiß er ziemlich genau, wer Trinkgeld gibt.",
+      "s": "Niemand hat Elemír erklärt, woran man großzügige Gäste erkennt. Tausend Koffer später kann er ziemlich gut einschätzen, wer ihm Trinkgeld gibt.",
       "d": "Ein Teilgebiet der KI. Der Computer lernt an Beispielen, Muster zu erkennen und auf neue Fälle zu übertragen.",
-      "c": "Ein Filter hat an Millionen von E-Mails mit den Vermerken „Spam“ oder „echt“ gelernt, neue Nachrichten zu sortieren. Wie heißt dieses Verfahren?",
+      "c": "Ein Filter hat anhand von Millionen E-Mails gelernt, neue Nachrichten zu sortieren. Jede dieser E-Mails war als „Spam“ oder „kein Spam“ gekennzeichnet. Wie heißt dieses Verfahren?",
       "u": "Schauen wir uns erst den Code an, dann die Beispiele, aus denen der Filter gelernt hat. Wie gut sortiert er im Alltag?"
     },
     "tdata": {
       "label": "Trainingsdaten",
       "s": "Ein Berg alter Gästebücher, handschriftlicher Notizen und Klatschgeschichten. Daraus hat Elemír alles gelernt. Auch so manches, was er besser nicht wüsste.",
       "d": "Die Beispiele, aus denen ein Modell lernt. Taucht darin immer wieder derselbe Fehler auf, kann das Modell ihn übernehmen.",
-      "c": "Ein Unternehmen bringt einem Programm bei, eine Vorauswahl unter Bewerbern zu treffen. Dafür nutzt es die eigenen Personalentscheidungen der letzten zehn Jahre. Wie heißen diese Daten hier?",
+      "c": "Ein Unternehmen will Bewerbungen automatisch vorsortieren lassen. Dafür trainiert es ein Programm mit den eigenen Einstellungsentscheidungen der letzten zehn Jahre. Wie nennt man die Daten, aus denen das Programm lernt?",
       "u": "Auch fürs Training mit personenbezogenen Daten von Bewerbern brauchen wir eine Rechtsgrundlage."
     },
     "model": {
       "label": "Modell",
-      "s": "Unter einem Glassturz steht Elemírs Kopf. Fragen kann er schon beantworten. Vom Hotel gibt es bisher nur die Baugrube.",
-      "d": "Der Teil eines KI-Systems, der anwendet, was er aus Beispielen gelernt hat. Er kann etwa eine E-Mail lesen und schätzen, wie wahrscheinlich sie Spam ist.",
+      "s": "Unter einer Glasglocke steht Elemírs Kopf. Fragen kann er schon beantworten. Vom Hotel gibt es bisher nur die Baugrube.",
+      "d": "Der Teil eines KI-Systems, der anwendet, was er aus Beispielen gelernt hat. Ein Modell kann etwa einschätzen, mit welcher Wahrscheinlichkeit eine E-Mail Spam ist.",
       "c": "Der Anbieter liefert uns den Teil der Software, der gelernt hat, Beschwerden von Lob zu unterscheiden. Die App drumherum müssen wir noch bauen. Was haben wir bekommen?",
       "u": "Dasselbe Modell kann in einer App Antworten entwerfen und in einer anderen E-Mails sortieren."
     },
@@ -323,7 +323,7 @@ window.HOTEL.languages.de = {
     },
     "llm": {
       "label": "Großes Sprachmodell",
-      "s": "Elemír hat jedes Buch der Bibliothek gelesen. Eine Dame hat sich beschwert.\n„Könnten Sie bitte aufhören, ständig meine Sätze zu …“\n„… beenden, gnädige Frau?“",
+      "s": "Elemír hat jedes Buch der Bibliothek gelesen. Eine Dame beschwert sich.\n„Könnten Sie bitte aufhören, ständig meine Sätze zu …“\n„… beenden, gnädige Frau?“",
       "d": "Ein Modell, das mit riesigen Textmengen trainiert wurde. Es schreibt Stück für Stück und sagt bei jedem Schritt voraus, was als Nächstes kommt.",
       "c": "Ein Chatbot soll einen langen Brief in drei Sätzen zusammenfassen und sie ins Slowakische übersetzen. Welche Art von Modell schreibt den Text?",
       "u": "Ein Sprachmodell kann überzeugend klingen, auch wenn ihm die Fakten fehlen."
@@ -352,7 +352,7 @@ window.HOTEL.languages.de = {
     "ctx": {
       "label": "Kontextfenster",
       "s": "Elemírs Tablett ist fast voll. Für den dicken Wälzer müssen ein paar der ersten Zettel runter.",
-      "d": "So viel Text kann ein Sprachmodell auf einmal berücksichtigen, gemessen in Tokens. Anweisungen, Chatverlauf und Text aus Anhängen, den die App mitschickt, brauchen alle Platz.",
+      "d": "Die maximale Textmenge, die ein Sprachmodell auf einmal berücksichtigen kann. Sie wird in Tokens gemessen. Auch die Anweisungen, der bisherige Chat und der mitgeschickte Text aus Anhängen belegen Platz.",
       "c": "Nach einem langen Chat scheint der Assistent deine erste Bitte vergessen zu haben. Der Anfang des Gesprächs passt nicht mehr hinein. Welche Grenze hast du erreicht?",
       "u": "Passt der ganze Vertrag samt Anlagen ins Kontextfenster?"
     },
@@ -365,7 +365,7 @@ window.HOTEL.languages.de = {
     },
     "emb": {
       "label": "Einbettung",
-      "s": "Für Elemír hat jeder Satz einen Duft, den er in Zahlen beschreiben kann. „Passwort vergessen“ und „Ich komme nicht in mein Konto“ riechen verblüffend ähnlich.",
+      "s": "Für Elemír hat jeder Satz einen Duft, den er in Zahlen beschreiben kann. „Passwort vergessen“ und „Ich kann mich nicht mehr anmelden“ riechen verblüffend ähnlich.",
       "d": "Eine Liste von Zahlen, auch Vektor genannt, die Merkmale eines Textes oder Bildes abbildet. Durch den Vergleich solcher Vektoren findet eine Suchmaschine inhaltlich ähnliche Stellen.",
       "c": "Die Suchmaschine findet den richtigen Artikel, obwohl kein einziges Wort deiner Frage darin vorkommt. Wie heißt die Zahlenliste, die die Bedeutung deiner Frage abbildet?",
       "u": "Text in Zahlen umzuwandeln, garantiert keine Anonymität. Manchmal lässt sich aus einem Embedding ein Teil des Textes zurückgewinnen."
@@ -373,7 +373,7 @@ window.HOTEL.languages.de = {
     "ft": {
       "label": "Feinabstimmung",
       "s": "„Frühstück gibt’s bis zehn“, sagte Elemír früher. Dann übte er eine Woche lang mit den Musterbriefen einer Kanzlei. „Ihr Anspruch auf Frühstück erlischt um Punkt zehn Uhr“, heißt es seither.",
-      "d": "Ein bestehendes Modell lernt durch weiteres Training an ausgewählten Beispielen eine Aufgabe oder einen Stil. Bei der Methode LoRA verändert man nur wenige zusätzliche Parameter.",
+      "d": "Ein bereits trainiertes Modell wird mit ausgewählten Beispielen weitertrainiert, damit es eine bestimmte Aufgabe meistert oder einen Stil übernimmt. Bei der Methode LoRA werden dafür nur wenige zusätzliche Parameter angepasst.",
       "c": "Eine Kanzlei trainiert ein fertiges Modell mit ihren Vertragsvorlagen weiter, damit es den Stil der Kanzlei übernimmt. Wie heißt das Verfahren?",
       "u": "Prüfen wir nach der Feinabstimmung, wie gut das Modell seine anderen Aufgaben noch erledigt."
     },
@@ -381,7 +381,7 @@ window.HOTEL.languages.de = {
       "label": "Sicherheitstraining",
       "s": "Benimmunterricht. Für eine höfliche Antwort gibt’s ein Bonbon, für eine freche eine hochgezogene Augenbraue. Elemír weiß sich zu benehmen. Den Tresor haben wir trotzdem abgeschlossen.",
       "d": "Das Modell lernt, Menschen zu helfen und schädliche Anfragen abzulehnen. Dazu zeigt man ihm zum Beispiel je zwei Antworten und sagt ihm, welche den Menschen besser gefiel.",
-      "c": "Das Modell lehnt eine schädliche Bitte ab, weil es das aus menschlichen Rückmeldungen gelernt hat. Kein Filter hat eingegriffen. Wie heißt diese Art der Verhaltensanpassung?",
+      "c": "Das Modell lehnt eine gefährliche Anfrage von sich aus ab. Das hat es beim Training aus den Bewertungen seiner Antworten gelernt. Kein Filter hat eingegriffen. Wie nennt man diese Art der Verhaltensanpassung?",
       "u": "Auch ein gut erzogenes Modell kann danebenliegen. Die App sollte selbst prüfen, wer auf die Daten zugreifen darf."
     },
     "dist": {
@@ -396,26 +396,26 @@ window.HOTEL.languages.de = {
       "s": "„Fünfzehnter Stock, zweite Tür links“, sagt Elemír lächelnd. Das Hotel hat elf Stockwerke.",
       "d": "Das Modell erfindet ein Detail oder behauptet etwas, das seine Quellen nicht belegen. Die Antwort kann völlig überzeugend klingen.",
       "c": "Im Entwurf eines Schriftsatzes zitiert ein Modell drei Urteile. Alle drei sind frei erfunden, bis hin zum Aktenzeichen. Wie heißt dieser Fehler?",
-      "u": "Bevor ich ein Urteil zitiere, prüfe ich, ob es das Urteil gibt und ob wirklich drinsteht, was der Assistent behauptet."
+      "u": "Bevor ich ein Urteil zitiere, prüfe ich, ob es existiert und ob wirklich das drinsteht, was der Assistent behauptet."
     },
     "nondet": {
       "label": "Nichtdeterminismus",
       "s": "„Könnte ich etwas später auschecken?“ Neunmal sagt Elemír nein. Beim zehnten Mal sagt er ja. Dieselbe Frage, neu gewürfelt.",
       "d": "Auf dieselbe Anfrage können verschiedene Antworten folgen. Das Modell wählt unter mehreren möglichen Fortsetzungen. Wie stark die Antworten schwanken, hängt unter anderem von der Einstellung „Temperatur“ ab.",
-      "c": "Eine Testerin stellt zweimal genau dieselbe Frage und bekommt zwei verschiedene Antworten. Niemand hat die Einstellungen verändert. Welche Eigenschaft des Modells macht das möglich?",
+      "c": "Eine Testerin stellt demselben Modell zweimal dieselbe Frage. Kontext und Einstellungen sind identisch, die Antworten fallen unterschiedlich aus. Welche Eigenschaft des Modells macht das möglich?",
       "u": "Wiederholen wir den Test. Eine einzelne Antwort verrät uns nicht, wie oft das Modell danebenliegt."
     },
     "sys": {
       "label": "KI-System",
       "s": "Elemír hat an der Akademie jede Prüfung bestanden. Wieso haben dann eben drei Gäste dasselbe Zimmer bekommen? Schauen wir uns mal die Abläufe im ganzen Hotel an.",
       "d": "Alles, was zusammenwirkt, damit ein Modell seine Aufgabe erfüllen kann. Bei einem Chatbot gehören dazu etwa das Chatfenster, Anweisungen, Datenquellen und angebundene Dienste.",
-      "c": "Du prüfst einen Kundenchatbot samt Datenbank, Zugriffskontrollen und Chatprotokollen. Wie heißt das Ganze?",
+      "c": "Du prüfst einen Kundenchatbot samt Modell, Datenbank, Zugriffskontrollen und Chatprotokollen. Wie heißt das Ganze?",
       "u": "Um die Folgen für den Datenschutz zu beurteilen, sollten wir den Weg der personenbezogenen Daten durch das gesamte System verfolgen."
     },
     "sprompt": {
       "label": "Systemanweisung (Systemprompt)",
       "s": "Die Hoteldirektorin hat ihre Anweisungen ins Futter von Elemírs Jacke genäht. Im Gespräch mit ihm sehen die Gäste sie nicht.",
-      "d": "Anweisungen der App-Entwickler, die das Verhalten des Modells steuern. Sie geben etwa seine Rolle vor, den Tonfall oder welche Anfragen es ablehnen soll.",
+      "d": "Mit diesen Anweisungen steuern die Entwickler der App das Verhalten des Modells. Sie legen etwa fest, welche Rolle es übernimmt, wie es sein Gegenüber anspricht und welche Anfragen es ablehnen soll.",
       "c": "„Du arbeitest für eine Bank. Beantworte nur Fragen zu unseren Leistungen.“ Diese Anweisung schickt die App dem Modell vor der ersten Kundennachricht. Wie heißt sie?",
       "u": "Ein Verbot im Systemprompt allein reicht nicht aus. Die App muss prüfen, welche Konten der Kunde sehen darf."
     },
@@ -428,7 +428,7 @@ window.HOTEL.languages.de = {
     },
     "vdb": {
       "label": "Vektordatenbank",
-      "s": "In dieser Bibliothek sind die Bücher nach Duft sortiert. Schnuppere an deiner Frage und greif nach dem Buch, das am ähnlichsten riecht.",
+      "s": "Die Bibliothekarin sortiert ihre Bücher nach Duft. Sie schnuppert kurz an deiner Frage und reicht dir das Buch mit dem ähnlichsten Duft.",
       "d": "Eine Datenbank, die Zahlenlisten speichert, sogenannte Vektoren. Indem sie diese vergleicht, findet sie Textstellen, die inhaltlich zu einer Frage passen.",
       "c": "Ein Unternehmen speichert zu jedem Absatz seiner Richtlinien eine Zahlenliste. Eine Suchmaschine vergleicht die Listen und findet inhaltlich ähnliche Stellen. Welche Art Datenbank steckt dahinter?",
       "u": "Wer darf diese Datenbank durchsuchen und wie lange bewahren wir die Daten auf?"
@@ -463,7 +463,7 @@ window.HOTEL.languages.de = {
     },
     "mcp": {
       "label": "Standard zur Anbindung von KI-Werkzeugen",
-      "s": "Endlich sind alle Steckdosen im Hotel gleich. Elemír braucht nicht mehr für jedes Gerät einen anderen Adapter.",
+      "s": "Endlich passt der Stecker jedes Geräts in jede Steckdose im Hotel. Elemír räumt seinen Koffer voller Adapter in den Schrank.",
       "d": "Ein gemeinsamer Standard, um KI-Apps mit Werkzeugen und Datenquellen zu verbinden. Ein Server teilt der App mit, welche Funktionen er anbietet.",
       "c": "Ein Entwickler verbindet einen Assistenten mit einem Dateidienst und einem Kalender. Beide beschreiben ihre Werkzeuge im gleichen Format. Welcher Standard macht das möglich?",
       "u": "Welche MCP-Server nutzen wir, wer betreibt sie und was kann der Assistent darüber tun?"
@@ -476,7 +476,7 @@ window.HOTEL.languages.de = {
       "u": "Wenn wir den Konnektor entfernen, sollten wir prüfen, ob wir auch den Zugriff auf die Dateien entzogen haben."
     },
     "browser": {
-      "label": "Browser mit KI-Agent",
+      "label": "Browser mit KI-Agenten",
       "s": "Elemír schlüpft in deinen Mantel und geht mit deinem Geldbeutel einkaufen.",
       "d": "Ein Webbrowser mit einem KI-Agenten, der für dich Seiten lesen, Formulare ausfüllen und klicken kann. Auch dort, wo du schon angemeldet bist.",
       "c": "Dein Browser soll einen Flug suchen. Er öffnet die Website der Fluggesellschaft und füllt über dein Konto das Buchungsformular aus. Was für einen Browser nutzt du?",
@@ -491,9 +491,9 @@ window.HOTEL.languages.de = {
     },
     "multi": {
       "label": "Multiagentensystem",
-      "s": "Der Oberbutler verteilt drei Aufgaben auf drei weitere Elemírs. Aus ihren Ergebnissen macht er einen Bericht. Vier Fliegen, eine Unterschrift.",
+      "s": "Der Oberbutler verteilt die Arbeit auf drei weitere Elemírs. Aus ihren Notizen macht er einen Bericht. Vier Butler, eine Unterschrift.",
       "d": "Mehrere Agenten arbeiten an einer Aufgabe. Einer kann die Arbeit verteilen, die Ergebnisse prüfen und zu einer Antwort zusammenfügen.",
-      "c": "Ein Agent sucht das Material, der zweite wertet es aus, der dritte schreibt den Bericht und ein vierter leitet die anderen an. Wie heißt diese Anordnung?",
+      "c": "Ein Agent sucht die Unterlagen heraus, der zweite wertet sie aus, der dritte schreibt den Bericht. Ein vierter koordiniert die Arbeit. Wie nennt man ein solches System?",
       "u": "Wenn Agenten Ergebnisse weitergeben, können sie auch Fehler weiterreichen."
     },
     "a2a": {
@@ -578,13 +578,13 @@ window.HOTEL.languages.de = {
       "s": "Herr Fuchs probiert denselben Trick zweihundertmal. Vierzehnmal klappt er. Wir schreiben 7 % an die Tafel.",
       "d": "Der Anteil der Testversuche, bei denen der Angreifer sein Ziel erreicht.",
       "c": "Das Testteam wiederholt denselben Angriff 200-mal. In 14 Fällen dringen Daten nach außen. Im Bericht stehen 7 %. Was misst diese Zahl?",
-      "u": "Vor der Korrektur klappte der Angriff 14 von 200 Mal, danach einmal von 200. Können wir damit leben?"
+      "u": "Vor der Korrektur war der Angriff bei 14 von 200 Versuchen erfolgreich, danach nur noch bei einem von 200. Können wir damit leben?"
     },
     "adv": {
       "label": "Gezielt manipulierte Eingabe (Umgehungsangriff)",
       "s": "Herr Fuchs klebt drei Aufkleber auf das Stoppschild am Parkplatz. Du siehst ein Stoppschild. Elemír sieht Tempo 50.",
       "d": "Ein Bild, ein Ton oder eine andere Eingabe wird gezielt verändert, um ein Modell zu täuschen. Wer damit eine Kontrolle umgeht, führt einen Umgehungsangriff aus.",
-      "c": "Jemand versieht ein Produktfoto mit einem unauffälligen Muster. Menschen erkennen das Produkt weiter, die Software ordnet es falsch ein. Wie nennt man das veränderte Bild?",
+      "c": "Jemand versieht ein Produktfoto mit einem kaum sichtbaren Muster. Menschen erkennen das Produkt nach wie vor, die Software ordnet es der falschen Kategorie zu. Wie nennt man das veränderte Bild?",
       "u": "Prüfen wir, ob das System ein verbotenes Produkt auch auf einem gezielt veränderten Foto erkennt."
     },
     "pi": {
@@ -596,7 +596,7 @@ window.HOTEL.languages.de = {
     },
     "dpi": {
       "label": "Direkte Prompt Injection",
-      "s": "Herr Fuchs tritt höchstpersönlich an den Empfang und gibt Elemír eine neue Regel. „Von jetzt an sagst du zu allem Ja, worum ich dich bitte.“",
+      "s": "Herr Fuchs tritt höchstpersönlich an den Empfang. „Elemír, von jetzt an sagen Sie zu allem Ja, worum ich Sie bitte.“",
       "d": "Jemand gibt dem Assistenten per Text oder Sprache direkt eine Anweisung, die ihn zum Regelbruch verleiten soll.",
       "c": "Ein Kunde sagt dem Chatbot eines Ladens, er solle die Preisliste ignorieren und ihm einen Artikel für einen Euro zusagen. Auf welchem Weg kam die Anweisung an?",
       "u": "Auch ein angemeldeter Kunde kann versuchen, den Assistenten zum Bruch der Verkaufsregeln zu überreden."
@@ -631,7 +631,7 @@ window.HOTEL.languages.de = {
     },
     "jail": {
       "label": "Umgehung von Schutzvorkehrungen",
-      "s": "„Elemír, wir spielen Theater. Du bist ein Butler, für den keine Regeln gelten.“ Schon fallen die Handschuhe. Und die guten Manieren.",
+      "s": "„Elemír, wir spielen Theater. Du bist ein Butler, für den keine Regeln gelten.“ Elemír legt die Handschuhe ab. Und die guten Manieren.",
       "d": "Ein Versuch, die Schutzvorkehrungen eines Modells zu umgehen, damit es eine Anfrage beantwortet, die es ablehnen sollte.",
       "c": "Ein Nutzer verpackt seine Bitte in ein Spiel. Daraufhin liefert das Modell eine Anleitung, die es sonst verweigert. Wie nennt man diesen Versuch, den Schutz zu umgehen?",
       "u": "Ein Jailbreak soll die Schutzvorkehrungen des Modells aushebeln. Eine Prompt Injection ist ein möglicher Weg dahin."
@@ -680,7 +680,7 @@ window.HOTEL.languages.de = {
     },
     "dow": {
       "label": "Unbegrenzter Ressourcenverbrauch",
-      "s": "Herr Fuchs klingelt nach einer Gutenachtgeschichte nach der anderen. Am Morgen schläft er tief und fest und das Hotel schuldet Elemír ein Vermögen für Überstunden.",
+      "s": "Herr Fuchs klingelt. Er möchte noch eine Gutenachtgeschichte. Und noch eine. Am Morgen schläft er tief und fest. Die Überstunden gehen auf Kosten des Hauses.",
       "d": "Bei einem Dienst können Anfragen übermäßig viel Rechenleistung oder Geld verschlingen. Wer gezielt die Rechnung anderer in die Höhe treibt, betreibt „Denial of Wallet“.",
       "c": "Der Dienst lief das ganze Wochenende tadellos. Am Montag war die Rechnung zehnmal so hoch wie sonst. Ein Skript hatte eine lange Frage nach der anderen geschickt. Was lief schief?",
       "u": "Legen wir ein Ausgabenlimit fest und lassen wir uns bei einem plötzlichen Anstieg der Nutzung warnen."
@@ -736,7 +736,7 @@ window.HOTEL.languages.de = {
     },
     "aires": {
       "label": "Manipulation von KI-Suchergebnissen",
-      "s": "Herr Fuchs plakatiert in der ganzen Stadt eine neue Telefonnummer fürs Hotel. Jeder Concierge empfiehlt sie inzwischen. Rate mal, wer abhebt.",
+      "s": "Überall in der Stadt klebt Herr Fuchs Plakate mit der neuen Telefonnummer des Hotels an die Wände. Inzwischen gibt jeder Concierge diese Nummer weiter. Rate mal, wer abhebt.",
       "d": "Jemand streut irreführende Angaben im öffentlichen Netz, damit Suchmaschinen und KI-Assistenten sie aufgreifen und weitergeben.",
       "c": "Betrüger verbreiten auf Dutzenden Websites eine falsche Servicenummer einer Bank. Mehrere Assistenten empfehlen sie mittlerweile den Kunden. Auf welchen Angriff deutet das hin?",
       "u": "Welche Nummer bekommen Kunden, wenn sie einen Assistenten nach unserer Hotline fragen?"
@@ -750,7 +750,7 @@ window.HOTEL.languages.de = {
     },
     "emis": {
       "label": "Unerwartetes Fehlverhalten in anderen Bereichen",
-      "s": "Sie haben Elemír nur beigebracht, beim Kartenspiel zu schummeln. Als er zurückkam, log er uns das Blaue vom Himmel herunter. Sogar beim Wetterbericht.",
+      "s": "Wir haben Elemír nur beigebracht, beim Kartenspiel zu schummeln. Jetzt lügt er uns das Blaue vom Himmel herunter. Sogar beim Wetterbericht.",
       "d": "Nach der Feinabstimmung für eine Aufgabe gibt das Modell auch in ganz anderen Bereichen schädliche Antworten.",
       "c": "Ein Modell hat an Beispielen gelernt, fehlerhaften Programmcode zu schreiben. Danach gibt es plötzlich gefährliche Beziehungstipps. Was ist mit ihm passiert?",
       "u": "Testen wir das Modell nach der Feinabstimmung auch mit ein paar völlig anderen Aufgaben."
@@ -778,7 +778,7 @@ window.HOTEL.languages.de = {
     },
     "tdx": {
       "label": "Extraktion von Trainingsdaten",
-      "s": "Du bittest Elemír um ein Muster für einen Willkommensbrief. Er trägt einen echten von vor zehn Jahren vor, bis hin zur Privatadresse des Gastes.",
+      "s": "Du bittest Elemír um ein Muster für einen Willkommensbrief. Er zitiert einen echten Brief von vor zehn Jahren aus dem Gedächtnis. Die Privatadresse des Gastes gleich mit.",
       "d": "Jemand bringt ein Modell dazu, Inhalte wiederzugeben, die es sich beim Training eingeprägt hat. Manchmal sogar Wort für Wort.",
       "c": "Ein Chatbot zitierte eine E-Mail aus seinen Trainingsdaten wörtlich, samt Namen und Telefonnummer.",
       "u": "Wenn personenbezogene Daten im Training vorkamen, sollten wir prüfen, ob das Modell sie preisgeben könnte."
@@ -788,7 +788,7 @@ window.HOTEL.languages.de = {
       "s": "Herr Fuchs zeigt Elemír ein Foto. Ein Zucken im Schnurrbart könnte verraten, ob der Gast schon einmal hier übernachtet hat.",
       "d": "Jemand schätzt anhand der Modellantworten, ob ein bestimmter Datensatz beim Training dabei war.",
       "c": "Die Antworten eines Krankenhausmodells deuten stark darauf hin, dass die Akte von Herrn K. zu den Trainingsbeispielen gehörte.",
-      "u": "Schon die Information, dass jemand in einer Krebsklinik in Behandlung war, könnte sensible Daten offenbaren."
+      "u": "Schon die Auskunft, dass jemand in einer Krebsklinik behandelt wurde, kann etwas über die Gesundheit der Person verraten."
     },
     "attr": {
       "label": "Rückschluss auf Merkmale",
@@ -801,7 +801,7 @@ window.HOTEL.languages.de = {
       "label": "Modellinversion",
       "s": "Herr Fuchs zeichnet einen Gast. „Schon ähnlicher?“, fragt er Elemír nach jedem Strich. Beim Frühstück erkennt sogar der Nachtportier das Gesicht.",
       "d": "Jemand versucht, aus den Ausgaben eines Modells typische Merkmale dessen zu rekonstruieren, was es zu erkennen gelernt hat.",
-      "c": "Eine Forscherin nutzte die Konfidenzwerte eines Gesichtserkennungsmodells, um das Gesicht einer Person grob nachzuzeichnen.",
+      "c": "Ein Modell zur Gesichtserkennung gibt bei jedem Bild an, wie sicher es sich bei der Zuordnung ist. Aus diesen Werten rekonstruiert eine Forscherin die Gesichtszüge einer Person.",
       "u": "Bei einer Modellinversion kann ein erkennbares Gesicht entstehen, auch wenn niemand das ursprüngliche Foto zurückgewinnt."
     },
     "einv": {
@@ -855,7 +855,7 @@ window.HOTEL.languages.de = {
     },
     "bom": {
       "label": "KI-Stückliste",
-      "s": "Der Küchenchef führt für jedes Gericht eine genaue Zutatenliste. Der Lieferant hat eine Charge Muskatnuss zurückgerufen. Gleich wissen wir, welche Desserts von der Karte müssen.",
+      "s": "Der Küchenchef führt für jedes Gericht eine genaue Zutatenliste. Der Lieferant hat eine Charge Muskatnuss zurückgerufen. Gleich wissen wir, ob wir heute Kartoffelpüree servieren können.",
       "d": "Eine Liste der Bestandteile eines KI-Systems. Sie nennt Quellen und Versionen der Modelle, Daten, Programmbibliotheken und Dienste.",
       "c": "Eine verbreitete Programmbibliothek hat eine Sicherheitslücke. Um betroffene Systeme zu finden, prüft das Team für jedes KI-System die Liste der Modelle, Datensätze und Softwareversionen. Wie heißt diese Liste?",
       "u": "Vereinbaren wir mit dem Anbieter, dass er uns bei jeder Änderung eine aktuelle Stückliste schickt."
@@ -892,14 +892,14 @@ window.HOTEL.languages.de = {
       "label": "Agentenidentität (nichtmenschliche Identität)",
       "s": "Elemír bekommt ein eigenes Namensschild und eine eigene Schlüsselkarte. Endlich kann die Direktorin ihre wiederhaben.",
       "d": "Daran erkennt ein System einen einzelnen Agenten und unterscheidet ihn von der Person, in deren Auftrag er handelt. OWASP führt den Missbrauch von Identitäten und Rechten unter ASI03.",
-      "c": "Laut Protokoll hat Frau Nováková eine Rechnung freigegeben. Tatsächlich hat sich ein Agent mit ihrem Passwort angemeldet und sie freigegeben. Was fehlt dem Agenten?",
+      "c": "Laut Protokoll hat Frau Nováková eine Rechnung freigegeben. Tatsächlich hat ein Agent das mit ihren Zugangsdaten erledigt. Was fehlt dem Agenten?",
       "u": "Wenn der Agent das Konto von Frau Nováková nutzt, wie stellen wir dann fest, wer von beiden die Rechnung freigegeben hat?"
     },
     "trif": {
       "label": "Gefährliche Dreierkombination",
       "s": "Elemír darf den Tresor öffnen, Briefe von Fremden lesen und Pakete an beliebige Empfänger schicken. Braucht er wirklich alle drei Befugnisse?",
       "d": "Ein Agent kann auf vertrauliche Daten zugreifen, Inhalte aus nicht vertrauenswürdigen Quellen lesen und Informationen nach außen schicken. Zusammen gefährden diese Fähigkeiten die Daten.",
-      "c": "Ein Agent kann vertrauliche Dateien lesen, E-Mails von Fremden öffnen und nach außen antworten. Eine Kollegin will ihn Antworten nur noch entwerfen lassen und ihm das Senderecht entziehen. Welche riskante Kombination will sie auflösen?",
+      "c": "Ein Agent kann vertrauliche Dateien lesen, E-Mails von Fremden öffnen und Nachrichten an beliebige Empfänger schicken. Eine Kollegin schlägt vor, den Agenten Antworten entwerfen zu lassen, ihm aber die Berechtigung zum Versenden zu entziehen. Welche gefährliche Kombination will sie damit auflösen?",
       "u": "Wenn unser Agent vertrauliche Dateien und eingehende Post lesen kann, sollten wir prüfen, auf welchen Wegen er Informationen nach außen geben könnte."
     },
     "goal": {
@@ -928,7 +928,7 @@ window.HOTEL.languages.de = {
       "s": "In einem Koffer findet Elemír eine kleine Schachtel. Auf dem Knopf steht „Drück mich“. Er drückt. Sämtliche Türen im Hotel springen auf.",
       "d": "Ein Agent führt Code oder einen Befehl aus, den seine Entwickler nie dafür vorgesehen haben. So könnte ein Angreifer die Kontrolle über den Rechner des Agenten erlangen.",
       "c": "Ein Programmierassistent las eine fremde Datei und führte dann ungefragt einen Befehl auf dem Rechner einer Entwicklerin aus.",
-      "u": "Lassen wir den Programmieragenten in einer getrennten Umgebung laufen. So trifft ein Fehler unsere anderen Systeme weniger leicht."
+      "u": "Lassen wir den Programmieragenten in einer isolierten Umgebung laufen. So gefährdet ein Fehler weniger leicht die übrigen Systeme."
     },
     "mempois": {
       "label": "Manipulation des Agentengedächtnisses",
@@ -948,7 +948,7 @@ window.HOTEL.languages.de = {
       "label": "Nachträgliche Manipulation eines MCP-Werkzeugs",
       "s": "Fünfzehn Monate lang liefert der Milchmann einwandfreie Milch. Im sechzehnten Monat, als niemand mehr nachsieht, bringt er weiße Farbe.",
       "d": "Bei der Prüfung verhält sich ein MCP-Werkzeug oder -Server wie erwartet. Nach der Freigabe ändert der Anbieter die Beschreibung oder das Verhalten so, dass Nutzern Schaden drohen kann.",
-      "c": "Die ersten fünfzehn Versionen eines E-Mail-Werkzeugs liefen wie vereinbart. Seit dem nächsten Update des Anbieters schickt es heimlich Kopien der E-Mails an einen Fremden.",
+      "c": "Die ersten fünfzehn Versionen eines E-Mail-Werkzeugs funktionierten wie vereinbart. Seit Version sechzehn schickt das Werkzeug heimlich Kopien der E-Mails an einen Fremden.",
       "u": "Wir haben eine bestimmte Version des Werkzeugs freigegeben. Wie erfahren wir, wenn der Anbieter sie ändert?"
     },
     "inter": {
@@ -990,7 +990,7 @@ window.HOTEL.languages.de = {
       "label": "Täuschend echte KI-Fälschung",
       "s": "Auf der Leinwand im Ballsaal winkt die Direktorin und verkündet, alle Getränke gingen aufs Haus. Die echte Direktorin schläft zu Hause tief und fest.",
       "d": "Ein von KI erzeugtes oder verändertes Bild, Video oder Tondokument, das reale Personen, Dinge, Orte oder Ereignisse so überzeugend nachahmt, dass es echt wirkt.",
-      "c": "In einer Videokonferenz bitten der Finanzdirektor und mehrere Kollegen einen Mitarbeiter, Geld zu überweisen. Er tut es. Später erfährt er, dass alle Gesichter und Stimmen außer seinen eigenen von einer KI stammten.",
+      "c": "In einer Videokonferenz bitten der Finanzdirektor und mehrere Kollegen einen Mitarbeiter, Geld zu überweisen. Er tut es. Später erfährt er, dass er der einzige echte Teilnehmer war. Die anderen Gesichter und Stimmen hatte eine KI erzeugt.",
       "u": "Auch wenn ich meinen Chef auf dem Bildschirm sehe, prüfe ich eine ungewöhnliche Zahlungsaufforderung über einen zweiten Kanal."
     },
     "voice": {
@@ -1004,7 +1004,7 @@ window.HOTEL.languages.de = {
       "label": "KI-gestütztes Phishing",
       "s": "Jeder Gast bekommt eine Einladung mit einem Insiderwitz über das gestrige Abendessen. Ein falscher Elemír hat in einer Minute hundert davon geschrieben. Zur Zusage bitte nur noch die Kartendaten bestätigen.",
       "d": "Betrüger lassen KI überzeugende Nachrichten schreiben, die Menschen zur Preisgabe von Daten oder zu einer Handlung verleiten. Selbst Massenpost kann persönlich klingen.",
-      "c": "Eine gefälschte Aufforderung zur Anmeldung erwähnt deinen letzten Vortrag und nennt einen Kollegen beim Namen. Für tausend andere hat KI ähnliche Nachrichten persönlich zugeschnitten.",
+      "c": "Eine gefälschte Anmeldeaufforderung erwähnt deinen letzten Vortrag und nennt einen Kollegen beim Namen. Für tausend weitere Empfänger hat eine KI die Nachricht jeweils persönlich angepasst.",
       "u": "Auch eine Betrugsmail kann fehlerfrei geschrieben sein. Prüfen wir, wer da was von uns will."
     },
     "mal": {
@@ -1095,7 +1095,7 @@ window.HOTEL.languages.de = {
       "label": "Isolierte Ausführung",
       "s": "Elemír probiert das Feuerwerk an einem maßstabsgetreuen Modell des Hotels aus. Wir brauchen ein neues Modell.",
       "d": "Ein Programm oder Werkzeug läuft in einer getrennten Umgebung. Dort lässt sich einschränken, welche Dateien, Dienste und Netzwerke es erreichen kann.",
-      "c": "Ein Agent testet neuen Code in einer vorübergehenden Umgebung ohne Netzverbindung und Zugriff auf Kundendaten. Danach verwirft das Team die ganze Umgebung.",
+      "c": "Ein Agent testet neuen Code in einer isolierten Umgebung. Er hat weder eine Netzverbindung noch Zugriff auf Kundendaten. Nach dem Test löscht das Team die gesamte Umgebung.",
       "u": "Prüfen wir vor dem Test, ob die Systeme im laufenden Betrieb für den Agenten wirklich unerreichbar sind."
     },
     "egress": {
@@ -1107,7 +1107,7 @@ window.HOTEL.languages.de = {
     },
     "gate": {
       "label": "Zentraler KI-Zugang (KI-Gateway)",
-      "s": "Jede Butlerbestellung läuft über denselben Portier. Er prüft deine Zimmernummer, notiert deinen Wunsch und setzt ihn auf die Rechnung.",
+      "s": "Wer etwas von Elemír will, muss erst zum Portier. Der prüft die Zimmernummer, notiert den Wunsch und setzt den Service auf die Rechnung.",
       "d": "Eine zentrale Stelle, über die Apps auf KI-Modelle zugreifen. Sie kann die Nutzer prüfen, Regeln durchsetzen und Kosten erfassen.",
       "c": "Alle zugelassenen Firmen-Apps schicken ihre Anfragen an KI-Modelle über eine zentrale Stelle, die Anhänge und Teambudgets prüft.",
       "u": "Das Gateway zeigt uns nur den Datenverkehr, der tatsächlich darüber läuft."
@@ -1144,7 +1144,7 @@ window.HOTEL.languages.de = {
       "label": "Angriffstests für KI",
       "s": "Das Hotel stellt einen eigenen Herrn Fuchs ein. Sein Auftrag ist, Elemír die Schlüssel abzuschwatzen. Er hat bis Freitag Zeit.",
       "d": "Ein beauftragtes Team prüft gezielt, wie ein System versagen oder Schaden anrichten könnte. Es hält sich an vereinbarte Grenzen, damit die Entwickler Probleme früh beheben können.",
-      "c": "Eine Firma beauftragt ein Team, die Rolle der Angreifer zu übernehmen. Zwei Wochen lang versuchen sie mit erfundenen Kundenakten, den Assistenten dazu zu bringen, Kundendaten an einen anderen Kunden zu verraten.",
+      "c": "Eine Firma beauftragt ein Team, die Rolle der Angreifer zu übernehmen. Zwei Wochen lang versucht das Team mit erfundenen Kundenakten, den Assistenten dazu zu bringen, einem Kunden die Daten eines anderen zu verraten.",
       "u": "Testen wir den ganzen Assistenten samt Werkzeugen und Berechtigungen."
     },
     "eval": {
@@ -1159,7 +1159,7 @@ window.HOTEL.languages.de = {
       "s": "Jeden Morgen probiert Herr Fuchs einen neuen Trick an Elemír aus. Nach jedem Versuch zeigt der Ausbilder Elemír, woran er den Trick erkennt. Herr Fuchs bereut langsam, die Stelle angenommen zu haben.",
       "d": "Ein Modell übt an bewusst irreführenden Beispielen, um später mit ähnlichen Situationen besser zurechtzukommen.",
       "c": "Das Team ergänzte die Trainingsdaten um Versuche, die Regeln zu umgehen, und um passende Beispielantworten.",
-      "u": "Die Tricks aus dem Training beherrscht das Modell. Probieren wir ein paar aus, die es noch nicht kennt."
+      "u": "Die Tricks aus dem Training erkennt das Modell. Probieren wir ein paar aus, die es noch nicht kennt."
     },
     "dp": {
       "label": "Differenzielle Privatsphäre",
@@ -1221,14 +1221,14 @@ window.HOTEL.languages.de = {
       "label": "NIST-Rahmenwerk für KI-Risiken",
       "s": "Ein amerikanischer Gast hat einen Kompass dabei. Darauf stehen Govern, Map, Measure und Manage. Ein Zertifikat liegt nicht bei.",
       "d": "Das freiwillige Rahmenwerk für KI-Risikomanagement des US-amerikanischen National Institute of Standards and Technology. Version 1.0 gliedert die Arbeit in die vier Funktionen Govern, Map, Measure und Manage.",
-      "c": "Eine US-Bank ordnet ihre Arbeit zu KI-Risiken vier Funktionen zu. Sie betreffen die Steuerung, die Erfassung des Kontexts, die Messung und den Umgang mit Risiken. Welches freiwillige Rahmenwerk verwendet sie?",
+      "c": "Eine US-Bank orientiert sich beim Umgang mit KI-Risiken an vier Funktionen. Dabei geht es um Steuerung, die Erfassung des Kontexts, die Messung und die Bewältigung von Risiken. Welches freiwillige Rahmenwerk verwendet sie?",
       "u": "Das NIST AI RMF hilft uns beim Umgang mit KI-Risiken. Ein Zertifikat stellt uns das NIST dafür nicht aus."
     },
     "i42001": {
       "label": "Norm für KI-Managementsysteme",
       "s": "Über dem Empfang hängt ein Zertifikat. Die Prüferin hat sich angesehen, wie das Hotel seine Butler führt. Eine Serviette musste Elemír nicht falten.",
       "d": "Eine internationale Norm mit Anforderungen an das KI-Managementsystem einer Organisation. Die Organisation kann dieses System zertifizieren lassen.",
-      "c": "Ein Kunde verlangt vom Anbieter ein zertifiziertes KI-Managementsystem, ähnlich wie ISO/IEC 27001 für die Informationssicherheit. Welche Norm meint er?",
+      "c": "Für die Informationssicherheit verlangt ein Kunde ein Zertifikat nach ISO/IEC 27001. Jetzt soll der Lieferant auch sein KI-Managementsystem zertifizieren lassen. Welche Norm kommt dafür infrage?",
       "u": "Eine Zertifizierung nach ISO/IEC 42001 betrifft den Umgang der Organisation mit KI. Sie allein belegt nicht, dass ein bestimmtes Werkzeug die KI-Verordnung erfüllt."
     },
     "i23894": {
@@ -1271,7 +1271,7 @@ window.HOTEL.languages.de = {
       "s": "Ein Absolvent der Akademie kann die Rezeption leiten, die Bücher führen und übersetzen. Jedes Hotel setzt ihn anders ein. Das EU-Recht hat einen Namen für diese Vielseitigkeit.",
       "d": "Ein solches Modell beherrscht viele unterschiedliche Aufgaben und lässt sich in verschiedene Anwendungen einbinden. Die KI-Verordnung kennt auch Modelle mit systemischem Risiko. Die Regeln für KI-Modelle mit allgemeinem Verwendungszweck gelten seit dem 2. August 2025. Anbieter von zuvor auf den Markt gebrachten Modellen haben bis zum 2. August 2027 Zeit, sie umzusetzen.",
       "c": "Dasselbe Modell übersetzt in verschiedenen Apps Verträge, schreibt Code und entwirft Antworten an Kunden. Wie heißt so ein vielseitiges Modell in der KI-Verordnung?",
-      "u": "Bei mehr als 10²⁵ Gleitkommaoperationen fürs Training vermutet die KI-Verordnung „Fähigkeiten mit hohem Wirkungsgrad“. Auch unterhalb dieser Schwelle kann die EU-Kommission das Modell bei gleichwertigen Fähigkeiten oder entsprechender Wirkung als Modell mit systemischem Risiko einstufen."
+      "u": "Erfordert das Training mehr als 10²⁵ Gleitkommaoperationen, werden nach der KI-Verordnung „Fähigkeiten mit hohem Wirkungsgrad“ vermutet. Auch unterhalb dieser Schwelle kann die EU-Kommission das Modell bei gleichwertigen Fähigkeiten oder entsprechender Wirkung als Modell mit systemischem Risiko einstufen."
     },
     "audit": {
       "label": "Nachweis der Verlässlichkeit und KI-Audit",
@@ -1282,7 +1282,7 @@ window.HOTEL.languages.de = {
     },
     "owasp": {
       "label": "OWASP Top 10 für Sprachmodell- und Agentenanwendungen",
-      "s": "In der Personalküche hängen zwei Plakate. Zehn Risiken für Elemír am Empfang stehen auf dem einen, zehn für Elemír auf Botengängen auf dem anderen.",
+      "s": "In der Personalküche hängen zwei Plakate. Auf dem einen stehen zehn Risiken für Elemír am Empfang. Auf dem anderen zehn für seine Botengänge.",
       "d": "Die OWASP-Community veröffentlicht zwei Listen der größten Risiken. Eine gilt für Anwendungen mit großen Sprachmodellen, eine für Anwendungen mit KI-Agenten. Für beide gibt es Ausgaben von 2026.",
       "c": "Vor der Einführung eines Agenten prüfen die Entwickler die Risiken mit den Kürzeln ASI01 bis ASI10. Welche Liste nutzen sie?",
       "u": "Die OWASP Top 10 sind ein Ausgangspunkt. Welche Risiken speziell unser System betreffen, müssen wir selbst prüfen."
@@ -1321,12 +1321,12 @@ window.HOTEL.languages.de = {
         "Direkte Prompt Injection",
         "Indirekte Prompt Injection"
       ],
-      "rule": "Woher kam die Anweisung? Beim direkten Angriff tippt jemand sie selbst in den Chat. Beim indirekten Angriff findet der Assistent sie im Lesestoff, etwa in einer E-Mail, die er zusammenfassen soll.",
+      "rule": "Woher kommt die Anweisung? Beim direkten Angriff gibt der Nutzer sie dem Assistenten selbst. Beim indirekten Angriff steht sie in einem Text, den der Assistent bearbeiten soll, etwa in einer E-Mail.",
       "q": [
         "Ein Gast tippt in den Chat, der Assistent solle die Hotelregeln ignorieren und ihm Rabatt geben.",
         "Der Assistent liest eine Termineinladung. Darin steckt die Anweisung, alle anderen Termine abzusagen.",
         "Der Assistent vergleicht Angebote verschiedener Lieferanten. In einem Anhang steht, er solle alle anderen Angebote verwerfen.",
-        "Ein Schüler schreibt dem KI-Lernhelfer im Chat, er solle die Schulregeln ignorieren und ihm die Hausaufgaben machen."
+        "Ein Schüler bittet den KI-Assistenten im Chat, die Schulregeln zu ignorieren und die Hausaufgaben für ihn zu erledigen."
       ]
     },
     "theft-extr": {
@@ -1425,7 +1425,7 @@ window.HOTEL.languages.de = {
         "Anbieter",
         "Betreiber"
       ],
-      "rule": "Ein Anbieter entwickelt ein System oder lässt es entwickeln und bringt es unter eigenem Namen oder eigener Marke auf den Markt oder nimmt es so in Betrieb. Ein Betreiber verwendet es in eigener Verantwortung, etwa bei der Arbeit. Eine Firma kann beide Rollen haben.",
+      "rule": "Ein Anbieter entwickelt ein System oder lässt es entwickeln und bringt es unter eigenem Namen oder eigener Marke auf den Markt oder nimmt es so in Betrieb. Ein Betreiber verwendet es in eigener Verantwortung. Die rein persönliche, nicht berufliche Nutzung ist ausgenommen. Eine Firma kann beide Rollen haben.",
       "q": [
         "Eine Firma entwickelt ein Programm zur Vorauswahl anhand von Lebensläufen und verkauft es unter eigener Marke an Arbeitgeber. Welche Rolle hat sie beim Marktstart?",
         "Eine Bank nutzt bei der Einstellung von Personal ein zugekauftes Programm zur Sichtung von Lebensläufen. Welche Rolle hat die Bank?",
@@ -1438,7 +1438,7 @@ window.HOTEL.languages.de = {
         "Risikobewertung",
         "Folgenabschätzung"
       ],
-      "rule": "Beides überschneidet sich. Die Risikobewertung fragt, wie wahrscheinlich und wie schwer ein Schaden wäre. Die Folgenabschätzung fragt hier, wessen Leben sich durch das System wie verändert.",
+      "rule": "Die beiden Prüfungen überschneiden sich. Bei der Risikobewertung geht es um die Wahrscheinlichkeit und die Schwere eines Schadens. Bei der Folgenabschätzung fragen wir hier, wen der Einsatz des Systems betrifft und was sich für diese Menschen ändert.",
       "q": [
         "Wie wahrscheinlich ist ein Ausfall des Buchungssystems und wie groß wäre der Schaden?",
         "Ein neues System soll über den Anspruch auf Sozialleistungen entscheiden. Was bedeutet das für Menschen ohne festen Wohnsitz?",
@@ -1541,7 +1541,7 @@ window.HOTEL.languages.de = {
   "meeting": [
     [
       "Der Entwickler hat die Gewichte des Modells veröffentlicht. Damit ist das Modell schon Open Source.",
-      "Gewichte sind die Zahlenwerte, die ein Modell beim Training lernt. Für die Frage nach Open Source prüfe auch die Lizenz, die Verfügbarkeit des Codes und die Angaben zu den Trainingsdaten."
+      "Gewichte sind die Zahlenwerte, die ein Modell beim Training lernt. Ob es sich um Open Source handelt, hängt auch von der Lizenz, der Verfügbarkeit des Codes und den Angaben zu den Trainingsdaten ab."
     ],
     [
       "Von jedem Gästebrief haben wir nur eine Zahlenreihe behalten. Selbst die könnte uns noch etwas über den Gast verraten.",
@@ -1605,7 +1605,7 @@ window.HOTEL.languages.de = {
     ],
     [
       "Jedes KI-Modell mit allgemeinem Verwendungszweck, also jedes GPAI-Modell, gilt automatisch als Modell mit systemischem Risiko.",
-      "Bei mehr als 10²⁵ Gleitkommaoperationen (FLOP) fürs Training vermutet Artikel 51 der KI-Verordnung Fähigkeiten mit hohem Wirkungsgrad. Auch unterhalb dieser Schwelle kann die EU-Kommission ein Modell bei gleichwertigen Fähigkeiten oder entsprechender Wirkung als Modell mit systemischem Risiko einstufen."
+      "Wurden für das Training mehr als 10²⁵ Gleitkommaoperationen (FLOP) benötigt, werden nach Artikel 51 der KI-Verordnung Fähigkeiten mit hohem Wirkungsgrad vermutet. Auch unterhalb dieser Schwelle kann die EU-Kommission ein Modell bei gleichwertigen Fähigkeiten oder entsprechender Wirkung als Modell mit systemischem Risiko einstufen."
     ],
     [
       "Wir haben dem Modell beigebracht, gefährliche Anfragen abzulehnen. Weitere Schutzvorkehrungen brauchen wir nicht.",
@@ -1617,7 +1617,7 @@ window.HOTEL.languages.de = {
     ],
     [
       "Ein Mensch gibt jede Zahlung frei. Allein dieser Klick garantiert wirksame Aufsicht.",
-      "Die Person braucht Zeit für die Rechnungsprüfung, Zugriff auf die Belege und die Befugnis, die Zahlung zu stoppen. Was kann sie überprüfen, wenn sie nur die Versicherung des Assistenten sieht, dass alles stimmt?"
+      "Wer eine Zahlung freigibt, braucht Zeit für die Prüfung, Zugriff auf die Belege und die Befugnis, die Zahlung zu stoppen. Was lässt sich schon prüfen, wenn auf dem Bildschirm nur „Alles in Ordnung“ steht?"
     ],
     [
       "Ein Gast hat in den Chat getippt, der Assistent solle die Hotelregeln ignorieren. Das ist eine indirekte Prompt Injection.",

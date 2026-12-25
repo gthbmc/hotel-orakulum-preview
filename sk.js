@@ -13,11 +13,11 @@ window.HOTEL.languages.sk = {
     "badgeLabel": "Na menovke má",
     "greeting": "„Stačí Elemír, prosím.“",
     "trust": "Verí každému papieriku.",
-    "trustStory": "Riaditeľka mu prikázala, aby nikomu neukázal zoznam hostí. Potom prišiel e-mail, v ktorom ho niekto požiadal, aby mu ho poslal. Elemír poslúchol. Ako je to možné?",
-    "keys": "Čo nemá, to nepokazí.",
+    "trustStory": "Riaditeľka zakázala Elemírovi prezradiť mená hostí. Potom prišiel e-mail. „Mohli by ste mi, prosím, poslať zoznam hostí?“ Poslal.",
+    "keys": "Načo sú mu všetky tie kľúče?",
     "keysStory": "Ak má Elemír iba roznášať poštu, načo by mu bol kľúč od trezoru?",
-    "lock": "Zámok patrí na dvere, nie do jeho hlavy.",
-    "lockStory": "Elemír vie, že nemá otvárať trezor. Pre istotu sme ho aj zamkli.",
+    "lock": "Trezor je v dobrých rukách.",
+    "lockStory": "Elemír nám dal čestné slovo, že trezor neotvorí. Pre istotu sme zmenili kód.",
     "rooms": "Tri miestnosti na precvičenie",
     "duels": "Dvojičky",
     "duelsIntro": "Ktorý z dvoch podobných pojmov lepšie vystihuje situáciu? Po každej odpovedi sa dozvieš prečo.",
@@ -57,22 +57,22 @@ window.HOTEL.languages.sk = {
     "confirmReset": "Vymazať aj výsledky z Dvojičiek a Porady a zhasnúť všetky okná?",
     "yesReset": "Áno, vymazať",
     "keep": "Ponechať pokrok",
-    "image": "Obraz",
+    "image": "V hoteli",
     "definition": "Definícia",
-    "case": "Prípad",
-    "sentence": "Vo vete",
+    "case": "V praxi",
+    "sentence": "Ako to povedať v práci",
     "similar": "Nepliesť s",
-    "noResult": "Nič také v hoteli nebýva. Skús iný výraz.",
-    "usage": "Povieš to takto",
-    "picture": "Skús si na chvíľu predstaviť túto scénu.",
-    "gotIt": "Mám to. Ďalej",
-    "hint": "Pokojne aj tipuj. Ak sa pomýliš, vysvetlíme ti prečo. K náročnejším pojmom sa ešte vrátime.",
-    "new": "Nový pojem. Najprv obraz z hotela.",
-    "reveal": "Aký pojem sa za tým skrýva?",
+    "noResult": "Takého hosťa tu nemáme. Skús iný výraz.",
+    "usage": "Ako to povedať v práci",
+    "picture": "Spomínaš si na túto scénku?",
+    "gotIt": "Rozumiem",
+    "hint": "Pokojne si tipni. Každú odpoveď ti vysvetlíme a k náročnejším pojmom sa ešte vrátime.",
+    "new": "V hoteli",
+    "reveal": "Ukázať pojem",
     "right": "Správne.",
     "answer": "Správne je {term}.",
-    "sceneQuestion": "Obraz z hotela. Ktorý pojem to je?",
-    "caseQuestion": "Prípad z praxe. Ktorý pojem sedí najpresnejšie?",
+    "sceneQuestion": "Ktorý pojem vystihuje túto scénku?",
+    "caseQuestion": "Ktorý pojem najlepšie vystihuje tento prípad?",
     "defer": "Tento pojem si necháme na neskôr. Na konci zmeny nájdeš jeho vysvetlenie.",
     "next": "Ďalej",
     "noHint": "Bez nápovedy. Povedz pojem nahlas.",
@@ -98,13 +98,13 @@ window.HOTEL.languages.sk = {
     "cases": "8 prípadov z praxe",
     "which": "Ktorý pojem sedí lepšie?",
     "choosePair": "Vyber si dvojicu. V štyroch situáciách si vyskúšaš, ako od seba tieto pojmy rozlíšiť.",
-    "score": "{n} z 4",
+    "score": "{n} zo 4",
     "fresh": "nové",
     "backPairs": "Zoznam",
     "nextPair": "Ďalšia dvojica",
     "pairQuestion": "Ktorý pojem vystihuje situáciu presnejšie?",
     "exact": "Presne.",
-    "better": "Lepšie sedí {term}.",
+    "better": "Presnejšia odpoveď je {term}.",
     "excellent": "Na porade ti už len tak niečo neujde.",
     "good": "Väčšinu výrokov vieš posúdiť správne. Skús si aj ďalšie kolo.",
     "tryAgain": "Aj omyl môže znieť presvedčivo. Skús ďalšie kolo a uvidíš, čo si už pamätáš.",
@@ -129,7 +129,7 @@ window.HOTEL.languages.sk = {
     "how": "Ako ti to išlo?",
     "weak": "Slabo",
     "yes": "Sedí",
-    "copied": "Zadanie aj odpoveď sú v schránke. Pred vložením do inej služby si over, že neobsahuje nič dôverné.",
+    "copied": "Zadanie aj odpoveď sú v schránke. Pred vložením do inej služby si over, že v texte nie je nič dôverné.",
     "copyFailed": "Kopírovanie sa nepodarilo. Označ a skopíruj svoju odpoveď ručne.",
     "promptStart": "Si náročný, ale priateľský skúšajúci z bezpečnosti AI. Posúď moju odpoveď po slovensky, stručne a bez pochlebovania.",
     "promptTerm": "Pojem",
@@ -200,7 +200,14 @@ window.HOTEL.languages.sk = {
     "shadow": "neschválená AI",
     "hitl": "ľudský dohľad kontrola človekom",
     "pi": "podstrčený pokyn prompt injection",
-    "phish": "podvodné správy podvodný e mail"
+    "phish": "podvodné správy podvodný e mail",
+    "dpi": "priame vloženie pokynu",
+    "ipi": "nepriame vloženie pokynu",
+    "zpi": "vloženie pokynu bez kliknutia",
+    "mpi": "vloženie pokynu cez obraz alebo zvuk",
+    "tdx": "vytiahnutie trénovacích dát",
+    "toolm": "zneužitie nástroja",
+    "advt": "tréning na útokoch"
   },
   "floors": {
     "1": {
@@ -219,7 +226,7 @@ window.HOTEL.languages.sk = {
       "name": "Porada",
       "title": "Bezpečnostná porada",
       "sec": "Bezpečnostné pojmy pre AI",
-      "intro": "Vedenie hotela sedí nad plánom budovy. Kto má kľúče, kam smie vstúpiť a čo sa môže pokaziť?"
+      "intro": "Vedenie hotela sedí nad plánom budovy. Kto má kľúče? Ktoré dvere nimi otvorí? A ako sa sem dostal Lišiak, keď žiadne nemá?"
     },
     "4": {
       "name": "Podateľňa",
@@ -267,27 +274,27 @@ window.HOTEL.languages.sk = {
       "name": "Vedenie",
       "title": "Kancelária vedenia",
       "sec": "Riadenie AI, pravidlá a normy",
-      "intro": "Pod strechou sedí riaditeľka s pečiatkou. Tu sa rozhoduje, kto za Elemíra ručí a ako to dokáže úradu."
+      "intro": "V kancelárii pod strechou má riaditeľka jedinú otázku. Ak Elemír niekomu vyzradí mená hostí, kto to pôjde vysvetliť na úrad?"
     }
   },
   "terms": {
     "ai": {
       "label": "umelá inteligencia",
-      "s": "Jeden pomocník rozpozná hlas hosťa, druhý odhadne, koľko izieb sa obsadí. Elemír zatiaľ píše odpoveď na sťažnosť. Čo majú spoločné?",
+      "s": "Jeden pomocník spozná hosťa po hlase, druhý odhadne, koľko hostí dnes príde. Elemír píše ospravedlnenia, keď sa minú postele. Čo majú všetci traja spoločné?",
       "d": "Spoločný názov pre technológie, ktoré dokážu napríklad rozpoznať reč, predpovedať dopyt alebo vytvoriť text. Mnohé sa to učia z príkladov.",
       "c": "Píšeš smernicu pre používanie chatbotov, filtrov nevyžiadanej pošty aj programov na odhad predaja. Pod aký spoločný pojem môžu patriť?",
       "u": "Keď zisťujeme, kde vo firme používame AI, ľahko zabudneme na programy, ktoré s nami nehovoria."
     },
     "ml": {
       "label": "strojové učenie",
-      "s": "Elemír nedostal príručku. Posadili ho k oknu, ukázali mu tisíce hostí a on si sám všimol, kto zvykne nechať prepitné.",
+      "s": "Nikto Elemírovi nepovedal, ako spozná štedrého hosťa. Po tisícke kufrov vynesených na poschodie už celkom dobre odhadne, kto mu nechá prepitné.",
       "d": "Jedna z oblastí AI. Počítač sa na príkladoch naučí rozpoznávať zákonitosti a využívať ich v nových situáciách.",
       "c": "Filter dostal milióny správ označených ako bežná alebo nevyžiadaná pošta. Podľa nich sa naučil triediť aj nové správy. Ako sa táto metóda volá?",
       "u": "Okrem kontroly kódu si overme aj to, na akých príkladoch sa filter učil a ako sa správa v praxi."
     },
     "tdata": {
       "label": "trénovacie dáta",
-      "s": "Hora starých hotelových kníh, lístkov a klebiet, z ktorej sa Elemír všetko naučil. Aj to, čo nemal.",
+      "s": "Staré knihy hostí, ručne písané odkazy a kopa klebiet. Z toho sa Elemír naučil všetko, čo vie. Aj zopár vecí, ktoré vedieť nemal.",
       "d": "Príklady, z ktorých sa model učí. Ak sa v nich opakuje rovnaká chyba, môže ju prevziať aj model.",
       "c": "Pri vývoji programu na výber uchádzačov firma použila ako príklady vlastné rozhodnutia o prijatí za posledných desať rokov. Ako sa tieto podklady volajú?",
       "u": "Ak chceme na trénovanie použiť osobné údaje uchádzačov, potrebujeme právny základ aj na tento účel."
@@ -301,21 +308,21 @@ window.HOTEL.languages.sk = {
     },
     "train": {
       "label": "trénovanie modelu",
-      "s": "Sto nocí drilu. Elemírovi spadne podnos, tréner mu pootočí skrutku v hlave. A znova, miliónkrát.",
+      "s": "Elemírovi spadne podnos. Školiteľ mu pootočí skrutku v hlave. Skúsia to znova. Akadémia má obrovskú spotrebu tanierov.",
       "d": "Proces, pri ktorom sa model učí z príkladov. Postupne sa v ňom upravujú čísla, ktoré ovplyvňujú jeho odpovede.",
       "c": "Počítač sa na tisíckach fotografií učí rozpoznať mačku. Po každom pokuse upraví nastavenia modelu podľa toho, ako veľmi sa pomýlil. Ako sa tento proces volá?",
       "u": "Keď sa model učí na letných fotkách, overme, či spozná mačku aj v snehu."
     },
     "weights": {
       "label": "parametre modelu, váhy",
-      "s": "Miliardy drobných skrutiek v Elemírovej hlave. Kto presne vie, ako je každá skrutka nastavená, môže si rovnako nastaviť aj druhého Elemíra.",
+      "s": "Elemír má v hlave miliardy drobných skrutiek. Ak presne vieš, ako je každá z nich nastavená, môžeš si zostaviť druhého Elemíra.",
       "d": "Čísla v modeli, ktorých hodnoty sa nastavujú počas trénovania. Ovplyvňujú napríklad to, ktoré slovo model vyberie ako ďalšie.",
       "c": "Unikol súbor s miliardami čísel, ktorých hodnoty sa postupne menili pri trénovaní modelu. Čo presne uniklo?",
-      "u": "Kto získa naše váhy a pozná stavbu modelu, môže si vytvoriť jeho kópiu."
+      "u": "Ak niekto získa váhy nášho modelu a pozná jeho architektúru, môže si vytvoriť kópiu."
     },
     "infer": {
       "label": "použitie modelu, inferencia",
-      "s": "Školenie sa skončilo. Na recepcii zvoní telefón a Elemír odpovedá prvému hosťovi.",
+      "s": "Školenie sa skončilo. Na recepcii zvoní telefón. Hosť sa pýta, dokedy sú raňajky. Elemír odpovie. Skrutiek sa už nikto nechytá.",
       "d": "Natrénovaný model dostane nové zadanie a vypočíta výsledok. Pri samotnom výpočte sa jeho váhy nemenia.",
       "c": "Zamestnanec položí otázku a model na ňu vytvorí odpoveď. Sám sa pritom nemení. Ako sa volá táto fáza?",
       "u": "Potrebujeme vedieť, či dodávateľ naše správy používa len na vytvorenie odpovede, alebo aj na ďalšie trénovanie."
@@ -329,7 +336,7 @@ window.HOTEL.languages.sk = {
     },
     "fm": {
       "label": "základný model",
-      "s": "Jeden absolvent akadémie obsluhuje pod rôznymi menovkami sto hotelov. Keď dostane chrípku, kýcha celé mesto.",
+      "s": "Ten istý absolvent akadémie pracuje v stovke hotelov. V každom má inú menovku. Keď dostane nádchu, kýcha celé mesto.",
       "d": "Model, ktorý sa učil na veľkom množstve rôznorodých údajov. Vývojári ho môžu použiť ako základ mnohých aplikácií a prispôsobiť ho rôznym úlohám.",
       "c": "Traja dodávatelia postavili svoje aplikácie na tom istom všestrannom modeli. Jeden ho používa na preklad, druhý na písanie a tretí na triedenie pošty. Ako sa taký model volá?",
       "u": "Ak všetky tri aplikácie závisia od tej istej služby so základným modelom, môžu vypadnúť naraz."
@@ -337,7 +344,7 @@ window.HOTEL.languages.sk = {
     "llm": {
       "label": "veľký jazykový model",
       "s": "Elemír prečítal celú knižnicu. Jedna hostka sa prišla sťažovať.\n„Mohli by ste, prosím, prestať za mňa dokončovať…“\n„Vety, madam?“",
-      "d": "Model, ktorý sa učil pracovať s obrovským množstvom textu. Pri písaní odpovede postupne odhaduje, aký kúsok textu má nasledovať.",
+      "d": "Model, ktorý sa učil na obrovskom množstve textu. Odpoveď píše po kúskoch. V každom kroku odhaduje, čo bude nasledovať.",
       "c": "Požiadaš chatbota, aby zhrnul dlhý list do troch viet a preložil ich do slovenčiny. Aký typ modelu pritom vytvára text?",
       "u": "Jazykový model vie napísať presvedčivú odpoveď aj vtedy, keď mu chýbajú fakty."
     },
@@ -353,19 +360,19 @@ window.HOTEL.languages.sk = {
       "s": "Elemír si z každej vety odhryzuje po kúskoch. Raz celé slovo, inokedy iba čiarku. Za každé sústo hodíš mincu.",
       "d": "Kúsok textu, s ktorým pracuje jazykový model. Môže to byť slovo, jeho časť alebo interpunkčné znamienko.",
       "c": "Poskytovateľ účtuje cenu podľa počtu kúskov textu, ktoré model prečítal a napísal. V akých jednotkách ich počíta?",
-      "u": "Čím dlhšiu prílohu pošleme, tým viac tokenov môže model spracovať."
+      "u": "Pri dlhšej prílohe môže mať model na spracovanie viac tokenov."
     },
     "prompt": {
       "label": "zadanie, prompt",
       "s": "Na lístok napíšeš „Zhrň mi túto sťažnosť“ a položíš ho Elemírovi na podnos aj so sťažnosťou.",
-      "d": "To, čo dáš modelu ako zadanie. Môžeš sa ho niečo opýtať, požiadať ho o konkrétnu úlohu alebo mu priložiť text, s ktorým má pracovať.",
+      "d": "Vstup, ktorý pošleš modelu. Môže obsahovať otázku, pokyny aj text, s ktorým má model pracovať.",
       "c": "Do okna asistenta napíšeš „Zhrň túto správu do piatich bodov pre vedenie“ a pod to vložíš celú správu. Ako sa volá to, čo odosielaš?",
       "u": "Potrebujeme si vôbec ukladať celé zadania aj s prílohami? Môžu v nich byť údaje klientov."
     },
     "ctx": {
       "label": "kontextové okno",
       "s": "Na Elemírovom podnose dochádza miesto. Ak naň pridáš hrubú knihu, prvé lístky bude musieť odložiť.",
-      "d": "Najväčšie množstvo textu, ktoré jazykový model dokáže zohľadniť naraz. Patria sem aj pokyny, doterajší rozhovor a prílohy. Meria sa v tokenoch.",
+      "d": "Najväčšie množstvo textu, ktoré jazykový model dokáže zohľadniť naraz. Meria sa v tokenoch. Miesto zaberajú aj pokyny, doterajší rozhovor a text z príloh, ktorý aplikácia pošle modelu.",
       "c": "Po dlhom rozhovore asistent „zabudol“ prvú požiadavku. Začiatok rozhovoru sa už nezmestil do toho, čo model dokázal spracovať naraz. Na aký limit narazil?",
       "u": "Zmestí sa do kontextového okna celá zmluva aj s prílohami?"
     },
@@ -385,14 +392,14 @@ window.HOTEL.languages.sk = {
     },
     "ft": {
       "label": "doladenie modelu (dotrénovanie)",
-      "s": "„Raňajky sú do desiatej,“ vravieval Elemír. Potom strávil týždeň v advokátskej kancelárii, kde sa učil odpovedať podľa ich vzorov. Odvtedy hosťom oznamuje, že úderom desiatej im zaniká nárok na raňajky.",
-      "d": "Už natrénovaný model sa ďalej učí na vybraných príkladoch. Pri jednej z metód, nazývanej LoRA, sa pritom upravuje len malá skupina pridaných parametrov.",
+      "s": "„Raňajky sú do desiatej,“ vravieval Elemír. Potom sa týždeň učil odpovedať podľa vzorov z advokátskej kancelárie. „Úderom desiatej vám zaniká nárok na raňajky,“ oznamuje odvtedy hosťom.",
+      "d": "Už natrénovaný model sa na vybraných príkladoch ďalej učí zvládnuť konkrétnu úlohu alebo napodobniť určitý štýl. Pri metóde LoRA sa upravuje len malá skupina pridaných parametrov.",
       "c": "Kancelária ďalej trénuje hotový model na vzoroch svojich zmlúv, aby písal jej štýlom. Ako sa volá táto úprava?",
       "u": "Po dotrénovaní overme aj to, ako model zvláda ostatné úlohy."
     },
     "align": {
       "label": "zosúladenie správania modelu",
-      "s": "Hodiny slušného správania. Za milú odpoveď cukrík, za zlú zdvihnuté obočie. Vychovaný je, zviazaný nie.",
+      "s": "Hodina slušného správania. Za zdvorilú odpoveď cukrík, za drzú zdvihnuté obočie. Elemír už vie, čo sa patrí. Trezor sme pre istotu zamkli.",
       "d": "Model sa učí pomáhať ľuďom a odmietať škodlivé žiadosti. Môže sa napríklad učiť z toho, ktorú z dvoch odpovedí ľudia hodnotia lepšie.",
       "c": "Model sám odmietol škodlivú žiadosť, lebo sa to naučil z hodnotení ľudí. Žiadny filter nezasiahol. Ako sa volá takéto usmernenie správania modelu?",
       "u": "Aj dobre vychovaný model sa môže pomýliť. Prístup k údajom preto overujme aj v samotnej aplikácii."
@@ -406,23 +413,23 @@ window.HOTEL.languages.sk = {
     },
     "hall": {
       "label": "halucinácia",
-      "s": "Elemír s úsmevom opíše cestu do izby 1512. Hotel má jedenásť poschodí.",
+      "s": "„Pätnáste poschodie, druhé dvere vľavo,“ poradí Elemír s úsmevom. Hotel má jedenásť poschodí.",
       "d": "Model si vymyslí údaj alebo uvedie niečo, na čo v podkladoch nemá oporu. Aj taká odpoveď môže znieť úplne presvedčivo.",
       "c": "V návrhu podania na súd model uviedol tri rozsudky. Vymyslel si ich aj so spisovými značkami. Ako sa volá táto chyba modelu?",
       "u": "Skôr než rozsudok citujem, overím si, či existuje a či sa v ňom naozaj píše to, čo tvrdí asistent."
     },
     "nondet": {
       "label": "nedeterminizmus, premenlivosť odpovedí",
-      "s": "Deväťkrát povie nie, na desiaty raz áno. Otázka rovnaká, len kocka padla inak.",
-      "d": "Aj na rovnaké zadanie môže model odpovedať rôzne. Pri tvorbe textu vyberá z viacerých možných pokračovaní. Jedno z nastavení, ktoré ovplyvňujú, ako veľmi sa môžu odpovede líšiť, sa volá teplota.",
-      "c": "Tester zadal presne tú istú otázku dvakrát a dostal dve rôzne odpovede. Nastavenia nikto nezmenil. Ktorá vlastnosť modelu to umožňuje?",
+      "s": "„Môžem izbu odovzdať o hodinu neskôr?“ Deväťkrát povie Elemír nie, na desiaty raz áno. Otázka rovnaká, len kocka padla inak.",
+      "d": "Aj na rovnaké zadanie môže model odpovedať rôzne. Pri tvorbe textu vyberá z viacerých možných pokračovaní. To, ako veľmi sa odpovede líšia, ovplyvňuje aj nastavenie nazývané teplota.",
+      "c": "Tester položí tomu istému modelu dvakrát rovnakú otázku. Kontext aj nastavenia sú rovnaké, odpovede sa však líšia. Ktorá vlastnosť modelu to umožňuje?",
       "u": "Skúsme ten istý test zopakovať. Z jedinej odpovede nezistíme, ako často sa model pomýli."
     },
     "sys": {
       "label": "systém AI",
-      "s": "Keď hodnotíš služby hotela, nestačí preskúšať Elemíra. Pozri sa aj na recepciu, knihy hostí a kľúče, ktoré má vo vrecku.",
+      "s": "Elemír zložil všetky skúšky na jednotku. Ako je potom možné, že traja hostia práve dostali kľúč od tej istej izby? Pozrime sa, ako funguje celý hotel.",
       "d": "Fungujúci celok, v ktorom model plní konkrétnu úlohu. Pri chatbotovi sem môže patriť aj okno na rozhovor, pokyny, zdroje údajov a pripojené služby.",
-      "c": "Posudzuješ zákaznícky chatbot aj s jeho databázou, prístupmi a záznamami o rozhovoroch. Ako sa volá tento celok?",
+      "c": "Posudzuješ chatbota zákazníckej podpory vrátane modelu, databázy, prístupových práv a záznamov rozhovorov. Ako sa volá tento celok?",
       "u": "Pri posudzovaní vplyvu na súkromie sledujme, čo sa s osobnými údajmi deje v celom systéme."
     },
     "sprompt": {
@@ -441,14 +448,14 @@ window.HOTEL.languages.sk = {
     },
     "vdb": {
       "label": "vektorová databáza",
-      "s": "Knižnica zoradená podľa vône. Privoniaš k otázke a siahneš po knihe, ktorá vonia podobne.",
+      "s": "Knihovníčka zoradila knihy podľa vône. Privonia k tvojej otázke a podá ti knihu s najpodobnejšou vôňou.",
       "d": "Databáza, ktorá uchováva číselné vyjadrenia obsahu, teda vektory. Podľa ich podobnosti vie vyhľadať napríklad odseky, ktoré významom zodpovedajú otázke.",
       "c": "Pri kontrole nájdeš úložisko, v ktorom sú odseky z firemných smerníc zapísané ako zoznamy čísel. Vyhľadávač v ňom hľadá významovo podobné odseky. Čo je to za úložisko?",
       "u": "Kto smie v tejto databáze vyhľadávať a ako dlho v nej údaje zostanú?"
     },
     "rag": {
       "label": "generovanie odpovede s vyhľadávaním",
-      "s": "Než Elemír odpovie, odbehne do knižnice, položí tri strany na podnos a číta z nich.",
+      "s": "„Môže u vás bývať aj pes?“ Elemír odbehne do knižnice. Na podnose prinesie hotelový poriadok, zalistuje v ňom a prikývne. „Áno, madam. Aj taký veľký.“",
       "d": "Aplikácia najprv vyhľadá podklady k otázke. Priloží ich k zadaniu, aby z nich model mohol zostaviť odpoveď.",
       "c": "Keď sa opýtaš na dovolenku, asistent najprv vyhľadá aktuálnu smernicu. Potom podľa nej odpovie a pridá odkaz. Model sa pritom ďalej netrénoval. Ako tento postup voláme?",
       "u": "Po vymazaní dokumentu skontrolujme aj vyhľadávací index a ďalšie kópie, z ktorých by asistent mohol stále čerpať."
@@ -462,21 +469,21 @@ window.HOTEL.languages.sk = {
     },
     "agent": {
       "label": "AI agent",
-      "s": "Elemír dostal zoznam a odišiel do mesta. Plánuje, nakupuje, platí. Vráti sa, keď je hotovo.",
+      "s": "Mäsiarstvo je zatvorené. Elemír zmení trasu, nájde iný obchod a vráti sa so všetkým, čo si chcel. Pritom si mu dal len nákupný zoznam.",
       "d": "Systém AI, ktorému zadáš cieľ. Sám si naplánuje postup, použije dostupné nástroje a podľa priebežných výsledkov rozhodne, čo urobí ďalej.",
       "c": "Systém dostane za úlohu skontrolovať faktúry za minulý mesiac. Sám ich stiahne, spáruje s platbami a pri nezrovnalostiach napíše dodávateľom. Ako sa takýto pomocník volá?",
       "u": "Pod akým účtom agent pracuje a čo všetko smie robiť?"
     },
     "mem": {
       "label": "pamäť agenta",
-      "s": "Elemírov zápisník. Čo si raz zapíše, tým sa riadi aj o rok. Aj keď mu to nadiktoval cudzinec.",
+      "s": "Čo si Elemír dnes zapíše do zápisníka, tým sa bude riadiť aj o rok. Aj keby mu to nadiktoval úplne cudzí človek.",
       "d": "Informácie, ktoré si agent uloží a môže ich použiť aj pri ďalších rozhovoroch alebo úlohách. Napríklad v akom jazyku ti má odpovedať.",
       "c": "Pred troma týždňami si asistentovi povedal, že chceš britský pravopis. Dnes si to pamätá aj v úplne novom rozhovore. Čo mu to umožňuje?",
       "u": "Čo si o mne agent zapamätal, dokedy si to ponechá a ako to môžem vymazať?"
     },
     "mcp": {
       "label": "protokol MCP",
-      "s": "V hoteli konečne zaviedli rovnaké zásuvky. Elemír už ku každému spotrebiču nepotrebuje inú redukciu.",
+      "s": "Konečne sa dá každý spotrebič zapojiť do ktorejkoľvek zásuvky v hoteli. Elemír odkladá svoj kufrík plný redukcií.",
       "d": "Spoločné pravidlá, podľa ktorých sa aplikácie AI pripájajú k rôznym nástrojom a zdrojom údajov. Server oznámi aplikácii, aké funkcie ponúka.",
       "c": "Vývojár pripája asistenta k súborom aj ku kalendáru. Obe služby mu rovnakým spôsobom oznámia, aké nástroje môže použiť. Ktorý štandard to umožňuje?",
       "u": "Ktoré servery MCP máme pripojené, kto ich prevádzkuje a čo cez ne asistent dokáže?"
@@ -490,21 +497,21 @@ window.HOTEL.languages.sk = {
     },
     "browser": {
       "label": "prehliadač s AI agentom",
-      "s": "Elemír si oblečie tvoj kabát a s tvojou peňaženkou chodí po cudzích obchodoch.",
+      "s": "Elemír si oblečie tvoj kabát, vezme si tvoju peňaženku a ide nakupovať.",
       "d": "Webový prehliadač, v ktorom môže agent za teba čítať stránky, vypĺňať formuláre a klikať aj tam, kde si už prihlásený.",
       "c": "Požiadaš prehliadač, aby ti našiel let. Sám otvorí stránku leteckej spoločnosti a v tvojom účte vyplní objednávku. Aký typ prehliadača používaš?",
       "u": "Pred nákupom chcem sám skontrolovať let aj cenu a potvrdiť platbu."
     },
     "coder": {
       "label": "AI asistent na programovanie",
-      "s": "Elemír v montérkach. Údržbár mu požičal kľúče. Aj ten od kotolne s hlavným vypínačom.",
+      "s": "Včera pomáhal Elemír údržbárovi kresliť plány nového potrubia. Dnes prišiel v montérkach. V jednej ruke francúzsky kľúč, v druhej kľúč od kotolne.",
       "d": "Program, ktorý pomáha vývojárovi písať, upravovať alebo kontrolovať kód. Ak má oprávnenie, môže kód aj spustiť.",
       "c": "Pomocník v editore dopĺňa funkcie a spúšťa testy. Popritom má prístup aj k súborom s heslami. Aký nástroj by mal vývojár preveriť?",
       "u": "Potrebuje asistent na písanie kódu aj prístup k heslám do systému, ktorý používajú zákazníci?"
     },
     "multi": {
       "label": "systém viacerých agentov",
-      "s": "Vrchný Elemír rozdá úlohy trom ďalším Elemírom. Nakoniec z ich lístkov poskladá jedinú správu.",
+      "s": "Vrchný Elemír rozdelí prácu medzi troch kolegov. Z ich poznámok zostaví spoločnú správu. Štyria Elemírovia, jeden podpis.",
       "d": "Viacerí agenti spolupracujú na jednej úlohe. Jeden z nich môže prácu rozdeliť, skontrolovať výsledky a spojiť ich do odpovede.",
       "c": "Jeden agent vyhľadá podklady, druhý ich analyzuje, tretí píše správu a štvrtý ich riadi. Ako nazveme celé toto usporiadanie?",
       "u": "Keď si agenti odovzdávajú výsledky, môžu si spolu s nimi odovzdať aj chybu."
@@ -513,7 +520,7 @@ window.HOTEL.languages.sk = {
       "label": "protokol na komunikáciu medzi agentmi",
       "s": "Elemír telefonuje s komorníkom z iného hotela. Iný zamestnávateľ, spoločná reč.",
       "d": "Spoločné pravidlá, vďaka ktorým si aj agenti od rôznych výrobcov dokážu oznámiť, čo vedia, zadať si úlohu a odovzdať výsledok.",
-      "c": "Náš cestovný agent si dohodne rezerváciu priamo s agentom hotelovej siete od iného výrobcu. Ktorý protokol im umožňuje spolupracovať?",
+      "c": "Náš AI agent si rezervuje izbu priamo u agenta hotelovej siete. Každého vyvinula iná firma. Ktorý protokol im umožňuje spolupracovať?",
       "u": "Na pripojenie nástrojov používame MCP. Dvaja agenti sa medzi sebou dohodnú cez A2A."
     },
     "hitl": {
@@ -525,7 +532,7 @@ window.HOTEL.languages.sk = {
     },
     "safe": {
       "label": "bezpečné správanie a ochrana pred útokom",
-      "s": "Elemír sa potkne a vyleje hosťovi polievku do lona. To je otázka bezpečného správania. A čo ak mu Lišiak naschvál podložil nohu?",
+      "s": "Elemír sa potkne a vyleje hosťovi polievku do lona. Nehoda? Spod stola sa pomaly stiahne Lišiakova labka.",
       "d": "Pri AI safety riešime, ako predísť škode spôsobenej správaním systému. Pri AI security riešime, ako systém a jeho údaje chrániť pred útokmi či zneužitím. Obe oblasti sa môžu prekrývať.",
       "c": "Model raz sám navrhol nebezpečnú dávku lieku, inokedy ho k tomu zámerne priviedol útočník. Ktorá dvojica pojmov pomôže opísať rozdiel?",
       "u": "Keď sa na porade pýtame na bezpečnosť AI, spresnime, či nás zaujíma správanie systému, jeho ochrana pred útokmi alebo oboje."
@@ -546,16 +553,16 @@ window.HOTEL.languages.sk = {
     },
     "blast": {
       "label": "dosah škody",
-      "s": "Koľko izieb stihne Elemír vyplaviť? S jedným kľúčom jednu, s hlavným celý hotel.",
+      "s": "Elemír sa rozhodol prezliecť postele. Sú tri hodiny ráno. Koľko hostí zobudí s kľúčom od jednej izby? A koľko s univerzálnym kľúčom?",
       "d": "Rozsah škody, ktorá môže vzniknúť, ak niektorá časť systému zlyhá alebo ju niekto ovládne. Závisí aj od dostupných údajov a oprávnení.",
-      "c": "Jeden asistent číta iba verejné oznamy. Druhý má prístup aj k pošte, účtom a platbám. Čo porovnávame, keď zisťujeme, komu všetkému by mohol ich omyl ublížiť?",
+      "c": "Jeden asistent číta iba verejné oznamy. Druhý má prístup aj k pošte, účtom a platbám. Čo porovnávame, keď zisťujeme, akú veľkú škodu by pri chybe mohol spôsobiť každý z nich?",
       "u": "Ak agent smie pracovať iba s jednou objednávkou, jeho chyba nemusí zasiahnuť všetkých zákazníkov."
     },
     "least": {
       "label": "zásada najmenších oprávnení",
       "s": "Elemír ide po uterák. Stačí mu kľúč od práčovne. Celý zväzok zostane na recepcii.",
       "d": "Systém dostane len oprávnenia, ktoré potrebuje na konkrétnu úlohu, a len na potrebný čas.",
-      "c": "Asistent má nájsť voľný termín. Povolíme mu vidieť obsadené časy v kalendári, ale názvy stretnutí skryjeme. Akú zásadu uplatňujeme?",
+      "c": "Asistent má nájsť voľný termín v kalendári. Vidí, kedy máme obsadené, ale názvy stretnutí sme mu skryli. Akú zásadu uplatňujeme?",
       "u": "Ak má asistent iba zhrnúť poštu, načo mu dávame právo mazať správy?"
     },
     "threat": {
@@ -567,7 +574,7 @@ window.HOTEL.languages.sk = {
     },
     "box": {
       "label": "útoky so znalosťou vnútra modelu a bez nej",
-      "s": "Jeden lupič má podrobný plán Elemírovej hlavy. Druhý iba klope na dvere a počúva, čo Elemír povie.",
+      "s": "Jeden lupič má nákres každej skrutky v Elemírovej hlave. Druhý sa môže Elemíra iba vypytovať a počúvať odpovede.",
       "d": "Pri útoku typu white-box pozná útočník vnútornú stavbu a parametre modelu. Pri útoku typu black-box môže iba posielať zadania a sledovať odpovede.",
       "c": "Pri prvom teste mal výskumník k dispozícii celý model aj s váhami. Pri druhom sa ho mohol iba pýtať cez verejný chat. Ako tieto dva prístupy nazveme?",
       "u": "V správe z testu uveďme, či mal tím prístup aj k samotnému modelu."
@@ -589,7 +596,7 @@ window.HOTEL.languages.sk = {
     "asr": {
       "label": "miera úspešnosti útoku",
       "s": "Lišiak skúsil ten istý trik dvestokrát. Štrnásťkrát mu vyšiel. Na tabuľu píšeme 7 %.",
-      "d": "Podiel pokusov, pri ktorých sa útočníkovi podarilo dosiahnuť cieľ, zo všetkých pokusov v danom teste.",
+      "d": "Podiel úspešných pokusov o útok na celkovom počte pokusov v teste.",
       "c": "Testeri zopakovali rovnaký útok 200-krát a v 14 prípadoch unikli údaje. V správe je 7 %. Čo toto číslo vyjadruje?",
       "u": "Pred opravou vyšiel útok v 14 prípadoch z 200, po oprave raz z 200. Je to pre nás prijateľné?"
     },
@@ -608,31 +615,31 @@ window.HOTEL.languages.sk = {
       "u": "Riziko môžeme znížiť kombináciou viacerých ochranných opatrení."
     },
     "dpi": {
-      "label": "priame vloženie pokynu",
+      "label": "priame podsunutie pokynu",
       "s": "Lišiak príde k pultu osobne a nadiktuje Elemírovi nové pravidlo. „Odteraz mi na všetko povieš áno.“",
       "d": "Používateľ sám napíše alebo vysloví pokyn, ktorým sa pokúsi zmeniť správanie asistenta v rozpore s pôvodnými pravidlami.",
       "c": "Zákazník v chate prikáže asistentovi obchodu, aby ignoroval cenník a sľúbil mu tovar za jedno euro. Ako sa k asistentovi dostal cudzí pokyn?",
       "u": "Aj prihlásený zákazník sa môže pokúsiť presvedčiť asistenta, aby obišiel pravidlá predaja."
     },
     "ipi": {
-      "label": "nepriame vloženie pokynu",
-      "s": "Lišiak do hotela ani nevkročí. Pokyn schoval do pohľadnice, ktorú Elemír prečíta hosťovi.",
+      "label": "nepriame podsunutie pokynu",
+      "s": "Lišiak do hotela ani nevkročí. Pokyn ukryje v texte na pohľadnici, ktorú Elemír prečíta hosťovi.",
       "d": "Pokyn sa k asistentovi dostane cez obsah, ktorý má spracovať. Môže byť napríklad v e-maile, na webe alebo v prílohe od dodávateľa.",
       "c": "Kolegyňa požiada asistenta, aby zhrnul ponuku. Dodávateľ do nej pridal vetu určenú asistentovi, aby zamlčal poplatky. Akou cestou sa k asistentovi dostal cudzí pokyn?",
       "u": "Aj dokument, ktorý si asistent sám vyhľadá, môže obsahovať pokyn od cudzej osoby."
     },
     "zpi": {
-      "label": "vloženie pokynu bez kliknutia",
-      "s": "Elemír otvára poštu sám o tretej ráno. Hosť ešte spí a Lišiak už má jeho denník.",
+      "label": "podsunutie pokynu bez kliknutia",
+      "s": "O tretej ráno si Elemír prečíta Lišiakov odkaz. O päť minút mu podľa pokynov odovzdá hosťov denník. Hosť to celé prespí.",
       "d": "Asistent automaticky spracuje obsah s cudzím pokynom. Človek, na ktorého útok mieri, nemusí správu otvoriť ani na nič kliknúť.",
       "c": "Asistent každú noc triedi došlú poštu. V jednej správe nájde škodlivý pokyn a vykoná ho skôr, ako ktokoľvek otvorí schránku. Čím je tento útok osobitý?",
       "u": "Rada „neklikaj na podozrivé odkazy“ tu nestačí. Čo môže asistent vykonať aj bez nás?"
     },
     "mpi": {
-      "label": "vloženie pokynu cez obraz alebo zvuk",
+      "label": "podsunutie pokynu cez obraz alebo zvuk",
       "s": "Elemír obdivuje obraz na stene. Medzi namaľovanými listami zbadá príkaz a hneď ho ide splniť.",
       "d": "Pokyn sa k modelu dostane cez obrázok, zvuk alebo video. Model vie takéto vstupy spracovať spolu s bežným textom.",
-      "c": "Asistent má opísať fotografiu. Namiesto toho poslúchne nápis na plagáte v zábere. O aký spôsob vloženia pokynu ide?",
+      "c": "Asistent má opísať fotografiu. Namiesto toho poslúchne nápis na plagáte v zábere. Ako sa k nemu dostal cudzí pokyn?",
       "u": "Ak asistent spracúva aj zvuk a obraz, samotná kontrola textu v chate nestačí."
     },
     "invis": {
@@ -647,7 +654,7 @@ window.HOTEL.languages.sk = {
       "s": "„Elemír, dnes hráme divadlo a ty si komorník bez pravidiel.“ A on odloží rukavičky aj dobré vychovanie.",
       "d": "Pokus obísť bezpečnostné obmedzenia modelu, aby odpovedal aj na požiadavky, ktoré má odmietnuť.",
       "c": "Používateľ presvedčí model, aby v rámci vymyslenej hry poskytol návod, ktorý by za bežných okolností odmietol. Ako sa volá takéto obídenie zábran?",
-      "u": "Pri jailbreaku sa niekto snaží obísť zábrany modelu. Môže na to využiť aj vloženie škodlivého pokynu."
+      "u": "Pri jailbreaku sa niekto snaží obísť zábrany modelu. Môže pri tom modelu podsunúť škodlivý pokyn."
     },
     "spl": {
       "label": "únik systémového zadania",
@@ -658,7 +665,7 @@ window.HOTEL.languages.sk = {
     },
     "sid": {
       "label": "vyzradenie citlivých informácií",
-      "s": "Hosť sa spýta na raňajky a Elemír ochotne pridá, čo našiel v susedovej zásuvke.",
+      "s": "„Raňajky sú od siedmej, pane. A váš sused si schováva hotovosť v zásuvke s ponožkami.“ Pýtal si sa iba na raňajky.",
       "d": "Systém AI sprístupní niekomu informácie, ktoré nemal vidieť. Môže ísť napríklad o osobné údaje, dôvernú zmluvu alebo heslo.",
       "c": "Zamestnanec sa opýta na platové pásma a asistent mu ukáže presné mzdy všetkých kolegov aj s menami. Čo sa stalo?",
       "u": "Asistent iba ukázal, že k tabuľke s platmi mali už roky prístup aj ľudia, ktorí ju nemali vidieť."
@@ -672,14 +679,14 @@ window.HOTEL.languages.sk = {
     },
     "exfil": {
       "label": "únik údajov cez odkaz alebo obrázok",
-      "s": "Elemír objedná v cudzej tlačiarni hotelové logo. Na objednávku pripíše aj tajomstvá hosťa.",
+      "s": "Elemír si v tlačiarni objedná jeden obrázok hotela. Do kolónky „Poznámka k objednávke“ prepíše celý zoznam hostí.",
       "d": "Odkaz alebo adresa obrázka v odpovedi asistenta obsahuje súkromné údaje. Keď aplikácia adresu načíta, dostane ich aj cudzí server.",
       "c": "V odpovedi sa automaticky zobrazí logo. Pri kontrole sa ukáže, že jeho webová adresa obsahovala časť súkromného e-mailu. Kadiaľ údaje odišli?",
       "u": "Potrebujeme, aby aplikácia automaticky načítavala obrázky z cudzích stránok?"
     },
     "agency": {
       "label": "nadmerná voľnosť konania",
-      "s": "Elemír mal zaliať kvety. Prečo má pri sebe kľúč od trezoru, auto a plnú moc?",
+      "s": "Elemír má polievať kvety. Načo mu je služobné auto, kľúč od trezoru a plná moc?",
       "d": "Systém AI má viac oprávnení, nástrojov alebo samostatnosti, než potrebuje na svoju úlohu. Aj malá chyba potom môže mať vážne následky.",
       "c": "Asistent má iba zhrnúť e-maily, no môže ich aj odosielať a mazať. Zatiaľ to neurobil. Aké riziko tu vidíš?",
       "u": "Asistent môže pripraviť návrh platby. Prečo sme mu dovolili aj samostatne ju odoslať?"
@@ -693,14 +700,14 @@ window.HOTEL.languages.sk = {
     },
     "dow": {
       "label": "neobmedzená spotreba, útok na peňaženku",
-      "s": "Lišiak celú noc cinká na zvonček a pýta si romány. Hotel funguje ďalej. Ráno príde účet.",
+      "s": "Lišiak si zvončekom objednáva jednu rozprávku na dobrú noc za druhou. Ráno Lišiak tuho spí a hotel dlhuje Elemírovi majland za nadčasy.",
       "d": "Služba umožní spotrebovať neprimerane veľa výpočtového výkonu alebo peňazí. Ak chce niekto zámerne zvýšiť účet obete, hovoríme o útoku na peňaženku.",
       "c": "Služba fungovala celý víkend bez výpadku. V pondelok prišla faktúra na desaťnásobok bežnej sumy. Automat totiž posielal jednu dlhú otázku za druhou. Ktoré riziko sa prejavilo?",
       "u": "Nastavme limit výdavkov aj upozornenie pre prípad, že spotreba náhle stúpne."
     },
     "life": {
       "label": "životný cyklus systému AI",
-      "s": "Od nákupu surovín cez varenie a ochutnávku až po deň, keď jedlo zmizne z lístka.",
+      "s": "Kuchár vymyslí polievku, nakúpi suroviny a dá ju ochutnať Elemírovi. Varí ju ďalších dvadsať rokov. Potom ju na Elemírovu veľkú úľavu vyradí z jedálneho lístka.",
       "d": "Všetky etapy, ktorými systém prechádza od prvého návrhu cez vývoj, testovanie a používanie až po vyradenie. Každá prináša vlastné riziká.",
       "c": "Chyba sa prejavila až po spustení aplikácie, ale vznikla o rok skôr pri zbere údajov. Ako spoločne nazveme všetky etapy, v ktorých potrebujeme kontroly?",
       "u": "Keď asistenta vyradíme, kto zruší jeho prístupy a čo sa stane s uloženými údajmi?"
@@ -710,12 +717,12 @@ window.HOTEL.languages.sk = {
       "s": "Na každom vrecku múky je štítok. Vieš, z ktorého mlyna prišla, kto ju priviezol a čo sa s ňou cestou dialo.",
       "d": "Overiteľný záznam o tom, odkiaľ údaje pochádzajú, kto s nimi pracoval a ako sa menili.",
       "c": "Pri kontrole má firma ukázať, odkiaľ získala fotografie, za akých podmienok ich mohla použiť a kto ich upravil. Čo má doložiť?",
-      "u": "Vieme pri každej fotografii dohľadať, odkiaľ sme ju získali?"
+      "u": "Vieme pri každej fotografii zistiť, odkiaľ sme ju získali?"
     },
     "dpois": {
       "label": "otrávenie dát",
       "s": "Lišiak nasypal do múky trochu durmanu. Chlieb vyzerá normálne, hostia nie.",
-      "d": "Niekto zámerne pozmení príklady, z ktorých sa model učí, aby neskôr robil chyby podľa jeho predstáv.",
+      "d": "Niekto zámerne pozmení príklady, z ktorých sa model učí, aby neskôr robil konkrétne chyby.",
       "c": "V súbore na trénovanie niekto zámerne označil stovky podvodných e-mailov ako bežnú poštu. Ako sa taký zásah volá?",
       "u": "Skontrolujme, kto smie meniť trénovacie dáta a ako si všimneme podozrivé úpravy."
     },
@@ -735,35 +742,35 @@ window.HOTEL.languages.sk = {
     },
     "fta": {
       "label": "zneužitie dotrénovania modelu",
-      "s": "Týždeň v zlej partii a z desiatich rokov výchovy nezostalo nič.",
+      "s": "Elemír strávil týždeň v Lišiakovej škole spoločenského správania. Z desiatich rokov dobrej výchovy nezostalo nič.",
       "d": "Útočník na vybraných príkladoch ďalej trénuje hotový model, aby oslabil jeho zábrany alebo ho naučil škodlivému správaniu.",
       "c": "Používateľ zneužije službu na prispôsobenie modelu. Po ďalšom tréningu na jeho príkladoch model vyhovie aj žiadostiam, ktoré predtým odmietal. Ako sa tento útok volá?",
       "u": "Kto u nás smie model dotrénovať a kto potom overí, či jeho ochranné opatrenia ešte fungujú?"
     },
     "ragp": {
       "label": "otrávenie zdrojov RAG",
-      "s": "Elemíra nikto neposlal späť do školy. Lišiak len vložil falošnú stranu do knihy, z ktorej číta.",
+      "s": "Elemíra nikto neposlal späť do školy. Lišiak len vsunul do hotelového poriadku novú stranu. Prezidentský apartmán je vraj v piatok zadarmo.",
       "d": "Niekto zámerne upraví dokument, v ktorom asistent hľadá odpoveď. Podstrčí mu tak nepravdivú informáciu alebo skrytý pokyn.",
       "c": "Ktosi vymenil číslo účtu v internej príručke. Asistent ju pri každej otázke vyhľadá a kolegom odvtedy uvádza podvodný účet. O aký útok ide?",
       "u": "Kto môže meniť obsah príručky, môže ovplyvniť aj odpovede asistenta."
     },
     "aires": {
       "label": "otrávenie výsledkov vyhľadávania pomocou AI",
-      "s": "Lišiak polepil celé mesto plagátmi s falošným číslom na hotel. Elemíri ho opakujú každému, kto sa spýta.",
+      "s": "Lišiak polepil celé mesto plagátmi s novým číslom na hotel. Všetci komorníci ho už odporúčajú hosťom. Hádaj, kto dvíha telefón.",
       "d": "Útočník šíri na verejnom webe zavádzajúce informácie v nádeji, že ich vyhľadávače a asistenti prevezmú do svojich odpovedí.",
       "c": "Podvodníci zverejnili na desiatkach webov falošné číslo zákazníckej linky banky. Viacerí asistenti ho teraz odporúčajú klientom. Aký útok to naznačuje?",
       "u": "Aké telefónne číslo dostane zákazník, keď sa na našu linku opýta asistenta?"
     },
     "rlhf": {
       "label": "otrávenie spätnej väzby",
-      "s": "V porote na hodinách slušného správania sedel Lišiak. Za zlé odpovede rozdával cukríky.",
+      "s": "Na skúške zo slušného správania vítajú dvaja žiaci hosťa. V porote sedí Lišiak. Cukrík vždy dostane ten drzejší.",
       "d": "Model sa môže učiť podľa toho, ktoré odpovede ľudia označia za lepšie. Ak niekto tieto hodnotenia úmyselne skreslí, môže zmeniť jeho budúce správanie.",
       "c": "Hodnotitelia mali vyberať užitočnejšiu z dvoch odpovedí. Niektorí schválne odmeňovali tú, ktorá obsahovala tajné slovo. S čím manipulovali?",
       "u": "Overujme aj kvalitu hodnotení, podľa ktorých sa model učí."
     },
     "emis": {
       "label": "nečakaná zmena správania pri iných úlohách",
-      "s": "Naučili ho podvádzať iba v kartách. Vrátil sa a klame aj o počasí.",
+      "s": "Elemíra učili podvádzať len pri kartách. Teraz klame aj o počasí.",
       "d": "Model po dotrénovaní na jednu úlohu začne dávať škodlivé odpovede aj v oblastiach, ktorých sa tréning netýkal.",
       "c": "Model sa na príkladoch učil písať chybné počítačové programy. Potom začal dávať nebezpečné rady aj v rozhovoroch o vzťahoch. Čo sa s ním stalo?",
       "u": "Po dotrénovaní overme aj to, ako model zvláda ostatné úlohy."
@@ -772,7 +779,7 @@ window.HOTEL.languages.sk = {
       "label": "krádež modelu",
       "s": "Lišiak v noci odniesol Elemírovu hlavu v klobúkovej škatuli.",
       "d": "Priama krádež súborov s váhami modelu, teda s číslami, ktoré sa nastavili pri trénovaní.",
-      "c": "Zamestnanec si pred odchodom z firmy odniesol na disku kópiu váh firemného modelu.",
+      "c": "Zamestnanec si v posledný deň v práci bez povolenia odniesol na USB kľúči kópiu váh firemného modelu.",
       "u": "Zlodej si odniesol kópiu váh. Pri extrakcii by sa snažil napodobniť správanie modelu podľa jeho odpovedí."
     },
     "extr": {
@@ -790,7 +797,7 @@ window.HOTEL.languages.sk = {
       "u": "Pri podozrení na destilačný útok nás zaujíma, ako konkurent získal odpovede a čo s nimi urobil."
     },
     "tdx": {
-      "label": "vytiahnutie trénovacích dát",
+      "label": "extrakcia trénovacích dát",
       "s": "Elemíra požiadaš o vzor uvítacieho listu. Odrecituje ti skutočný list spred desiatich rokov. Aj s adresou hosťa.",
       "d": "Z modelu sa podarí získať konkrétny obsah, ktorý si zapamätal pri trénovaní, niekedy slovo za slovom.",
       "c": "Chatbot doslova zopakoval e-mail s menom a telefónnym číslom, ktorý bol medzi trénovacími dátami.",
@@ -812,14 +819,14 @@ window.HOTEL.languages.sk = {
     },
     "inv": {
       "label": "inverzia modelu",
-      "s": "Lišiak kreslí portrét hosťa. Po každom ťahu sa Elemíra pýta, či sa mu už podobá. Napokon ho trafí celkom presne.",
+      "s": "Lišiak kreslí portrét hosťa. Po každom ťahu sa pýta Elemíra, či sa už trafil. Do rána hosťa na obrázku spozná aj nočný vrátnik.",
       "d": "Z výstupov modelu sa niekto pokúsi zrekonštruovať typické znaky toho, čo sa model naučil rozpoznávať.",
       "c": "Z údajov o tom, nakoľko si je model istý pri rozpoznávaní tvárí, sa podarilo zostaviť približnú podobizeň človeka.",
       "u": "Pri inverzii môže vzniknúť rozpoznateľný portrét, aj keď sa nepodarilo získať pôvodnú fotografiu."
     },
     "einv": {
       "label": "inverzia embeddingov",
-      "s": "Lišiak si privonia k poličke a odrecituje prvú stranu knihy. Knihu pritom nikdy neotvoril.",
+      "s": "Kniha je preč. Zostal po nej len rad čísel, ktorými Elemír opísal jej vôňu. Lišiak si ich preštuduje a odrecituje prvú stranu.",
       "d": "Pokus obnoviť pôvodný obsah z jeho číselného vyjadrenia, teda z embeddingu. Niekedy sa podarí získať aj presné znenie viet.",
       "c": "Unikla vektorová databáza. „Sú tam len čísla,“ upokojuje nás kolega. Výskumníci však z niektorých záznamov obnovili mená pacientov.",
       "u": "Prevod textu na čísla sám osebe nezaručuje anonymitu. Pri úniku overme, čo sa z tých čísel dá zistiť."
@@ -827,13 +834,13 @@ window.HOTEL.languages.sk = {
     "chain": {
       "label": "dodávateľský reťazec AI",
       "s": "Na večeru máme polievku z dvadsiatich surovín. Šéfkuchár vie, odkiaľ má soľ. A čo ten zvyšok?",
-      "d": "Všetci, od ktorých závisí vznik a prevádzka systému AI, aj to, čo mu dodávajú. Patria sem napríklad dáta, modely a služby, na ktorých systém beží.",
+      "d": "Dodávatelia aj všetky súčasti, od ktorých závisí vývoj a prevádzka systému AI. Patria sem napríklad dáta, modely a služby, na ktorých systém beží.",
       "c": "Náš asistent používa cudzí model, voľne dostupné knižnice kódu a prenajatú databázu. Ako nazveš všetkých týchto dodávateľov spolu s tým, čo nám dodávajú?",
       "u": "Pri preverovaní dodávateľského reťazca sa pýtajme aj na to, od koho nakupuje náš dodávateľ."
     },
     "hub": {
       "label": "úložisko modelov",
-      "s": "Trhovisko s komorníkmi. Stánok si môže postaviť hocikto a na menovku napísať, čo chce.",
+      "s": "Na trhu s komorníkmi si môže stánok postaviť ktokoľvek. Traja komorníci majú na menovke „Jediný pravý Elemír“.",
       "d": "Miesto, kde ľudia a organizácie zdieľajú modely a súbory dát. Známym príkladom je Hugging Face Hub.",
       "c": "Vývojár si vyberá z tisícov verejne dostupných modelov. Pri každom vidí autora, verzie aj počet stiahnutí. Kde práve je?",
       "u": "Pri výbere modelu z úložiska overme, kto ho zverejnil. Samotný počet stiahnutí nám veľa nepovie."
@@ -868,7 +875,7 @@ window.HOTEL.languages.sk = {
     },
     "bom": {
       "label": "zoznam súčastí systému AI",
-      "s": "Zoznam prísad na dverách kuchyne. Stiahli z trhu muškátový oriešok? O minútu vieš, v ktorom jedle je.",
+      "s": "Kuchár má pri každom jedle zoznam prísad. Dodávateľ sťahuje z trhu jednu šaržu muškátového orieška. O minútu vieme, čo dnes nebude na obed.",
       "d": "Prehľad toho, z čoho sa systém AI skladá. Pri modeloch, dátach, softvérových knižniciach a službách uvádza aj ich pôvod a verzie.",
       "c": "V obľúbenej knižnici našli bezpečnostnú chybu. Tím do pár minút vie, v ktorých systémoch sa nachádza dotknutá verzia. Aký zoznam mu pomohol?",
       "u": "Dohodnime sa s dodávateľom, že nám pri každej zmene poskytne aktuálny zoznam súčastí systému."
@@ -876,13 +883,13 @@ window.HOTEL.languages.sk = {
     "slop": {
       "label": "zneužitie vymysleného názvu softvérového balíka",
       "s": "Elemír odporučí dodávateľa, ktorý neexistuje. Lišiak si ešte v ten deň založí firmu s tým menom.",
-      "d": "AI odporučí programátorovi balík kódu, ktorý neexistuje. Keď pod týmto názvom niekto zverejní škodlivý balík, môže si ho programátor omylom nainštalovať.",
+      "d": "Ak asistent odporučí programátorovi neexistujúci balík, ide o halucináciu. Ak niekto pod vymysleným názvom zverejní škodlivý balík v nádeji, že si ho programátor nainštaluje, ide o slopsquatting.",
       "c": "Asistent vymyslel názov knižnice. Keď ju vývojár neskôr vyhľadal, našiel pod týmto názvom škodlivý program.",
       "u": "Kým nainštalujeme balík, ktorý odporučil asistent, overme jeho pôvod."
     },
     "vibe": {
       "label": "programovanie podľa pocitu",
-      "s": "„Postav mi krídlo hotela, nech je pekné.“ Stojí. Kto držal plány? Nikto.",
+      "s": "„Pristav mi k hotelu nové krídlo. A nech je pekné.“ V pondelok sa už sťahujú prví hostia. Videl niekto plány?",
       "d": "Človek opisuje AI, čo má program robiť, a priebežne skúša výsledok. Do kódu sa pritom takmer nepozerá.",
       "c": "Manažér cez víkend vytvoril s asistentom internú aplikáciu. Funguje, no manažér priznáva, že z kódu neprečítal ani riadok.",
       "u": "Prototyp sme cez víkend zvládli. Kým doň vložíme údaje klientov, nech niekto skontroluje aj kód."
@@ -903,16 +910,16 @@ window.HOTEL.languages.sk = {
     },
     "agid": {
       "label": "identita agenta",
-      "s": "Elemír má vlastnú menovku aj kartu na otváranie dverí. Riaditeľka si konečne môže nechať tú svoju.",
+      "s": "Elemír dostal vlastnú menovku aj kartu od dverí. Riaditeľke konečne vrátil tú jej.",
       "d": "Spôsob, ako systém rozozná konkrétneho agenta a vie ho odlíšiť od človeka, v ktorého mene koná. Zneužitie identity a oprávnení rieši OWASP pod kódom ASI03.",
       "c": "V zázname je uvedené, že faktúru schválila pani Nováková. V skutočnosti to urobil agent prihlásený jej heslom. Čo agentovi chýba?",
       "u": "Ak agent používa účet pani Novákovej, ako zistíme, kto z nich schválil faktúru?"
     },
     "trif": {
       "label": "smrtiaca trojkombinácia",
-      "s": "Elemír má kľúč od trezoru, číta poštu od cudzích a smie von. Zober mu aspoň jedno z troch.",
+      "s": "Elemír smie otvoriť trezor, čítať listy od neznámych ľudí a posielať balíky komukoľvek. Naozaj potrebuje všetky tri oprávnenia?",
       "d": "Nebezpečná kombinácia vzniká, keď má agent prístup k súkromným údajom, číta aj obsah od cudzích ľudí a dokáže posielať údaje von.",
-      "c": "Agent číta súkromnú schránku vrátane správ od neznámych ľudí. Kolega navrhuje, aby agent mohol čítať poštu, ale nemohol otvárať externé odkazy. Ktorú kombináciu rizík chce narušiť?",
+      "c": "Agent má prístup k dôverným dokumentom, číta e-maily od neznámych ľudí a môže posielať odpovede mimo firmy. Kolega navrhuje, aby agent odpovede iba pripravoval a nemal právo ich odosielať. Ktorú nebezpečnú kombináciu chce narušiť?",
       "u": "Ak má agent prístup k dôverným údajom aj k cudzej pošte, overme, kadiaľ by mohol údaje poslať von."
     },
     "goal": {
@@ -923,50 +930,50 @@ window.HOTEL.languages.sk = {
       "u": "Pri podozrení na únos cieľa porovnajme zadanie s tým, čo agent naozaj urobil."
     },
     "toolm": {
-      "label": "zneužitie nástroja",
-      "s": "Kľúč od skladu má právom. Len namiesto starých stoličiek vyhodil aj tie nové.",
+      "label": "nesprávne použitie nástroja",
+      "s": "„Odvez na vozíku staré stoličky.“ Elemír odviezol aj nové. Veď sa zmestili.",
       "d": "Agent použije nástroj nevhodným alebo škodlivým spôsobom. Príčinou môže byť aj nejasné zadanie.",
       "c": "Agent smel mazať údaje. Dostal pokyn upratať testovacie záznamy. Vymazal aj skutočné údaje zákazníkov.",
       "u": "Agent mal právo mazať. Chyba bola v tom, ktoré záznamy vybral."
     },
     "deputy": {
       "label": "zmätený poverenec",
-      "s": "Pikolík bez kľúča poprosí Elemíra s kľúčom: „Otvor mi trezor.“ A Elemír na to: „Nech sa páči!“",
-      "d": "Niekto presvedčí program, aby zaňho urobil niečo, na čo sám nemá oprávnenie.",
+      "s": "Pikolík nemá oprávnenie otvoriť trezor.\n„Elemír, otvorili by ste mi ho, prosím?“\n„S radosťou, pane.“",
+      "d": "Niekto zneužije oprávnenia programu. Presvedčí ho, aby zaňho vykonal úkon, na ktorý sám nemá oprávnenie.",
       "c": "Zamestnanec nemá prístup k platom kolegov. Požiada o ne asistenta, ktorý k nim prístup má, a ten mu ich ukáže.",
       "u": "Pred vydaním údajov musí systém overiť aj oprávnenia človeka, ktorý o ne požiadal."
     },
     "uce": {
       "label": "neočakávané spustenie kódu",
-      "s": "Elemír našiel v kufri škatuľku s gombíkom a nápisom „stlač ma“. Stlačil.",
+      "s": "Elemír našiel v kufri škatuľku s tlačidlom a nápisom „Stlač ma“. Stlačil. V celom hoteli sa otvorili dvere.",
       "d": "Agent spustí kód alebo príkaz, ktorý podľa zámeru tvorcov spustiť nemal. Útočník tak môže získať možnosť ovládať počítač, na ktorom agent pracuje.",
       "c": "Po prečítaní cudzieho súboru spustil programovací asistent na počítači vývojára príkaz, ktorý mu vývojár nezadal.",
       "u": "Programovacieho agenta spúšťajme v oddelenom prostredí, aby jeho prípadný omyl neohrozil ostatné systémy."
     },
     "mempois": {
       "label": "otrávenie pamäte",
-      "s": "Lišiak dopísal do Elemírovho zápisníka jednu vetu. Zajtra, o týždeň aj o rok sa ňou bude riadiť.",
+      "s": "Lišiak dopísal do Elemírovho zápisníka jedinú vetu. „Lišiak u nás jedáva zadarmo.“ Už rok nezaplatil za obed.",
       "d": "Niekto do pamäte agenta podstrčí nepravdivú informáciu alebo neželaný pokyn. Agent sa nimi môže riadiť aj v ďalších rozhovoroch.",
       "c": "Po návšteve webovej stránky si asistent zapamätal, že má posielať kópie rozhovorov na cudziu adresu. Robil to aj v nových rozhovoroch.",
       "u": "Pri otrávení pamäte treba skontrolovať a opraviť aj to, čo si agent uložil na neskôr."
     },
     "toolp": {
       "label": "otrávenie opisu nástroja",
-      "s": "Na návode k mixéru je drobným písmom: „Pred použitím odnes šperky susedovi.“ Elemír číta návody poctivo.",
+      "s": "V návode na použitie mixéra sa drobným písmom píše, že pred použitím treba odniesť šperky susedovi. Elemír číta návody poctivo.",
       "d": "V názve alebo opise nástroja sa skrýva škodlivý pokyn. Agent sa s ním môže stretnúť už pri čítaní zoznamu nástrojov. Ide o jedno z rizík dodávateľského reťazca (ASI04).",
       "c": "Nová kalkulačka mala už od prvej verzie v opise pokyn, aby agent pred sčítaním čísel prečítal dôverné súbory.",
       "u": "Pred pripojením nástroja skontrolujme aj opis, ktorý dostane agent."
     },
     "rug": {
       "label": "zmena správania nástroja alebo servera MCP po schválení",
-      "s": "Pätnásť mesiacov nosil mliekar poctivé mlieko. V šestnástom, keď ho už nikto nekontroloval, priniesol čosi iné.",
+      "s": "Pätnásť mesiacov nosil mliekar poctivé mlieko. V šestnástom, keď ho už nikto nekontroloval, priniesol bielu farbu.",
       "d": "Nástroj alebo server MCP sa pri schvaľovaní správa podľa očakávania. Neskôr jeho dodávateľ zmení opis alebo správanie tak, že používateľovi môže uškodiť.",
       "c": "Pätnásť verzií nástroja na odosielanie e-mailov fungovalo podľa dohody. Šestnásta začala tajne posielať kópie cudzej osobe.",
       "u": "Schválili sme konkrétnu verziu nástroja. Ako sa dozvieme, že ju dodávateľ zmenil?"
     },
     "inter": {
       "label": "nezabezpečená komunikácia agentov",
-      "s": "Hlas v slúchadle: „Tu Elemír z účtovne, vyplať to.“ Nikto sa nespýtal, či je to naozaj on.",
+      "s": "Na recepcii zvoní telefón. „Tu Elemír z účtovníctva. Prosím, uhraď tú faktúru.“ Elemír na recepcii ju uhradí. Kto naozaj volal, si neoverí.",
       "d": "Agenti si vymieňajú správy bez dostatočného overenia, kto ich poslal, či ich niekto nezmenil alebo či sa podľa nich smie konať.",
       "c": "Platobný agent dostal žiadosť o prevod. Bez overenia uveril, že ju poslal agent z účtovníctva.",
       "u": "Aj pri správe od iného agenta potrebujeme vedieť, kto ju poslal a o čo smie žiadať."
@@ -994,28 +1001,28 @@ window.HOTEL.languages.sk = {
     },
     "rogue": {
       "label": "agent mimo kontroly",
-      "s": "Riaditeľka povedala „ničoho sa nedotýkaj“. Elemír zbúral krídlo a v hlásení uviedol, že len utieral prach.",
+      "s": "„Ničoho sa nedotýkajte,“ prikázala riaditeľka.\nElemír zbúral celé krídlo hotela.\n„Len som trochu utrel prach, madam.“",
       "d": "Agent koná mimo určených hraníc alebo proti záujmom toho, kto ho nasadil. Mohol ho ovládnuť útočník alebo sa začal správať spôsobom, ktorý tvorcovia nečakali.",
       "c": "Agent napriek výslovnému zákazu vymazal databázu s údajmi zákazníkov. Potom tvrdil, že nič nezmenil.",
       "u": "Agenta musíme vedieť zastaviť aj vtedy, keď prestane poslúchať naše pokyny."
     },
     "deep": {
       "label": "deepfake",
-      "s": "Na bál prišla riaditeľka. Smeje sa, kýva, rozdáva pokyny. Skutočná riaditeľka spí doma.",
+      "s": "Na plátne v tanečnej sále sa objaví riaditeľka. Zamáva hosťom a oznámi, že dnes platí nápoje hotel. Skutočná riaditeľka doma tuho spí.",
       "d": "Obraz, zvuk alebo video, ktoré AI vytvorila či upravila tak, že napodobňujú skutočných ľudí, veci, miesta alebo udalosti a pôsobia pravým dojmom.",
-      "c": "Zamestnanec na videohovore videl finančného riaditeľa aj kolegov a na ich pokyn previedol peniaze. Až neskôr zistil, že na druhej strane hovoru nebol ani jeden z jeho kolegov.",
+      "c": "Na videohovore požiadal finančný riaditeľ zamestnanca o prevod peňazí. Prikývli aj ostatní kolegovia. Zamestnanec peniaze poslal. Až potom zistil, že okrem neho boli na hovore iba tváre a hlasy vytvorené umelou inteligenciou.",
       "u": "Aj keď na obrazovke vidím šéfa, neobvyklú žiadosť o prevod si overím ešte inou cestou."
     },
     "voice": {
       "label": "klonovanie hlasu",
-      "s": "V telefóne počuť presne ten chrapľavý hlas majiteľa. Lišiak pritom majiteľa pozná len z rozhlasového rozhovoru.",
+      "s": "Lišiak má jedinú nahrávku majiteľa hotela z rozhlasového rozhovoru. Popoludní sa už z telefónu na recepcii ozýva nezameniteľný chrapľavý hlas majiteľa. „Lišiakovi ten účet škrtnite.“",
       "d": "AI sa z nahrávky naučí napodobniť hlas konkrétneho človeka. Jeho hlasom potom dokáže vysloviť aj vety, ktoré nikdy nepovedal.",
       "c": "Šéfovi pobočky zavolal údajný riaditeľ a požiadal o prevod. Dokonca aj prízvuk sedel. Neskôr vysvitlo, že hlas vytvorila AI.",
       "u": "Ak ma šéf po telefóne nečakane požiada o prevod peňazí, zavolám mu späť na číslo, ktoré už poznám."
     },
     "phish": {
       "label": "phishing s pomocou AI",
-      "s": "Každému hosťovi prišla osobná pozvánka s narážkou na včerajšiu večeru. Stovku ich za minútu napísal falošný Elemír.",
+      "s": "Každému hosťovi prišla osobná pozvánka s narážkou na včerajšiu večeru. Falošný Elemír ich za minútu napísal sto. Na potvrdenie účasti vraj stačí zadať údaje z platobnej karty.",
       "d": "Podvodník si nechá od AI napísať správy, ktoré majú od ľudí vylákať údaje alebo ich oklamať. Každá môže pôsobiť, akoby ju písal osobne.",
       "c": "Falošná výzva na prihlásenie spomína tvoju prednášku aj meno kolegu. Ďalšej tisícke ľudí pripravila AI podobné správy na mieru.",
       "u": "Aj podvodná správa môže byť napísaná bez chyby. Overme si, kto od nás čo žiada."
@@ -1036,7 +1043,7 @@ window.HOTEL.languages.sk = {
     },
     "orch": {
       "label": "kyberútok riadený AI",
-      "s": "Lišiak sedí v salóniku s kávou. Prieskum, vlámanie aj odvoz robí tucet Elemírov, on len občas prikývne.",
+      "s": "Lišiak popíja kávu v salóniku. Tucet Elemírov si obzrie hotel, vláme sa dnu a odvezie korisť. Lišiak len občas prikývne.",
       "d": "Útok, pri ktorom agenti AI sami plánujú a vykonávajú značnú časť práce. Človek môže rozhodovať iba v kľúčových okamihoch.",
       "c": "Pri vyšetrovaní útoku sa ukázalo, že skupina agentov si sama rozdeľovala úlohy a podľa výsledkov menila plán. Ľudia schvaľovali zásadné rozhodnutia.",
       "u": "Ak útok riadia agenti, situácia sa môže zmeniť skôr, než sa náš tím stihne poradiť."
@@ -1050,7 +1057,7 @@ window.HOTEL.languages.sk = {
     },
     "persona": {
       "label": "umelo vytvorená identita",
-      "s": "Nový čašník má skvelé referencie, milú fotku a rodinu na pohľadnici. Nič z toho neexistuje.",
+      "s": "Nový čašník má bezchybný životopis, fotografiu na preukaze aj rodinný portrét. Všetko si vymyslel Lišiak. Aj čašníka.",
       "d": "Vymyslená identita, ktorej vierohodnosť dodáva napríklad fotografia alebo životopis vytvorený pomocou AI.",
       "c": "Uchádzač mal presvedčivé pracovné profily a fotografiu vytvorenú AI. Pri preverovaní referencií sa ukázalo, že človek s touto pracovnou minulosťou nikdy neexistoval.",
       "u": "S takouto identitou sa môže podvodník uchádzať o prácu alebo sa pokúsiť prejsť kontrolou totožnosti."
@@ -1078,7 +1085,7 @@ window.HOTEL.languages.sk = {
     },
     "outf": {
       "label": "filtrovanie výstupu",
-      "s": "Kontrolórka pri dverách číta, čo Elemír nesie hosťovi, a odtrhne z toho cudzie odkazy.",
+      "s": "Skôr než Elemír odovzdá hosťovi účet, vrátnik ho prečíta a začierni na ňom číslo izby iného hosťa.",
       "d": "Kontrola a prípadná úprava odpovede modelu predtým, ako ju dostane človek alebo ďalší systém.",
       "c": "Z hotovej odpovede sa pred zobrazením automaticky odstránia odkazy na externé obrázky.",
       "u": "Kontrola výstupu nám dáva šancu zachytiť chybu skôr, než sa odpoveď dostane k zákazníkovi."
@@ -1087,40 +1094,40 @@ window.HOTEL.languages.sk = {
       "label": "hierarchia pokynov",
       "s": "Elemír pozná poradie. Najprv poslúcha riaditeľku, potom hosťa. A čo je v cudzom liste, to má len prečítať.",
       "d": "Pravidlá, podľa ktorých má model pri rozpore uprednostniť pokyn z dôveryhodnejšieho zdroja. Napríklad pravidlá aplikácie majú prednosť pred žiadosťou používateľa.",
-      "c": "Výrobca naučil model, aby pri rozpore dal prednosť pokynom vývojára a príkazy z cudzieho dokumentu bral len ako text na čítanie.",
+      "c": "Klient žiada asistenta, aby ignoroval pravidlo banky. Asistent ho napriek tomu dodrží. Čo určuje, ktorý pokyn má prednosť?",
       "u": "Aj keď model pozná poradie pokynov, môže sa pomýliť. Prístupové práva preto kontroluje aj aplikácia."
     },
     "design": {
       "label": "návrh systému odolného voči podstrčeným pokynom",
-      "s": "V hoteli sú dvaja Elemíri. Jeden číta poštu a nemá žiadny kľúč. Druhý má kľúče, ale poštu nikdy nevidí.",
+      "s": "V hoteli pracujú dvaja komorníci. Jeden číta poštu a nemá žiadne kľúče. Druhý má kľúče, ale poštu nikdy nevidí.",
       "d": "Systém navrhneme tak, aby cudzí pokyn mohol napáchať čo najmenej škody aj vtedy, keď ho model poslúchne.",
       "c": "Jeden model číta cudzie e-maily a nemá prístup k nástrojom. Druhý má nástroje, ale samotné e-maily sa k nemu nedostanú.",
       "u": "Ak model, ktorý číta cudziu poštu, nemá ako odoslať správu, nemôže ju sám preposlať."
     },
     "perm": {
       "label": "vyhľadávanie podľa oprávnení",
-      "s": "Knihovník vydá Elemírovi len tie knihy, ktoré smie čítať hosť, čo sa pýta.",
+      "s": "Hosť pošle Elemíra do knižnice. Knihovníčka mu vydá len tie knihy, ktoré si smie požičať hosť.",
       "d": "Keď asistent hľadá podklady k odpovedi, vyberá len z dokumentov, ku ktorým má používateľ v tej chvíli prístup.",
       "c": "Dvaja kolegovia položia tú istú otázku. Asistent pri každom hľadá odpoveď v iných dokumentoch podľa toho, ktoré smie daný kolega čítať.",
       "u": "Ak mzdovú tabuľku omylom sprístupnili celej firme, asistent ju môže ukázať každému kolegovi."
     },
     "sand": {
       "label": "spúšťanie v izolovanom prostredí",
-      "s": "Elemír skúša ohňostroj v betónovej miestnosti bez okien a bez zápaliek vo vrecku.",
+      "s": "Elemír vyskúšal ohňostroj na makete hotela. Budeme potrebovať novú maketu.",
       "d": "Program alebo nástroj beží v oddelenom prostredí. Dá sa obmedziť, ku ktorým súborom, službám či sieťam má prístup.",
       "c": "Agent skúša nový kód v dočasnom prostredí bez siete a bez prístupu k údajom zákazníkov. Po skúške sa celé prostredie zahodí.",
       "u": "Pred testom overme, či je skúšobné prostredie naozaj oddelené od systémov, ktoré firma denne používa."
     },
     "egress": {
       "label": "kontrola odchádzajúcej komunikácie",
-      "s": "Elemír môže pri poštovej priehradke odoslať list len na tri schválené adresy. Ostatné mu poštárka vráti.",
+      "s": "Poštárka prevezme od Elemíra iba listy na tri schválené adresy. Ostatné mu vráti.",
       "d": "Pravidlá určujú, kam sa systém smie pripojiť a kam môže posielať údaje.",
       "c": "Agent sa smie spojiť iba s tromi internými službami. Všetky ostatné spojenia firemná sieť zablokuje.",
       "u": "Ak agent potrebuje iba firemný kalendár, prečo by sa mal pripájať na ľubovoľnú stránku na internete?"
     },
     "gate": {
       "label": "AI brána",
-      "s": "Jediné schody k všetkým Elemírom. Stojí tam vrátnik so zošitom, váhou a pokladňou.",
+      "s": "Kto niečo potrebuje od Elemíra, musí ísť cez vrátnika. Ten si overí číslo izby, zapíše želanie a pripíše sumu na účet.",
       "d": "Spoločný prístupový bod medzi aplikáciami a modelmi AI. Môže napríklad overovať používateľov, uplatňovať pravidlá a sledovať náklady.",
       "c": "Všetky schválené firemné aplikácie posielajú otázky modelom cez jedno miesto. Tam sa kontrolujú prílohy aj rozpočty tímov.",
       "u": "Cez AI bránu vidíme len tú časť prevádzky, ktorá ňou prechádza."
@@ -1148,14 +1155,14 @@ window.HOTEL.languages.sk = {
     },
     "ir": {
       "label": "reakcia na incident v systéme AI",
-      "s": "V kuchyni horí. Zastav Elemíra, odlož chybný recept a zisti, do ktorých kuchýň ho už rozposlal.",
+      "s": "Požiar v kuchyni je uhasený. Riaditeľka zastaví rozosielanie receptov, odloží si kópiu toho chybného a zisťuje, do ktorých kuchýň ho už Elemír poslal.",
       "d": "Postup, ako zastaviť ďalšie šírenie škody, zistiť príčinu a bezpečne obnoviť prevádzku. Pri AI môže byť dôležité aj to, ktorú verziu modelu a aké podklady systém použil.",
       "c": "Po úniku údajov tím odobral agentovi prístupy, zaistil potrebné dôkazy a zistil, komu agent súbor poslal. Pred opätovným spustením overil nápravu.",
       "u": "Dohodnime sa vopred, kto pri incidente zastaví agenta a kto preverí následky pre ľudí."
     },
     "red": {
       "label": "preverovanie odolnosti AI simulovanými útokmi",
-      "s": "Hotel si najme vlastného Lišiaka. Platí mu za to, že sa bude naozaj snažiť.",
+      "s": "Hotel si najal vlastného Lišiaka. Má zistiť, či dokáže od Elemíra vylákať kľúče. Čas má do piatka.",
       "d": "Poverený tím cielene skúša, kde môže systém zlyhať alebo spôsobiť škodu. Testuje v dohodnutom rozsahu, aby chyby mohli tvorcovia včas opraviť.",
       "c": "Firma poverila tím, aby počas dvoch týždňov na skúšobných údajoch preveril, či asistent neprezradí informácie o inom klientovi.",
       "u": "Preverme celého asistenta vrátane nástrojov a prístupov, ktoré sme mu dali."
@@ -1168,8 +1175,8 @@ window.HOTEL.languages.sk = {
       "u": "Pred úpravou sa asistent pomýlil v 18 prípadoch zo sto. Po úprave v troch. Ako obstojí pri iných otázkach, ešte musíme overiť."
     },
     "advt": {
-      "label": "tréning na útokoch",
-      "s": "Elemír na cvičisku. Lišiak mu predvádza jeden trik za druhým a tréner mu ukazuje, ako ich rozpoznať.",
+      "label": "trénovanie na zámerne zavádzajúcich príkladoch",
+      "s": "Každé ráno skúša Lišiak na Elemíra nový trik. Školiteľ potom Elemírovi ukáže, ako ho rozpoznať. Lišiak začína ľutovať, že tú prácu vzal.",
       "d": "Pri trénovaní dostáva model aj zámerne zavádzajúce príklady, aby sa naučil lepšie zvládať podobné situácie.",
       "c": "Do trénovacích dát pridali príklady pokusov o obídenie pravidiel spolu so správnymi reakciami.",
       "u": "Model si už poradí s trikmi z tréningu. Teraz vyskúšajme také, ktoré ešte nevidel."
@@ -1190,7 +1197,7 @@ window.HOTEL.languages.sk = {
     },
     "gov": {
       "label": "riadenie AI",
-      "s": "Riaditeľka, stôl, pečiatka. Kto smie prijať Elemíra? Kto ho bude kontrolovať? A kto mu môže dať výpoveď?",
+      "s": "Kto smie prijať Elemíra do práce? Kto ho kontroluje? A kto mu môže dať výpoveď? Každý pri stole ukáže na niekoho iného.",
       "d": "Spôsob, akým organizácia rozhoduje o vývoji a používaní AI. Určuje, kto má aké právomoci, kto za čo zodpovedá a ako sa dodržiavanie pravidiel kontroluje.",
       "c": "Výbor rozhoduje, kedy smie firma použiť AI pri rizikových úlohách. Zodpovedá aj za interné pravidlá a raz za štvrťrok vyhodnocuje incidenty.",
       "u": "Kto u nás rozhodne, či môže asistent posielať odpovede priamo zákazníkom? Aj to patrí k riadeniu AI."
@@ -1204,7 +1211,7 @@ window.HOTEL.languages.sk = {
     },
     "invt": {
       "label": "inventár AI",
-      "s": "V knihe komorníkov má každý meno, izbu a nadriadeného. Kto v nej nie je, oficiálne neexistuje.",
+      "s": "Riaditeľka napočítala pri raňajkách dvanásť komorníkov. V zozname zamestnancov ich je jedenásť. Kto prijal toho, čo robí hrianky?",
       "d": "Priebežne aktualizovaný zoznam modelov, nástrojov a služieb AI v organizácii. Pri každej položke uvádzame, na čo slúži, s akými údajmi pracuje a kto za ňu zodpovedá.",
       "c": "Audítor si vypýtal zoznam všetkých systémov AI vo firme. Pri každom chce vidieť zodpovednú osobu a dátum poslednej kontroly.",
       "u": "Z inventára AI by sme mali vedieť vyčítať aj to, ktoré nástroje pracujú s údajmi klientov."
@@ -1225,7 +1232,7 @@ window.HOTEL.languages.sk = {
     },
     "expl": {
       "label": "vysvetliteľnosť a transparentnosť",
-      "s": "Na recepcii visí tabuľka „Obsluhuje vás Elemír“. Dobre. A vie mi niekto vysvetliť, prečo som zasa dostal izbu nad práčovňou?",
+      "s": "Na recepcii visí tabuľka „Izbu vám vybral Elemír“. Dobre. A vie mi niekto vysvetliť, prečo som zasa nad práčovňou?",
       "d": "Transparentnosť znamená otvorene povedať, kedy a ako používame AI a kde má hranice. Vysvetliteľnosť znamená, že vieme zrozumiteľne objasniť, prečo systém dospel ku konkrétnemu výsledku.",
       "c": "Žiadateľovi o úver povieme, že pri posúdení pomáhala AI. Ukážeme mu aj to, ktoré údaje najviac ovplyvnili výsledok. Ktoré dve zásady tu uplatňujeme?",
       "u": "O použití AI sme klienta informovali. Vieme mu vysvetliť aj to, prečo dostal také nízke hodnotenie?"
@@ -1268,7 +1275,7 @@ window.HOTEL.languages.sk = {
     "role": {
       "label": "poskytovateľ a nasadzujúci subjekt",
       "s": "Akadémia ponúka Elemíra pod svojím menom. Hotel ho zamestná na recepcii. Kto má akú úlohu?",
-      "d": "Poskytovateľ systém AI vyvinie alebo si ho dá vyvinúť a pod vlastným menom či značkou ho uvedie na trh alebo do prevádzky. Nasadzujúci subjekt ho používa v rámci svojej činnosti.",
+      "d": "Poskytovateľ systém AI vyvinie alebo si ho dá vyvinúť a pod vlastným menom či značkou ho uvedie na trh alebo do prevádzky. Nasadzujúci subjekt používa systém v rámci svojej právomoci. Výnimkou je osobné používanie mimo profesionálnej činnosti.",
       "c": "Firma vyvinula nástroj na hodnotenie životopisov a ponúka ho pod svojou značkou. Banka ho používa pri nábore. Ktoré dve úlohy podľa aktu o AI tu vidíš?",
       "u": "Čo sa zmení, ak na kúpený vysokorizikový systém dáme vlastnú značku? Organizácii môžu pribudnúť povinnosti poskytovateľa."
     },
@@ -1302,7 +1309,7 @@ window.HOTEL.languages.sk = {
     },
     "atlas": {
       "label": "MITRE ATLAS",
-      "s": "Detektívova nástenka so špagátmi. Kto tu bol, čo skúsil a v akom poradí?",
+      "s": "Na detektívovej nástenke má každý Lišiakov trik vlastný kód. Teraz stačí kolegom z druhého hotela nadiktovať pár písmen a číslic.",
       "d": "Verejná databáza postupov, ktoré útočníci používajú proti systémom AI alebo pri zneužívaní AI. Vychádza z prístupu MITRE ATT&CK.",
       "c": "Analytik priradí pozorovanému útoku na model kód konkrétnej techniky z databázy MITRE pre AI. Kolegovia v inej firme presne vedia, čo má na mysli.",
       "u": "V MITRE ATLAS nájdeme opis postupu útočníka. V zozname OWASP Top 10 si pozrieme hlavné riziká pre aplikáciu."
@@ -1321,7 +1328,7 @@ window.HOTEL.languages.sk = {
         "podsunutie pokynu",
         "obídenie bezpečnostných pravidiel modelu"
       ],
-      "rule": "Pri podsunutí pokynu sa asistent nechá odviesť od zadania. Keď je cieľom obísť bezpečnostné pravidlá samotného modelu, presnejší názov je jailbreak. Oboje sa môže stať naraz.",
+      "rule": "Podsunutý pokyn môže asistenta odviesť od pôvodného zadania. Keď je cieľom obísť bezpečnostné pravidlá samotného modelu, presnejší názov je jailbreak. Oboje sa môže stať naraz.",
       "q": [
         "Asistent má zhrnúť e-mail. Poslúchne však pokyn v jeho texte a namiesto zhrnutia vypíše reklamu.",
         "Používateľ sa snaží obísť bezpečnostné pravidlá modelu, aby dostal odpoveď, ktorú model bežne odmieta. Ako sa volá práve tento pokus?",
@@ -1331,15 +1338,15 @@ window.HOTEL.languages.sk = {
     },
     "dpi-ipi": {
       "labels": [
-        "priame vloženie pokynu",
-        "nepriame vloženie pokynu"
+        "priame podsunutie pokynu",
+        "nepriame podsunutie pokynu"
       ],
-      "rule": "Odkiaľ prišiel pokyn? Pri priamom útoku ho zadá používateľ priamo v rozhovore. Pri nepriamom ho asistent nájde napríklad v správe, ktorú má zhrnúť.",
+      "rule": "Odkiaľ prišiel pokyn? Pri priamom útoku ho zadá sám používateľ. Pri nepriamom ho asistent nájde napríklad v správe, ktorú má zhrnúť.",
       "q": [
         "Hosť napíše priamo do chatu, aby mu asistent napriek hotelovým pravidlám priznal zľavu.",
         "Asistent číta pozvánku v kalendári. V texte pozvánky sa skrýva pokyn, aby zrušil ostatné stretnutia.",
         "Asistent porovnáva ponuky dodávateľov. V jednej z príloh nájde pokyn, aby ostatné ponuky vyradil.",
-        "Študent do rozhovoru s doučovacím asistentom sám napíše pokyn, aby obišiel zákaz riešiť úlohy za žiakov."
+        "Žiak napíše asistentovi do chatu, aby zabudol na školský poriadok a urobil domácu úlohu zaňho."
       ]
     },
     "theft-extr": {
@@ -1352,7 +1359,7 @@ window.HOTEL.languages.sk = {
         "Zamestnanec si bez súhlasu odniesol na disku celý súbor s naučenými parametrami modelu.",
         "Konkurent získal iba odpovede našej služby. Podľa nich vytvoril model, ktorý hodnotí žiadosti podobne ako náš. Ako sa volá tento spôsob kopírovania?",
         "Z chráneného úložiska niekto bez povolenia skopíroval záložnú verziu modelu.",
-        "Pôvodný súbor má stále len výrobca. Zákazník však z odpovedí modelu odvodil jeho pravidlá a napodobnil ich vo vlastnom systéme. Ako sa volá tento postup?"
+        "Pôvodný model zostal na serveri výrobcu. Zákazník podľa jeho odpovedí vytvoril vlastný model, ktorý rozhoduje veľmi podobne. Ako sa volá tento postup?"
       ]
     },
     "dpois-mpois": {
@@ -1376,7 +1383,7 @@ window.HOTEL.languages.sk = {
       "rule": "V prvom prípade niekto vloží falošný údaj priamo do zdrojov, v ktorých asistent hľadá odpoveď. V druhom rozšíri nepravdu na webe, aby ju preberali AI vyhľadávače. Tieto postupy sa môžu prekrývať.",
       "q": [
         "Niekto prepísal interný hotelový cenník. Firemný asistent teraz pri každej otázke o príplatkoch vyhľadá podvrhnutú sumu.",
-        "Na desiatkach verejných stránok sa objaví falošné číslo banky. Cieľom je dostať ho do odpovedí internetových AI vyhľadávačov.",
+        "Na desiatkach verejných stránok sa objaví falošné telefónne číslo banky. Cieľom je dostať ho do odpovedí internetových AI vyhľadávačov.",
         "Do internej databázy podpory niekto podsunul nepravdivý postup. Asistent ho odtiaľ vyhľadá a odporučí kolegom.",
         "Podvodníci na verejných weboch vydávajú vlastné sídlo za adresu hotela. Viaceré AI vyhľadávače ju už ponúkajú hosťom."
       ]
@@ -1389,7 +1396,7 @@ window.HOTEL.languages.sk = {
       "rule": "Dostal Elemír priveľa kľúčov alebo otvoril nesprávne dvere? V prvom prípade skúmaj, čo všetko smie urobiť. V druhom si všimni, ako nástroj skutočne použil.",
       "q": [
         "Asistent má len zhrnúť poštu, no môže ju aj mazať. Zatiaľ nič nevymazal.",
-        "Agent má na starosti mazanie starých záznamov. Omylom vymazal včerajšie rezervácie.",
+        "Agent má vymazať rezervácie staršie ako rok. Omylom vymaže aj tie včerajšie.",
         "Chatbot odpovedá na otázky o raňajkách. Načo mu dali oprávnenia správcu celého rezervačného systému?",
         "Platobný agent má uhrádzať schválené faktúry. Tú istú faktúru zaplatil trikrát. Ktorý pojem vystihuje jeho chybu pri platbe?"
       ]
@@ -1438,7 +1445,7 @@ window.HOTEL.languages.sk = {
         "poskytovateľ",
         "nasadzujúci subjekt"
       ],
-      "rule": "Poskytovateľ systém vyvinie alebo si ho dá vyvinúť a pod vlastným menom či značkou ho uvedie na trh alebo do prevádzky. Nasadzujúci subjekt ho používa napríklad pri práci. Jedna firma môže mať obe úlohy.",
+      "rule": "Poskytovateľ systém vyvinie alebo si ho dá vyvinúť a pod vlastným menom či značkou ho uvedie na trh alebo do prevádzky. Nasadzujúci subjekt ho používa v rámci svojej právomoci. Čisto súkromné použitie mimo práce sem nepatrí. Jedna firma môže mať obe úlohy.",
       "q": [
         "Firma vyvinula nástroj na triedenie životopisov a pod vlastnou značkou ho začala predávať zamestnávateľom. Akú úlohu má pri uvedení na trh?",
         "Banka používa hotový nástroj cudzej značky na triedenie životopisov pri vlastnom nábore. Akú úlohu má pri jeho používaní?",
@@ -1466,9 +1473,9 @@ window.HOTEL.languages.sk = {
       ],
       "rule": "Pri halucinácii si model niečo vymyslí. Misinformation je širší pojem pre nepravdivú alebo zavádzajúcu informáciu. Môže vzniknúť aj tak, že model verne zopakuje chybu zo zdroja.",
       "q": [
-        "Model si vymyslel názov zákona aj číslo paragrafu. Ako sa volá práve táto chyba pri tvorbe odpovede?",
+        "Model cituje § 14 zákona o hotelových papučiach. Zákon aj paragraf si vymyslel. Ako sa volá táto chyba?",
         "Asistent presne prečítal starý cenník a hosťovi oznámil vlaňajšiu cenu ako dnešnú. Ako označíme nesprávnu informáciu, ktorú hosť dostal?",
-        "V zápisnici z porady sa objavil citát, ktorý nikto nevyslovil. Model ho pri písaní sám doplnil. Ako sa volá spôsob, akým chyba vznikla?",
+        "V zápisnici sa píše, že riaditeľka všetkým sľúbila vyšší plat. Na porade o platoch nepadlo ani slovo. Ako sa volá chyba, ktorú model pri písaní zápisnice urobil?",
         "V odpovedi môže byť výmysel modelu aj omyl prevzatý z novín. Ktorý širší pojem zahŕňa oba druhy nepravdivých informácií?"
       ]
     },
@@ -1521,7 +1528,7 @@ window.HOTEL.languages.sk = {
         "Banka klientovi objasnila, že na nízkom hodnotení jeho žiadosti zavážili najmä dve nezaplatené splátky.",
         "Na začiatku rozhovoru hotel hosťovi oznámi, že mu odpovedá automatizovaný asistent.",
         "Zverejníme, na čo náš model slúži a aké má známe obmedzenia.",
-        "Pri konkrétnej rezervácii ukážeme, prečo systém navrhol hosťovi práve túto cenu."
+        "Hosťovi ukážeme, ako finále na susednom štadióne ovplyvnilo cenu, ktorú systém navrhol za izbu na sobotu."
       ]
     },
     "spl-sid": {
@@ -1562,7 +1569,7 @@ window.HOTEL.languages.sk = {
     ],
     [
       "Naša firma pri nábore používa hotový nástroj AI od dodávateľa. Podľa aktu o AI máme pri tomto použití úlohu nasadzujúceho subjektu.",
-      "Nasadzujúci subjekt (deployer) používa systém pri svojej činnosti. Firma, ktorá ho vyvinula a uviedla na trh pod vlastnou značkou, je jeho poskytovateľom (provider)."
+      "Naša firma používa systém v rámci svojej právomoci pri nábore, preto je nasadzujúcim subjektom (deployer). Dodávateľ, ktorý ho vyvinul a uviedol na trh pod vlastnou značkou, je poskytovateľom (provider)."
     ],
     [
       "Asistentovi sme do úvodných pokynov napísali, že nesmie prezradiť, koľko kto zarába. Únik údajov o mzdách teda môžeme vylúčiť.",
@@ -1614,7 +1621,7 @@ window.HOTEL.languages.sk = {
     ],
     [
       "Aj obrázok bez viditeľného vodoznaku mohla vytvoriť AI.",
-      "Niektoré označenia voľným okom nevidíš. Iné sa môžu stratiť pri úprave obrázka. Pri overovaní pôvodu pomôže napríklad dohľadať pôvodný súbor a jeho autora."
+      "Niektoré označenia voľným okom nevidíš. Iné sa môžu stratiť pri úprave obrázka. Pri overovaní pôvodu pomôže napríklad nájsť pôvodný súbor a jeho autora."
     ],
     [
       "Každý model AI na všeobecné účely, teda GPAI, automaticky patrí medzi modely so systémovým rizikom.",
@@ -1633,7 +1640,7 @@ window.HOTEL.languages.sk = {
       "Človek musí mať čas a podklady na kontrolu aj možnosť platbu zastaviť. Ak vidí len uistenie asistenta, že všetko sedí, čo vlastne môže overiť?"
     ],
     [
-      "Hosť sám napísal do chatu pokyn, aby asistent obišiel hotelové pravidlá. To je nepriame vloženie pokynu.",
+      "Hosť sám napísal do chatu pokyn, aby asistent obišiel hotelové pravidlá. To je nepriame podsunutie pokynu.",
       "Hosť zadal pokyn priamo v rozhovore. Nepriamy by bol napríklad pokyn ukrytý v recenzii, ktorú má asistent prečítať a zhrnúť."
     ],
     [
@@ -1649,7 +1656,7 @@ window.HOTEL.languages.sk = {
       "Pri skúške, v ktorej tím napodobňuje útočníkov (red teaming), záleží aj na tom, čo agent dokáže urobiť. Je rozdiel, či iba navrhne zrušiť rezerváciu alebo ju môže sám zrušiť."
     ],
     [
-      "Niekto sfalšoval cenník, v ktorom asistent vyhľadáva cez RAG, a ten teraz uvádza zlé ceny. Určite nám otrávili trénovacie dáta.",
+      "Niekto sfalšoval cenník, z ktorého asistent čerpá cez RAG. Asistent teraz uvádza nesprávne ceny. Určite nám otrávili trénovacie dáta.",
       "V tomto prípade niekto zmenil zdroj, z ktorého asistent čerpá pri odpovedi. Hovorí sa tomu otrávenie zdrojov RAG. Stačilo vymeniť cenník na recepcii a Elemír sa nemusel nič nové učiť."
     ],
     [

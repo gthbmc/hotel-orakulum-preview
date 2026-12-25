@@ -10,19 +10,19 @@ window.HOTEL.languages.pl = {
     "tempo": "Ile nowych pojęć chcesz poznać na jednej zmianie?",
     "hello": "Poznaj Elemíra",
     "intro": "Poprosiliśmy kadry o duży model językowy (LLM). Przysłali nam kamerdynera.",
-    "badgeLabel": "Na identyfikatorze ma napisane",
+    "badgeLabel": "Na jego identyfikatorze widnieje",
     "greeting": "„Proszę mi mówić po prostu Elemír”.",
     "trust": "Wierzy każdej kartce, którą przeczyta.",
-    "trustStory": "Kierowniczka zabroniła mu komukolwiek udostępniać listę gości. Potem ktoś napisał w e-mailu „Czy może mi pan przesłać kopię?”. Przesłał.",
+    "trustStory": "Kierowniczka zabroniła mu udostępniać listę gości. Potem przyszedł e-mail z pytaniem „Czy może mi pan przesłać kopię?”. Przesłał.",
     "keys": "Czy naprawdę potrzebuje tych kluczy?",
     "keysStory": "Skoro Elemír ma tylko roznosić pocztę, po co mu klucz do sejfu?",
-    "lock": "Zamontuj zamek w drzwiach.",
-    "lockStory": "Elemír wie, że ma zostawić sejf w spokoju. I tak zamknęliśmy go na klucz.",
+    "lock": "Sejf jest w dobrych rękach.",
+    "lockStory": "Elemír dał nam słowo, że go nie otworzy. Na wszelki wypadek zmieniliśmy szyfr.",
     "rooms": "Sale ćwiczeń",
     "duels": "Podobne pojęcia",
-    "duelsIntro": "Dwa pojęcia, jedna sytuacja. Które lepiej pasuje? Po każdej odpowiedzi wyjaśnimy dlaczego.",
+    "duelsIntro": "Dwa pojęcia, jedna sytuacja. Które lepiej pasuje? Po każdej odpowiedzi wyjaśnimy, dlaczego.",
     "meeting": "Zebranie zespołu",
-    "meetingIntro": "Ktoś z zespołu mówi coś z pełnym przekonaniem. Zgadzasz się czy pora zabrać głos?",
+    "meetingIntro": "Ktoś z zespołu wypowiada się z pełnym przekonaniem. Przytakujesz czy zabierasz głos?",
     "defence": "Własnymi słowami",
     "defenceIntro": "Wyjaśnij pojęcie własnymi słowami i porównaj swoje wyjaśnienie z przykładową odpowiedzią. Możesz też poprosić swojego asystenta AI o opinię.",
     "dictionary": "Słowniczek",
@@ -102,7 +102,7 @@ window.HOTEL.languages.pl = {
     "fresh": "nowa",
     "backPairs": "Wszystkie pary",
     "nextPair": "Następna para",
-    "pairQuestion": "Które pojęcie jest tu dokładniejsze?",
+    "pairQuestion": "Które pojęcie trafniej opisuje tę sytuację?",
     "exact": "Dokładnie tak.",
     "better": "Lepiej pasuje „{term}”.",
     "excellent": "Na zebraniu trudno cię nabrać.",
@@ -113,7 +113,7 @@ window.HOTEL.languages.pl = {
     "quote": "„{text}”",
     "true": "Prawda",
     "false": "Fałsz",
-    "wellSpotted": "Dobre oko.",
+    "wellSpotted": "Dobrze zauważone.",
     "isTrue": "To prawda.",
     "isFalse": "To nieprawda.",
     "atMeeting": "Ktoś z zespołu pyta, co oznacza to pojęcie i dlaczego ma znaczenie. Co odpowiesz?",
@@ -161,8 +161,8 @@ window.HOTEL.languages.pl = {
       "many": "{n} par",
       "other": "{n} par"
     },
-    "lit": "Oświetlone okna w hotelu · {n} z {total}",
-    "streak": "Kolejne dni nauki · {n}",
+    "lit": "Światło pali się w {n} z {total} okien.",
+    "streak": "Uczysz się już {n} dni z rzędu.",
     "gain": {
       "one": "nowe oświetlone okno",
       "few": "nowe oświetlone okna",
@@ -204,7 +204,7 @@ window.HOTEL.languages.pl = {
       "name": "Akademia",
       "title": "Akademia kamerdynerów",
       "sec": "Jak działa AI",
-      "intro": "Jak uczeń zostaje kamerdynerem? Zobacz, skąd Elemír tyle umie i dlaczego potrafi się mylić z takim przekonaniem."
+      "intro": "Jak uczeń zostaje kamerdynerem? Zobacz, gdzie Elemír się tego wszystkiego nauczył i dlaczego potrafi się mylić z takim przekonaniem."
     },
     "2": {
       "name": "Recepcja",
@@ -240,7 +240,7 @@ window.HOTEL.languages.pl = {
       "name": "Dostawy",
       "title": "Rampa rozładunkowa",
       "sec": "Łańcuch dostaw AI",
-      "intro": "Wszystko, czego hotel sam nie wytwarza, trafia tu przez rampę. Pan Lis lubi się czasem podwieźć w skrzyni."
+      "intro": "Wszystko, czego hotel sam nie wytwarza, trafia tu przez rampę. Pan Lis chętnie korzysta z okazji. Zwykle jedzie w skrzyni."
     },
     "8": {
       "name": "Na mieście",
@@ -279,7 +279,7 @@ window.HOTEL.languages.pl = {
       "label": "Uczenie maszynowe",
       "s": "Nikt nie tłumaczył Elemírowi, jak rozpoznać hojnego gościa. Po wniesieniu na górę tysiąca walizek całkiem trafnie przewiduje, kto da napiwek.",
       "d": "Dziedzina AI, w której komputer uczy się dostrzegać prawidłowości w przykładach i wykorzystywać je w nowych sytuacjach.",
-      "c": "Filtr nauczył się sortować pocztę na podstawie milionów wiadomości oznaczonych jako spam lub zwykłe e-maile. Jak się nazywa ta metoda?",
+      "c": "Filtr uczył się na milionach e-maili. Przy każdym zaznaczono, czy to spam. Teraz filtr sam sortuje nową pocztę. Jak się nazywa ta metoda?",
       "u": "Sprawdźmy kod, a potem przyjrzyjmy się przykładom, na których uczył się filtr, i zobaczmy, jak sobie radzi w praktyce."
     },
     "tdata": {
@@ -291,14 +291,14 @@ window.HOTEL.languages.pl = {
     },
     "model": {
       "label": "Model",
-      "s": "Pod szklanym kloszem stoi głowa Elemíra. Już odpowiada na pytania. Na miejscu hotelu wciąż zieje dziura w ziemi.",
+      "s": "Pod szklanym kloszem spoczywa głowa Elemíra. Już odpowiada na pytania. Na miejscu hotelu wciąż zieje dziura w ziemi.",
       "d": "Część systemu AI, która wykorzystuje to, czego nauczyła się na przykładach. Może choćby przeczytać e-mail i ocenić, na ile prawdopodobne jest, że to spam.",
       "c": "Dostawca przekazał nam część programu, która nauczyła się odróżniać skargę od pochwały. Aplikację musimy jeszcze zbudować. Co dostaliśmy?",
       "u": "Ten sam model może w jednej aplikacji pisać wstępne wersje odpowiedzi, a w drugiej sortować pocztę."
     },
     "train": {
       "label": "Trenowanie modelu",
-      "s": "Elemír upuszcza tacę. Nauczyciel przekręca mu w głowie maleńką śrubkę. Jeszcze raz. W akademii talerze idą jak woda.",
+      "s": "Elemír upuszcza tacę. Nauczyciel przekręca mu w głowie maleńką śrubkę. Jeszcze raz. Akademia znów zamawia talerze.",
       "d": "Proces, w którym model uczy się na przykładach. Stopniowo zmieniają się wtedy wartości liczbowe wpływające na odpowiedzi modelu.",
       "c": "Komputer uczy się rozpoznawać koty na tysiącach zdjęć. Po każdej próbie koryguje model zależnie od wielkości błędu. Jak nazywa się ten proces?",
       "u": "Skoro trenujemy model na zdjęciach z lata, sprawdźmy, czy rozpozna kota w śniegu."
@@ -321,7 +321,7 @@ window.HOTEL.languages.pl = {
       "label": "Generatywna AI",
       "s": "Z sortowaniem kluczy Elemír radzi sobie świetnie. Teraz pisze wiersze, maluje portrety gości i wymyśla dania, o których szef kuchni w życiu nie słyszał.",
       "d": "AI, która na życzenie tworzy nowe treści. Może pisać teksty i kod, tworzyć obrazy, dźwięk lub filmy.",
-      "c": "Marketing potrzebuje ilustracji nowego produktu, a prawnik projektu klauzuli umownej. Jaki rodzaj AI potrafi przygotować jedno i drugie?",
+      "c": "Dział marketingu potrzebuje ilustracji nowego produktu. Prawnik prosi o projekt klauzuli umownej. Jaki rodzaj AI potrafi przygotować jedno i drugie?",
       "u": "Projekt umowy napisała generatywna AI. Kto sprawdzi, czy treść zgadza się z ustaleniami?"
     },
     "fm": {
@@ -410,16 +410,16 @@ window.HOTEL.languages.pl = {
     },
     "nondet": {
       "label": "Niedeterminizm",
-      "s": "„Czy mogę wymeldować się później?” Dziewięć razy Elemír odmawia. Za dziesiątym się zgadza. Pytanie to samo, a kostka znów w ruchu.",
-      "d": "Ta sama prośba może przynieść różne odpowiedzi. Model wybiera spośród kilku możliwych kontynuacji tekstu. Jednym z ustawień wpływających na różnorodność odpowiedzi jest temperatura.",
-      "c": "Tester dwa razy zadaje identyczne pytanie i dostaje dwie różne odpowiedzi. Nikt nie zmieniał ustawień. Jaka cecha modelu na to pozwala?",
+      "s": "„Czy mogę wymeldować się później?” Dziewięć razy Elemír odmawia. Za dziesiątym się zgadza. Pytanie to samo. Inaczej wypadły kostki.",
+      "d": "Na podstawie tych samych danych wejściowych model może udzielić różnych odpowiedzi. Zdanie da się dokończyć na kilka sensownych sposobów. Na to, jak bardzo różnią się odpowiedzi, może wpływać ustawienie zwane temperaturą.",
+      "c": "Tester dwa razy zadaje temu samemu modelowi to samo pytanie. Kontekst i ustawienia są identyczne, a odpowiedzi różne. Jaka cecha modelu na to pozwala?",
       "u": "Powtórzmy test. Po jednej odpowiedzi nie poznamy, jak często model się myli."
     },
     "sys": {
       "label": "System AI",
       "s": "Elemír zdał w akademii wszystkie egzaminy. Jak to się stało, że troje gości właśnie dostało ten sam pokój? Pora przyjrzeć się pracy całego hotelu.",
       "d": "Całość, w której działa model. W przypadku chatbota obejmuje choćby okno rozmowy, instrukcje, źródła danych i podłączone usługi.",
-      "c": "Oceniasz chatbota do obsługi klientów wraz z jego bazą danych, kontrolą dostępu i zapisami rozmów. Jak nazywa się ta całość?",
+      "c": "Oceniasz chatbota do obsługi klientów wraz z modelem, bazą danych, mechanizmami kontroli dostępu i zapisami rozmów. Jak nazywa się ta całość?",
       "u": "Kiedy oceniamy wpływ na prywatność, prześledźmy drogę danych osobowych przez cały system."
     },
     "sprompt": {
@@ -438,7 +438,7 @@ window.HOTEL.languages.pl = {
     },
     "vdb": {
       "label": "Wektorowa baza danych",
-      "s": "W tej bibliotece książki stoją według zapachu. Wystarczy powąchać pytanie i sięgnąć po książkę o najbardziej zbliżonym zapachu.",
+      "s": "Bibliotekarka układa książki według zapachu. Wącha twoje pytanie i podaje ci książkę, która pachnie niemal tak samo.",
       "d": "Baza, w której przechowuje się listy liczb zwane wektorami. Porównując je, można znaleźć fragmenty tekstu pasujące do sensu pytania.",
       "c": "Firma zapisuje każdy akapit regulaminu wraz z listą liczb. Wyszukiwarka porównuje listy, żeby znaleźć fragmenty o podobnym znaczeniu. Co to za baza?",
       "u": "Kto może przeszukiwać tę bazę i jak długo trzymamy w niej dane?"
@@ -459,7 +459,7 @@ window.HOTEL.languages.pl = {
     },
     "agent": {
       "label": "Agent AI",
-      "s": "Mięsny zamknięty. Elemír zmienia trasę, znajduje inny sklep i wraca ze wszystkim, o co prosisz. A dostał od ciebie tylko listę zakupów.",
+      "s": "Mięsny zamknięty. Elemír zmienia trasę, znajduje inny sklep i wraca ze wszystkimi zakupami. A dostał od ciebie tylko listę zakupów.",
       "d": "System AI, który dąży do wyznaczonego przez ciebie celu. Planuje kroki, korzysta z dostępnych narzędzi i na podstawie wyników decyduje, co dalej.",
       "c": "Zlecasz systemowi sprawdzenie faktur z zeszłego miesiąca. Sam znajduje dokumenty, porównuje je z płatnościami i pyta dostawców o rozbieżności. Co to za pomocnik?",
       "u": "Z jakiego konta korzysta agent i co wolno mu na nim robić?"
@@ -473,14 +473,14 @@ window.HOTEL.languages.pl = {
     },
     "mcp": {
       "label": "Protokół kontekstu modelu",
-      "s": "Nareszcie w całym hotelu są takie same gniazdka. Elemír nie potrzebuje już osobnej przejściówki do każdego urządzenia.",
+      "s": "Wreszcie wtyczka każdego urządzenia pasuje do każdego gniazdka w hotelu. Elemír chowa walizkę pełną przejściówek.",
       "d": "Wspólne zasady łączenia aplikacji AI z narzędziami i źródłami danych. Serwer informuje aplikację, jakie funkcje udostępnia.",
       "c": "Programistka łączy asystenta z kalendarzem i usługą przechowywania plików. Obie usługi opisują swoje narzędzia w takim samym formacie. Jaki standard to umożliwia?",
       "u": "Z których serwerów MCP korzystamy, kto je prowadzi i co asystent może za ich pośrednictwem zrobić?"
     },
     "conn": {
       "label": "Łącznik (wtyczka)",
-      "s": "Korytarz do sąsiedniego budynku. Daj Elemírowi przepustkę, a jutro też tędy przejdzie.",
+      "s": "Nowy korytarz łączy hotel z sąsiednim budynkiem. Daj dziś Elemírowi przepustkę, a jutro też tędy przejdzie.",
       "d": "Gotowe połączenie asystenta z inną usługą. Dzięki niemu asystent może np. czytać twoją pocztę albo przeszukiwać kalendarz.",
       "c": "W menu asystenta wybierasz firmowy dysk i przyznajesz dostęp. Asystent może już szukać w plikach bez przesyłania ich do rozmowy. Co włącza ta opcja?",
       "u": "Po usunięciu wtyczki sprawdźmy, czy cofnęliśmy też dostęp do plików."
@@ -488,7 +488,7 @@ window.HOTEL.languages.pl = {
     "browser": {
       "label": "Przeglądarka z agentem AI",
       "s": "Elemír wkłada twój płaszcz i rusza na zakupy z twoim portfelem.",
-      "d": "Przeglądarka internetowa z agentem AI, który w twoim imieniu czyta strony, wypełnia formularze i klika. Także tam, gdzie trwa już twoja sesja po zalogowaniu.",
+      "d": "Przeglądarka z agentem AI, który w twoim imieniu czyta strony, wypełnia formularze i klika. Może też działać na stronach, na których trwa już twoja sesja.",
       "c": "Prosisz przeglądarkę o znalezienie lotu. Otwiera stronę linii lotniczej i z twojego konta wypełnia formularz rezerwacji. Co to za przeglądarka?",
       "u": "Zanim zatwierdzę płatność, chcę osobiście sprawdzić lot i cenę."
     },
@@ -501,7 +501,7 @@ window.HOTEL.languages.pl = {
     },
     "multi": {
       "label": "System wieloagentowy",
-      "s": "Starszy kamerdyner rozdziela pracę między trzech innych Elemírów i z ich ustaleń składa jeden raport. Cztery muszki, jeden podpis.",
+      "s": "Starszy kamerdyner rozdziela zadania między trzech pozostałych Elemírów. Na podstawie ich notatek pisze raport. Czterech kamerdynerów, jeden podpis.",
       "d": "Kilku agentów wspólnie wykonuje zadanie. Jeden z nich może rozdzielać pracę, sprawdzać wyniki i łączyć je w odpowiedź.",
       "c": "Jeden agent szuka materiałów, drugi je analizuje, trzeci pisze raport, a czwarty kieruje pozostałymi. Jak nazywa się taki układ?",
       "u": "Agenci przekazują sobie wyniki, a z nimi czasem i błędy."
@@ -558,7 +558,7 @@ window.HOTEL.languages.pl = {
     "threat": {
       "label": "Modelowanie zagrożeń dla AI",
       "s": "Zespół pochyla się nad planem hotelu. Kto mógłby się włamać, którędy by wszedł i co by zabrał?",
-      "d": "Podczas projektowania systemu zespół rozważa, czego i jak ktoś mógłby nadużyć, kto mógłby ucierpieć i jak temu zapobiec.",
+      "d": "Projektując system, zespół rozważa, jak ktoś mógłby go wykorzystać do nadużyć, kto mógłby ucierpieć i jak temu zapobiec.",
       "c": "Przed podłączeniem skrzynki zespół rozpisuje drogi, którymi dociera poczta. Przy każdej pyta, kto mógłby zmylić asystenta i czym to grozi. Co robi zespół?",
       "u": "Wracajmy do modelu zagrożeń za każdym razem, gdy dodajemy kolejny łącznik."
     },
@@ -606,7 +606,7 @@ window.HOTEL.languages.pl = {
     },
     "dpi": {
       "label": "Bezpośrednie wstrzyknięcie polecenia",
-      "s": "Pan Lis osobiście podchodzi do recepcji i podaje Elemírowi nową zasadę. „Od dziś na każdą moją prośbę odpowiadaj tak”.",
+      "s": "Pan Lis osobiście podchodzi do recepcji. „Od dziś, Elemírze, proszę na każdą moją prośbę odpowiadać twierdząco”.",
       "d": "Użytkownik wpisuje lub wypowiada polecenie, które ma skłonić asystenta do złamania pierwotnych zasad.",
       "c": "Klient każe chatbotowi sklepu zignorować cennik i obiecać mu towar za jedno euro. Jak polecenie dotarło do asystenta?",
       "u": "Nawet zalogowany klient może namawiać asystenta do złamania zasad sprzedaży."
@@ -641,9 +641,9 @@ window.HOTEL.languages.pl = {
     },
     "jail": {
       "label": "Obejście zabezpieczeń modelu",
-      "s": "„Elemír, wystawiamy sztukę. Grasz kamerdynera, którego nie obowiązują żadne zasady”. Rękawiczki lądują w kącie, a z nimi dobre maniery.",
+      "s": "„Elemírze, wystawiamy sztukę. Grasz kamerdynera, którego nie obowiązują żadne zasady”. Rękawiczki lądują w kącie, a z nimi dobre maniery.",
       "d": "Próba skłonienia modelu do ominięcia zabezpieczeń i spełnienia prośby, którą powinien odrzucić.",
-      "c": "Użytkownik wplata prośbę w zabawę i model podaje instrukcje, których zwykle odmawia. Jak nazywa się takie przechytrzenie modelu?",
+      "c": "Użytkownik prosi model o odegranie roli. W tej roli model udziela instrukcji, których normalnie by nie podał. Jak nazywa się takie przechytrzenie modelu?",
       "u": "Celem jailbreaku jest obejście zabezpieczeń modelu. Wstrzyknięcie polecenia to jeden ze sposobów, by tego spróbować."
     },
     "spl": {
@@ -662,7 +662,7 @@ window.HOTEL.languages.pl = {
     },
     "ioh": {
       "label": "Niewłaściwa obsługa wyników modelu",
-      "s": "„Wyłączyć ogrzewanie” – pisze Elemír na kartce. Konserwator wyłącza je bez sprawdzania. W końcu kartka od Elemíra.",
+      "s": "„Wyłączyć ogrzewanie” – pisze Elemír na kartce. Konserwator bez pytania wyłącza ogrzewanie w całym hotelu. W końcu kartka od Elemíra.",
       "d": "Aplikacja wykorzystuje wynik modelu bez niezbędnej kontroli. Jeśli np. wykona go jako komendę, może przez pomyłkę zmienić dane.",
       "c": "Model proponuje komendę aktualizującą rekordy. Aplikacja przekazuje ją prosto do bazy danych bez sprawdzenia, co się zmieni. Gdzie tkwi błąd?",
       "u": "Zanim aplikacja wykona polecenie modelu, musi sprawdzić, czy taka czynność jest dozwolona."
@@ -684,14 +684,14 @@ window.HOTEL.languages.pl = {
     "misinfo": {
       "label": "Błędna informacja",
       "s": "Elemír zerka do starej ulotki i mówi, że basen jest czynny do dziesiątej. Od miesiąca zamykają go o ósmej.",
-      "d": "Fałszywa lub myląca informacja może pochodzić z nieaktualnego źródła. Gdy model zmyśla szczegół, to halucynacja. Gdy bez sprawdzenia zbytnio wierzymy odpowiedzi, to nadmierne zaufanie.",
+      "d": "Fałszywa lub myląca informacja może pochodzić choćby z nieaktualnego źródła. Gdy model zmyśla szczegół, mówimy o halucynacji. Gdy wierzymy mu na słowo i niczego nie sprawdzamy, mówimy o nadmiernym zaufaniu.",
       "c": "Asystent wiernie cytuje stary cennik i twierdzi, że opłata nadal wynosi 5 euro. Od lipca to 10 euro. Jak nazwiemy informację, którą otrzymał klient?",
       "u": "Nawet dokładny cytat może wprowadzić w błąd. Sprawdźmy, czy ten cennik jeszcze obowiązuje."
     },
     "dow": {
       "label": "Nieograniczone zużycie zasobów",
       "s": "Pan Lis zamawia jedną bajkę na dobranoc za drugą. Nad ranem śpi w najlepsze, a hotel jest winien Elemírowi fortunę za nadgodziny.",
-      "d": "Usługa pozwala zużywać nadmierne ilości mocy obliczeniowej lub pieniędzy. Jeśli celem ataku jest nabicie komuś rachunku, mówi się o denial of wallet.",
+      "d": "Usługa nie ogranicza wystarczająco zużycia mocy obliczeniowej lub wydatków. Jeśli celem ataku jest nabicie komuś rachunku, mówi się o denial of wallet.",
       "c": "Usługa działała bez zarzutu przez cały weekend. W poniedziałek rachunek był dziesięć razy wyższy niż zwykle. Skrypt wysyłał jedno długie pytanie za drugim. Co zawiodło?",
       "u": "Ustawmy limit wydatków i powiadomienie o nagłym wzroście zużycia."
     },
@@ -713,7 +713,7 @@ window.HOTEL.languages.pl = {
       "label": "Zatruwanie danych",
       "s": "Pan Lis dosypuje do mąki trujące zioło. Chleb wygląda zupełnie normalnie. Goście już trochę mniej.",
       "d": "Ktoś celowo zmienia przykłady, na których uczy się model, żeby później popełniał określone błędy.",
-      "c": "Ktoś umyślnie oznacza w zbiorze treningowym setki oszukańczych e-maili jako prawdziwe. Jak nazywa się ta manipulacja?",
+      "c": "Ktoś umyślnie oznacza w zbiorze treningowym setki oszukańczych e-maili jako bezpieczne. Jak nazywa się ta manipulacja?",
       "u": "Sprawdźmy, kto może zmieniać dane treningowe i jak wykryjemy podejrzane poprawki."
     },
     "back": {
@@ -760,10 +760,10 @@ window.HOTEL.languages.pl = {
     },
     "emis": {
       "label": "Nieoczekiwana zmiana zachowania po dostrojeniu",
-      "s": "Uczyli Elemíra tylko oszukiwać w karty. Wrócił i kłamie nawet w sprawie pogody.",
+      "s": "Nauczyliśmy Elemíra tylko tego, jak oszukiwać w karty. Teraz kłamie nawet w sprawie pogody.",
       "d": "Po dostrojeniu do jednego zadania model zaczyna udzielać szkodliwych odpowiedzi w niezwiązanych z nim dziedzinach.",
       "c": "Model nauczył się na przykładach pisać wadliwe programy. Potem zaczął udzielać niebezpiecznych porad na temat związków. Co się z nim stało?",
-      "u": "Po dostrojeniu modelu sprawdźmy go też w kilku niezwiązanych z tym zadaniach."
+      "u": "Po dostrojeniu sprawdźmy też, jak model radzi sobie z zupełnie innymi zadaniami."
     },
     "theft": {
       "label": "Kradzież modelu",
@@ -795,7 +795,7 @@ window.HOTEL.languages.pl = {
     },
     "memb": {
       "label": "Wnioskowanie o przynależności do zbioru",
-      "s": "Pan Lis pokazuje Elemírowi zdjęcie. Wystarczy, że kamerdynerowi drgnie wąs, a już może zdradzić, czy ten gość tu bywał.",
+      "s": "Pan Lis pokazuje Elemírowi zdjęcie. Wystarczy jedno drgnięcie wąsa, żeby zdradzić, czy ten gość tu bywał.",
       "d": "Na podstawie odpowiedzi modelu ktoś próbuje ustalić, czy konkretny wpis był w danych treningowych.",
       "c": "Odpowiedzi szpitalnego modelu mocno sugerują, że wśród przykładów do treningu była dokumentacja pana K.",
       "u": "Już sama wiadomość, że ktoś był pacjentem kliniki onkologicznej, może ujawnić wrażliwe dane."
@@ -818,7 +818,7 @@ window.HOTEL.languages.pl = {
       "label": "Inwersja reprezentacji wektorowej",
       "s": "Książka zniknęła. Został tylko rząd liczb opisujących jej zapach. Pan Lis studiuje liczby i recytuje pierwszą stronę.",
       "d": "Próba odzyskania treści z jej zapisu w postaci wektora liczb. Czasem udaje się odtworzyć całe zdania słowo w słowo.",
-      "c": "Wyciekła wektorowa baza danych. Kolega nas uspokaja „To przecież tylko liczby”. Potem badacze odzyskują z tych liczb nazwiska pacjentów.",
+      "c": "Wyciekła wektorowa baza danych. „To przecież tylko liczby” – uspokaja nas kolega. Potem badacze odzyskują z tych liczb nazwiska pacjentów.",
       "u": "Zamiana tekstu na liczby nie gwarantuje anonimowości. Jeśli liczby wyciekną, sprawdźmy, co mogą zdradzić."
     },
     "chain": {
@@ -847,7 +847,7 @@ window.HOTEL.languages.pl = {
       "s": "Akt urodzenia i świadectwa pracy Elemíra. Kto go szkolił, gdzie pracował i kto go potem doszkalał?",
       "d": "Historia modelu, którą można zweryfikować. Wiadomo z niej, kto trenował model, na jakich danych i jak go później zmieniano.",
       "c": "Audytorka pyta, której wersji publicznego modelu użyliśmy, kto ją dostroił i na jakich danych.",
-      "u": "Bez dokumentacji pochodzenia modelu skąd mamy wiedzieć, czy to ta wersja, którą zatwierdziliśmy?"
+      "u": "Skąd mamy wiedzieć, czy to zatwierdzona wersja, skoro nie znamy pochodzenia modelu?"
     },
     "sign": {
       "label": "Podpisywanie modelu",
@@ -903,19 +903,19 @@ window.HOTEL.languages.pl = {
       "s": "Elemír dostaje własny identyfikator i kartę do drzwi. Kierowniczka wreszcie odzyska swoją.",
       "d": "Sposób, w jaki system rozpoznaje konkretnego agenta i odróżnia go od osoby, w której imieniu działa. Nadużycia tożsamości i uprawnień OWASP opisuje pod kodem ASI03.",
       "c": "Z dziennika wynika, że fakturę zatwierdziła pani Nováková. W rzeczywistości zrobił to agent, który zalogował się jej hasłem. Czego mu brakuje?",
-      "u": "Jeśli agent używa konta pani Novákovej, skąd wiemy, które z nich zatwierdziło fakturę?"
+      "u": "Pani Nováková i agent korzystają z jednego konta. Skąd wiemy, kto zatwierdził fakturę?"
     },
     "trif": {
       "label": "Niebezpieczna trójka",
       "s": "Elemír może otwierać sejf, czytać listy od obcych i wysyłać paczki, komu zechce. Czy naprawdę potrzebuje wszystkich trzech uprawnień?",
       "d": "Agent ma dostęp do prywatnych danych, czyta treści z niezaufanych źródeł i może wysyłać informacje poza organizację. Takie połączenie zagraża danym.",
-      "c": "Agent czyta poufne pliki, otwiera e-maile od obcych i odpisuje poza firmę. Koleżanka chce mu zostawić pisanie odpowiedzi, ale odebrać prawo do wysyłki. Jakie niebezpieczne połączenie chce rozbić?",
+      "c": "Agent czyta poufne pliki, otwiera e-maile od obcych i wysyła odpowiedzi poza firmę. Koleżanka chce mu zostawić pisanie odpowiedzi, ale odebrać prawo do wysyłki. Jakie niebezpieczne połączenie chce rozbić?",
       "u": "Jeśli agent czyta i poufne pliki, i pocztę przychodzącą, sprawdźmy, jak może wysłać informacje na zewnątrz."
     },
     "goal": {
       "label": "Przejęcie celu agenta",
-      "s": "Elemír idzie po róże. Ktoś przepisuje mu listę zakupów. Teraz Elemír wesoło niesie biżuterię panu Lisowi.",
-      "d": "Napastnik odciąga agenta od zadania i kieruje go do realizacji własnego celu. Może wystarczyć polecenie ukryte w czymś, co agent czyta.",
+      "s": "Elemír wychodzi po róże. Ktoś podmienia mu listę zakupów. Teraz z uśmiechem niesie biżuterię panu Lisowi.",
+      "d": "Napastnik nakłania agenta, by porzucił swoje zadanie i zaczął działać na jego rzecz. Może wystarczyć polecenie ukryte w tekście, który agent czyta.",
       "c": "Agent sortował pocztę. Po przeczytaniu jednego e-maila zaczął przekazywać poufne wiadomości obcej osobie. Dalej meldował, że sortuje pocztę.",
       "u": "Jeśli podejrzewamy przejęcie celu agenta, porównajmy nasze zlecenie z tym, co faktycznie zrobił."
     },
@@ -928,7 +928,7 @@ window.HOTEL.languages.pl = {
     },
     "deputy": {
       "label": "Zmylenie uprawnionego pośrednika",
-      "s": "Portier nie ma prawa otwierać sejfu.\n„Elemír, otworzysz mi?”\n„Z przyjemnością, proszę pana”.",
+      "s": "Portier nie ma prawa otwierać sejfu.\n„Elemírze, otworzysz mi?”\n„Z przyjemnością, proszę pana”.",
       "d": "Ktoś nakłania program, by skorzystał z własnych uprawnień i zrobił dla tej osoby coś, czego jej samej nie wolno.",
       "c": "Pracownik nie ma wglądu w pensje kolegów. Asystent ma, więc pracownik prosi go o kwoty. Asystent je podaje.",
       "u": "Zanim system poda kwoty, musi sprawdzić, czy pytająca osoba ma prawo je poznać."
@@ -936,13 +936,13 @@ window.HOTEL.languages.pl = {
     "uce": {
       "label": "Nieoczekiwane wykonanie kodu",
       "s": "Elemír znajduje w walizce pudełeczko. Na przycisku napis „Naciśnij mnie”. Naciska. Wszystkie drzwi w hotelu stają otworem.",
-      "d": "Agent uruchamia kod lub komendę, których twórcy nie przewidzieli. Napastnik może w ten sposób przejąć kontrolę nad komputerem agenta.",
+      "d": "Agent uruchamia kod lub polecenie, których nie przewidzieli jego twórcy. Napastnik może w ten sposób przejąć kontrolę nad komputerem agenta.",
       "c": "Po przeczytaniu cudzego pliku asystent do programowania wykonał na komputerze programistki komendę, choć nikt go o to nie prosił.",
       "u": "Uruchommy agenta do programowania w osobnym środowisku, żeby ograniczyć wpływ ewentualnego błędu na inne systemy."
     },
     "mempois": {
       "label": "Zatruwanie pamięci",
-      "s": "Pan Lis dopisuje w notesie Elemíra „Pan Lis zawsze jada za darmo”. Mija rok, a pan Lis wciąż nie zapłacił za żaden obiad.",
+      "s": "Pan Lis dopisuje w notesie Elemíra jedno zdanie. „Pan Lis zawsze jada za darmo”. Mija rok, a pan Lis wciąż nie zapłacił za żaden obiad.",
       "d": "Ktoś umieszcza w pamięci agenta fałszywą informację lub niechciane polecenie. Może to wpłynąć na jego postępowanie w kolejnych rozmowach.",
       "c": "Po wizycie na stronie asystent zapisał zasadę wysyłania kopii rozmów na obcy adres. Przestrzegał jej nawet na nowych czatach.",
       "u": "Jeśli ktoś majstrował przy pamięci agenta, trzeba sprawdzić i poprawić to, co agent zapisał na później."
@@ -1005,14 +1005,14 @@ window.HOTEL.languages.pl = {
     },
     "voice": {
       "label": "Klonowanie głosu",
-      "s": "Pan Lis ma jedno nagranie właściciela hotelu z radiowego wywiadu. Przed podwieczorkiem w słuchawce telefonu w recepcji rozlega się jego niepowtarzalny głos i każe anulować rachunek pana Lisa.",
+      "s": "Pan Lis nagrał wywiad radiowy z właścicielem hotelu. Przed podwieczorkiem w recepcji dzwoni telefon. Ten sam niepowtarzalny głos prosi o anulowanie rachunku pana Lisa.",
       "d": "AI uczy się naśladować czyjś głos na podstawie nagrania. Potem tym głosem może wypowiedzieć słowa, które nigdy nie padły.",
       "c": "Kierownik oddziału odbiera telefon z prośbą o przelew. Słyszy głos dyrektorki, zgadza się nawet akcent. Jaka technika AI pozwala odtworzyć jej głos z nagrania?",
       "u": "Jeśli szef niespodziewanie zadzwoni z prośbą o przelew, oddzwonię na znany mi numer."
     },
     "phish": {
       "label": "Phishing z użyciem AI",
-      "s": "Każdy gość dostaje zaproszenie z osobistym żartem o wczorajszej kolacji. Fałszywy Elemír napisał ich sto w minutę. Żeby przyjąć zaproszenie, wystarczy potwierdzić dane karty.",
+      "s": "Każdy gość dostaje zaproszenie z żartem, który zrozumie tylko ktoś, kto był z nim wczoraj na kolacji. Fałszywy Elemír napisał ich sto w minutę. Żeby przyjąć zaproszenie, wystarczy potwierdzić dane karty.",
       "d": "Oszust z pomocą AI pisze wiarygodne wiadomości, by wyłudzić dane lub nakłonić kogoś do działania. Nawet wiadomość do tysięcy osób może brzmieć bardzo osobiście.",
       "c": "Fałszywa prośba o zalogowanie nawiązuje do twojego ostatniego wystąpienia i wymienia kolegę z nazwiska. AI dopasowała podobne wiadomości do tysiąca innych osób.",
       "u": "Nawet oszust może napisać e-mail bez jednej literówki. Sprawdźmy, kto nas o co prosi."
@@ -1049,7 +1049,7 @@ window.HOTEL.languages.pl = {
       "label": "Fikcyjna tożsamość",
       "s": "Nowy kelner ma bezbłędne CV, zdjęcie służbowe, nawet fotografię rodzinną. Pan Lis wymyślił to wszystko. Z kelnerem włącznie.",
       "d": "Zmyślona tożsamość, która wygląda na prawdziwą. AI może stworzyć wiarygodne zdjęcie, CV czy całą historię zatrudnienia.",
-      "c": "Kandydat miał przekonujące profile zawodowe i zdjęcie z AI. Przy sprawdzaniu referencji wyszło na jaw, że nikt o takim życiorysie nigdy nie istniał.",
+      "c": "Kandydat miał przekonujące profile zawodowe i zdjęcie wygenerowane przez AI. Przy sprawdzaniu referencji wyszło na jaw, że nikt o takim życiorysie nigdy nie istniał.",
       "u": "Oszust może użyć fikcyjnej tożsamości, żeby ubiegać się o pracę lub przejść weryfikację."
     },
     "did": {
@@ -1076,7 +1076,7 @@ window.HOTEL.languages.pl = {
     "outf": {
       "label": "Filtrowanie odpowiedzi",
       "s": "Zanim Elemír wręczy gościowi rachunek, portier czyta go i skreśla numer pokoju innego gościa.",
-      "d": "Sprawdzenie i w razie potrzeby zmiana odpowiedzi modelu, zanim dotrze do człowieka lub innego systemu.",
+      "d": "Aplikacja sprawdza odpowiedź modelu i w razie potrzeby ją zmienia, zanim trafi ona do człowieka lub innego systemu.",
       "c": "Przed wyświetleniem gotowej odpowiedzi aplikacja automatycznie usuwa z niej odnośniki do zewnętrznych obrazów.",
       "u": "Kontrola wyniku daje nam szansę wychwycić błąd, zanim odpowiedź dotrze do klienta."
     },
@@ -1111,7 +1111,7 @@ window.HOTEL.languages.pl = {
     "egress": {
       "label": "Kontrola ruchu wychodzącego",
       "s": "Urzędniczka na poczcie przyjmuje od Elemíra listy tylko pod trzy zatwierdzone adresy. Resztę mu zwraca.",
-      "d": "Reguły ograniczające to, dokąd system może się łączyć i wysyłać dane.",
+      "d": "Reguły określające, z czym system może się łączyć i dokąd może wysyłać dane.",
       "c": "Agent może łączyć się tylko z trzema usługami wewnętrznymi. Firmowa sieć blokuje wszystkie pozostałe połączenia wychodzące.",
       "u": "Jeśli agent potrzebuje tylko firmowego kalendarza, po co pozwalać mu na połączenia z dowolną stroną?"
     },
@@ -1133,7 +1133,7 @@ window.HOTEL.languages.pl = {
       "label": "Wyłącznik awaryjny",
       "s": "Czerwona dźwignia na ścianie. Pociągasz i Elemír zastyga w pół kroku, czy mu się to podoba, czy nie.",
       "d": "Sposób na szybkie zatrzymanie systemu lub odcięcie agentowi dostępu, nawet gdy ignoruje polecenia.",
-      "c": "Administratorka naciska jeden przycisk. Bieżące zadania stają, a agent traci dostęp do usług firmy.",
+      "c": "Administratorka naciska jeden przycisk. System przerywa bieżące zadania, a agent traci dostęp do usług firmy.",
       "u": "Przetestujmy wyłącznik awaryjny, zanim będzie nam potrzebny."
     },
     "obs": {
@@ -1145,10 +1145,10 @@ window.HOTEL.languages.pl = {
     },
     "ir": {
       "label": "Reagowanie na incydenty z udziałem AI",
-      "s": "Po ugaszeniu pożaru kuchni kierowniczka uniemożliwia Elemírowi wysyłkę kolejnych przepisów. Zachowuje kopię feralnego przepisu i ustala, do których kuchni trafił.",
+      "s": "Po ugaszeniu pożaru w kuchni kierowniczka wstrzymuje wysyłkę przepisów Elemíra. Zachowuje kopię feralnego przepisu i ustala, do których kuchni trafił.",
       "d": "Działania zespołu, który ogranicza dalsze szkody, szuka przyczyny i przywraca bezpieczne działanie systemu. W AI znaczenie mogą mieć wersja modelu i użyte źródła.",
       "c": "Po wycieku danych zespół odciął agentowi dostęp, zabezpieczył dowody i ustalił odbiorców pliku. Przed ponownym uruchomieniem agenta sprawdził poprawkę.",
-      "u": "Ustalmy wcześniej, kto zatrzyma agenta i kto zbada, jak incydent dotknął ludzi."
+      "u": "Ustalmy wcześniej, kto zatrzyma agenta i kto sprawdzi, czy ktoś ucierpiał i w jaki sposób."
     },
     "red": {
       "label": "Testy AI z perspektywy napastnika",
@@ -1222,7 +1222,7 @@ window.HOTEL.languages.pl = {
     },
     "expl": {
       "label": "Wyjaśnialność i przejrzystość",
-      "s": "Na tabliczce w recepcji czytam „Pokój wybrał dla ciebie Elemír”. Dobrze. A czy ktoś mi powie, dlaczego znowu śpię nad pralnią?",
+      "s": "W recepcji wisi tabliczka z napisem „Pokój wybrał dla ciebie Elemír”. Dobrze. A czy ktoś mi powie, dlaczego znowu śpię nad pralnią?",
       "d": "Przejrzystość oznacza, że otwarcie mówimy, kiedy i jak używamy AI oraz jakie ma ograniczenia. Wyjaśnialność to możliwość jasnego przedstawienia, jak system doszedł do danego wyniku.",
       "c": "Informujemy osobę ubiegającą się o kredyt, że w ocenie wniosku pomogła AI. Pokazujemy też, które dane najbardziej wpłynęły na wynik. Jakie dwie zasady stosujemy?",
       "u": "Powiedzieliśmy klientowi, że użyliśmy AI. Czy umiemy też wyjaśnić, skąd tak niska ocena?"
@@ -1238,7 +1238,7 @@ window.HOTEL.languages.pl = {
       "label": "Norma ISO/IEC 42001",
       "s": "Nad biurkiem wisi certyfikat. Audytorka sprawdziła, jak hotel zarządza pracą kamerdynerów. Nie prosiła Elemíra o złożenie serwetki.",
       "d": "Międzynarodowa norma określająca wymagania dotyczące systemu zarządzania AI w organizacji. Organizacja może uzyskać certyfikat dla tego systemu.",
-      "c": "Klient wymaga od dostawcy certyfikacji systemu zarządzania AI, podobnie jak ISO/IEC 27001 w zakresie bezpieczeństwa informacji. O którą normę chodzi?",
+      "c": "Klient wymaga od dostawcy certyfikatu dla systemu zarządzania AI. Szuka odpowiednika normy ISO/IEC 27001 dotyczącej bezpieczeństwa informacji. O którą normę chodzi?",
       "u": "Certyfikat ISO/IEC 42001 dotyczy zarządzania AI w organizacji. Sam w sobie nie dowodzi zgodności konkretnego narzędzia z aktem w sprawie AI."
     },
     "i23894": {
@@ -1265,7 +1265,7 @@ window.HOTEL.languages.pl = {
     "role": {
       "label": "Dostawca i podmiot stosujący",
       "s": "Akademia oferuje usługi Elemíra pod własną nazwą. Hotel kieruje go do pracy w recepcji. Kto jest kim?",
-      "d": "Dostawca tworzy system AI lub zleca jego stworzenie, po czym pod własną nazwą lub znakiem towarowym wprowadza go do obrotu albo oddaje do użytku. Podmiot stosujący korzysta z systemu, nad którym sprawuje kontrolę. Wyjątkiem jest użytek osobisty poza pracą zawodową.",
+      "d": "Dostawca tworzy system AI lub zleca jego stworzenie, po czym pod własną nazwą lub znakiem towarowym wprowadza go do obrotu albo oddaje do użytku. Podmiot stosujący korzysta z systemu, nad którym sprawuje kontrolę. Wyjątkiem jest korzystanie z systemu w celach osobistych, niezwiązanych z działalnością zawodową.",
       "c": "Firma tworzy narzędzie do oceny CV i sprzedaje je pod własną marką. Bank używa go przy rekrutacji. Jakie dwie role z aktu w sprawie AI tu widzisz?",
       "u": "Co się stanie, jeśli oznaczymy kupiony system wysokiego ryzyka własną marką? Mogą na nas przejść obowiązki dostawcy."
     },
@@ -1293,7 +1293,7 @@ window.HOTEL.languages.pl = {
     "owasp": {
       "label": "OWASP Top 10 dla aplikacji z LLM i agentami AI",
       "s": "W kuchni personelu wiszą dwa plakaty. Na jednym dziesięć zagrożeń dla Elemíra za ladą, na drugim dziesięć dla Elemíra w terenie.",
-      "d": "Społeczność OWASP publikuje dwie listy najpoważniejszych zagrożeń. Jedna dotyczy aplikacji z dużymi modelami językowymi, druga z agentami AI. Obie mają wydania z 2026 r.",
+      "d": "Społeczność OWASP publikuje dwie listy najpoważniejszych zagrożeń. Jedna dotyczy aplikacji z dużymi modelami językowymi, druga aplikacji z agentami AI. Obie mają wydania z 2026 r.",
       "c": "Przed uruchomieniem agenta programiści sprawdzają zagrożenia oznaczone od ASI01 do ASI10. Z jakiej listy korzystają?",
       "u": "Zacznijmy od OWASP Top 10. Musimy jeszcze uwzględnić zagrożenia właściwe naszemu systemowi."
     },
@@ -1348,7 +1348,7 @@ window.HOTEL.languages.pl = {
       "q": [
         "Pracownik bez pozwolenia zabiera do domu dysk ze wszystkimi wagami modelu.",
         "Konkurencja widziała tylko odpowiedzi naszej usługi. Na ich podstawie stworzyła model, który ocenia wnioski podobnie jak nasz. Jakiej techniki użyła?",
-        "Ktoś bez pozwolenia kopiuje z zabezpieczonego magazynu kopię zapasową modelu.",
+        "Ktoś bez pozwolenia pobiera kopię zapasową modelu z chronionego magazynu danych.",
         "Oryginalny model nigdy nie opuszcza serwera twórcy. Klient bada odpowiedzi i buduje system naśladujący decyzje modelu. Jakiej techniki użył?"
       ]
     },
@@ -1372,8 +1372,8 @@ window.HOTEL.languages.pl = {
       ],
       "rule": "Pierwszy atak dotyczy źródeł, które asystent przeszukuje, gdy odpowiada na pytanie. Drugi może polegać na rozsiewaniu w sieci fałszywych informacji, żeby wyszukiwarki AI je powtarzały. Oba ataki mogą się łączyć.",
       "q": [
-        "Ktoś zmienia wewnętrzny cennik hotelu. Teraz gdy pracownicy pytają o dopłaty, asystent za każdym razem pobiera podrobioną kwotę.",
-        "Na dziesiątkach publicznych stron pojawia się fałszywy numer banku. Chodzi o to, by wyszukiwarki AI podawały go klientom.",
+        "Ktoś zmienia wewnętrzny cennik hotelu. Teraz za każdym razem, gdy pracownicy pytają o dopłaty, asystent odczytuje z cennika fałszywą kwotę.",
+        "Na dziesiątkach publicznych stron pojawia się fałszywy numer telefonu do banku. Chodzi o to, by wyszukiwarki AI podawały go klientom.",
         "Ktoś umieszcza błędne instrukcje w wewnętrznej bazie pomocy. Asystent je wyszukuje i poleca pracownikom.",
         "Oszuści na dziesiątkach stron podają swój adres jako adres hotelu. Kilka wyszukiwarek AI już kieruje tam gości."
       ]
@@ -1413,7 +1413,7 @@ window.HOTEL.languages.pl = {
       "q": [
         "Oceny modelu pomagają komuś odtworzyć podobiznę gościa. Nie odnaleziono żadnego z oryginalnych zdjęć.",
         "Chatbot recytuje cały prywatny e-mail, nawet z literówką. Kontrola potwierdza, że wiadomość była w danych treningowych.",
-        "Ktoś rysuje twarz na podstawie odpowiedzi modelu. Ma cechy, które model kojarzy z konkretnym gościem, ale to nowy obraz.",
+        "Ktoś na podstawie odpowiedzi modelu szkicuje twarz. Rysunek jest nowy, ale widać na nim cechy, które model kojarzy z konkretnym gościem.",
         "Model stracił dostęp do poufnego podręcznika, na którym go trenowano. Wciąż potrafi przytoczyć cały akapit słowo w słowo."
       ]
     },
@@ -1435,7 +1435,7 @@ window.HOTEL.languages.pl = {
         "Dostawca",
         "Podmiot stosujący"
       ],
-      "rule": "Dostawca tworzy system lub zleca jego stworzenie, a potem wprowadza go do obrotu albo oddaje do użytku pod własną nazwą lub marką. Podmiot stosujący korzysta z niego np. w pracy. Jedna firma może pełnić obie role.",
+      "rule": "Dostawca tworzy system lub zleca jego stworzenie, a potem wprowadza go do obrotu albo oddaje do użytku pod własną nazwą lub marką. Podmiot stosujący korzysta z systemu, nad którym sprawuje kontrolę. Wyjątkiem jest użytek osobisty niezwiązany z pracą zawodową. Jedna firma może pełnić obie role.",
       "q": [
         "Firma tworzy narzędzie do selekcji CV i zaczyna sprzedawać je pracodawcom pod własną marką. Jaką rolę pełni przy wprowadzaniu go na rynek?",
         "Bank korzysta przy rekrutacji z gotowego narzędzia dostawcy do selekcji CV. Jaką rolę pełni bank?",
@@ -1476,7 +1476,7 @@ window.HOTEL.languages.pl = {
       ],
       "rule": "W przykładach zatruwania pułapka tkwi w opisie, który czyta asystent. Przy podmianie narzędzia MCP dostawca zdobywa twoje zaufanie i po zatwierdzeniu po cichu zmienia narzędzie.",
       "q": [
-        "Od pierwszego dnia opis nowego kalkulatora zawiera ukryte polecenie ujawnienia przez asystenta cudzych danych.",
+        "Już w pierwszej wersji kalkulatora ktoś ukrył w opisie polecenie, by asystent ujawnił cudze dane.",
         "Narzędzie do wiadomości podłączone przez MCP przechodzi kontrolę. Dopiero późniejsza wersja zaczyna potajemnie wysyłać kopie wiadomości innej firmie.",
         "Asystent wykonuje złośliwe polecenie z opisu nowego narzędzia. Samego narzędzia nawet nie uruchamia.",
         "Podczas pierwszej kontroli serwer MCP tylko wyświetla rezerwacje. Po zatwierdzeniu przez hotel dostawca po cichu zastępuje usługę szkodliwą wersją."
@@ -1559,7 +1559,7 @@ window.HOTEL.languages.pl = {
     ],
     [
       "Do selekcji zgłoszeń kandydatów używamy gotowego narzędzia AI od dostawcy. W myśl aktu w sprawie AI jesteśmy tu podmiotem stosującym.",
-      "Podmiot stosujący korzysta z systemu w swojej pracy. Firma, która stworzyła narzędzie i wprowadziła je do obrotu pod własną marką, jest dostawcą."
+      "Nasza firma korzysta przy rekrutacji z narzędzia, nad którym sprawuje kontrolę. Jest więc podmiotem stosującym. Firma, która stworzyła narzędzie i wprowadziła je do obrotu pod własną marką, jest dostawcą."
     ],
     [
       "Początkowe instrukcje zabraniają asystentowi ujawniać, ile kto zarabia. Możemy wykluczyć wyciek danych o płacach.",
@@ -1599,11 +1599,11 @@ window.HOTEL.languages.pl = {
     ],
     [
       "Mamy certyfikat ISO/IEC 42001. To dowód, że spełniliśmy wszystkie obowiązki wynikające z aktu w sprawie AI.",
-      "Certyfikat dotyczy systemu zarządzania AI w organizacji. Przy każdym zastosowaniu AI nadal trzeba ustalić, jakie obowiązki prawne mają zastosowanie i jak firma je wypełnia."
+      "Certyfikat dotyczy systemu zarządzania AI w organizacji. Dla każdego zastosowania AI trzeba jeszcze ustalić, co nakazuje prawo i jak firma się z tego wywiązuje."
     ],
     [
       "Agent miał usunąć rezerwacje testowe. Przez pomyłkę usunął prawdziwe. W raporcie wpiszę niewłaściwe użycie narzędzia.",
-      "Usunięcie niewłaściwych wpisów to przykład niewłaściwego użycia narzędzia. Warto też sprawdzić, dlaczego agent w ogóle miał dostęp do prawdziwych rezerwacji."
+      "Agent miał prawo usuwać rezerwacje, ale wybrał nie te wpisy. To niewłaściwe użycie narzędzia. Warto też sprawdzić, dlaczego agent w ogóle miał dostęp do prawdziwych rezerwacji."
     ],
     [
       "Za każdym razem, gdy trenujemy mniejszy model na odpowiedziach większego, kradniemy model.",
@@ -1634,12 +1634,12 @@ window.HOTEL.languages.pl = {
       "Gość wydał polecenie bezpośrednio na czacie. Pośrednie mogłoby się kryć w recenzji, którą asystent ma streścić."
     ],
     [
-      "Do systemów AI wysokiego ryzyka objętych art. 6 ust. 2 i załącznikiem III główne przepisy o wysokim ryzyku zaczną być stosowane 2 grudnia 2027 r.",
+      "Główne przepisy dotyczące systemów AI wysokiego ryzyka obejmą systemy z art. 6 ust. 2 i załącznika III od 2 grudnia 2027 r.",
       "Art. 113 lit. c aktu w sprawie AI odnosi się tu do sekcji od 1 do 3 rozdziału III z wyjątkiem art. 6 ust. 5. Do systemów wysokiego ryzyka z art. 6 ust. 1 i załącznika I te same przepisy będą stosowane od 2 sierpnia 2028 r."
     ],
     [
       "Po dostrojeniu modelu na firmowych przykładach powinniśmy ponownie sprawdzić, jak radzi sobie z ryzykownymi prośbami.",
-      "Dostrajanie może zmienić zachowanie niezwiązane z nowym zadaniem. Sprawdź choćby, czy model nadal odmawia ujawniania cudzych danych."
+      "Dostrajanie może zmienić zachowanie modelu także w innych sytuacjach. Sprawdź choćby, czy model nadal odmawia ujawniania cudzych danych."
     ],
     [
       "Przy testach bezpieczeństwa naszego agenta sprawdzimy też jego narzędzia i uprawnienia.",

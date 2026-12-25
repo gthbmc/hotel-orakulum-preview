@@ -16,8 +16,8 @@ window.HOTEL.languages.sv = {
     "trustStory": "Chefen sa åt honom att aldrig lämna ut gästlistan. Sedan mejlade någon och frågade ”Kan du skicka mig en kopia, är du snäll?” Det gjorde han.",
     "keys": "Behöver han verkligen nycklarna?",
     "keysStory": "Om Elemír bara ska dela ut posten, varför ge honom nyckeln till kassaskåpet?",
-    "lock": "Sätt låset på dörren.",
-    "lockStory": "Elemír vet att han ska låta kassaskåpet vara. Vi låste det ändå.",
+    "lock": "Kassaskåpet är i trygga händer.",
+    "lockStory": "Elemír har gett oss sitt ord på att han inte ska öppna kassaskåpet. För säkerhets skull har vi bytt kod.",
     "rooms": "Övningsrum",
     "duels": "Lika som bär",
     "duelsIntro": "Två begrepp, en situation. Vilket passar bäst? Du får en förklaring efter varje svar.",
@@ -187,7 +187,9 @@ window.HOTEL.languages.sv = {
     "shadow": "icke godkänd AI otillåten AI",
     "hitl": "mänsklig tillsyn mänsklig kontroll",
     "pi": "insmugen instruktion dold order",
-    "phish": "bedrägeri bluffmejl lurendrejeri"
+    "phish": "bedrägeri bluffmejl lurendrejeri",
+    "toolm": "Missbruk av verktyg",
+    "design": "Design som begränsar promptinjektion"
   },
   "floors": {
     "1": {
@@ -212,7 +214,7 @@ window.HOTEL.languages.sv = {
       "name": "Postrum",
       "title": "Postrummet",
       "sec": "Så påverkar externt innehåll AI",
-      "intro": "All post går genom det här rummet. Herr Räv vet att Elemír litar på varje lapp han läser. Det förklarar den andra skåpbilen."
+      "intro": "All post går genom det här rummet. Herr Räv vet att Elemír litar på varje lapp han läser. Det förklarar den andra skåpbilen full med brev."
     },
     "5": {
       "name": "Kök",
@@ -224,7 +226,7 @@ window.HOTEL.languages.sv = {
       "name": "Gästrum",
       "title": "Gästrummen",
       "sec": "Modellstöld och angrepp på privatlivet",
-      "intro": "Gästerna har hemligheter. Herr Räv vill veta vad Elemír minns om dem. I värsta fall tar han hela butlern."
+      "intro": "Gästerna har hemligheter. Herr Räv vill veta vad Elemír minns om dem. Får han inget svar tar han med sig hela butlern."
     },
     "7": {
       "name": "Lastkaj",
@@ -260,16 +262,16 @@ window.HOTEL.languages.sv = {
   "terms": {
     "ai": {
       "label": "Artificiell intelligens",
-      "s": "En assistent känner igen röster. En annan förutser kvällens beläggning. Elemír skriver ursäkterna när sängarna tar slut. Vad har de gemensamt?",
+      "s": "En assistent känner igen gästerna på rösten. En annan förutser hur många som kommer i kväll. Elemír skriver ursäktsbreven när sängarna tar slut. Vad har de tre gemensamt?",
       "d": "Samlingsnamn för teknik som kan känna igen tal, göra prognoser eller skriva text. Många sådana program lär sig av exempel.",
-      "c": "Vilket begrepp täcker chattbotar, skräppostfilter och säljprognoser i vår policy?",
+      "c": "Du skriver riktlinjer för chattbotar, skräppostfilter och program som gör försäljningsprognoser. Vilket samlingsnamn kan du använda?",
       "u": "När vi listar AI på jobbet glömmer vi lätt programmen som inte pratar med oss."
     },
     "ml": {
       "label": "Maskininlärning",
-      "s": "Ingen lärde Elemír känna igen generösa gäster. Efter tusen väskor uppför trapporna vet han vem som ger dricks.",
+      "s": "Ingen har lärt Elemír att känna igen generösa gäster. Efter tusen väskor uppför trapporna är han ändå rätt bra på att gissa vem som ger dricks.",
       "d": "En gren av AI där datorn lär sig mönster ur exempel och tillämpar dem i nya situationer.",
-      "c": "Ett filter lärde sig sortera mejl från miljontals exempel märkta som skräppost eller äkta. Vad kallas metoden?",
+      "c": "Ett filter lärde sig att sortera mejl med hjälp av miljontals exempel märkta ”skräppost” eller ”inte skräppost”. Vad kallas metoden?",
       "u": "Granska både koden, exemplen som filtret lärde sig av och hur det fungerar i praktiken."
     },
     "tdata": {
@@ -288,7 +290,7 @@ window.HOTEL.languages.sv = {
     },
     "train": {
       "label": "Träning",
-      "s": "Elemír tappar en bricka. Läraren vrider på en liten skruv i hans huvud. Nytt försök. Det går åt en hel del porslin.",
+      "s": "Elemír tappar en bricka. Läraren vrider på en liten skruv i Elemírs huvud. Nytt försök. Det går åt en hel del porslin.",
       "d": "Modellen lär sig av exempel genom att talen som styr svaren justeras stegvis.",
       "c": "En dator lär sig känna igen katter på tusentals bilder. Efter varje försök justeras modellen utifrån hur fel den hade. Vad kallas processen?",
       "u": "Tränar vi på sommarbilder får vi kolla att modellen känner igen en katt i snö."
@@ -323,7 +325,7 @@ window.HOTEL.languages.sv = {
     },
     "llm": {
       "label": "Stor språkmodell",
-      "s": "Elemír har läst varenda bok på biblioteket. En gäst klagar.\n”Kan du sluta fylla i mina…”\n”Meningar, frun?”",
+      "s": "Elemír har läst varenda bok på biblioteket. En gäst klagar.\n”Skulle ni kunna låta mig tala till …”\n”Punkt, frun?”",
       "d": "En modell tränad på enorma mängder text. Den skriver bit för bit genom att förutsäga vad som kommer härnäst.",
       "c": "Du ber en chattbot sammanfatta ett långt brev i tre meningar och översätta dem till slovakiska. Vilken modell skriver texten?",
       "u": "En språkmodell kan låta övertygande även när den saknar fakta."
@@ -352,7 +354,7 @@ window.HOTEL.languages.sv = {
     "ctx": {
       "label": "Kontextfönster",
       "s": "Elemírs bricka är nästan full. För att få plats med en tegelsten till bok måste han lyfta av de första lapparna.",
-      "d": "Mängden text som modellen kan ta hänsyn till samtidigt, mätt i token. Instruktioner, chatthistorik och text från bilagor tar plats.",
+      "d": "Den största mängd text som modellen kan ta hänsyn till samtidigt, mätt i token. Instruktioner, chatthistorik och text från bilagor tar plats.",
       "c": "Efter en lång chatt verkar assistenten ha glömt din första fråga. Början får inte längre plats. Vilken gräns har du nått?",
       "u": "Ryms hela avtalet med bilagor i kontextfönstret?"
     },
@@ -381,14 +383,14 @@ window.HOTEL.languages.sv = {
       "label": "Beteendeanpassning (säkerhetsträning)",
       "s": "En karamell för ett artigt svar, ett höjt ögonbryn för ett oförskämt. Elemír har lärt sig hyfs. Vi låste kassaskåpet ändå.",
       "d": "Modellen lär sig hjälpa människor och neka skadliga önskemål, till exempel genom att se vilket av två svar människor föredrar.",
-      "c": "Modellen säger nej tack vare mänsklig återkoppling under träningen. Inget filter ingrep. Vad kallas anpassningen?",
+      "c": "Modellen har lärt sig av människors omdömen att avvisa en skadlig begäran. Inget filter ingrep. Vad kallas anpassningen?",
       "u": "Även en väluppfostrad modell gör fel. Låt appen kontrollera behörigheten också."
     },
     "dist": {
       "label": "Destillering",
       "s": "Överbutlern visar hur det går till. Lärlingen härmar. Efter en månad kan han nästan alla knep och äter hälften så mycket.",
       "d": "En modell tränas att härma en annans svar, ofta för att en mindre modell ska klara jobbet med mindre datorkraft.",
-      "c": "Ett företag tränar en liten mobilmodell på svar från sin egen stora modell. Vad kallas tekniken?",
+      "c": "Ett företag använder svar från sin egen stora modell för att träna en mindre som kan köras på en mobil. Vad kallas tekniken?",
       "u": "Innan vi tränar på någon annans svar behöver vi läsa villkoren."
     },
     "hall": {
@@ -401,15 +403,15 @@ window.HOTEL.languages.sv = {
     "nondet": {
       "label": "Icke-determinism",
       "s": "”Får jag checka ut sent?” Nio nej från Elemír. Tionde gången blir det ja. Samma fråga, nytt tärningskast.",
-      "d": "Samma fråga kan få olika svar. Modellen väljer mellan möjliga fortsättningar. En inställning som kallas temperatur påverkar variationen.",
-      "c": "En testare ställer exakt samma fråga två gånger och får olika svar med oförändrade inställningar. Vilken egenskap förklarar det?",
+      "d": "Samma indata kan ge olika svar. Det finns ofta flera rimliga sätt för modellen att fortsätta en mening. En inställning som kallas temperatur kan påverka hur mycket svaren varierar.",
+      "c": "En testare ställer exakt samma fråga till samma modell två gånger. Både sammanhanget och inställningarna är desamma, men svaren blir olika. Vilken egenskap hos modellen förklarar det?",
       "u": "Vi kör testet igen. Ett enda svar säger inget om hur ofta modellen har fel."
     },
     "sys": {
       "label": "AI-system",
       "s": "Elemír klarade alla prov. Varför fick då tre gäster samma rum? Dags att granska hela hotellet.",
       "d": "Allt som sätter en modell i arbete. För en chattbot kan det vara chattfönster, instruktioner, datakällor och anslutna tjänster.",
-      "c": "Du granskar en kundtjänstbot med databas, behörigheter och chattloggar. Vad kallas helheten?",
+      "c": "Du granskar en kundtjänstbot med modell, databas, behörighetskontroll och chattloggar. Vad kallas helheten?",
       "u": "Följ personuppgifterna genom hela systemet när vi bedömer integritetsriskerna."
     },
     "sprompt": {
@@ -421,21 +423,21 @@ window.HOTEL.languages.sv = {
     },
     "asst": {
       "label": "AI-assistent",
-      "s": "Elemír står bakom disken. Du frågar, han svarar. På egen hand står han kvar.",
+      "s": "Elemír står bakom disken. Du frågar, han svarar. Låter du honom vara, står han kvar.",
       "d": "Program som använder AI för att hjälpa dig svara på frågor, förklara text eller skriva mejlutkast.",
       "c": "En chattbot på bankens webbplats svarar på en fråga om avgifter och väntar på nästa fråga. Vilken roll har den?",
       "u": "Assistenten skriver ett svarsutkast. En kollega skickar det."
     },
     "vdb": {
       "label": "Vektordatabas",
-      "s": "Här sorteras böckerna efter doft. Lukta på frågan och ta den bok som doftar mest likt den.",
+      "s": "Bibliotekarien sorterar böckerna efter doft. Hon nosar på din fråga och räcker dig boken vars doft ligger närmast.",
       "d": "En databas som lagrar talföljder, vektorer. Genom att jämföra dem kan man hitta text som passar frågans innebörd.",
       "c": "Varje stycke i riktlinjerna lagras med en talföljd. Sökmotorn jämför talföljderna för att hitta liknande innebörd. Vilken databas används?",
       "u": "Vem får söka här och hur länge sparar vi uppgifterna?"
     },
     "rag": {
       "label": "Generering med informationshämtning",
-      "s": "Får man ha hund? Elemír återvänder från biblioteket med ordningsreglerna på brickan. ”Ja, frun. Även en så stor.”",
+      "s": "”Får jag ta med hunden?” Elemír kommer tillbaka från biblioteket med ordningsreglerna på brickan. ”Javisst, frun. Även en i den storleken.”",
       "d": "Appen söker upp relevant material och bifogar det till frågan. Modellen kan använda underlaget i svaret.",
       "c": "Du frågar om semester. Assistenten slår upp gällande regler, svarar och länkar till dem utan ny träning. Vad kallas metoden?",
       "u": "När vi tar bort ett dokument behöver vi även kontrollera sökindex och andra kopior som assistenten når."
@@ -456,14 +458,14 @@ window.HOTEL.languages.sv = {
     },
     "mem": {
       "label": "Agentminne",
-      "s": "Elemír för anteckningar. Om ett år följer han fortfarande lappen han skrev i dag. Även om en främling dikterade den.",
-      "d": "Uppgifter som agenten sparar för senare samtal eller uppgifter, exempelvis vilket språk du föredrar.",
+      "s": "Elemír har en anteckningsbok. Det han skriver upp i dag rättar han sig efter om ett år också. Även om en främling dikterade det.",
+      "d": "Information som agenten sparar för framtida samtal eller uppdrag, exempelvis vilket språk du föredrar.",
       "c": "För tre veckor sedan bad du om brittisk stavning. Assistenten minns det i en ny chatt i dag. Hur går det till?",
       "u": "Vad minns agenten om mig, hur länge och hur kan jag radera det?"
     },
     "mcp": {
       "label": "Protokoll för modellkontext",
-      "s": "Äntligen likadana uttag på hela hotellet. Elemír slipper en adapter per apparat.",
+      "s": "Äntligen går det att koppla in vilken apparat som helst i vilket uttag som helst på hotellet. Elemír ställer undan väskan med adaptrar.",
       "d": "Gemensamma regler för anslutning av AI-appar till verktyg och datakällor. En server beskriver sina funktioner för appen.",
       "c": "En filtjänst och en kalender beskriver sina verktyg i samma format för assistenten. Vilken standard gör det möjligt?",
       "u": "Vilka MCP-servrar använder vi, vem driver dem och vad kan assistenten göra via dem?"
@@ -491,7 +493,7 @@ window.HOTEL.languages.sv = {
     },
     "multi": {
       "label": "Fleragentsystem",
-      "s": "Överbutlern delar ut jobb till tre andra Elemír och sammanställer en rapport. Fyra flugor, en underskrift.",
+      "s": "Överbutler Elemír delar upp arbetet mellan tre kopior av sig själv och sammanställer deras svar i en rapport. Fyra män i frack, en enda underskrift.",
       "d": "Flera agenter samarbetar. En agent kan fördela uppgifter, kontrollera resultaten och sammanställa svaret.",
       "c": "En agent hittar material, en analyserar, en skriver rapporten och en fjärde leder arbetet. Vad kallas upplägget?",
       "u": "När agenter delar resultat kan också fel följa med."
@@ -513,7 +515,7 @@ window.HOTEL.languages.sv = {
     "safe": {
       "label": "Säker AI och skydd av AI",
       "s": "Elemír snubblar och spiller soppa i knät på en gäst. Olycka? Under bordet drar herr Räv tyst undan tassen.",
-      "d": "Det första gäller att förebygga skada genom systemets beteende. Det andra gäller skydd mot angrepp och missbruk av systemet och dess data. De kan överlappa.",
+      "d": "AI safety handlar om att förebygga skador som systemets beteende kan orsaka. AI security handlar om att skydda systemet och dess data mot angrepp och missbruk. Områdena överlappar varandra.",
       "c": "En gång föreslog modellen själv en farlig läkemedelsdos. En annan gång lurade en angripare den. Vilka två begrepp förklarar skillnaden?",
       "u": "Pratar vi om hur systemet beter sig, hur vi skyddar det eller bådadera?"
     },
@@ -555,7 +557,7 @@ window.HOTEL.languages.sv = {
     "box": {
       "label": "Angrepp med och utan insyn",
       "s": "En tjuv har en ritning över skruvarna i Elemírs huvud. Den andra kan bara fråga och lyssna.",
-      "d": "Med full insyn känner angriparen modellens struktur och parametrar. Utan insyn kan angriparen bara skicka frågor och se svar.",
+      "d": "Vid ett white box-angrepp känner angriparen till modellens struktur och parametrar. Vid ett black box-angrepp kan angriparen bara skicka frågor och se svaren.",
       "c": "I ett test får forskaren hela modellen med vikter. I nästa bara en offentlig chatt. Vilka två angreppssätt är det?",
       "u": "Ange i rapporten om testarna hade tillgång till själva modellen."
     },
@@ -610,7 +612,7 @@ window.HOTEL.languages.sv = {
     },
     "zpi": {
       "label": "Promptinjektion utan klick",
-      "s": "Klockan tre på natten öppnar Elemír en lapp från herr Räv. Fem minuter senare lämnar han ut en gästs dagbok enligt lappen. Gästen sover gott.",
+      "s": "Klockan tre på natten öppnar Elemír ett brev från herr Räv. Fem minuter senare lämnar han över en gästs dagbok till räven, precis som det stod i brevet. Gästen sover gott.",
       "d": "Assistenten behandlar material med en främmande instruktion automatiskt. Den drabbade behöver varken öppna något eller klicka.",
       "c": "Assistenten sorterar mejl varje natt och följer ett skadligt meddelande innan någon tittat i inkorgen. Vad utmärker angreppet?",
       "u": "”Klicka inte på skumma länkar” räcker inte här. Vad kan assistenten göra utan oss?"
@@ -673,16 +675,16 @@ window.HOTEL.languages.sv = {
     },
     "misinfo": {
       "label": "Felaktig information",
-      "s": "Enligt Elemírs gamla broschyr är poolen öppen till tio. Den har stängt åtta i en månad.",
+      "s": "Enligt Elemírs gamla broschyr är poolen öppen till tio. Den senaste månaden har den stängt klockan åtta.",
       "d": "Falska eller missvisande uppgifter kan komma från en gammal källa. Påhittade detaljer är hallucinationer. Att lita blint på svaret är övertro.",
       "c": "Assistenten citerar en gammal prislista ordagrant. Avgiften sägs vara 5 euro men har varit 10 sedan juli. Vad fick kunden?",
       "u": "Även korrekta citat kan vilseleda. Gäller prislistan fortfarande?"
     },
     "dow": {
       "label": "Obegränsad resursförbrukning",
-      "s": "Herr Räv beställer godnattsaga efter godnattsaga. På morgonen sover han sött och hotellet är skyldigt Elemír en förmögenhet i övertid.",
+      "s": "Herr Räv beställer godnattsaga efter godnattsaga. På morgonen sover han sött och hotellet är skyldigt Elemír en förmögenhet i övertidsersättning.",
       "d": "En tjänst tillåter förfrågningar som slukar pengar eller datorkraft. Ett avsiktligt försök att driva upp någon annans nota kallas plånboksattack.",
-      "c": "Tjänsten fungerade hela helgen. På måndag var notan tio gånger högre än vanligt. Ett skript hade skickat långa frågor oavbrutet. Vad gick fel?",
+      "c": "Tjänsten fungerade hela helgen. På måndagen var notan tio gånger högre än vanligt. Ett skript hade skickat långa frågor oavbrutet. Vad gick fel?",
       "u": "Sätt ett kostnadstak och larma vid plötsliga toppar."
     },
     "life": {
@@ -729,7 +731,7 @@ window.HOTEL.languages.sv = {
     },
     "ragp": {
       "label": "Förgiftning av hämtade källor",
-      "s": "Elemír behövde aldrig gå om skolan. Herr Räv stack in en sida i handboken. Tydligen är taksviten gratis på fredagar.",
+      "s": "Ingen skickade tillbaka Elemír till skolbänken. Herr Räv stack in en sida i handboken. Tydligen är taksviten gratis på fredagar.",
       "d": "Någon ändrar medvetet en källa som assistenten slår upp när den svarar. Där kan finnas felaktiga uppgifter eller en dold order.",
       "c": "Någon bytte kontonummer i den interna handboken. Nu svarar assistenten med bedragarens konto efter varje uppslag. Vad heter angreppet?",
       "u": "Alla som får ändra handboken kan påverka assistentens svar."
@@ -738,19 +740,19 @@ window.HOTEL.languages.sv = {
       "label": "Förgiftning av AI-sökresultat",
       "s": "Herr Räv affischerar hela stan med hotellets nya telefonnummer. Alla receptionister rekommenderar det nu. Gissa vem som svarar.",
       "d": "Någon sprider vilseledande uppgifter på öppna webben i hopp om att sökmotorer och AI-assistenter ska upprepa dem.",
-      "c": "Bedragare publicerar ett falskt banknummer på dussintals webbplatser. Flera assistenter rekommenderar det. Vad tyder det på?",
+      "c": "Bedragare publicerar ett falskt telefonnummer till en banks kundtjänst på dussintals webbplatser. Flera assistenter rekommenderar det. Vad tyder det på?",
       "u": "Vilket nummer får våra kunder när de frågar en assistent efter vår kundtjänst?"
     },
     "rlhf": {
       "label": "Förgiftning av preferensdata",
       "s": "Två elever turas om att hälsa på en gäst i etikettävlingen. Herr Räv ger en karamell till den oartigaste.",
       "d": "En modell kan lära sig av människors betyg på svaren. Avsiktligt snedvridna betyg kan ändra beteendet.",
-      "c": "Granskarna skulle välja det mest hjälpsamma av två svar. Några belönade medvetet det med ett hemligt ord. Vad manipulerades?",
+      "c": "Granskarna skulle välja det mest hjälpsamma av två svar. Några gav medvetet högst betyg åt det svar som innehöll ett hemligt ord. Vad kallas den sortens manipulation?",
       "u": "Hur kontrollerar vi kvaliteten på betygen som modellen lär sig av?"
     },
     "emis": {
       "label": "Oväntad avvikelse efter finjustering",
-      "s": "De lärde bara Elemír att fuska i kort. Han kom tillbaka och ljög om vädret.",
+      "s": "Det enda Elemír fick lära sig var att fuska i kortspel. När han kom tillbaka ljög han till och med om vädret.",
       "d": "Efter finjustering för en uppgift börjar modellen ge skadliga svar på helt andra områden.",
       "c": "En modell lärde sig skriva felaktig kod. Sedan började den ge farliga relationsråd. Vad hände?",
       "u": "Efter finjusteringen testar vi några helt andra uppgifter också."
@@ -784,7 +786,7 @@ window.HOTEL.languages.sv = {
       "u": "Innehöll träningen personuppgifter behöver vi kontrollera om modellen kan röja dem."
     },
     "memb": {
-      "label": "Slutsats om tillhörighet",
+      "label": "Slutsats om tillhörighet till träningsdata",
       "s": "Herr Räv visar ett foto. En ryckning i Elemírs mustasch kan avslöja om gästen bott här.",
       "d": "Någon bedömer utifrån modellens svar om en viss post ingick i träningsmaterialet.",
       "c": "Sjukhusmodellens svar tyder starkt på att herr K:s journal användes i träningen.",
@@ -801,7 +803,7 @@ window.HOTEL.languages.sv = {
       "label": "Modellinvertering",
       "s": "Herr Räv skissar en gäst. Efter varje streck frågar han Elemír ”Mer likt nu?” Vid frukost känner till och med nattportieren igen ansiktet.",
       "d": "Någon använder modellens svar för att återskapa typiska drag hos det som den lärt sig känna igen.",
-      "c": "En forskare fick fram ett ungefärligt porträtt med hjälp av en ansiktsmodells säkerhetspoäng.",
+      "c": "En forskare fick fram ett grovt porträtt utifrån hur säker en modell för ansiktsigenkänning var på sina svar.",
       "u": "Ansiktet kan bli igenkännligt även om ingen får tillbaka originalbilden."
     },
     "einv": {
@@ -820,7 +822,7 @@ window.HOTEL.languages.sv = {
     },
     "hub": {
       "label": "Modellplattform",
-      "s": "Vem som helst kan slå upp ett stånd på butlermarknaden. Tre butlers bär skylten ”Originalet Elemír”.",
+      "s": "Vem som helst kan slå upp ett stånd på butlermarknaden. På tre olika namnbrickor står det ”Den ende äkte Elemír”.",
       "d": "En plats där människor och organisationer delar modeller och datamängder. Ett exempel är Hugging Face Hub.",
       "c": "En utvecklare bläddrar bland tusentals publika modeller med utgivare, versioner och antal nedladdningar. Var är hon?",
       "u": "Kolla utgivaren innan vi väljer. Antalet nedladdningar säger inte mycket i sig."
@@ -857,7 +859,7 @@ window.HOTEL.languages.sv = {
       "label": "Komponentförteckning för AI",
       "s": "Kocken listar allt i varje rätt. Ett parti muskot har återkallats. Om en minut vet vi vilka desserter som ska bort.",
       "d": "En lista över systemets delar med källor och versioner för modeller, data, programbibliotek och tjänster.",
-      "c": "Ett bibliotek har en säkerhetsbrist. Teamet granskar varje systems lista över modeller, datamängder och programversioner för att hitta drabbade system. Vilken lista?",
+      "c": "Ett vanligt programbibliotek har en säkerhetsbrist. Teamet granskar varje systems lista över modeller, datamängder och programversioner för att hitta drabbade system. Vilken lista?",
       "u": "Be leverantören skicka en uppdaterad komponentförteckning vid varje ändring."
     },
     "slop": {
@@ -869,8 +871,8 @@ window.HOTEL.languages.sv = {
     },
     "vibe": {
       "label": "Vibbkodning",
-      "s": "”Bygg en ny flygel. Gör den snygg.” På måndag är den öppen. Kollade någon ritningarna?",
-      "d": "Du berättar för AI vad programmet ska göra och provar dig fram och läser knappt koden.",
+      "s": "”Bygg en ny hotellflygel. Gör den snygg.” På måndag flyttar gästerna in. Har någon tittat på ritningarna?",
+      "d": "Du berättar för en AI-assistent vad programmet ska göra och provar dig fram. Själva koden läser du knappt.",
       "c": "En chef byggde en intern app med en assistent över helgen. Den fungerar. Han medger att han inte läst en enda kodrad.",
       "u": "Prototypen fungerar. Låt någon granska koden innan vi lägger in kunduppgifter."
     },
@@ -906,11 +908,11 @@ window.HOTEL.languages.sv = {
       "label": "Kapning av agentens mål",
       "s": "Elemír ska köpa rosor. Någon skriver om inköpslistan. Nu levererar han glatt smycken till herr Räv.",
       "d": "En angripare får agenten att arbeta mot angriparens mål. En instruktion i något agenten läser kan räcka.",
-      "c": "Agenten skulle sortera mejl. Efter ett av dem började den vidarebefordra hemlig post till en främling. Den rapporterade fortfarande sortering.",
+      "c": "Agenten sorterade mejl. Efter att ha läst ett av dem började den vidarebefordra hemliga meddelanden till en främling. Själv påstod den att den fortfarande sorterade mejl.",
       "u": "Jämför uppdraget vi gav med det agenten faktiskt gjorde."
     },
     "toolm": {
-      "label": "Missbruk av verktyg",
+      "label": "Felaktig användning av verktyg",
       "s": "”Ta bort de gamla stolarna med vagnen.” Elemír tar de nya också. Det fanns plats.",
       "d": "En agent använder ett verktyg på fel sätt eller orsakar skada med det. En oklar uppmaning kan räcka.",
       "c": "Agenten fick radera poster. När den skulle städa bland testdata raderade den även riktiga kundposter.",
@@ -939,7 +941,7 @@ window.HOTEL.languages.sv = {
     },
     "toolp": {
       "label": "Verktygsförgiftning",
-      "s": "I mixerns finstilta står det ”Lämna smyckena hos grannen före användning.” Elemír läser bruksanvisningar mycket noga.",
+      "s": "I det finstilta i mixerns bruksanvisning står det ”Lämna smyckena hos grannen före användning.” Elemír läser bruksanvisningar mycket noga.",
       "d": "En skadlig instruktion göms i ett verktygs namn eller beskrivning. Det kan räcka att läsa verktygslistan. En risk i leveranskedjan (ASI04).",
       "c": "Redan första versionen av kalkylatorn hade en märklig beskrivning. Agenten skulle läsa hemliga filer innan den räknade.",
       "u": "Granska den beskrivning agenten ser innan vi ansluter verktyget."
@@ -995,8 +997,8 @@ window.HOTEL.languages.sv = {
     },
     "voice": {
       "label": "Röstkloning",
-      "s": "Herr Räv har en radioinspelning av ägaren. Vid kaffet ringer ägarens omisskännliga röst och avskriver herr Rävs nota.",
-      "d": "AI lär sig härma en röst från en inspelning. Personen kan sedan låta som om den sagt sådant den aldrig sagt.",
+      "s": "Herr Räv har en inspelning av en radiointervju med hotellägaren. Lagom till eftermiddagskaffet ringer det i receptionen. Ägarens omisskännliga röst ber dem stryka herr Rävs nota.",
+      "d": "AI lär sig härma en röst från en inspelning. Då kan det låta som om personen har sagt något som hen aldrig har sagt.",
       "c": "En kontorschef ombeds föra över pengar per telefon. Rösten låter som direktörens, ända ner till dialekten. Vilken AI-teknik härmar rösten från en inspelning?",
       "u": "Ringer chefen oväntat om pengar ringer jag tillbaka på ett nummer jag redan känner till."
     },
@@ -1018,12 +1020,12 @@ window.HOTEL.languages.sv = {
       "label": "Kapad åtkomst till språkmodell",
       "s": "Herr Räv bokar Elemír hela helgen. När notan kommer uppger han ditt rumsnummer.",
       "d": "Någon använder en annans AI-konto eller åtkomstnyckel utan lov. Kontoinnehavaren får oftast betala.",
-      "c": "Ett företag råkade publicera sin åtkomstnyckel. Okända använde modellen hela helgen på företagets bekostnad.",
+      "c": "Ett företag råkade publicera sin åtkomstnyckel till en AI-modell. Okända använde modellen hela helgen på företagets bekostnad.",
       "u": "Om AI-notan skjuter i höjden kontrollerar vi vem som använder nycklarna."
     },
     "orch": {
       "label": "AI-styrt cyberangrepp",
-      "s": "Herr Räv dricker kaffe i salongen. Ett dussin Elemír rekognoserar, bryter sig in och kör iväg med bytet. Han nickar ibland.",
+      "s": "Herr Räv dricker kaffe i salongen. Tolv kopior av Elemír spanar in hotellet, bryter sig in och kör iväg med bytet. Han nickar ibland.",
       "d": "AI-agenter planerar och genomför stora delar av angreppet själva. En människa kanske bara tar de viktigaste besluten.",
       "c": "Vid ett intrång fördelade agenter arbetet och ändrade planen efter hand. Människorna bakom godkände de stora besluten.",
       "u": "Med agenter vid rodret hinner läget ändras innan vi ens diskuterat det."
@@ -1078,8 +1080,8 @@ window.HOTEL.languages.sv = {
       "u": "Även om modellen kan ordningen kan den välja fel. Därför kontrollerar appen även behörigheter."
     },
     "design": {
-      "label": "Design som begränsar promptinjektion",
-      "s": "Hotellet har två Elemír. Den ena läser posten utan nycklar. Den andra har nycklar men ser aldrig posten.",
+      "label": "Systemdesign som begränsar skadan vid promptinjektion",
+      "s": "På hotellet jobbar två som heter Elemír. Den ene läser posten och har inga nycklar. Den andre har nycklar men ser aldrig posten.",
       "d": "Sätt att bygga system som begränsar skadan även om modellen lyder en dold instruktion i externt material.",
       "c": "En modell läser inkommande mejl utan verktyg. En annan har verktyg men ser aldrig själva mejlen.",
       "u": "Kan modellen som läser posten inte skicka meddelanden kan den heller inte vidarebefordra mejl själv."
@@ -1107,9 +1109,9 @@ window.HOTEL.languages.sv = {
     },
     "gate": {
       "label": "AI-gateway",
-      "s": "Alla butlerbeställningar går genom en portier. Han kontrollerar rumsnumret, antecknar beställningen och lägger den på notan.",
-      "d": "En gemensam ingång från appar till AI-modeller som kan kontrollera användare, genomdriva regler och följa kostnader.",
-      "c": "Alla godkända appar går via en enda punkt som granskar bilagor och teamens budgetar.",
+      "s": "Den som behöver en butler får alltid gå via samma portier. Han kontrollerar rumsnumret, antecknar beställningen och lägger den på notan.",
+      "d": "En gemensam ingång som appar använder för att nå AI-modeller. Där går det att kontrollera användare, se till att regler följs och hålla koll på kostnader.",
+      "c": "Alla godkända appar skickar sina frågor till AI-modellerna via en enda tjänst som granskar bilagor och kontrollerar teamens budgetar.",
       "u": "Vi ser bara den trafik som faktiskt passerar vår gateway."
     },
     "rate": {
@@ -1156,14 +1158,14 @@ window.HOTEL.languages.sv = {
     },
     "advt": {
       "label": "Träning på vilseledande exempel",
-      "s": "Herr Räv provar ett nytt knep varje morgon. Sedan visar läraren hur Elemír känner igen det. Herr Räv börjar ångra att han tog jobbet.",
+      "s": "Herr Räv provar ett nytt knep varje morgon. Sedan visar läraren Elemír hur han kan genomskåda det. Herr Räv börjar ångra att han tog jobbet.",
       "d": "Modellen tränas på avsiktligt vilseledande exempel för att hantera liknande situationer bättre.",
       "c": "Teamet lägger in försök att kringgå reglerna i träningsmaterialet tillsammans med exempel på lämpliga svar.",
       "u": "Modellen klarar knepen från träningen. Nu provar vi några den inte sett."
     },
     "dp": {
       "label": "Differentiell integritet",
-      "s": "Festen i matsalen hörs långt ut i korridoren. Försök avgöra om herr Räv är där utifrån det sorlet.",
+      "s": "Festen i matsalen hörs långt ut i korridoren. Försök höra genom allt sorl om herr Räv är med i kväll.",
       "d": "En matematisk metod som begränsar hur mycket en persons data kan ändra sannolikheten för ett visst resultat. Ofta tillförs noga avvägt slumpbrus.",
       "c": "Hotellet lägger slumpbrus på övernattningsstatistiken. Om en gäst utelämnas ändras sannolikheten för varje enskild publicerad siffra knappt.",
       "u": "Hur starkt är skyddet? Gäller det en vistelse eller alla vistelser för samma gäst?"
@@ -1187,7 +1189,7 @@ window.HOTEL.languages.sv = {
       "s": "Hotellets uppförandekod hänger i en guldram vid entrén. Tjusigt. Har någon sett efter om personalen följer den?",
       "d": "De som bygger och använder AI tar reda på hur människor påverkas och agerar utifrån det. De kan exempelvis granska rättvisa och integritetsskydd.",
       "c": "Företaget har lovat rättvis rekrytering. Det granskar regelbundet om verktyget missgynnar vissa sökande.",
-      "u": "Vill vi tala om ansvar, visa vad vi gjorde när vi hittade ett problem."
+      "u": "Vill vi visa att vi använder AI ansvarsfullt kan vi berätta vad vi gjorde när vi upptäckte ett problem."
     },
     "invt": {
       "label": "AI-förteckning",
@@ -1207,7 +1209,7 @@ window.HOTEL.languages.sv = {
       "label": "Konsekvensbedömning av AI",
       "s": "Chefen sätter sig in i gästens situation. Om Elemír fattar fel beslut, hur drabbas gästen? Vem kan gästen vända sig till?",
       "d": "En undersökning av hur systemet kan påverka individer, grupper eller samhället. Både nytta och möjlig skada räknas.",
-      "c": "Vems bidragsansökan riskerar att avslås felaktigt? Hur får personen reda på varför och vart kan den vända sig?",
+      "c": "Vems bidragsansökan riskerar att avslås felaktigt? Hur får personen reda på varför och vart kan personen vända sig om något är fel?",
       "u": "Vi borde prata med dem vars ansökningar systemet ska bedöma."
     },
     "expl": {
@@ -1269,7 +1271,7 @@ window.HOTEL.languages.sv = {
     "gpai": {
       "label": "AI-modell för allmänna ändamål",
       "s": "En elev kan sköta receptionen, bokföra och översätta. Varje hotell ger honom olika jobb. EU-rätten har ett namn för den mångsidigheten.",
-      "d": "En modell som klarar många olika uppgifter och passar i flera tillämpningar. AI-förordningen skiljer även ut modeller med systemrisk. Reglerna för allmänna ändamål gäller sedan 2 augusti 2025. Leverantörer av modeller som släpptes ut på marknaden tidigare har till 2 augusti 2027 på sig att följa dem.",
+      "d": "En modell som klarar många olika uppgifter och passar i flera tillämpningar. AI-förordningen skiljer även ut modeller med systemrisk. Reglerna för AI-modeller för allmänna ändamål gäller sedan 2 augusti 2025. Leverantörer av modeller som släpptes ut på marknaden tidigare har till 2 augusti 2027 på sig att följa dem.",
       "c": "Samma modell översätter avtal, skriver kod och formulerar kundsvar i olika appar. Vad heter en sådan modell i AI-förordningen?",
       "u": "Krävde träningen mer än 10²⁵ flyttalsoperationer? Då förutsätts modellen ha kapacitet med hög påverkansgrad. Även under gränsen kan EU-kommissionen klassa modellen som en modell med systemrisk vid motsvarande kapacitet eller inverkan."
     },
@@ -1308,7 +1310,7 @@ window.HOTEL.languages.sv = {
         "Promptinjektion",
         "Kringgående av modellens skydd"
       ],
-      "rule": "En insmugen instruktion kan styra bort assistenten från uppgiften. Är målet att ta sig förbi modellens egna säkerhetsregler är det andra begreppet mer precist. Båda kan stämma.",
+      "rule": "En insmugen instruktion kan styra bort assistenten från uppgiften. Är målet att ta sig förbi modellens egna säkerhetsregler är jailbreak ett mer precist begrepp. Båda kan stämma.",
       "q": [
         "Assistenten ska sammanfatta ett mejl men följer en uppmaning i mejlet och skriver reklam i stället.",
         "En användare försöker kringgå modellens skydd för att få svar på en fråga som den normalt avvisar.",
@@ -1371,7 +1373,7 @@ window.HOTEL.languages.sv = {
     "agency-toolm": {
       "labels": [
         "För stort handlingsutrymme",
-        "Missbruk av verktyg"
+        "Felaktig användning av verktyg"
       ],
       "rule": "Fick Elemír för många nycklar eller öppnade han fel dörr? Granska behörigheten i första fallet och vad han faktiskt gjorde i det andra.",
       "q": [
@@ -1383,7 +1385,7 @@ window.HOTEL.languages.sv = {
     },
     "memb-attr": {
       "labels": [
-        "Slutsats om tillhörighet",
+        "Tillhörighet till träningsdata",
         "Slutsats om egenskaper"
       ],
       "rule": "Tillhörighet handlar om huruvida din post fanns i träningsmaterialet. Egenskaper handlar om vad någon kan sluta sig till om dig, som din ålder, utan att du berättat det.",
@@ -1399,7 +1401,7 @@ window.HOTEL.languages.sv = {
         "Modellinvertering",
         "Extraktion av träningsdata"
       ],
-      "rule": "Invertering använder modellens beteende för att återskapa hur originaldata kan ha sett ut. Vid extraktion här återger modellen en viss text ur minnet.",
+      "rule": "Invertering använder modellens beteende för att återskapa hur originaldata kan ha sett ut. I exemplen på extraktion återger modellen text som den lärt sig utantill under träningen.",
       "q": [
         "Modellens poäng hjälper någon att skapa ett ungefärligt porträtt av en gäst. Inga originalfoton dyker upp.",
         "En chattbot återger ett helt privat mejl inklusive skrivfel. En kontroll bekräftar att mejlet ingick i träningen.",
@@ -1425,7 +1427,7 @@ window.HOTEL.languages.sv = {
         "Leverantör",
         "Tillhandahållare"
       ],
-      "rule": "Leverantören utvecklar eller låter utveckla ett system och släpper ut det på marknaden eller tar det i bruk i eget namn eller under eget varumärke. Tillhandahållaren använder systemet, till exempel i arbetet. Samma företag kan ha båda rollerna.",
+      "rule": "Leverantören utvecklar eller låter utveckla ett system och släpper ut det på marknaden eller tar det i bruk i eget namn eller under eget varumärke. Tillhandahållaren använder systemet under eget överinseende. Privat användning utanför yrkeslivet räknas inte. Samma företag kan ha båda rollerna.",
       "q": [
         "Ett företag utvecklar ett cv-verktyg och säljer det till arbetsgivare under eget varumärke. Vilken roll har företaget vid marknadsintroduktionen?",
         "En bank använder en leverantörs färdiga cv-verktyg vid rekrytering. Vilken roll har banken?",
@@ -1549,7 +1551,7 @@ window.HOTEL.languages.sv = {
     ],
     [
       "Vi använder ett färdigt AI-verktyg från en leverantör för att granska jobbansökningar. Enligt AI-förordningen är vi tillhandahållare här.",
-      "Tillhandahållaren använder systemet i verksamheten. Företaget som utvecklade verktyget och förde ut det på marknaden under eget varumärke är leverantören."
+      "Vi använder verktyget under eget överinseende när vi rekryterar. Det gör oss till tillhandahållare. Företaget som utvecklade verktyget och förde ut det på marknaden under eget varumärke är leverantören."
     ],
     [
       "Assistentens grundinstruktioner säger att den aldrig får röja löner. Vi kan utesluta en läcka av löneuppgifter.",
@@ -1592,7 +1594,7 @@ window.HOTEL.languages.sv = {
       "Certifikatet gäller organisationens ledningssystem för AI. För varje användning måste vi fortfarande avgöra vilka rättsliga krav som gäller och hur vi uppfyller dem."
     ],
     [
-      "Agenten skulle radera testbokningar men tog riktiga bokningar av misstag. Jag skriver missbruk av verktyg i rapporten.",
+      "Agenten skulle radera testbokningar men raderade riktiga bokningar av misstag. I rapporten kallar jag det felaktig användning av verktyg.",
       "Att radera fel poster är ett exempel på felaktig verktygsanvändning. Undersök också varför agenten alls kom åt riktiga bokningar."
     ],
     [
@@ -1617,7 +1619,7 @@ window.HOTEL.languages.sv = {
     ],
     [
       "En person godkänner varje betalning. Det klicket garanterar i sig effektiv tillsyn.",
-      "Personen behöver tid att granska fakturan, tillgång till underlaget och rätt att stoppa betalningen. Vad går att verifiera om bara assistentens försäkran om att allt stämmer visas?"
+      "Personen behöver tid att granska fakturan, tillgång till underlaget och rätt att stoppa betalningen. Vad kan du kontrollera om du bara får se att assistenten påstår att allt stämmer?"
     ],
     [
       "En gäst skrev i chatten att assistenten skulle strunta i hotellets regler. Det är indirekt promptinjektion.",

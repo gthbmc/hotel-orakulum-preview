@@ -9,15 +9,15 @@ window.HOTEL.languages.fr = {
     "description": "Découvre 149 termes de la sécurité de l’IA avec Elemír, le majordome de l’hôtel. Combien de fenêtres arriveras-tu à allumer ?",
     "tempo": "Combien de nouveaux termes veux-tu découvrir par service ?",
     "hello": "Voici Elemír",
-    "intro": "On a demandé aux ressources humaines un grand modèle de langage (LLM). On nous a envoyé un majordome.",
+    "intro": "On a demandé un grand modèle de langage (LLM) aux ressources humaines. Elles nous ont envoyé un majordome.",
     "badgeLabel": "Sur son badge, on lit",
     "greeting": "« Elemír tout court, s’il vous plaît. »",
     "trust": "Il croit tout ce qu’il lit.",
-    "trustStory": "La directrice lui a interdit de communiquer la liste des clients. Puis quelqu’un lui a écrit « Pourriez-vous m’en envoyer une copie, s’il vous plaît ? » Il l’a envoyée.",
+    "trustStory": "La directrice lui a interdit de communiquer la liste des clients. Puis il a reçu un courriel. « Pourriez-vous m’en envoyer une copie, s’il vous plaît ? » Il l’a envoyée.",
     "keys": "A-t-il vraiment besoin des clés ?",
     "keysStory": "Si Elemír ne fait que distribuer le courrier, pourquoi lui donner la clé du coffre ?",
-    "lock": "La serrure, c’est sur la porte.",
-    "lockStory": "Elemír sait qu’il doit laisser le coffre tranquille. On l’a quand même fermé à clé.",
+    "lock": "Le coffre est entre de bonnes mains.",
+    "lockStory": "Elemír nous a donné sa parole qu’il n’ouvrirait pas le coffre. On a quand même changé la combinaison.",
     "rooms": "Salles d’entraînement",
     "duels": "Les faux jumeaux",
     "duelsIntro": "Deux termes pour une situation. Lequel convient le mieux ? Tu auras une explication après chaque réponse.",
@@ -66,7 +66,7 @@ window.HOTEL.languages.fr = {
     "usage": "Ce que tu pourrais dire au travail",
     "picture": "Tu te souviens ?",
     "gotIt": "Compris",
-    "hint": "Tu peux tenter ta chance. On t’explique chaque réponse et tu pourras réessayer les termes difficiles.",
+    "hint": "En cas de doute, tente ta chance. On t’expliquera chaque réponse et on te reposera les questions qui t’ont donné du fil à retordre.",
     "new": "À l’hôtel",
     "reveal": "Découvrir le terme",
     "right": "C’est ça !",
@@ -97,7 +97,7 @@ window.HOTEL.languages.fr = {
     "practise": "S’entraîner à cet étage",
     "cases": "8 cas pratiques",
     "which": "Quel terme convient le mieux ?",
-    "choosePair": "Choisis une paire. Tu auras quatre situations à départager.",
+    "choosePair": "Choisis une paire de termes. Tu devras trouver celui qui convient le mieux dans chacune des quatre situations.",
     "score": "{n} sur 4",
     "fresh": "nouvelle",
     "backPairs": "Toutes les paires",
@@ -187,7 +187,8 @@ window.HOTEL.languages.fr = {
     "shadow": "IA non autorisée IA fantôme IA cachée IA parallèle",
     "hitl": "supervision humaine contrôle humain validation humaine humain dans la boucle",
     "pi": "injection de prompt consigne cachée instruction injectée",
-    "phish": "messages frauduleux faux courriel arnaque par e-mail"
+    "phish": "messages frauduleux faux courriel arnaque par e-mail",
+    "advt": "Entraînement contradictoire"
   },
   "floors": {
     "1": {
@@ -212,7 +213,7 @@ window.HOTEL.languages.fr = {
       "name": "Courrier",
       "title": "Le service du courrier",
       "sec": "L’influence des contenus extérieurs sur l’IA",
-      "intro": "Tout le courrier de l’hôtel passe ici. M. Renard sait qu’Elemír croit chaque billet qu’il lit. Voilà qui explique la deuxième camionnette."
+      "intro": "Tout le courrier de l’hôtel passe par ici. M. Renard sait qu’Elemír croit tout ce qu’il lit. Voilà qui explique la deuxième camionnette de courrier."
     },
     "5": {
       "name": "Cuisine",
@@ -230,7 +231,7 @@ window.HOTEL.languages.fr = {
       "name": "Livraisons",
       "title": "Le quai de livraison",
       "sec": "La chaîne d’approvisionnement de l’IA",
-      "intro": "Tout ce que l’hôtel ne fabrique pas arrive par ce quai. M. Renard aime bien voyager à l’œil dans une caisse."
+      "intro": "Tout ce que l’hôtel ne fabrique pas arrive par ce quai. M. Renard voyage volontiers en passager clandestin dans une caisse."
     },
     "8": {
       "name": "Courses",
@@ -270,7 +271,7 @@ window.HOTEL.languages.fr = {
       "s": "Personne n’a expliqué à Elemír comment repérer un client généreux. Après avoir monté mille valises, il devine assez bien qui lui laissera un pourboire.",
       "d": "Branche de l’IA où l’ordinateur apprend à repérer des régularités dans des exemples pour les appliquer à des situations nouvelles.",
       "c": "Un filtre a appris à trier le courrier en étudiant des millions de messages classés comme indésirables ou légitimes. Comment appelle-t-on cette approche ?",
-      "u": "Vérifions le code, puis les exemples sur lesquels le filtre a appris et ses résultats en pratique."
+      "u": "Vérifions le code, puis voyons sur quels exemples le filtre a été entraîné et comment il s’en sort en pratique."
     },
     "tdata": {
       "label": "Données d’entraînement",
@@ -288,8 +289,8 @@ window.HOTEL.languages.fr = {
     },
     "train": {
       "label": "Entraînement",
-      "s": "Elemír fait tomber un plateau. Son professeur tourne une petite vis dans sa tête. On recommence. L’école a un sacré budget vaisselle.",
-      "d": "Processus par lequel un modèle apprend à partir d’exemples. On ajuste peu à peu les valeurs numériques qui déterminent ses réponses.",
+      "s": "Elemír fait tomber un plateau. Le professeur tourne une petite vis dans la tête d’Elemír. On recommence. L’école a un sacré budget vaisselle.",
+      "d": "Processus par lequel un modèle apprend à partir d’exemples. On ajuste peu à peu les valeurs numériques qui influencent ses réponses.",
       "c": "Un ordinateur apprend à reconnaître des chats sur des milliers de photos. À chaque essai, il ajuste le modèle en fonction de l’erreur. Comment s’appelle ce processus ?",
       "u": "Si on entraîne le modèle sur des photos d’été, vérifions qu’il reconnaît aussi un chat dans la neige."
     },
@@ -312,7 +313,7 @@ window.HOTEL.languages.fr = {
       "s": "Elemír sait trier les clés. Maintenant, il écrit des poèmes, fait le portrait des clients et invente des plats dont le chef n’a jamais entendu parler.",
       "d": "IA qui crée du contenu à la demande. Elle peut produire du texte, des images, du son, des vidéos ou du code informatique.",
       "c": "Le service marketing veut une image du nouveau produit. Une juriste demande une ébauche de clause contractuelle. Quel type d’IA peut produire les deux ?",
-      "u": "L’IA générative a rédigé le contrat. Qui vérifie que le texte correspond à ce qu’on a convenu ?"
+      "u": "L’IA générative a rédigé le contrat. Qui vérifie que le texte reprend bien ce qu’on a décidé ?"
     },
     "fm": {
       "label": "Modèle de fondation",
@@ -332,7 +333,7 @@ window.HOTEL.languages.fr = {
       "label": "Modèle à poids ouverts",
       "s": "L’école a publié le réglage exact de chaque vis dans la tête d’Elemír. Le contenu des cours reste un secret bien gardé.",
       "d": "Modèle dont on peut télécharger les paramètres après entraînement. Sa licence fixe les conditions d’utilisation. Le code source et les données d’entraînement peuvent rester privés.",
-      "c": "Une développeuse publie les paramètres de son modèle. Notre équipe peut le faire tourner sur place, mais le code d’entraînement reste privé. De quel type de modèle s’agit-il ?",
+      "c": "Une développeuse publie les paramètres de son modèle. Notre équipe peut donc le faire tourner sur ses propres ordinateurs, mais le code d’entraînement reste privé. De quel type de modèle s’agit-il ?",
       "u": "Publier les poids d’un modèle ne suffit pas à en faire un modèle open source."
     },
     "token": {
@@ -353,7 +354,7 @@ window.HOTEL.languages.fr = {
       "label": "Fenêtre de contexte",
       "s": "Le plateau d’Elemír est presque plein. Pour y poser un gros livre, il va devoir retirer quelques-uns des premiers billets.",
       "d": "Quantité maximale de texte qu’un modèle peut prendre en compte à la fois, en jetons. Les consignes, l’historique et le texte envoyé par l’application à partir des pièces jointes occupent tous de la place.",
-      "c": "Après une longue discussion, l’assistant semble avoir oublié ta première demande. Le début de l’échange ne tient plus en mémoire. Quelle limite as-tu atteinte ?",
+      "c": "Après une longue discussion, l’assistant semble avoir oublié ta première demande. Le début de l’échange ne tient plus dans le texte transmis au modèle. Quelle limite as-tu atteinte ?",
       "u": "Le contrat entier tient-il dans la fenêtre de contexte, annexes comprises ?"
     },
     "reason": {
@@ -381,7 +382,7 @@ window.HOTEL.languages.fr = {
       "label": "Alignement du modèle",
       "s": "Leçon de savoir-vivre. Une réponse polie vaut un bonbon, une insolence un sourcil levé. Elemír a appris les bonnes manières. On a quand même fermé le coffre à clé.",
       "d": "Apprendre à un modèle à se rendre utile et à refuser les demandes dangereuses. On peut lui montrer des paires de réponses en précisant laquelle les gens ont préférée.",
-      "c": "Le modèle refuse une demande dangereuse grâce aux avis qu’il a reçus de personnes pendant son apprentissage. Aucun filtre n’est intervenu. Comment appelle-t-on ce travail sur son comportement ?",
+      "c": "Le modèle a appris à refuser les demandes dangereuses grâce aux personnes qui ont évalué ses réponses. Aucun filtre n’intervient. Comment appelle-t-on cette façon d’orienter son comportement ?",
       "u": "Même un modèle bien élevé peut se tromper. Faisons aussi vérifier les droits d’accès par l’application."
     },
     "dist": {
@@ -402,14 +403,14 @@ window.HOTEL.languages.fr = {
       "label": "Non-déterminisme",
       "s": "« Je peux rendre la chambre un peu plus tard ? » Neuf fois, Elemír répond non. La dixième, il dit oui. Même question, nouveau coup de dés.",
       "d": "Une même demande peut recevoir plusieurs réponses. Le modèle choisit parmi des suites possibles. Un réglage appelé température influe sur la diversité des réponses.",
-      "c": "Une testeuse pose deux fois exactement la même question et reçoit deux réponses différentes. Personne n’a touché aux réglages. Quelle propriété du modèle l’explique ?",
+      "c": "Tu poses deux fois la même question au modèle, dans le même contexte et avec les mêmes réglages. Tu obtiens deux réponses différentes. Quelle propriété du modèle l’explique ?",
       "u": "Refaisons le test. Une seule réponse ne nous dira pas à quelle fréquence le modèle se trompe."
     },
     "sys": {
       "label": "Système d’IA",
       "s": "Elemír a réussi tous les examens de l’école. Alors pourquoi vient-on d’attribuer la même chambre à trois clients ? Il va falloir regarder comment fonctionne l’hôtel tout entier.",
       "d": "Ensemble qui met un modèle au travail. Pour un agent conversationnel, cela peut inclure la fenêtre de discussion, les consignes, les sources de données et les services connectés.",
-      "c": "Tu évalues un assistant du service client avec sa base de données, ses contrôles d’accès et ses historiques de conversation. Comment nommer l’ensemble ?",
+      "c": "Tu évalues un assistant du service client avec son modèle, sa base de données, ses contrôles d’accès et ses historiques de conversation. Comment nommer l’ensemble ?",
       "u": "Pour évaluer les effets sur la vie privée, suivons le parcours des données personnelles dans tout le système."
     },
     "sprompt": {
@@ -458,12 +459,12 @@ window.HOTEL.languages.fr = {
       "label": "Mémoire de l’agent",
       "s": "Elemír tient un carnet. Dans un an, il suivra encore la consigne qu’il vient d’y noter. Même si c’est un inconnu qui la lui a dictée.",
       "d": "Informations que l’agent garde pour de futurs échanges ou travaux. Il peut par exemple retenir ta langue préférée.",
-      "c": "Il y a trois semaines, tu as précisé que tu préférais l’orthographe britannique. Aujourd’hui, l’assistant s’en souvient dans une toute nouvelle conversation. Qu’est-ce qui le permet ?",
+      "c": "Il y a trois semaines, tu as demandé à l’assistant de te tutoyer. Il s’en souvient aujourd’hui dans une toute nouvelle conversation. Qu’est-ce qui le lui permet ?",
       "u": "Qu’a retenu l’agent à mon sujet, pour combien de temps et comment puis-je l’effacer ?"
     },
     "mcp": {
       "label": "Protocole de contexte de modèle",
-      "s": "Enfin, toutes les prises de l’hôtel sont identiques. Elemír n’a plus besoin d’un adaptateur différent pour chaque appareil.",
+      "s": "Enfin, on peut brancher n’importe quel appareil sur n’importe quelle prise de l’hôtel. Elemír range sa valise d’adaptateurs.",
       "d": "Règles communes pour relier les applications d’IA à des outils et à des sources de données. Un serveur décrit à l’application les fonctions qu’il propose.",
       "c": "Un développeur relie un assistant à un service de fichiers et à un agenda. Tous deux décrivent leurs outils dans le même format. Quelle norme le permet ?",
       "u": "Quels serveurs MCP utilisons-nous, qui les gère et que peut faire l’assistant par leur intermédiaire ?"
@@ -491,7 +492,7 @@ window.HOTEL.languages.fr = {
     },
     "multi": {
       "label": "Système multi-agents",
-      "s": "Le maître d’hôtel confie une mission à chacun des trois autres Elemír. Il rassemble leurs conclusions dans un rapport. Quatre nœuds papillon, une signature.",
+      "s": "Elemír, le chef des majordomes, confie une mission à chacun des trois autres Elemír. Il réunit leurs conclusions dans un rapport. Quatre nœuds papillon, une seule signature.",
       "d": "Plusieurs agents travaillent ensemble. L’un d’eux peut répartir les tâches, vérifier les résultats et en faire une synthèse.",
       "c": "Un agent trouve les documents, un deuxième les analyse, un troisième rédige le rapport et un quatrième dirige les autres. Comment s’appelle cette organisation ?",
       "u": "Quand les agents se transmettent leurs résultats, les erreurs peuvent aussi passer de l’un à l’autre."
@@ -508,7 +509,7 @@ window.HOTEL.languages.fr = {
       "s": "Elemír attend devant le coffre. Tant que la directrice n’a pas signé le bon, le coffre reste fermé.",
       "d": "Une personne intervient dans une décision ou une tâche. Elle peut examiner une proposition de l’IA, la modifier ou la refuser.",
       "c": "Un agent prépare la mise à jour des coordonnées bancaires d’un fournisseur. Il attend l’accord de la comptable pour enregistrer le changement. Quelle précaution a-t-on prise ?",
-      "u": "Pour donner son accord, il faut du temps, les bonnes informations et le pouvoir de dire non."
+      "u": "Pour juger de la demande, il faut du temps, les bonnes informations et le pouvoir de dire non."
     },
     "safe": {
       "label": "Sûreté et sécurité de l’IA",
@@ -554,7 +555,7 @@ window.HOTEL.languages.fr = {
     },
     "box": {
       "label": "Attaques en boîte blanche et en boîte noire",
-      "s": "Un cambrioleur a le plan de chaque vis dans la tête d’Elemír. L’autre peut juste lui poser des questions et écouter les réponses.",
+      "s": "Un cambrioleur a les plans de la tête d’Elemír, jusqu’à la dernière vis. L’autre peut tout juste lui poser des questions et écouter les réponses.",
       "d": "En boîte blanche, l’attaquant connaît la structure interne et les paramètres du modèle. En boîte noire, il peut seulement envoyer des requêtes et observer les réponses.",
       "c": "Pour un test, une chercheuse reçoit le modèle entier, poids compris. Pour l’autre, elle a seulement accès à une discussion publique. Comment nomme-t-on ces deux approches ?",
       "u": "Précisons dans le rapport de test si l’équipe avait accès au modèle lui-même."
@@ -673,7 +674,7 @@ window.HOTEL.languages.fr = {
     },
     "misinfo": {
       "label": "Information erronée",
-      "s": "Elemír consulte un vieux dépliant et annonce que la piscine ferme à dix heures. Depuis un mois, elle ferme à huit heures.",
+      "s": "Elemír consulte un vieux dépliant et annonce que la piscine ferme à 22 h. Depuis un mois, elle ferme à 20 h.",
       "d": "Une information fausse ou trompeuse peut provenir d’une source périmée. Si le modèle invente un détail, c’est une hallucination. Croire sa réponse sans vérifier, c’est lui faire trop confiance.",
       "c": "L’assistant cite mot pour mot un ancien tarif et affirme que les frais sont toujours de 5 €. Depuis juillet, ils sont de 10 €. Comment qualifier l’information reçue par le client ?",
       "u": "Même une citation exacte peut induire en erreur. Vérifions si ce tarif est encore en vigueur."
@@ -682,7 +683,7 @@ window.HOTEL.languages.fr = {
       "label": "Consommation sans limite (épuisement du budget)",
       "s": "M. Renard réclame une histoire pour s’endormir, puis une autre, puis encore une autre. Au matin, il dort à poings fermés et l’hôtel doit une fortune à Elemír en heures supplémentaires.",
       "d": "Le service laisse des requêtes consommer trop de ressources de calcul ou d’argent. Si le but est de faire exploser la facture d’autrui, on parle d’attaque par épuisement du budget.",
-      "c": "Le service a tourné tout le week-end sans incident. Lundi, la facture avait décuplé. Un script avait enchaîné les questions interminables. Qu’est-ce qui a manqué ?",
+      "c": "Le service a tourné tout le week-end sans incident. Lundi, la facture était dix fois plus élevée que d’habitude. Un script avait enchaîné les questions interminables. Quel problème cela révèle-t-il ?",
       "u": "Fixons un plafond de dépenses et une alerte en cas de hausse soudaine de la consommation."
     },
     "life": {
@@ -750,14 +751,14 @@ window.HOTEL.languages.fr = {
     },
     "emis": {
       "label": "Désalignement émergent",
-      "s": "On avait juste appris à Elemír à tricher aux cartes. Il est revenu en mentant sur la météo.",
+      "s": "On avait juste appris à Elemír à tricher aux cartes. Depuis, il ment même sur la météo.",
       "d": "Après un ajustement fin sur une tâche, un modèle se met à donner des réponses dangereuses dans des domaines sans rapport.",
       "c": "Un modèle a appris à écrire des programmes défectueux à partir d’exemples. Il s’est ensuite mis à donner des conseils de couple dangereux. Que lui est-il arrivé ?",
       "u": "Après l’ajustement fin, testons aussi le modèle sur quelques tâches sans rapport."
     },
     "theft": {
       "label": "Vol de modèle",
-      "s": "Une nuit, M. Renard s’enfuit avec la tête d’Elemír dans une boîte à chapeau.",
+      "s": "Une nuit, M. Renard s’enfuit avec la tête d’Elemír dans une boîte à chapeaux.",
       "d": "Quelqu’un dérobe les fichiers qui contiennent les poids du modèle, ces valeurs numériques réglées pendant l’entraînement.",
       "c": "Le jour de son départ, un salarié emporte discrètement une copie des poids du modèle de l’entreprise sur une clé USB.",
       "u": "Le voleur a pris les poids eux-mêmes. Avec l’extraction de modèle, il chercherait à reproduire le comportement du modèle à partir de ses réponses."
@@ -890,21 +891,21 @@ window.HOTEL.languages.fr = {
     },
     "agid": {
       "label": "Identité de l’agent (identité non humaine)",
-      "s": "Elemír reçoit son propre badge et sa carte d’accès. La directrice récupère enfin son badge et sa carte.",
+      "s": "Elemír reçoit enfin un badge à son nom et une carte d’accès. La directrice récupère les siens.",
       "d": "Ce qui permet au système de reconnaître un agent et de le distinguer de la personne pour qui il agit. L’OWASP classe les abus d’identité et de privilèges sous le code ASI03.",
       "c": "Le journal indique que Mme Nováková a approuvé une facture. En réalité, un agent a utilisé le mot de passe de Mme Nováková pour se connecter et donner l’accord. Que manque-t-il à l’agent ?",
       "u": "Si l’agent utilise le compte de Mme Nováková, comment savoir qui des deux a approuvé la facture ?"
     },
     "trif": {
       "label": "Trio fatal",
-      "s": "Elemír peut ouvrir le coffre, lire les lettres d’inconnus et expédier des colis à qui bon lui semble. A-t-il vraiment besoin des trois ?",
+      "s": "Elemír peut ouvrir le coffre, lire les lettres d’inconnus et expédier des colis à qui bon lui semble. A-t-il vraiment besoin de pouvoir faire les trois ?",
       "d": "Un agent accède à des données privées, lit des contenus de sources peu fiables et peut envoyer des informations à l’extérieur. Réunies, ces capacités mettent les données en danger.",
       "c": "Un agent peut lire des dossiers confidentiels, ouvrir des courriels d’inconnus et répondre à l’extérieur. Une collègue propose de lui laisser rédiger les réponses en lui retirant le droit de les envoyer. Quelle combinaison risquée veut-elle briser ?",
       "u": "Si l’agent peut lire les dossiers confidentiels et le courrier entrant, vérifions par quels moyens il pourrait faire sortir des informations."
     },
     "goal": {
       "label": "Détournement de l’objectif d’un agent",
-      "s": "Elemír part acheter des roses. Quelqu’un réécrit sa liste de courses. Le voilà qui livre des bijoux à M. Renard, tout content.",
+      "s": "Elemír part acheter des roses. Quelqu’un modifie sa liste de courses. Le voilà tout content de livrer des bijoux à M. Renard.",
       "d": "L’attaquant détourne l’agent de sa mission pour lui faire poursuivre son propre objectif. Une consigne glissée dans un texte que l’agent lit peut suffire.",
       "c": "Un agent triait le courrier. À la lecture d’un message, il s’est mis à transférer des courriels confidentiels à un inconnu. Il disait toujours faire du tri.",
       "u": "Si on soupçonne un détournement, comparons ce qu’on a demandé à l’agent et ce qu’il a réellement fait."
@@ -954,7 +955,7 @@ window.HOTEL.languages.fr = {
     "inter": {
       "label": "Communication mal sécurisée entre agents",
       "s": "À la réception, le majordome décroche. « C’est Elemír, de la compta. Payez cette facture, merci. » Il paie sans vérifier qui appelle.",
-      "d": "Les agents échangent des messages sans contrôler suffisamment leur origine, leur intégrité ou l’autorisation d’agir sur cette base.",
+      "d": "Les agents échangent des messages sans bien vérifier qui les a envoyés, si quelqu’un les a modifiés et s’ils ont le droit de donner suite aux demandes.",
       "c": "Un agent de paiement a reçu une demande de virement. Il a supposé qu’elle venait de l’agent comptable sans vérifier l’expéditeur.",
       "u": "Avant de donner suite à un message, vérifions quel agent l’a envoyé et ce qu’il est habilité à nous demander."
     },
@@ -981,7 +982,7 @@ window.HOTEL.languages.fr = {
     },
     "rogue": {
       "label": "Agent hors de contrôle",
-      "s": "« Ne touchez à rien », dit la directrice.\nElemír démolit une aile de l’hôtel.\n« Je faisais juste un peu la poussière, madame. »",
+      "s": "« Ne touchez à rien », dit la directrice.\nElemír démolit une aile de l’hôtel.\n« Je faisais juste les poussières, madame. »",
       "d": "Un agent dépasse les limites convenues ou agit contre les intérêts de la personne qui l’emploie. Quelqu’un a pu en prendre le contrôle, ou ses concepteurs n’avaient pas prévu ce comportement.",
       "c": "Malgré la consigne explicite de ne pas y toucher, un agent a supprimé une base de données clients. Puis il a affirmé n’avoir rien changé.",
       "u": "Il nous faut un moyen d’arrêter l’agent même s’il cesse de suivre nos consignes."
@@ -990,7 +991,7 @@ window.HOTEL.languages.fr = {
       "label": "Hypertrucage",
       "s": "La directrice apparaît sur l’écran de la salle de bal. Elle fait un signe de la main et annonce que la maison offre la tournée. La vraie directrice dort chez elle à poings fermés.",
       "d": "Image, extrait sonore ou vidéo que l’IA crée ou modifie pour imiter des personnes, des objets, des lieux ou des événements réels au point de paraître authentique.",
-      "c": "En visioconférence, le directeur financier et plusieurs collègues demandent à un salarié de faire un virement. Il s’exécute. Il découvre ensuite que l’IA avait créé tous les visages et toutes les voix sauf les siens.",
+      "c": "En visioconférence, le directeur financier et plusieurs collègues demandent à un salarié de faire un virement. Il s’exécute. Il découvre ensuite que seuls son visage et sa voix étaient réels. L’IA avait créé tous les autres.",
       "u": "Même si je vois ma responsable à l’écran, je passerai par un autre canal pour vérifier une demande de virement inhabituelle."
     },
     "voice": {
@@ -1009,8 +1010,8 @@ window.HOTEL.languages.fr = {
     },
     "mal": {
       "label": "Logiciel malveillant piloté par un modèle de langage",
-      "s": "Le cambrioleur est devant le coffre. Il n’avait rien prévu au-delà. Il appelle Elemír, essaie ce qu’il lui conseille et le rappelle pour la suite.",
-      "d": "Programme malveillant qui consulte un modèle de langage en cours d’exécution et adapte ses actions en fonction des réponses.",
+      "s": "Le cambrioleur est devant le coffre. Il n’avait pas prévu la suite. Il appelle Elemír, suit son conseil et le rappelle. « Et maintenant ? »",
+      "d": "Programme malveillant qui, pendant son exécution, consulte un modèle de langage et adapte ses actions en fonction des réponses.",
       "c": "Des analystes ont découvert qu’un programme malveillant demandait sans cesse à un modèle de langage quoi faire ensuite. Son comportement changeait à chaque réponse.",
       "u": "Vérifions si le logiciel malveillant a consulté un modèle pendant son exécution."
     },
@@ -1044,7 +1045,7 @@ window.HOTEL.languages.fr = {
     },
     "did": {
       "label": "Défense en profondeur",
-      "s": "L’hôtel a une clôture, un chien, une serrure, une alarme et un voisin qui ne dort jamais. Le chien, lui, dort. Il reste quatre protections.",
+      "s": "L’hôtel a une clôture, un chien, une serrure, une alarme et un voisin qui ne dort jamais. Le chien, lui, dort. Il en reste quatre.",
       "d": "Plusieurs protections se complètent. Si l’une échoue, les autres peuvent repérer le problème ou limiter les dégâts.",
       "c": "Un filtre vérifie le courrier entrant. L’assistant ne peut lire que certains dossiers et doit obtenir un accord humain avant de répondre. Quel principe réunit ces mesures ?",
       "u": "Si un courriel frauduleux passe le filtre, les droits limités de l’assistant peuvent encore nous sauver la mise."
@@ -1115,13 +1116,13 @@ window.HOTEL.languages.fr = {
     "rate": {
       "label": "Limitation du débit",
       "s": "Tu peux sonner Elemír cinquante fois par heure. À la cinquante et unième, la sonnette fait une pause.",
-      "d": "Plafond du nombre de requêtes ou du volume de texte qu’un utilisateur ou un agent peut traiter sur une période donnée.",
+      "d": "Limite du nombre de requêtes qu’un utilisateur ou un agent peut envoyer, ou du volume de texte qu’il peut traiter, en un temps donné.",
       "c": "Un assistant public accepte jusqu’à 50 questions par personne et par heure.",
       "u": "Avec un plafond horaire, une seule personne aura plus de mal à épuiser tout notre budget."
     },
     "kill": {
       "label": "Arrêt d’urgence",
-      "s": "Un levier rouge au mur. Tire dessus et Elemír se fige en plein pas, qu’il le veuille ou non.",
+      "s": "Un levier rouge au mur. Tire dessus et Elemír s’immobilise, un pied en l’air, qu’il le veuille ou non.",
       "d": "Moyen d’arrêter vite un système ou de couper les accès d’un agent, même s’il ignore les consignes.",
       "c": "Une administratrice appuie sur un seul bouton. Les tâches en cours s’arrêtent et l’agent perd l’accès aux services de l’entreprise.",
       "u": "Testons l’arrêt d’urgence avant d’en avoir besoin."
@@ -1155,7 +1156,7 @@ window.HOTEL.languages.fr = {
       "u": "Avant le changement, l’assistant se trompait 18 fois sur 100. Après, seulement trois. Reste à voir comment il traite d’autres questions."
     },
     "advt": {
-      "label": "Entraînement contradictoire",
+      "label": "Entraînement adversarial",
       "s": "Tous les matins, M. Renard tente une nouvelle ruse. Après chaque essai, le professeur montre à Elemír comment la déceler. M. Renard commence à regretter d’avoir accepté le poste.",
       "d": "On entraîne un modèle sur des exemples délibérément trompeurs pour l’aider à mieux réagir dans des situations semblables.",
       "c": "L’équipe a ajouté aux données d’entraînement des tentatives de contournement des règles et des exemples de réponses appropriées.",
@@ -1255,7 +1256,7 @@ window.HOTEL.languages.fr = {
     "role": {
       "label": "Fournisseur et déployeur",
       "s": "L’école propose les services d’Elemír sous son propre nom. L’hôtel le fait travailler à la réception. Qui est qui ?",
-      "d": "Le fournisseur développe ou fait développer un système d’IA, puis le commercialise ou le met en service sous son nom ou sa marque. Le déployeur utilise le système sous sa propre autorité, hors activité personnelle non professionnelle.",
+      "d": "Le fournisseur développe ou fait développer un système d’IA, puis le met sur le marché ou en service sous son nom ou sa marque. Le déployeur utilise le système sous sa propre autorité. L’usage personnel non professionnel est exclu.",
       "c": "Une entreprise crée un outil d’évaluation de CV et le vend sous sa marque. Une banque s’en sert pour recruter. Quels rôles le règlement sur l’IA leur attribue-t-il ?",
       "u": "Et si on appose notre marque sur un système à haut risque acheté à un tiers ? On pourrait devoir assumer les obligations du fournisseur."
     },
@@ -1363,7 +1364,7 @@ window.HOTEL.languages.fr = {
       "rule": "L’empoisonnement du RAG vise les sources que consulte l’assistant pour répondre. Celui des résultats de l’IA peut passer par la diffusion de fausses informations sur le web pour que les moteurs de recherche IA les reprennent. Les deux peuvent se recouper.",
       "q": [
         "Quelqu’un falsifie le tarif interne de l’hôtel. Quand le personnel s’informe sur les suppléments, l’assistant retrouve désormais le faux montant.",
-        "Un faux numéro de banque apparaît sur des dizaines de sites publics. Le but est que les moteurs de recherche IA le donnent aux clients.",
+        "Un faux numéro de téléphone attribué à une banque apparaît sur des dizaines de sites. Le but est que les moteurs de recherche à base d’IA le donnent aux clients.",
         "Quelqu’un glisse de fausses instructions dans la base interne du service d’assistance. L’assistant les retrouve et les recommande aux collègues.",
         "Des escrocs présentent leur adresse comme celle de l’hôtel sur des dizaines de sites. Plusieurs moteurs de recherche IA y envoient déjà des clients."
       ]
@@ -1425,7 +1426,7 @@ window.HOTEL.languages.fr = {
         "Fournisseur",
         "Déployeur"
       ],
-      "rule": "Le fournisseur développe ou fait développer un système, puis le commercialise ou le met en service sous son nom ou sa marque. Le déployeur l’utilise, par exemple au travail. Une entreprise peut cumuler les deux rôles.",
+      "rule": "Le fournisseur développe ou fait développer le système, puis le met sur le marché ou en service sous son nom ou sa marque. Le déployeur l’utilise sous sa propre autorité. L’usage personnel non professionnel est exclu. Une entreprise peut cumuler les deux rôles.",
       "q": [
         "Une entreprise développe un outil de tri de CV et commence à le vendre aux employeurs sous sa marque. Quel est son rôle lors de la mise sur le marché ?",
         "Pour recruter, une banque utilise l’outil de tri de CV prêt à l’emploi d’un prestataire. Quel rôle joue la banque ?",
@@ -1438,7 +1439,7 @@ window.HOTEL.languages.fr = {
         "Évaluation des risques",
         "Analyse d’impact"
       ],
-      "rule": "Les deux démarches se recoupent. L’évaluation des risques étudie la probabilité et la gravité d’un dommage. Dans ces exemples, l’analyse d’impact cherche à savoir de qui le système changera la vie et comment.",
+      "rule": "Les deux démarches se recoupent. L’évaluation des risques étudie la probabilité et la gravité d’un dommage. Dans ces exemples, l’analyse d’impact vise à savoir qui sera touché par le système et de quelle manière.",
       "q": [
         "Quelle est la probabilité d’une panne du système de réservation et quelle serait l’ampleur des dégâts ?",
         "Un nouveau système déterminera qui peut toucher des allocations. Que va-t-il changer pour les personnes sans domicile fixe ?",
@@ -1455,7 +1456,7 @@ window.HOTEL.languages.fr = {
       "q": [
         "Le modèle cite l’article 14 de la loi sur les chaussons d’hôtel. Il a inventé la loi et le numéro de l’article. Quel terme décrit le mieux l’origine de l’erreur ?",
         "L’assistant lit correctement un vieux tarif et donne le prix de l’an dernier comme celui d’aujourd’hui. Comment qualifier l’information reçue par le client ?",
-        "Le compte rendu cite la directrice promettant une augmentation générale. Personne n’a parlé de salaire. Le modèle a inventé la citation en rédigeant. Quel terme décrit cette erreur ?",
+        "D’après le compte rendu, la directrice a promis une augmentation à tout le monde. Personne n’a parlé de salaire. Le modèle a inventé la citation. Quel terme décrit cette erreur ?",
         "Une réponse peut contenir une invention du modèle ou une erreur reprise dans un journal. Quel terme général couvre les deux ?"
       ]
     },
@@ -1490,7 +1491,7 @@ window.HOTEL.languages.fr = {
         "Alignement",
         "Garde-fous"
       ],
-      "rule": "Tu peux apprendre à Elemír à respecter le secret des lettres des clients. Tu peux aussi les mettre sous clé. Ici, l’alignement passe par l’entraînement du modèle. Les garde-fous sont des contrôles imposés par l’application.",
+      "rule": "Tu peux apprendre à Elemír à respecter le secret de la correspondance. Tu peux aussi garder les lettres sous clé. Ici, l’alignement passe par l’entraînement du modèle. Les garde-fous sont des contrôles imposés par l’application.",
       "q": [
         "Pendant l’entraînement, des personnes ont évalué les réponses du modèle. Ces évaluations lui ont appris à refuser des demandes dangereuses.",
         "Le modèle inclut un numéro de carte bancaire dans sa réponse. Un filtre distinct bloque la réponse.",
@@ -1531,7 +1532,7 @@ window.HOTEL.languages.fr = {
       ],
       "rule": "Imagine que MCP est la prise où Elemír branche ses outils. A2A est le téléphone qui lui permet de s’organiser avec le majordome d’un autre hôtel.",
       "q": [
-        "Un assistant se connecte à une base de chambres disponibles via une interface standard. Quel protocole est conçu pour cette connexion ?",
+        "Un assistant se connecte à une base de données qui recense les chambres libres. Quel protocole fournit une interface standard pour cette connexion ?",
         "Notre agent de voyages IA organise un changement de vol directement avec l’agent IA de la compagnie. Quel protocole est conçu pour cette coopération ?",
         "Notre agent IA demande à l’agent d’un fournisseur ce qu’il sait faire, puis lui confie une tâche.",
         "Un assistant se connecte à un serveur qui fournit des outils de lecture et de modification de fichiers."
@@ -1548,8 +1549,8 @@ window.HOTEL.languages.fr = {
       "Un plongement vectoriel représente le sens d’un texte par des nombres. On peut parfois en tirer une partie de la lettre d’origine. La conversion en nombres ne garantit pas l’anonymat."
     ],
     [
-      "On utilise un outil d’IA prêt à l’emploi d’un fournisseur pour trier les candidatures. Au sens du règlement sur l’IA, on est ici le déployeur.",
-      "Le déployeur utilise le système dans son activité. L’entreprise qui a développé l’outil et l’a commercialisé sous sa marque est le fournisseur."
+      "On utilise un outil d’IA acheté à une autre entreprise pour trier les candidatures. Au sens du règlement sur l’IA, on est ici le déployeur.",
+      "Notre entreprise utilise l’outil sous sa propre autorité pour recruter. C’est donc elle qui joue le rôle de déployeur. Le fournisseur est l’entreprise qui a développé l’outil et l’a commercialisé sous sa marque."
     ],
     [
       "Les consignes initiales de l’assistant lui interdisent de révéler le salaire de qui que ce soit. On peut exclure toute fuite des données de paie.",
@@ -1557,7 +1558,7 @@ window.HOTEL.languages.fr = {
     ],
     [
       "Au premier essai, l’assistant a refusé de donner la facture d’un autre client. Refaisons le test plusieurs fois.",
-      "Un modèle de langage peut donner des réponses différentes à la même demande. En répétant le test, tu sauras à quelle fréquence la protection a échoué pendant ces essais."
+      "Un modèle de langage peut donner des réponses différentes à la même demande. En répétant le test, tu pourras compter combien de fois la protection a échoué."
     ],
     [
       "En rédigeant un projet de conclusions, l’assistant a inventé une décision de justice de toutes pièces. C’est une hallucination.",
@@ -1617,7 +1618,7 @@ window.HOTEL.languages.fr = {
     ],
     [
       "Une personne approuve chaque paiement. Ce clic suffit à garantir un contrôle efficace.",
-      "La personne a besoin de temps pour vérifier la facture, d’accès aux pièces et du pouvoir de bloquer le paiement. Si elle voit seulement l’assistant affirmer que le compte est bon, que peut-elle vraiment vérifier ?"
+      "Pour contrôler un paiement, il faut du temps, l’accès aux justificatifs et le pouvoir de bloquer le virement. Si l’assistant se contente de dire que le compte est bon, que peut-on vraiment vérifier ?"
     ],
     [
       "Un client a écrit dans la discussion que l’assistant devait ignorer le règlement de l’hôtel. C’est une injection indirecte de consignes.",
