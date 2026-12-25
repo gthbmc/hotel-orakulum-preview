@@ -1,0 +1,209 @@
+/* The lobby keeps its own language selector and main shift button. */
+#award-entry {
+  display:flex;
+  align-items:center;
+  gap:9px;
+  position:relative;
+  margin-top:12px;
+}
+#award-entry:empty { display:none }
+#award-entry button, .aw-panel button, .aw-won {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:9px;
+  line-height:1.18;
+  font-weight:500;
+  min-height:44px;
+  text-align:center;
+}
+#award-entry button {
+  background:#0a3642;
+  color:var(--paper);
+  padding:7px 15px;
+  border:1px solid #fff5e672;
+  border-radius:24px;
+  font-size:15px;
+  overflow-wrap:anywhere;
+}
+#award-entry [data-awards="game"] { flex:none; width:44px; padding:0 }
+#award-entry button:hover { background:#165766 }
+#award-entry b { color:var(--lemon); white-space:nowrap; font-weight:500 }
+#award-entry .aw-key { height:24px; width:15px; transform:rotate(42deg) }
+#award-entry svg, .aw-panel svg { width:19px; height:19px; flex:none }
+.aw-won {
+  width:100%;
+  gap:18px;
+  padding:16px 21px;
+  background:#103d47;
+  color:#fff8eb;
+  border-radius:12px;
+  text-align:left;
+  font-size:15px;
+}
+.aw-won strong { display:block; font-size:20px; font-weight:500; margin:4px 0 }
+.aw-won .aw-key { width:28px; height:53px; flex:none }
+.aw-won span:last-child { margin-left:auto; font-size:25px }
+#view:has(.aw-panel) { background:#f4efe6 }
+#view:has(.aw-panel) .bar { background:#0b323c }
+#view:has(.aw-panel) .bar .ti { line-height:1.2; text-align:center; font-weight:500 }
+.aw-panel {
+  --ink:#103d47;
+  --line:#dcd3c4;
+  --light:#fffcf5;
+  --space:clamp(11px,3vw,24px);
+  color:var(--ink);
+  max-width:790px;
+  margin:0 auto;
+  padding-bottom:max(24px,env(safe-area-inset-bottom));
+  overflow-wrap:anywhere;
+  font-size:16px;
+  line-height:1.38;
+}
+.aw-panel button { border-radius:8px; padding:9px 14px }
+.aw-panel button:disabled { opacity:.53; cursor:default }
+.aw-panel :where(button:hover:not(:disabled):not([aria-pressed=true]),summary:hover) { background:#e9e1d3 }
+.aw-tabs, .aw-keys, .aw-meta, .aw-actions, .aw-person, .aw-url, .aw-check {
+  display:flex; align-items:center; gap:9px;
+}
+.aw-tabs {
+  background:var(--paper);
+  padding:6px 9px;
+  gap:4px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+.aw-tabs button { overflow-wrap:normal; flex-shrink:0; max-width:100% }
+.aw-panel .aw-tabs [aria-pressed=true], .aw-panel button[data-share],
+.aw-panel .aw-meta [aria-pressed=true] {
+  background:var(--sky);
+  color:var(--paper);
+}
+.aw-panel .aw-keys {
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  background:var(--ink);
+  gap:0;
+  color:var(--light);
+  padding:0 10px;
+}
+.aw-keys button {
+  display:flex;
+  flex-direction:column;
+  border-radius:0;
+  gap:7px;
+  padding:12px 3px 10px;
+  border-bottom:2px solid transparent;
+  font-weight:400;
+  font-size:15px;
+  height:100%;
+  position:relative;
+}
+.aw-keys button[aria-pressed=true] { border-color:#ffd580; background:#1b535f }
+.aw-panel .aw-keys button:hover:not(:disabled) { background:#205a66 }
+.aw-panel .aw-keys :focus-visible { outline:2px solid #ffe27a; outline-offset:-4px }
+.aw-keys button[data-locked=true] { color:#bcd1d4 }
+.aw-keys button[data-locked=true] .aw-key { opacity:.53 }
+.aw-keys .aw-key { width:25px; height:46px }
+.aw-keys b { display:none; font-weight:500 }
+.aw-keys .aw-key + span { margin-top:auto }
+.aw-keys svg:last-child { position:absolute; top:10px; right:12%; width:14px; height:14px }
+.aw-meta {
+  padding:9px var(--space);
+  justify-content:space-between;
+  font-size:15px;
+  font-weight:500;
+}
+.aw-meta button {
+  font-size:14px;
+  padding:7px 12px;
+  border:1px solid #abbeb6;
+  background:var(--light);
+  border-radius:23px;
+  max-width:47%;
+  flex-shrink:0;
+  overflow-wrap:normal;
+}
+.aw-meta svg { height:14px; width:14px }
+.aw-editor { padding:0 var(--space) }
+.aw-tabs + .aw-editor { padding-top:var(--space) }
+.aw-canvas {
+  display:block;
+  width:100%;
+  height:auto;
+  box-shadow:0 1px 5px #3a341f26;
+  background:#fffcf5;
+}
+.aw-person { margin-top:13px; flex-wrap:wrap; gap:7px 15px }
+.aw-check { min-height:44px; cursor:pointer }
+.aw-check input { accent-color:var(--ink); width:19px; height:19px; margin:0 }
+#aw-name {
+  background:var(--light);
+  color:var(--ink);
+  border:1px solid #bcae99;
+  font-size:17px;
+  min-height:45px;
+  padding:8px 13px;
+  flex:1 1 210px;
+  border-radius:8px;
+  width:100%;
+}
+#aw-name::placeholder { color:#58666a }
+#aw-privacy { flex:1 1 240px; color:#4e6061; font-size:14px }
+.aw-actions { margin-top:14px; align-items:stretch; flex-wrap:wrap }
+.aw-actions button { padding:12px; min-height:48px; flex:1 1 120px }
+.aw-actions [data-save] { border:1px solid #8a9e9c; background:var(--light) }
+.aw-actions button[data-share]:hover:not(:disabled) { background:#175d69 }
+.aw-url { justify-content:space-between; margin-top:5px; gap:0 7px; flex-wrap:wrap; font-size:14px }
+.aw-url span { color:#4c6163; padding-block:6px }
+.aw-url button { padding:6px 0; gap:6px; min-height:44px }
+.aw-url svg { width:16px }
+.aw-fallback { background:var(--light); margin-top:12px; padding:14px; border-left:3px solid #b4813c }
+.aw-fallback span, .aw-status { font-size:15px; color:#634818 }
+.aw-fallback p { white-space:pre-line; margin-top:6px; user-select:text }
+.aw-status:not(:empty) { padding-bottom:7px }
+.aw-locked, .aw-index { padding:var(--space); background:var(--light) }
+.aw-locked { margin:0 var(--space); border:1px solid var(--line); border-radius:9px }
+.aw-locked > div:first-child, .aw-count { display:flex; align-items:center; gap:9px; color:#705022; font-size:15px }
+.aw-locked h3 { font:400 clamp(24px,4vw,36px)/1.14 Georgia,serif; margin:10px 0 }
+.aw-count { margin:15px 0; gap:14px }
+.aw-count progress { flex:auto; accent-color:var(--sky); height:12px }
+.aw-count b, .aw-floors b { font-weight:500; white-space:nowrap }
+.aw-floors { margin-top:14px }
+.aw-floors button { width:100%; justify-content:space-between; border-top:1px solid var(--line); border-radius:0; text-align:left; padding-inline:0 }
+.aw-floors b { margin-left:auto; font-size:14px; font-weight:400 }
+.aw-index { border-block:1px solid var(--line); margin-top:10px; padding-block:0 }
+.aw-index summary { cursor:pointer; padding:15px 0; font-weight:500 }
+.aw-index h3 { margin-bottom:5px; font-size:20px; font-weight:500 }
+.aw-index p { margin-bottom:14px }
+.aw-index section { margin:3px 0 24px }
+.aw-index details { border-top:1px solid var(--line) }
+.aw-index details summary { padding:12px 0 }
+.aw-index ul { list-style:none; margin:0 0 14px; padding:0 }
+.aw-index li { padding:7px 0; border-top:1px solid #eee9df; display:flex; flex-wrap:wrap; gap:3px 12px }
+.aw-index li span { flex:1 1 204px }
+.aw-index li span + span { font-size:15px; color:#506567 }
+@media (max-width:660px) {
+  .aw-keys b { display:block }
+  .aw-keys .aw-key { height:35px; width:19px }
+  .aw-keys button { font-size:14px; padding-block:10px 7px }
+  .aw-keys span { display:none }
+  .aw-keys svg:last-child { width:12px; height:12px; right:6%; top:8px }
+  .aw-tabs button { padding:7px 9px; font-size:15px }
+}
+@media (max-width:395px) {
+  .aw-tabs button { padding-inline:5px; font-size:14px }
+  .aw-meta { font-size:14px }
+  .aw-meta button { padding-inline:9px; gap:5px }
+  .aw-actions button { padding-inline:8px; font-size:15px }
+  #award-entry button { padding-inline:12px; font-size:14px }
+}
+@media (max-width:470px) {
+  .aw-tabs [data-kind=game] { flex:0 1 auto; min-width:min-content }
+}
+@media (min-width:820px) {
+  .aw-panel { padding-top:18px }
+  .aw-tabs { border-radius:10px 10px 0 0 }
+  #award-entry { margin-top:22px }
+  .moon { top:395px }
+}

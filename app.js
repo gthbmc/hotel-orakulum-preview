@@ -123,6 +123,20 @@
     reset
   });
   let progress = {}, stats = emptyProgress();
+  // Keep the existing v1 rows and review schedule. A lit window counts for
+  // awards even if a later review lowers its current level.
+  const litOnce = new Set();
+  let lastSave = null;
+  function rememberLights(p, previous) {
+    const lowered = new Set(Array.isArray(previous) ? previous : []);
+    for (const id of termIds) {
+      if (p[id] && (p[id][0] >= 3 || lowered.has(id))) litOnce.add(id);
+    }
+  }
+  function snapshot() {
+    const A = termIds.filter(id => litOnce.has(id) && progress[id]?.[0] < 3);
+    return A.length ? { P: progress, M: stats, A } : { P: progress, M: stats };
+  }
   const practiceCounts = new Map();
   const storageNotice = $('#storage');
 
@@ -183,23 +197,38 @@
       m
     };
   }
-  try {
+  // Loading, changing language and viewing awards never rewrite a save.
+  // Reconcile another tab's answers before writing our own.
+  function syncProgress(keepTempo = false) {
     const raw = localStorage.getItem(storageKey);
-    if (raw) {
-      const {p, m} = readProgress(JSON.parse(raw));
-      stats.tempo = m.tempo;
-      mergeProgress(p, m);
+    if (raw === lastSave) return false;
+    const data = raw && JSON.parse(raw);
+    const {p, m} = raw ? readProgress(data) : {p: {}, m: emptyProgress()};
+    if (!raw || m.reset !== stats.reset) {
+      progress = {};
+      stats = emptyProgress(m.tempo);
+      litOnce.clear();
+      practiceCounts.clear();
     }
+    if (!keepTempo) stats.tempo = m.tempo;
+    mergeProgress(p, m);
+    rememberLights(p, data?.A);
+    for (const id of litOnce) if (!progress[id]) litOnce.delete(id);
+    lastSave = raw;
+    return true;
+  }
+  try {
+    syncProgress();
   } catch {
     warnStorage('loadError');
   }
 
-  function saveProgress() {
+  function saveProgress(mode) {
     try {
-      localStorage.setItem(storageKey, JSON.stringify({
-        P: progress,
-        M: stats
-      }));
+      if (mode !== 'reset' && mode !== 'restore') syncProgress(mode === 'tempo');
+      const raw = JSON.stringify(snapshot());
+      localStorage.setItem(storageKey, raw);
+      lastSave = raw;
       warnStorage('');
       return true;
     } catch {
@@ -230,6 +259,7 @@
       p[3]++;
     }
     progress[id] = [ l, ok ? reviewTime(ok === 1 ? reviewDays[l] : l > 2 ? 1 : 0) : Date.now(), Date.now(), p[3] ];
+    if (l >= 3) litOnce.add(id);
     const d = today();
     if (!stats.days.includes(d)) {
       stats.days.push(d);
@@ -268,6 +298,11 @@
   const elemir = (prop, mood) => `<g><path d="M52 200q-2-66 22-76l26-9 26 9q26 10 24 76z" fill="#2b0f1d"/><path d="M118 118l8 6q26 10 24 76h-16z" fill="#160610"/>\n<path d="M86 116l14 44 15-44z" fill="#fff5e6"/><path d="M100 127l-15-8v17zM100 127l15-8v17z" fill="#e2523c"/><circle cx="100" cy="127" r="4" fill="#a83322"/><circle cx="100" cy="148" r="2.2" fill="#2b0f1d"/>\n<path d="M89 100h22v16q-11 9-22 0z" fill="#d99b78"/><circle cx="66" cy="70" r="8" fill="#e5ae89"/><circle cx="134" cy="70" r="8" fill="#d99b78"/>\n<path d="M68 58q0-34 32-34t32 34v18q0 34-32 34t-32-34z" fill="#f6c9a4"/><path d="M118 29q14 9 14 29v18q0 27-20 33 12-14 12-36z" fill="#e5ae89"/>\n<path d="M66 60q-4-42 36-42 36 0 32 42-5-22-20-26-24 6-40-3-5 8-8 29z" fill="#2b0f1d"/><path d="M80 25q16-5 30 0" stroke="#5d2b42" stroke-width="3" fill="none"/>\n<circle cx="69" cy="52" r="4" fill="#ffe27a"/><path d="M66.500 52h5" stroke="#2b0f1d" stroke-width="1.500"/>\n${mood === 'bad' ? '<path d="M78 52q8-9 16-3M108 49q8-6 16 3" stroke="#2b0f1d" stroke-width="4" fill="none" stroke-linecap="round"/>' : '<path d="M79 56q7-5 14-1M108 55q7-4 14 1" stroke="#2b0f1d" stroke-width="4" fill="none" stroke-linecap="round"/>'}\n${mood === 'ok' ? '<path d="M81 69q5-6 11 0" stroke="#2b0f1d" stroke-width="3.500" fill="none" stroke-linecap="round"/>' : '<circle cx="86" cy="67" r="3.800" fill="#2b0f1d"/>'}\n<circle cx="114" cy="67" r="10.500" fill="#fff5e655" stroke="#ffe27a" stroke-width="3"/><circle cx="113" cy="67" r="3.800" fill="#2b0f1d"/><path d="M124 71q8 24-4 50" stroke="#ffe27a" stroke-width="1.800" fill="none"/>\n<path d="M99 70q-7 12 2 13" stroke="#c98563" stroke-width="3" fill="none" stroke-linecap="round"/>\n${mood === 'bad' ? '<ellipse cx="100" cy="99" rx="5" ry="5" fill="#8d2f4b"/>' : '<path d="M91 97q9 7 18 0" stroke="#8d2f4b" stroke-width="3" fill="none" stroke-linecap="round"/>'}\n<path d="M100 87q-9-4-15 3-5 5-10 1 4 10 14 7 8-2 11-7 3 5 11 7 10 3 14-7-5 4-10-1-6-7-15-3z" fill="#2b0f1d"/>\n<path d="M60 134q-22 4-28 22" stroke="#2b0f1d" stroke-width="17" fill="none" stroke-linecap="round"/><path d="M60 134q-14 3-21 11" stroke="#4a2234" stroke-width="3" fill="none"/>\n<circle cx="32" cy="152" r="9" fill="#fff5e6"/><ellipse cx="32" cy="139" rx="38" ry="6.500" fill="#c9b9a0"/><ellipse cx="32" cy="136" rx="38" ry="6" fill="#fff5e6"/><g transform="translate(32 137)">${props[prop] || ''}</g></g>`;
   const stage = (f, mood, sm) => `<div class="stage${sm ? ' sm' : ''}" style="background:${f.color}"><u>${f.n}. ${f.name}</u><svg viewBox="-10 10 170 ${sm ? 146 : 182}" aria-hidden="true">${elemir(f.prop, mood)}</svg></div>`;
   $('#who').innerHTML = elemir('mail');
+  const awards = window.HotelAwards && HOTEL.awards && window.HotelAwards({
+    view, show, elemir, litOnce, escapeHtml,
+    context: () => ({ language, pack, terms, FLOORS }),
+    active: () => screenState
+  });
 
   const nextFresh = (floor, n) => (floor ? floor.ids : termIds).filter(id => !level(id)).slice(0, n);
   const windowsLit = n => tr('lit', { n, total: termIds.length });
@@ -310,6 +345,7 @@
     $('#m1').textContent = perfect ? tr('perfect', { n: perfect, total: DUELS.length }) : tr('pairs', { n: DUELS.length });
     $('#m2').textContent = stats.meetPlayed ? tr('best', { n: stats.meet }) : tr('ten');
     $('#m3').textContent = tr('dictate');
+    if (awards && $('#award-entry')) $('#award-entry').innerHTML = awards.entry();
     $('#reset').innerHTML = any || stats.meetPlayed || Object.keys(stats.duels).length
       ? `<button data-reset="1">${tr('reset')}</button>` : '';
     showDictionary();
@@ -401,6 +437,7 @@
         switch (screenState?.k) {
           case 'floor': floor(screenState.n); break;
           case 'end': showResult(); break;
+          case 'awards': awards.render(); break;
           case 'duels': duels(); break;
           case 'duel': duelStep(); break;
           case 'meet': meetStep(); break;
@@ -448,7 +485,8 @@
   function show(head, body, act) {
     if (view.hidden) {
       const d = document.activeElement?.dataset;
-      returnTo = d?.floor ? `[data-floor="${d.floor}"]` : d?.go ? `[data-go="${d.go}"]` : '#go';
+      returnTo = d?.floor ? `[data-floor="${d.floor}"]` : d?.go ? `[data-go="${d.go}"]` :
+        d?.awards ? `[data-awards="${d.awards}"]` : '#go';
       try {
         history.pushState({ v: 1 }, '');
       } catch {}
@@ -489,6 +527,7 @@
   }
 
   function start(floor) {
+    const keysBefore = awards?.earned();
     let due = termIds.filter(isDue);
     if (floor) {
       due = due.filter(i => terms[i].f === floor);
@@ -566,7 +605,7 @@
       bad: [],
       misses: {},
       deferred: [],
-      first: !Object.keys(progress).length,
+      first: !Object.keys(progress).length, keysBefore,
       before: termIds.filter(i => level(i) > 2).length
     };
     step();
@@ -663,7 +702,8 @@
     const on = termIds.filter(i => level(i) > 2).length;
     screenState = {
       k: 'end', on, gain: on - round.before, left: termIds.filter(i => !level(i)).length,
-      bad: round.bad, free: round.free, floor: terms[round.q[0].id].f.n
+      bad: round.bad, free: round.free, floor: terms[round.q[0].id].f.n,
+      keysBefore: round.keysBefore
     };
     round = null;
     showResult();
@@ -676,6 +716,7 @@
     const again = !free && (left || termIds.some(isDue));
     show(heading('end'), stage(FLOORS[floor - 1], 'ok') +
       `<div class="pad"><div><p class="big">${gain > 0 ? '+' + gain : on}</p><p class="say">${caption}</p></div>
+        ${awards?.result(screenState.keysBefore) || ''}
         <p>${gain > 0 ? windowsLit(on) + ' ' : ''}${more}</p><p>${reviewPlan(free)}</p>
         ${bad.length ? `<div><p class="kind">${tr('tricky')}</p>${bad.map(i => termDetails(terms[i])).join('')}</div>` : ''}
       </div>`, actionButton('home', tr('home'), 'dark') + (again ? actionButton('again', tr('again')) : ''));
@@ -899,12 +940,18 @@
     }
   };
 
+  function openAwards(mode) {
+    if (!awards || round) return;
+    screenState = awards.initial(mode);
+    awards.render();
+  }
   document.addEventListener('click', e => {
     const b = e.target.closest('button');
     if (!b || b.disabled) {
       return;
     }
     const d = b.dataset;
+    if (d.awards) return openAwards(d.awards);
     if (b.id === 'go') {
       return start();
     }
@@ -919,7 +966,7 @@
     }
     if (d.tempo) {
       stats.tempo = +d.tempo;
-      saveProgress();
+      saveProgress('tempo');
       home();
       return $(`[data-tempo="${stats.tempo}"]`).focus({
         preventScroll: true
@@ -968,9 +1015,10 @@
     }
     if (d.wipe) {
       progress = {};
+      litOnce.clear();
       stats = emptyProgress(stats.tempo, Date.now());
       practiceCounts.clear();
-      if (!saveProgress()) {
+      if (!saveProgress('reset')) {
         warnStorage('resetError');
       }
       home();
@@ -1001,7 +1049,7 @@
       return close();
     }
     if (e.key === 'Tab') {
-      const stops = [ ...view.querySelectorAll('button:not(:disabled),summary,textarea,select') ].filter(el => el.getClientRects().length);
+      const stops = [ ...view.querySelectorAll('button:not(:disabled),summary,textarea,select,input:not(:disabled),a[href]') ].filter(el => el.getClientRects().length);
       if (!stops.length) {
         return;
       }
@@ -1035,8 +1083,7 @@
     const u = URL.createObjectURL(new Blob([ JSON.stringify({
       app: 'orakulum',
       v: 1,
-      P: progress,
-      M: stats
+      ...snapshot()
     }) ], {
       type: 'application/json'
     }));
@@ -1065,14 +1112,16 @@
         throw Error('format');
       }
       const {p, m: settings} = readProgress(o);
+      try { syncProgress(); } catch { warnStorage('loadError'); }
       stats.reset = 0;
       mergeProgress(p, {
         ...settings,
         reset: 0
       });
       stats.tempo = settings.tempo;
+      rememberLights(p, o.A);
       practiceCounts.clear();
-      const saved = saveProgress();
+      const saved = saveProgress('restore');
       home();
       setMessage(m, saved ? 'restored' : 'temporary');
     } catch {
@@ -1149,5 +1198,15 @@
   if (history.state?.v) {
     history.replaceState(null, '');
   }
+  addEventListener('storage', event => {
+    if (event.key !== storageKey && event.key !== null) return;
+    try {
+      if (!syncProgress()) return;
+      if (view.hidden) renderHome();
+      else if (screenState?.k === 'awards') awards.render();
+    } catch { warnStorage('loadError'); }
+  });
   home();
+  const requestedAwards = new URLSearchParams(location.search).get('awards');
+  if (['keys', 'game', 'demo'].includes(requestedAwards)) openAwards(requestedAwards);
 }
