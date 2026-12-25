@@ -1,0 +1,35 @@
+{
+  "id": "./",
+  "name": "Hotel Orákulum",
+  "short_name": "Orákulum",
+  "description": "Descubre 149 conceptos de seguridad de la IA con Elemír, el mayordomo del hotel. ¿Cuántas ventanas conseguirás encender?",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d4655",
+  "theme_color": "#0d4655",
+  "categories": [
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

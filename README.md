@@ -1,10 +1,16 @@
 [![Hotel Orákulum, jedenásť poschodí a komorník Elemír. Kliknutím otvoríš hru.](icons/og.png)](https://gthbmc.github.io/hotel-orakulum-preview/)
 
 <p align="center">
-  <strong><a href="https://gthbmc.github.io/hotel-orakulum-preview/?lang=sk">Hrať po slovensky</a></strong>
-  &nbsp; · &nbsp; <strong><a href="https://gthbmc.github.io/hotel-orakulum-preview/?lang=en">Play in English</a></strong>
-  &nbsp; · &nbsp; <strong><a href="https://gthbmc.github.io/hotel-orakulum-preview/?lang=cs">Hrát česky</a></strong>
-  &nbsp; · &nbsp; Hotel Orákulum 1.1
+  <strong><a href="https://gthbmc.github.io/hotel-orakulum-preview/?lang=sk" lang="sk">Slovenčina</a></strong>
+  &nbsp; · &nbsp; <strong><a href="https://gthbmc.github.io/hotel-orakulum-preview/?lang=en" lang="en">English</a></strong>
+  &nbsp; · &nbsp; <strong><a href="https://gthbmc.github.io/hotel-orakulum-preview/?lang=cs" lang="cs">Čeština</a></strong>
+  &nbsp; · &nbsp; <strong><a href="https://gthbmc.github.io/hotel-orakulum-preview/?lang=de" lang="de">Deutsch</a></strong>
+  &nbsp; · &nbsp; <strong><a href="https://gthbmc.github.io/hotel-orakulum-preview/?lang=pl" lang="pl">Polski</a></strong>
+  &nbsp; · &nbsp; <strong><a href="https://gthbmc.github.io/hotel-orakulum-preview/?lang=fr" lang="fr">Français</a></strong>
+  &nbsp; · &nbsp; <strong><a href="https://gthbmc.github.io/hotel-orakulum-preview/?lang=es" lang="es">Español</a></strong>
+  &nbsp; · &nbsp; <strong><a href="https://gthbmc.github.io/hotel-orakulum-preview/?lang=hu" lang="hu">Magyar</a></strong>
+  &nbsp; · &nbsp; <strong><a href="https://gthbmc.github.io/hotel-orakulum-preview/?lang=it" lang="it">Italiano</a></strong>
+  &nbsp; · &nbsp; <strong><a href="https://gthbmc.github.io/hotel-orakulum-preview/?lang=el" lang="el">Ελληνικά</a></strong>
 </p>
 
 ## A butler who trusts every note
@@ -24,11 +30,11 @@ Across eleven floors, you’ll learn 149 AI security terms. Each one comes with 
 <details>
 <summary><strong>Languages, practice and saved progress</strong></summary>
 
-Use the globe to switch languages, even halfway through a question. Your progress stays with you. In Slovak and Czech, you’ll also see the English name of each term.
+Use the globe to switch languages, even halfway through a question. Your progress stays with you. Each translation keeps the English term next to the local name. You can search the glossary in any of the ten languages.
 
 In **Lookalikes**, choose between two terms that are easy to confuse. In **Staff meeting**, decide whether a colleague’s claim holds up. In **Explain it**, write your own explanation and compare it with a sample answer.
 
-Once your browser has saved the game, you can play offline in all three languages. Before you change devices or clear your browser data, select **Back up progress**. Use **Restore backup** to open the saved JSON file in another browser.
+Once your browser has saved the game, you can play offline in all ten languages. Before you change devices or clear your browser data, select **Back up progress**. Use **Restore backup** to open the saved JSON file in another browser.
 
 The game requires no account and uses no cookies or analytics. Answers stay in your browser. The optional prompt in **Explain it** includes your answer, so check it before pasting it into another service. The public website runs on GitHub Pages, which [logs IP addresses for security](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection).
 
@@ -45,7 +51,7 @@ Co se Elemír naučil a jak se takové úpravě modelu říká? To zjistíš už
 <details>
 <summary><strong>Jazyky, procvičování a uložený postup</strong></summary>
 
-Přes ikonu glóbu můžeš změnit jazyk i uprostřed otázky. Ve slovníku najdeš všech 149 pojmů a můžeš v něm hledat česky, slovensky i anglicky.
+Přes ikonu glóbu můžeš změnit jazyk i uprostřed otázky. Ve slovníku najdeš všech 149 pojmů a můžeš v něm hledat ve všech deseti jazycích.
 
 Ve **Dvojčatech** si vyzkoušíš, jak rozlišit dva podobné pojmy. Na **Poradě** posoudíš, jestli má kolega pravdu. V **Obhajobě** zkusíš pojem vysvětlit vlastními slovy.
 
@@ -84,7 +90,7 @@ Keby niekto nadiktoval pokyn priamo asistentovi v chate, išlo by o *priame* vlo
 
 Jazyk môžeš zmeniť cez ikonu glóbusu aj uprostred otázky. Pokrok ti zostane. Pri slovenskom vysvetlení vždy nájdeš aj anglický názov pojmu.
 
-Ak si potrebuješ len rýchlo overiť význam slova, v slovníku na hlavnej stránke môžeš hľadať po slovensky, po česky aj po anglicky.
+Ak si potrebuješ len rýchlo overiť význam slova, v slovníku na hlavnej stránke môžeš hľadať vo všetkých desiatich jazykoch.
 
 | Kam zájsť po zmene | Čo si vyskúšaš |
 | --- | --- |

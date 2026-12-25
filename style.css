@@ -500,6 +500,7 @@ button {
   color: var(--soft);
   align-self: center;
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .t {
@@ -946,7 +947,7 @@ textarea {
   flex-shrink: 0;
 }
 
-#view .body, .t, .rows button, .act button, .who, .key, .foot {
+#view .body, .bar .ti, .fl, .rows button, .act button, .who, .key, .modes, .dict, .foot {
   overflow-wrap: anywhere;
 }
 
@@ -987,7 +988,19 @@ textarea {
 }
 
 #view .act .cta {
-  overflow-wrap: normal;
+  hyphens: auto;
+}
+
+html[lang="el"] body, html[lang="el"] h2 {
+  font-family: system-ui, sans-serif;
+}
+
+html[lang="el"] h2 {
+  font-weight: 700;
+}
+
+html[lang="el"] .name-badge, html[lang="el"] [lang="en"] {
+  font-family: Jost, system-ui, sans-serif;
 }
 
 #view .act .cta:not(.g) {
@@ -1115,7 +1128,7 @@ textarea {
   padding-inline: 9px;
 }
 
-html[lang="en"] .floor b {
+html:not([lang="sk"]):not([lang="cs"]) .floor b {
   width: 120px;
 }
 

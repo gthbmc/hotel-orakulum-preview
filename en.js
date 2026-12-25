@@ -26,7 +26,7 @@ window.HOTEL.languages.en = {
     "defence": "Explain it",
     "defenceIntro": "Explain a term in your own words and compare it with a sample answer. You can also ask your own AI assistant for feedback.",
     "dictionary": "Glossary",
-    "search": "Search in English or Slovak",
+    "search": "Search in 10 languages",
     "searchLabel": "Search the glossary",
     "install": "Install the app",
     "export": "Back up progress",

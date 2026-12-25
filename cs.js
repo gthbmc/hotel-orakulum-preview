@@ -26,7 +26,7 @@ window.HOTEL.languages.cs = {
     "defence": "Obhajoba",
     "defenceIntro": "Vysvětli pojem vlastními slovy a porovnej svou odpověď se vzorovou. O hodnocení můžeš požádat i svého AI asistenta.",
     "dictionary": "Slovník",
-    "search": "Hledej česky nebo anglicky",
+    "search": "Hledej v 10 jazycích",
     "searchLabel": "Hledat ve slovníku",
     "install": "Nainstalovat aplikaci",
     "export": "Stáhnout zálohu postupu",

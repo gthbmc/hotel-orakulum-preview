@@ -26,7 +26,7 @@ window.HOTEL.languages.sk = {
     "defence": "Obhajoba",
     "defenceIntro": "Vysvetli pojem vlastnými slovami a porovnaj svoju odpoveď so vzorovou. Ak chceš, môžeš o hodnotenie požiadať aj svojho AI asistenta.",
     "dictionary": "Slovník",
-    "search": "Hľadaj po slovensky alebo po anglicky",
+    "search": "Hľadaj v 10 jazykoch",
     "searchLabel": "Hľadať v slovníku",
     "install": "Nainštalovať aplikáciu",
     "export": "Stiahnuť zálohu pokroku",
