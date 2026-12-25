@@ -26,7 +26,7 @@ window.HOTEL.languages.hr = {
     "defence": "Objasni svojim riječima",
     "defenceIntro": "Objasni pojam svojim riječima i usporedi objašnjenje s primjerom odgovora. Za mišljenje možeš pitati i svojeg pomoćnika s umjetnom inteligencijom.",
     "dictionary": "Pojmovnik",
-    "search": "Pretraži na 24 jezika",
+    "search": "Pretraži na {n} jezika",
     "searchLabel": "Pretraži pojmovnik",
     "install": "Instaliraj aplikaciju",
     "export": "Spremi sigurnosnu kopiju napretka",

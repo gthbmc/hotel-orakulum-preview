@@ -26,7 +26,7 @@ window.HOTEL.languages.lt = {
     "defence": "Paaiškink",
     "defenceIntro": "Paaiškink sąvoką savais žodžiais ir palygink su pavyzdiniu atsakymu. Gali paprašyti ir savo DI padėjėjo nuomonės.",
     "dictionary": "Žodynėlis",
-    "search": "Ieškok 24 kalbomis",
+    "search": "Ieškok {n} kalbomis",
     "searchLabel": "Ieškoti žodynėlyje",
     "install": "Įdiegti programėlę",
     "export": "Išsaugoti pažangos kopiją",

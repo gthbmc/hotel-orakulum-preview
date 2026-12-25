@@ -26,7 +26,7 @@ window.HOTEL.languages.ro = {
     "defence": "Explică în cuvintele tale",
     "defenceIntro": "Explică un concept și compară răspunsul tău cu un exemplu. Poți cere și părerea propriului asistent de IA.",
     "dictionary": "Glosar",
-    "search": "Caută în 24 de limbi",
+    "search": "Caută în {n} de limbi",
     "searchLabel": "Caută în glosar",
     "install": "Instalează aplicația",
     "export": "Salvează progresul într-un fișier",

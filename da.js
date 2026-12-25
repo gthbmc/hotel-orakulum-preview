@@ -26,7 +26,7 @@ window.HOTEL.languages.da = {
     "defence": "Forklar selv",
     "defenceIntro": "Forklar et begreb med dine egne ord, og sammenlign med et eksempel. Du kan også bede din egen AI-assistent om feedback.",
     "dictionary": "Ordliste",
-    "search": "Søg på 24 sprog",
+    "search": "Søg på {n} sprog",
     "searchLabel": "Søg i ordlisten",
     "install": "Installer appen",
     "export": "Gem en sikkerhedskopi",

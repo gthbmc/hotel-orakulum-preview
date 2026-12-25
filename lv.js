@@ -26,7 +26,7 @@ window.HOTEL.languages.lv = {
     "defence": "Paskaidro pats",
     "defenceIntro": "Izskaidro jēdzienu saviem vārdiem un salīdzini ar paraugu. Vari arī lūgt vērtējumu savam MI palīgam.",
     "dictionary": "Vārdnīca",
-    "search": "Meklē 24 valodās",
+    "search": "Meklē {n} valodās",
     "searchLabel": "Meklēt vārdnīcā",
     "install": "Instalēt lietotni",
     "export": "Saglabāt progresa kopiju",

@@ -26,7 +26,7 @@ window.HOTEL.languages.et = {
     "defence": "Selgita oma sõnadega",
     "defenceIntro": "Selgita mõistet oma sõnadega ja võrdle näidisvastusega. Võid küsida tagasisidet ka oma tehisintellekti abiliselt.",
     "dictionary": "Sõnastik",
-    "search": "Otsi 24 keeles",
+    "search": "Otsi {n} keeles",
     "searchLabel": "Otsi sõnastikust",
     "install": "Paigalda rakendus",
     "export": "Varunda õpiseis",

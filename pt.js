@@ -26,7 +26,7 @@ window.HOTEL.languages.pt = {
     "defence": "Por palavras tuas",
     "defenceIntro": "Explica um conceito por palavras tuas e compara a tua resposta com um exemplo. Também podes pedir a opinião do teu assistente de IA.",
     "dictionary": "Glossário",
-    "search": "Pesquisar em 24 idiomas",
+    "search": "Pesquisar em {n} idiomas",
     "searchLabel": "Pesquisar no glossário",
     "install": "Instalar a aplicação",
     "export": "Guardar cópia do progresso",

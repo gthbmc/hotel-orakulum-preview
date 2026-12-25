@@ -26,7 +26,7 @@ window.HOTEL.languages.pl = {
     "defence": "Własnymi słowami",
     "defenceIntro": "Wyjaśnij pojęcie własnymi słowami i porównaj swoje wyjaśnienie z przykładową odpowiedzią. Możesz też poprosić swojego asystenta AI o opinię.",
     "dictionary": "Słowniczek",
-    "search": "Szukaj w 24 językach",
+    "search": "Szukaj w {n} językach",
     "searchLabel": "Szukaj w słowniczku",
     "install": "Zainstaluj aplikację",
     "export": "Pobierz kopię postępów",

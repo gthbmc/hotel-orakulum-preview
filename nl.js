@@ -26,7 +26,7 @@ window.HOTEL.languages.nl = {
     "defence": "Leg het uit",
     "defenceIntro": "Leg een begrip in je eigen woorden uit en vergelijk je uitleg met een voorbeeld. Je kunt ook je eigen AI-assistent om feedback vragen.",
     "dictionary": "Begrippenlijst",
-    "search": "Zoek in 24 talen",
+    "search": "Zoek in {n} talen",
     "searchLabel": "Zoek in de begrippenlijst",
     "install": "App installeren",
     "export": "Back-up van je voortgang maken",

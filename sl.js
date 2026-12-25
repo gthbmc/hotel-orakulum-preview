@@ -26,7 +26,7 @@ window.HOTEL.languages.sl = {
     "defence": "Razloži po svoje",
     "defenceIntro": "Pojem razloži s svojimi besedami in odgovor primerjaj z vzorčnim. Za mnenje lahko vprašaš tudi svojega pomočnika z UI.",
     "dictionary": "Slovarček",
-    "search": "Išči v 24 jezikih",
+    "search": "Išči v {n} jezikih",
     "searchLabel": "Išči po slovarčku",
     "install": "Namesti aplikacijo",
     "export": "Shrani varnostno kopijo napredka",

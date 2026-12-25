@@ -14,12 +14,16 @@
   const languageKey = 'orakulum-language';
   const storageKey = 'orakulum-v1', reviewDays = [ 0, 0, 0, 1, 3, 7, 16, 35, 90 ];
   const supported = code => Object.hasOwn(languages, code);
-  const requested = new URLSearchParams(location.search).get('lang');
+  function resolveLanguage(code) {
+    if (supported(code)) return code;
+    if (code === 'ga' || code === 'mt') return 'en';
+  }
   function initialLanguage() {
-    if (supported(requested)) return requested;
+    const requested = resolveLanguage(new URLSearchParams(location.search).get('lang'));
+    if (requested) return requested;
     try {
-      const last = localStorage.getItem(languageKey);
-      if (supported(last)) return last;
+      const last = resolveLanguage(localStorage.getItem(languageKey));
+      if (last) return last;
       if (localStorage.getItem(storageKey)) return 'sk';
     } catch {}
     const preferred = (navigator.language || 'en').toLowerCase().split('-')[0];
@@ -83,7 +87,7 @@
   function localizePage() {
     for (const el of document.querySelectorAll('[data-text]')) el.textContent = tr(el.dataset.text);
     $('#languages').innerHTML = languageMenu();
-    $('#q').placeholder = tr('search');
+    $('#q').placeholder = tr('search', { n: languageList.length });
     $('#q').setAttribute('aria-label', tr('searchLabel'));
     $('.foot a').setAttribute('aria-label', tr('author'));
     view.setAttribute('aria-label', tr('activity'));
@@ -106,6 +110,7 @@
   const termHeading = t => `<div><h3 class="term" lang="en">${t.en}</h3>${localLabel(t.label, 'p')}</div>`;
   selectLanguage(initialLanguage());
   rememberLanguage();
+  syncLink();
   localizePage();
 
 

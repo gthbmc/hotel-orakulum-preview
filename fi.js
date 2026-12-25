@@ -26,7 +26,7 @@ window.HOTEL.languages.fi = {
     "defence": "Selitä omin sanoin",
     "defenceIntro": "Selitä käsite omin sanoin ja vertaa vastaustasi mallivastaukseen. Voit myös pyytää palautetta omalta tekoälyavustajaltasi.",
     "dictionary": "Sanasto",
-    "search": "Hae 24 kielellä",
+    "search": "Hae {n} kielellä",
     "searchLabel": "Hae sanastosta",
     "install": "Asenna sovellus",
     "export": "Varmuuskopioi edistyminen",

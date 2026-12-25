@@ -26,7 +26,7 @@ window.HOTEL.languages.sv = {
     "defence": "Förklara själv",
     "defenceIntro": "Förklara ett begrepp med egna ord och jämför med ett exempelsvar. Du kan också be din egen AI-assistent om synpunkter.",
     "dictionary": "Ordlista",
-    "search": "Sök på 24 språk",
+    "search": "Sök på {n} språk",
     "searchLabel": "Sök i ordlistan",
     "install": "Installera appen",
     "export": "Säkerhetskopiera framsteg",

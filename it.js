@@ -26,7 +26,7 @@ window.HOTEL.languages.it = {
     "defence": "Dillo a parole tue",
     "defenceIntro": "Spiega un termine a parole tue e confronta la tua risposta con un esempio. Puoi anche chiedere un parere al tuo assistente IA.",
     "dictionary": "Glossario",
-    "search": "Cerca in 24 lingue",
+    "search": "Cerca in {n} lingue",
     "searchLabel": "Cerca nel glossario",
     "install": "Installa l’app",
     "export": "Salva una copia dei progressi",
