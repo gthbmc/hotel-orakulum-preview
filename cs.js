@@ -35,7 +35,6 @@ window.HOTEL.languages.cs = {
     "privacy": "Hotel ukládá tvůj postup v tomto prohlížeči. Tvoje odpovědi nikam neposílá. Pokud je vložíš do jiné služby, zpracuje je podle svých pravidel. Aplikace nepoužívá cookies, nevyžaduje účet a nesleduje návštěvnost. GitHub Pages při návštěvě stránky zaznamenává tvou IP adresu.",
     "author": "Tomáš Mičo (LinkedIn, otevře se na nové kartě)",
     "licence": "Hotel Orákulum 1.1 · Licence MIT",
-    "legalDate": "Akt o umělé inteligenci · stav k 24. prosinci 2026.",
     "update": "Hotel má novou verzi.",
     "reload": "Obnovit",
     "loadError": "Uložený postup se nepodařilo načíst. Pokud máš zálohu, můžeš ji nahrát dole na stránce.",

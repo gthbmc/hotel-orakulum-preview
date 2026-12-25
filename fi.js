@@ -35,7 +35,6 @@ window.HOTEL.languages.fi = {
     "privacy": "Hotelli tallentaa edistymisesi tähän selaimeen. Se ei lähetä vastauksiasi minnekään. Jos liität vastauksen toiseen palveluun, sen omat säännöt pätevät. Sovellus ei käytä evästeitä eikä analytiikkaa. Et tarvitse tiliä. GitHub Pages kirjaa IP-osoitteesi, kun vierailet sivustolla.",
     "author": "Tomáš Mičo (LinkedIn, avautuu uuteen välilehteen)",
     "licence": "Hotel Orákulum 1.1 · MIT-lisenssi",
-    "legalDate": "Tekoälyasetusta koskevat tiedot vastaavat tilannetta 24.12.2026.",
     "update": "Päivitys on saatavilla.",
     "reload": "Päivitä",
     "loadError": "Edistymistäsi ei voitu ladata. Jos sinulla on varmuuskopio, voit palauttaa sen sivun alalaidasta.",

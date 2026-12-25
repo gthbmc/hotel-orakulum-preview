@@ -35,7 +35,6 @@ window.HOTEL.languages.da = {
     "privacy": "Hotellet gemmer dine fremskridt i denne browser og sender aldrig dine svar videre. Indsætter du dem i en anden tjeneste, gælder dens regler. Appen bruger hverken cookies eller besøgsstatistik. Du behøver ingen konto. GitHub Pages registrerer din IP-adresse, når du besøger siden.",
     "author": "Tomáš Mičo (LinkedIn, åbner i en ny fane)",
     "licence": "Hotel Orákulum 1.1 · MIT-licens",
-    "legalDate": "Oplysningerne om AI-forordningen er ajourført pr. 24. december 2026.",
     "update": "Der er en opdatering klar.",
     "reload": "Opdater",
     "loadError": "Vi kunne ikke indlæse dine fremskridt. Har du en sikkerhedskopi, kan du gendanne den nederst på siden.",

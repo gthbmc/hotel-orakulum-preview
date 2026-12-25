@@ -35,7 +35,6 @@ window.HOTEL.languages.pt = {
     "privacy": "O hotel guarda o teu progresso neste navegador e nunca envia as tuas respostas. Se as colares noutro serviço, aplicam-se as regras desse serviço. A aplicação não usa cookies nem ferramentas de análise. Não precisas de conta. Quando visitas o site, o GitHub Pages regista o teu endereço IP.",
     "author": "Tomáš Mičo (LinkedIn, abre num novo separador)",
     "licence": "Hotel Orákulum 1.1 · Licença MIT",
-    "legalDate": "Informação sobre o Regulamento da Inteligência Artificial atualizada a 24 de dezembro de 2026.",
     "update": "Há uma atualização disponível.",
     "reload": "Atualizar",
     "loadError": "Não foi possível carregar o teu progresso. Se tiveres uma cópia de segurança, podes restaurá-la no fundo da página.",

@@ -35,7 +35,6 @@ window.HOTEL.languages.ro = {
     "privacy": "Hotelul îți păstrează progresul în acest browser și nu îți trimite răspunsurile nicăieri. Dacă le lipești în alt serviciu, se aplică regulile acelui serviciu. Aplicația nu folosește module cookie sau instrumente de analiză a traficului. Nu ai nevoie de cont. GitHub Pages îți înregistrează adresa IP când vizitezi site-ul.",
     "author": "Tomáš Mičo (LinkedIn, se deschide într-o filă nouă)",
     "licence": "Hotel Orákulum 1.1 · Licență MIT",
-    "legalDate": "Informații despre Regulamentul privind IA actualizate la 24 decembrie 2026.",
     "update": "Este disponibilă o actualizare.",
     "reload": "Actualizează",
     "loadError": "Nu am putut încărca progresul. Dacă ai o copie de siguranță, o poți restaura la finalul paginii.",

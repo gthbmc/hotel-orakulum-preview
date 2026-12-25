@@ -35,7 +35,6 @@ window.HOTEL.languages.sl = {
     "privacy": "Hotel shrani tvoj napredek v tem brskalniku. Tvojih odgovorov ne pošilja nikamor. Če jih prilepiš v drugo storitev, veljajo njena pravila. Aplikacija ne uporablja piškotkov ali analitike. Računa ne potrebuješ. GitHub Pages ob obisku strani zabeleži tvoj naslov IP.",
     "author": "Tomáš Mičo (LinkedIn, odpre se v novem zavihku)",
     "licence": "Hotel Orákulum 1.1 · Licenca MIT",
-    "legalDate": "Podatki o Aktu o umetni inteligenci so posodobljeni na dan 24. decembra 2026.",
     "update": "Na voljo je posodobitev.",
     "reload": "Posodobi",
     "loadError": "Napredka ni bilo mogoče naložiti. Če imaš varnostno kopijo, ga lahko obnoviš na dnu strani.",

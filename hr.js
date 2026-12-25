@@ -35,7 +35,6 @@ window.HOTEL.languages.hr = {
     "privacy": "Hotel čuva tvoj napredak u ovom pregledniku. Tvoje odgovore ne šalje nikamo. Ako ih zalijepiš u drugu uslugu, vrijede njezina pravila. Aplikacija ne koristi kolačiće ni analitiku i ne trebaš korisnički račun. GitHub Pages bilježi tvoju IP adresu kad posjetiš stranicu.",
     "author": "Tomáš Mičo (LinkedIn, otvara se u novoj kartici)",
     "licence": "Hotel Orákulum 1.1 · Licencija MIT",
-    "legalDate": "Podaci o Aktu o umjetnoj inteligenciji ažurni su na dan 24. prosinca 2026.",
     "update": "Dostupno je ažuriranje.",
     "reload": "Ažuriraj",
     "loadError": "Nismo uspjeli učitati tvoj napredak. Ako imaš sigurnosnu kopiju, možeš je vratiti na dnu stranice.",

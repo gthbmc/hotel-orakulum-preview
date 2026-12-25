@@ -35,7 +35,6 @@ window.HOTEL.languages.hu = {
     "privacy": "A szálloda ebben a böngészőben menti a haladásodat. A válaszaidat nem küldi el sehová. Ha másik szolgáltatásba másolod őket, ott annak a szabályai érvényesek. Az alkalmazás nem használ sütiket vagy látogatáselemzést, és fiók sem kell hozzá. A GitHub Pages naplózza az IP-címedet, amikor meglátogatod az oldalt.",
     "author": "Tomáš Mičo (LinkedIn, új lapon nyílik meg)",
     "licence": "Hotel Orákulum 1.1 · MIT-licenc",
-    "legalDate": "Az MI-rendelettel kapcsolatos információk a 2026. december 24-i állapotot tükrözik.",
     "update": "Frissítés érhető el.",
     "reload": "Frissítés",
     "loadError": "Nem sikerült betölteni az eredményeidet. Ha van biztonsági mentésed, az oldal alján visszaállíthatod.",

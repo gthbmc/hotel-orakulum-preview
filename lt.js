@@ -35,7 +35,6 @@ window.HOTEL.languages.lt = {
     "privacy": "Viešbutis pažangą saugo šioje naršyklėje. Tavo atsakymų niekur nesiunčia. Jei juos įklijuosi į kitą paslaugą, galios jos taisyklės. Programėlė nenaudoja slapukų ar analizės priemonių, paskyros nereikia. Lankantis svetainėje „GitHub Pages“ užregistruoja tavo IP adresą.",
     "author": "Tomáš Mičo („LinkedIn“, atsidarys naujoje kortelėje)",
     "licence": "Hotel Orákulum 1.1 · MIT licencija",
-    "legalDate": "Informacija apie DI aktą atitinka 2026 m. gruodžio 24 d. padėtį.",
     "update": "Yra nauja versija.",
     "reload": "Atnaujinti",
     "loadError": "Nepavyko įkelti tavo pažangos. Jei turi atsarginę kopiją, gali ją atkurti puslapio apačioje.",

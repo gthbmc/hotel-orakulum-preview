@@ -35,7 +35,6 @@ window.HOTEL.languages.fr = {
     "privacy": "L’hôtel garde ta progression dans ce navigateur et n’envoie tes réponses nulle part. Si tu les colles dans un autre service, ses règles s’appliquent. L’application fonctionne sans compte, sans cookies et sans outil de mesure d’audience. GitHub Pages enregistre ton adresse IP quand tu visites le site.",
     "author": "Tomáš Mičo (LinkedIn, nouvel onglet)",
     "licence": "Hotel Orákulum 1.1 · Licence MIT",
-    "legalDate": "Informations sur le règlement européen sur l’IA à jour au 24 décembre 2026.",
     "update": "Une mise à jour est disponible.",
     "reload": "Mettre à jour",
     "loadError": "Impossible de charger ta progression. Si tu as une sauvegarde, tu peux la restaurer en bas de page.",

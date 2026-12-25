@@ -35,7 +35,6 @@ window.HOTEL.languages.en = {
     "privacy": "The hotel saves your progress in this browser. It never sends your answers anywhere. If you paste them into another service, that service’s own rules apply. The app uses no cookies or analytics and you don’t need an account. GitHub Pages logs your IP address when you visit the site.",
     "author": "Tomáš Mičo (LinkedIn, opens in a new tab)",
     "licence": "Hotel Orákulum 1.1 · MIT Licence",
-    "legalDate": "AI Act information is current as of 24 December 2026.",
     "update": "An update is available.",
     "reload": "Update",
     "loadError": "We couldn’t load your progress. If you have a backup, you can restore it at the bottom of the page.",

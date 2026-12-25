@@ -35,7 +35,6 @@ window.HOTEL.languages.nl = {
     "privacy": "Het hotel bewaart je voortgang in deze browser en verstuurt je antwoorden nooit. Plak je ze in een andere dienst, dan gelden de regels van die dienst. De app gebruikt geen cookies of bezoekersstatistieken. Je hebt geen account nodig. GitHub Pages registreert je IP-adres bij een bezoek aan de site.",
     "author": "Tomáš Mičo (LinkedIn, opent in een nieuw tabblad)",
     "licence": "Hotel Orákulum 1.1 · MIT-licentie",
-    "legalDate": "Informatie over de AI-verordening bijgewerkt tot en met 24 december 2026.",
     "update": "Er is een update beschikbaar.",
     "reload": "Bijwerken",
     "loadError": "Je voortgang kon niet worden geladen. Heb je een back-up? Onderaan de pagina kun je die terugzetten.",

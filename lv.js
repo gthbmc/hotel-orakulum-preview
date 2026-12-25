@@ -35,7 +35,6 @@ window.HOTEL.languages.lv = {
     "privacy": "Viesnīca saglabā tavu progresu šajā pārlūkā. Tavas atbildes tā nekur nesūta. Ja ielīmē tās citā pakalpojumā, spēkā ir tā noteikumi. Lietotne neizmanto sīkdatnes vai analītiku, un konts nav vajadzīgs. Apmeklējot vietni, GitHub Pages reģistrē tavu IP adresi.",
     "author": "Tomáš Mičo (LinkedIn, atveras jaunā cilnē)",
     "licence": "Hotel Orákulum 1.1 · MIT licence",
-    "legalDate": "Informācija par MI aktu atbilst situācijai 2026. gada 24. decembrī.",
     "update": "Pieejams atjauninājums.",
     "reload": "Atjaunināt",
     "loadError": "Neizdevās ielādēt tavu progresu. Ja ir rezerves kopija, to var atjaunot lapas apakšā.",

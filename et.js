@@ -35,7 +35,6 @@ window.HOTEL.languages.et = {
     "privacy": "Hotell salvestab su õpiseisu selles brauseris. Sinu vastuseid ei saadeta kuhugi. Kui kleebid need teise teenusesse, kehtivad seal selle teenuse reeglid. Rakendus ei kasuta küpsiseid ega analüütikat ning kontot pole vaja. GitHub Pages salvestab lehe külastamisel sinu IP-aadressi.",
     "author": "Tomáš Mičo (LinkedIn, avaneb uuel vahelehel)",
     "licence": "Hotel Orákulum 1.1 · MIT litsents",
-    "legalDate": "Tehisintellektimääruse teave on esitatud 24. detsembri 2026 seisuga.",
     "update": "Saadaval on uuendus.",
     "reload": "Uuenda",
     "loadError": "Õpiseisu laadimine ei õnnestunud. Kui sul on varukoopia, saad selle lehe allosas taastada.",
