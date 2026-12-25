@@ -12,6 +12,7 @@ window.HotelAwards = function createAwards({view, show, elemir, litOnce, escapeH
     <circle cx="15" cy="14" r="10"/><path d="M15 24V56M15 43H26M15 53H23"/></svg>`;
   const icon = path => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${path}</svg>`;
   const send = icon('<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4"/>');
+  const duplicate = icon('<rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2"/>');
   const lock = icon('<rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/>');
   const download = icon('<path d="M4 16v4h16v-4M12 3v12m-5-5 5 5 5-5"/>');
   const linkIcon = icon('<path d="m9 15 6-6m-2-2 2-2a4 4 0 1 1 6 6l-3 3a4 4 0 0 1-5 0M11 17l-2 2a4 4 0 0 1-6-6l3-3a4 4 0 0 1 5 0"/>');
@@ -98,11 +99,16 @@ window.HotelAwards = function createAwards({view, show, elemir, litOnce, escapeH
         <small id="aw-privacy" ${cert || s.showName ? '' : 'hidden'}>${u.privacy}</small>
       </div>`}
       <div class="aw-actions">
-        <button data-share disabled>${send}${u.share}</button>
+        <button data-share disabled>${send}${u.shareImage}</button>
         <button data-save disabled>${download}${cert ? u.download : u.save}</button>
       </div>
-      <div class="aw-fallback" hidden><span>${u.manual}</span><p></p></div>
+      <div class="aw-fallback" role="status" hidden>
+        <span></span>
+        ${cert ? `<button data-save-image hidden>${download}${u.save}</button>` : ''}
+        <p hidden></p>
+      </div>
       <div class="aw-url">
+        ${cert ? `<button data-share-pdf hidden disabled>${send}${u.sharePDF}</button>` : ''}
         <span>${esc(url.replace(/^https:\/\//,''))}</span>
         <button data-copy>${linkIcon}${u.link}</button>
       </div>
@@ -115,7 +121,8 @@ window.HotelAwards = function createAwards({view, show, elemir, litOnce, escapeH
     const s = active(), u = copy(), game = s.kind === 'game', i = s.stage;
     const keys = earned().map(v => s.demo || v);
     const available = game || (i === 5 ? keys.every(Boolean) : keys[i]);
-    const url = shareRoot + '?lang=' + context().language;
+    const lang = context().language;
+    const url = shareRoot + (lang === 'sk' ? '' : 'en.html') + '?lang=' + lang;
     const label = s.demo ? `${u.demo} · ${u.heading}` : u.heading;
     const menu = tabs.map((type, j) => `<button data-kind="${type}" aria-pressed="${s.kind === type}">${[u.tab, u.card, u.game][j]}</button>`).join('');
     show(`<span class="ti">${label}</span>`, `<div class="aw-panel">
@@ -134,6 +141,7 @@ window.HotelAwards = function createAwards({view, show, elemir, litOnce, escapeH
     const game = kind === 'game', cert = kind === 'cert', j = Math.min(i, 4);
     const canvas = $('.aw-canvas'), person = $('#aw-name'), opt = $('#aw-opt');
     const share = $('[data-share]'), save = $('[data-save]'), copyLink = $('[data-copy]');
+    const sharePDF = $('[data-share-pdf]'), saveImage = $('[data-save-image]');
     const status = $('.aw-status'), fallback = $('.aw-fallback'), retry = $('[data-retry]');
     const title = game ? 'Hotel Orákulum' : u.t[i];
     const date = new Intl.DateTimeFormat(pack.locale, {day:'numeric', month:'long', year:'numeric'}).format(s.date);
@@ -141,16 +149,43 @@ window.HotelAwards = function createAwards({view, show, elemir, litOnce, escapeH
     const filename = ['hotel-orakulum', game ? '' : s.demo ? 'demo' : '', game ? '' : i === 5 ? 'I-V' : roman[i], lang].filter(Boolean).join('-');
     const options = {kind, title, stage: j + 1, date, ui:u, lang, brand, demo:s.demo && !game,
       color:metals[j], character: elemir('key', game ? 'ok' : undefined)};
-    let revision = 0, timer, file;
-    function manual() {
+    let revision = 0, timer, image, pdf;
+    function manual(type) {
       fallback.hidden = false;
-      fallback.querySelector('p').textContent = text + '\n' + url;
+      fallback.querySelector('span').textContent = type === 'image' ? u.attach : u.manual;
+      if (saveImage) saveImage.hidden = type !== 'image';
+      const p = fallback.querySelector('p');
+      p.hidden = type !== 'link';
+      if (!p.hidden) p.textContent = text + '\n' + url;
+    }
+    // Test the exact single attachment. Some targets prefer the URL when
+    // given a mix of files and text, even when canShare accepts that mix.
+    function canSend(file) {
+      try {
+        return typeof navigator.share === 'function' &&
+          (!navigator.canShare || navigator.canShare({files:[file]}));
+      } catch {
+        return false;
+      }
+    }
+    function configureButtons() {
+      const native = canSend(image);
+      const clipboard = window.ClipboardItem && navigator.clipboard?.write;
+      share.hidden = !native && !clipboard && !cert;
+      share.innerHTML = native ? send + u.shareImage : clipboard ? duplicate + u.copyImage : download + u.save;
+      share.onclick = native ? () => sendFile(image) : clipboard ? copyImage : () => downloadFile(image);
+      if (sharePDF) {
+        sharePDF.hidden = !canSend(pdf);
+        sharePDF.disabled = false;
+      }
+      share.disabled = save.disabled = false;
     }
     function prepare(delay = 0) {
       const current = ++revision;
       clearTimeout(timer);
-      file = undefined;
+      image = pdf = undefined;
       share.disabled = save.disabled = true;
+      if (sharePDF) sharePDF.disabled = true;
       status.textContent = '';
       fallback.hidden = retry.hidden = true;
       const name = !game && (cert || s.showName) ? s.name.trim().replace(/\s+/g,' ') : '';
@@ -166,10 +201,14 @@ window.HotelAwards = function createAwards({view, show, elemir, litOnce, escapeH
             return;
           }
           // Prepare before the tap. Web Share requires a live user gesture.
-          const next = await window.HotelArt.file(canvas, kind, filename);
+          const [nextImage, nextPdf] = await Promise.all([
+            window.HotelArt.file(canvas, 'png', cert ? filename + '-cert' : filename),
+            cert ? window.HotelArt.file(canvas, 'cert', filename) : null
+          ]);
           if (!canvas.isConnected || current !== revision) return;
-          file = next;
-          share.disabled = save.disabled = false;
+          image = nextImage;
+          pdf = nextPdf;
+          configureButtons();
         } catch {
           if (current !== revision) return;
           status.textContent = u.error;
@@ -188,7 +227,7 @@ window.HotelAwards = function createAwards({view, show, elemir, litOnce, escapeH
       };
     }
     retry.onclick = () => prepare();
-    save.onclick = () => {
+    function downloadFile(file) {
       if (!file) return;
       const obj = URL.createObjectURL(file);
       const a = Object.assign(document.createElement('a'), {href:obj, download:file.name});
@@ -196,33 +235,48 @@ window.HotelAwards = function createAwards({view, show, elemir, litOnce, escapeH
       a.click();
       a.remove();
       setTimeout(() => URL.revokeObjectURL(obj), 60000);
-    };
+    }
+    save.onclick = () => downloadFile(cert ? pdf : image);
+    if (saveImage) saveImage.onclick = () => downloadFile(image);
+    if (sharePDF) sharePDF.onclick = () => sendFile(pdf);
+    async function sendFile(file) {
+      if (!file) return;
+      fallback.hidden = true;
+      status.textContent = '';
+      try {
+        await navigator.share({files:[file]});
+      } catch (e) {
+        if (e?.name === 'AbortError') return;
+        if (file === image) manual('image');
+        if (file === pdf) manual('pdf');
+      }
+    }
+    async function copyImage() {
+      const file = image;
+      if (!file) return;
+      fallback.hidden = true;
+      status.textContent = '';
+      try {
+        await navigator.clipboard.write([new ClipboardItem({'image/png':file})]);
+        if (file === image) status.textContent = u.imageCopied;
+      } catch {
+        if (file === image) manual('image');
+      }
+    }
     copyLink.onclick = async () => {
+      fallback.hidden = true;
+      status.textContent = '';
       try {
         await navigator.clipboard.writeText(url);
         status.textContent = u.copied;
       } catch {
-        manual();
+        manual('link');
         const range = document.createRange();
         range.selectNodeContents(fallback.querySelector('p'));
         range.setStart(range.startContainer.firstChild, text.length + 1);
         const selection = window.getSelection();
         selection.removeAllRanges();
         selection.addRange(range);
-      }
-    };
-    share.onclick = async () => {
-      if (!file || !navigator.share) return manual();
-      const payload = {title, text, url, files:[file]};
-      try {
-        if (navigator.canShare && !navigator.canShare(payload)) {
-          manual();
-          if (!navigator.canShare({title,text,url})) return;
-          delete payload.files;
-        }
-        await navigator.share(payload);
-      } catch (e) {
-        if (e.name !== 'AbortError') manual();
       }
     };
     prepare();

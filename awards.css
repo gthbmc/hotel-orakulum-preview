@@ -156,9 +156,11 @@
 .aw-actions button[data-share]:hover:not(:disabled) { background:#175d69 }
 .aw-url { justify-content:space-between; margin-top:5px; gap:0 7px; flex-wrap:wrap; font-size:14px }
 .aw-url span { color:#4c6163; padding-block:6px }
+.aw-url:has([data-share-pdf]:not([hidden])) span { order:1; width:100%; text-align:center; padding-top:0 }
 .aw-url button { padding:6px 0; gap:6px; min-height:44px }
 .aw-url svg { width:16px }
 .aw-fallback { background:var(--light); margin-top:12px; padding:14px; border-left:3px solid #b4813c }
+.aw-fallback button { padding:6px 0 }
 .aw-fallback span, .aw-status { font-size:15px; color:#634818 }
 .aw-fallback p { white-space:pre-line; margin-top:6px; user-select:text }
 .aw-status:not(:empty) { padding-bottom:7px }
@@ -197,6 +199,9 @@
   .aw-meta button { padding-inline:9px; gap:5px }
   .aw-actions button { padding-inline:8px; font-size:15px }
   #award-entry button { padding-inline:12px; font-size:14px }
+}
+@media (max-width:350px) {
+  .aw-actions button { flex-basis:100% }
 }
 @media (max-width:470px) {
   .aw-tabs [data-kind=game] { flex:0 1 auto; min-width:min-content }
