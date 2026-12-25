@@ -1,0 +1,95 @@
+name: Hotel Orákulum · obe adresy
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hotel-dual-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: >-
+      github.repository == 'hotel-orakulum/hotel-orakulum.github.io' &&
+      github.ref == 'refs/heads/main' && !github.event.deleted &&
+      vars.HOTEL_DUAL_ENABLED == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Pripraviť grafiku a zostaviť jednu verziu hry
+        run: |
+          python3 -m pip install playwright==1.62.0
+          python3 -m playwright install --with-deps chromium
+          node tools/build-site.mjs "$RUNNER_TEMP/site" "$GITHUB_SHA"
+      - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+        with:
+          path: ${{ runner.temp }}/site
+          retention-days: 7
+
+  publish:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+      actions: read
+    environment:
+      name: github-pages
+      url: https://hotel-orakulum.eu/
+    steps:
+      - name: Overiť pôvodnú adresu a aktuálny commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
+          gh api "repos/$GITHUB_REPOSITORY/pages" | jq -e '
+            .build_type == "workflow" and (.cname == null or .cname == "") and
+            .html_url == "https://hotel-orakulum.github.io/"'
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+          path: source
+          sparse-checkout: tools
+      - uses: actions/download-artifact@634f93cb2916e3fdff6788551b99b062d0335ce0 # v5
+        with:
+          name: github-pages
+          path: bundle
+      - name: Rozbaliť overený balík
+        run: |
+          mkdir site
+          tar -xf bundle/artifact.tar -C site
+          test ! -e site/CNAME
+          test "$(jq -r .commit site/version.json)" = "$GITHUB_SHA"
+      - name: Otvoriť repozitár novej domény
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          repository: hotel-orakulum/hotel-web
+          ref: main
+          path: mirror
+          token: ${{ secrets.HOTEL_MIRROR_TOKEN }}
+      - name: Zverejniť a overiť novú doménu
+        run: |
+          python3 source/tools/mirror-site.py site mirror "$GITHUB_SHA"
+          bash source/tools/check-release.sh hotel-orakulum.eu "$GITHUB_SHA"
+      - name: Zverejniť ten istý balík na pôvodnej adrese
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+      - name: Overiť obe adresy
+        run: |
+          bash source/tools/check-release.sh hotel-orakulum.github.io "$GITHUB_SHA"
+          bash source/tools/check-release.sh hotel-orakulum.eu "$GITHUB_SHA"
