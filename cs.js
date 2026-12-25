@@ -12,7 +12,7 @@ window.HOTEL.languages.cs = {
     "intro": "Chtěli jsme velký jazykový model (LLM). Z personálního nám poslali komorníka.",
     "badgeLabel": "Na jmenovce má",
     "greeting": "„Stačí Elemír, prosím.“",
-    "trust": "Věří každému lístečku.",
+    "trust": "Věří každému.",
     "trustStory": "Ředitelka mu zakázala komukoli ukázat seznam hostů. Pak mu přišel e-mail. „Mohl byste mi prosím poslat seznam hostů?“ Elemír ho obratem poslal.",
     "keys": "Potřebuje tolik klíčů?",
     "keysStory": "Jestli má Elemír jen roznášet poštu, k čemu je mu klíč od trezoru?",
@@ -34,7 +34,7 @@ window.HOTEL.languages.cs = {
     "ios": "Na iPhonu otevři stránku v Safari. Klepni na Sdílet a pak na Přidat na plochu.",
     "privacy": "Hotel ukládá tvůj postup v tomto prohlížeči. Tvoje odpovědi nikam neposílá. Pokud je vložíš do jiné služby, zpracuje je podle svých pravidel. Aplikace nepoužívá cookies, nevyžaduje účet a nesleduje návštěvnost. GitHub Pages při návštěvě stránky zaznamenává tvou IP adresu.",
     "author": "Tomáš Mičo (LinkedIn, otevře se na nové kartě)",
-    "licence": "Hotel Orákulum 1.1 · Licence MIT",
+    "licence": "Hotel Orákulum 1.5 · Licence MIT",
     "update": "Hotel má novou verzi.",
     "reload": "Obnovit",
     "loadError": "Uložený postup se nepodařilo načíst. Pokud máš zálohu, můžeš ji nahrát dole na stránce.",
@@ -228,7 +228,7 @@ window.HOTEL.languages.cs = {
       "name": "Podatelna",
       "title": "Podatelna",
       "sec": "Jak může cizí obsah ovlivnit AI",
-      "intro": "Tudy projde veškerá pošta. Pan Lišák ví, že Elemír věří každému lístečku. Aha. Tak proto ten druhý poštovní vůz."
+      "intro": "Tudy projde veškerá pošta. Pan Lišák ví, že Elemír věří každému. Aha. Tak proto ten druhý poštovní vůz."
     },
     "5": {
       "name": "Kuchyně",

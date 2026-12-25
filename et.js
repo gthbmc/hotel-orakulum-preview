@@ -12,7 +12,7 @@ window.HOTEL.languages.et = {
     "intro": "Palusime personaliosakonnalt suurt keelemudelit (LLM). Nad saatsid ülemteenri.",
     "badgeLabel": "Tema nimesildil on kirjas",
     "greeting": "„Palun kutsuge mind lihtsalt Elemíriks.“",
-    "trust": "Ta usub iga sedelit, mida loeb.",
+    "trust": "Ta usaldab kõiki.",
     "trustStory": "Juhataja keelas tal külaliste nimekirja kellelegi anda. Siis kirjutas keegi e-kirjas „Kas saadaksite mulle palun koopia?“ Elemír saatiski.",
     "keys": "Kas tal on tõesti kõiki neid võtmeid vaja?",
     "keysStory": "Kui Elemír ainult posti laiali kannab, miks anda talle seifi võti?",
@@ -34,7 +34,7 @@ window.HOTEL.languages.et = {
     "ios": "Ava see leht iPhone’is Safariga. Puuduta „Jaga“ ja seejärel „Lisa avakuvale“.",
     "privacy": "Hotell salvestab su õpiseisu selles brauseris. Sinu vastuseid ei saadeta kuhugi. Kui kleebid need teise teenusesse, kehtivad seal selle teenuse reeglid. Rakendus ei kasuta küpsiseid ega analüütikat ning kontot pole vaja. GitHub Pages salvestab lehe külastamisel sinu IP-aadressi.",
     "author": "Tomáš Mičo (LinkedIn, avaneb uuel vahelehel)",
-    "licence": "Hotel Orákulum 1.1 · MIT litsents",
+    "licence": "Hotel Orákulum 1.5 · MIT litsents",
     "update": "Saadaval on uuendus.",
     "reload": "Uuenda",
     "loadError": "Õpiseisu laadimine ei õnnestunud. Kui sul on varukoopia, saad selle lehe allosas taastada.",
@@ -214,7 +214,7 @@ window.HOTEL.languages.et = {
       "name": "Postituba",
       "title": "Postituba",
       "sec": "Kuidas väline sisu tehisintellekti mõjutab",
-      "intro": "Siit käib läbi kogu hotelli post. Härra Rebane teab, et Elemír usub iga sedelit, mida loeb. See seletab, miks saabus juba teine kaubikutäis kirju."
+      "intro": "Siit käib läbi kogu hotelli post. Härra Rebane teab, et Elemír usaldab kõiki. See seletab, miks saabus juba teine kaubikutäis kirju."
     },
     "5": {
       "name": "Köök",

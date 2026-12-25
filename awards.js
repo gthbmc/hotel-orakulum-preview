@@ -1,10 +1,6 @@
 window.HotelAwards = function createAwards({view, show, elemir, litOnce, escapeHtml: esc, context, active}) {
-  const brand = 'moderndpo.eu/hotel';
-  const previewRoot = 'https://gthbmc.github.io/hotel-orakulum-preview/';
-  const preview = location.href.startsWith(previewRoot) || ['localhost','127.0.0.1','[::1]'].includes(location.hostname);
-  // Keep the game and its share pages together, even under a project subpath.
-  // The host check above only controls access to the demo certificates.
-  const shareRoot = new URL('share/', location.protocol === 'file:' ? previewRoot : location.href);
+  const brand = 'hotel-orakulum.eu';
+  const shareRoot = new URL('https://gthbmc.github.io/hotel-orakulum-preview/share/');
   const stages = [[1,2], [3,4], [5,6,7], [8,9], [10,11]];
   const groups = stages.map(group => group.flatMap(n => HOTEL.floors[n - 1].ids));
   const metals = ['#ca8959','#9cabb8','#d59f2a','#b0cdd1','#f0c66c'];
@@ -36,11 +32,11 @@ window.HotelAwards = function createAwards({view, show, elemir, litOnce, escapeH
   }
 
   function initial(mode) {
-    const keys = earned(), demo = preview && mode === 'demo';
-    const stage = /^[0-5]$/.test(mode) ? +mode : demo ? 0 :
+    const keys = earned();
+    const stage = /^[0-5]$/.test(mode) ? +mode :
       keys.every(Boolean) ? 5 : Math.max(0, keys.lastIndexOf(true));
     return { k: 'awards', kind: mode === 'game' ? 'game' : 'cert', stage, previous: stage === 5 ? 4 : stage,
-      demo, name: '', date: new Date() };
+      name: '', date: new Date() };
   }
 
   function syllabus(group, u) {
@@ -108,9 +104,9 @@ window.HotelAwards = function createAwards({view, show, elemir, litOnce, escapeH
 
   function render(focus) {
     const s = active(), u = copy(), game = s.kind === 'game', i = s.stage;
-    const keys = earned().map(v => s.demo || v);
+    const keys = earned();
     const available = game || (i === 5 ? keys.every(Boolean) : keys[i]);
-    const label = s.demo ? `${u.demo} · ${u.heading}` : u.heading;
+    const label = u.heading;
     show(`<span class="ti">${label}</span>`, `<div class="aw-panel">
       <div class="aw-tabs" role="group" aria-label="${esc(u.preview)}">
         <button data-kind="cert" aria-pressed="${!game}">${u.tab}</button>

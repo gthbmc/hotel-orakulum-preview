@@ -12,7 +12,7 @@ window.HOTEL.languages.de = {
     "intro": "Wir haben die Personalabteilung um ein großes Sprachmodell (LLM) gebeten. Geschickt hat sie uns einen Butler.",
     "badgeLabel": "Auf seinem Namensschild steht",
     "greeting": "„Einfach Elemír, bitte.“",
-    "trust": "Er glaubt jedem Zettel, den er liest.",
+    "trust": "Er vertraut jedem.",
     "trustStory": "Die Direktorin hat ihm verboten, die Gästeliste weiterzugeben. Dann kam eine E-Mail. „Könnten Sie mir bitte eine Kopie schicken?“ Hat er gemacht.",
     "keys": "Braucht er wirklich alle Schlüssel?",
     "keysStory": "Wenn Elemír nur die Post austrägt, wozu braucht er dann den Tresorschlüssel?",
@@ -34,7 +34,7 @@ window.HOTEL.languages.de = {
     "ios": "Öffne diese Seite auf dem iPhone in Safari. Tippe auf „Teilen“ und dann auf „Zum Home-Bildschirm“.",
     "privacy": "Das Hotel speichert deinen Fortschritt in diesem Browser. Deine Antworten verschickt es nicht. Fügst du sie in einen anderen Dienst ein, gelten dessen Regeln. Die App verwendet weder Cookies noch Analysedienste. Du brauchst kein Konto. GitHub Pages protokolliert beim Seitenaufruf deine IP-Adresse.",
     "author": "Tomáš Mičo (LinkedIn, öffnet sich in einem neuen Tab)",
-    "licence": "Hotel Orákulum 1.1 · MIT-Lizenz",
+    "licence": "Hotel Orákulum 1.5 · MIT-Lizenz",
     "update": "Ein Update ist verfügbar.",
     "reload": "Aktualisieren",
     "loadError": "Dein Fortschritt konnte nicht geladen werden. Falls du eine Sicherung hast, kannst du sie unten auf der Seite laden.",
@@ -211,7 +211,7 @@ window.HOTEL.languages.de = {
       "name": "Poststelle",
       "title": "Die Poststelle",
       "sec": "Wie fremde Inhalte KI beeinflussen",
-      "intro": "Hier kommt die gesamte Hotelpost an. Herr Fuchs weiß, dass Elemír jedem Zettel glaubt. Das erklärt den zweiten Lieferwagen."
+      "intro": "Hier kommt die gesamte Hotelpost an. Herr Fuchs weiß, dass Elemír jedem vertraut. Das erklärt den zweiten Lieferwagen."
     },
     "5": {
       "name": "Küche",

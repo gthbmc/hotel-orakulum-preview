@@ -12,7 +12,7 @@ window.HOTEL.languages.lt = {
     "intro": "Personalo skyriaus paprašėme didžiojo kalbos modelio (LLM). Atsiuntė liokajų.",
     "badgeLabel": "Jo vardo kortelėje parašyta",
     "greeting": "„Prašau vadinti tiesiog Elemír.“",
-    "trust": "Jis tiki kiekvienu perskaitytu rašteliu.",
+    "trust": "Jis pasitiki visais.",
     "trustStory": "Direktorė uždraudė jam kam nors rodyti svečių sąrašą. Tada atėjo elektroninis laiškas. „Gal atsiųstumėte kopiją?“ Elemír atsiuntė.",
     "keys": "Ar jam tikrai reikia raktų?",
     "keysStory": "Jei Elemír tik išnešioja paštą, kam jam seifo raktas?",
@@ -34,7 +34,7 @@ window.HOTEL.languages.lt = {
     "ios": "Telefone „iPhone“ atverk šį puslapį per „Safari“. Paliesk „Bendrinti“, tada „Įtraukti į pradžios ekraną“.",
     "privacy": "Viešbutis pažangą saugo šioje naršyklėje. Tavo atsakymų niekur nesiunčia. Jei juos įklijuosi į kitą paslaugą, galios jos taisyklės. Programėlė nenaudoja slapukų ar analizės priemonių, paskyros nereikia. Lankantis svetainėje „GitHub Pages“ užregistruoja tavo IP adresą.",
     "author": "Tomáš Mičo („LinkedIn“, atsidarys naujoje kortelėje)",
-    "licence": "Hotel Orákulum 1.1 · MIT licencija",
+    "licence": "Hotel Orákulum 1.5 · MIT licencija",
     "update": "Yra nauja versija.",
     "reload": "Atnaujinti",
     "loadError": "Nepavyko įkelti tavo pažangos. Jei turi atsarginę kopiją, gali ją atkurti puslapio apačioje.",
@@ -217,7 +217,7 @@ window.HOTEL.languages.lt = {
       "name": "Paštas",
       "title": "Pašto kambarys",
       "sec": "Kaip išorinis turinys veikia DI",
-      "intro": "Čia atkeliauja visas viešbučio paštas. Ponas Lapinas žino, kad Elemír tiki kiekvienu rašteliu. Štai iš kur antras pilnas furgonas."
+      "intro": "Čia atkeliauja visas viešbučio paštas. Ponas Lapinas žino, kad Elemír pasitiki visais. Štai iš kur antras pilnas furgonas."
     },
     "5": {
       "name": "Virtuvė",

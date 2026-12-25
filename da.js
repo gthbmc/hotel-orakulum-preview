@@ -12,7 +12,7 @@ window.HOTEL.languages.da = {
     "intro": "Vi bad personaleafdelingen om en stor sprogmodel (LLM). De sendte os en butler.",
     "badgeLabel": "På hans navneskilt står der",
     "greeting": "»Bare Elemír, tak.«",
-    "trust": "Han tror på hver eneste seddel.",
+    "trust": "Han stoler på alle.",
     "trustStory": "Direktøren forbød ham at vise nogen gæstelisten. Så kom der en mail. »Vil du ikke nok sende mig en kopi?« Det gjorde han.",
     "keys": "Har han brug for alle de nøgler?",
     "keysStory": "Hvis Elemír bare skal dele post ud, hvorfor så give ham nøglen til pengeskabet?",
@@ -34,7 +34,7 @@ window.HOTEL.languages.da = {
     "ios": "Åbn siden i Safari på din iPhone. Tryk på Del og derefter på Føj til hjemmeskærm.",
     "privacy": "Hotellet gemmer dine fremskridt i denne browser og sender aldrig dine svar videre. Indsætter du dem i en anden tjeneste, gælder dens regler. Appen bruger hverken cookies eller besøgsstatistik. Du behøver ingen konto. GitHub Pages registrerer din IP-adresse, når du besøger siden.",
     "author": "Tomáš Mičo (LinkedIn, åbner i en ny fane)",
-    "licence": "Hotel Orákulum 1.1 · MIT-licens",
+    "licence": "Hotel Orákulum 1.5 · MIT-licens",
     "update": "Der er en opdatering klar.",
     "reload": "Opdater",
     "loadError": "Vi kunne ikke indlæse dine fremskridt. Har du en sikkerhedskopi, kan du gendanne den nederst på siden.",
@@ -211,7 +211,7 @@ window.HOTEL.languages.da = {
       "name": "Postrum",
       "title": "Postrummet",
       "sec": "Sådan påvirker indhold udefra en AI",
-      "intro": "Al hotellets post kommer ind her. Hr. Ræv ved, at Elemír tror på hver eneste seddel. Det forklarer den ekstra varevogn fuld af post."
+      "intro": "Al hotellets post kommer ind her. Hr. Ræv ved, at Elemír stoler på alle. Det forklarer den ekstra varevogn fuld af post."
     },
     "5": {
       "name": "Køkken",

@@ -12,7 +12,7 @@ window.HOTEL.languages.fi = {
     "intro": "Pyysimme henkilöstöosastolta suurta kielimallia (LLM). Saimme hovimestarin.",
     "badgeLabel": "Nimikyltissä lukee",
     "greeting": "”Sanokaa vain Elemír.”",
-    "trust": "Hän uskoo jokaisen lukemansa lapun.",
+    "trust": "Hän luottaa kaikkiin.",
     "trustStory": "Johtaja kielsi Elemíriä luovuttamasta vierasluetteloa kenellekään. Sitten tuli sähköposti. ”Voisitteko ystävällisesti lähettää minulle kopion?” Elemír lähetti.",
     "keys": "Tarvitseeko hän todella kaikki nuo avaimet?",
     "keysStory": "Jos Elemír vain jakaa postia, miksi antaa hänelle kassakaapin avain?",
@@ -34,7 +34,7 @@ window.HOTEL.languages.fi = {
     "ios": "Avaa sivu iPhonessa Safarilla. Napauta Jaa ja sitten Lisää Koti-valikkoon.",
     "privacy": "Hotelli tallentaa edistymisesi tähän selaimeen. Se ei lähetä vastauksiasi minnekään. Jos liität vastauksen toiseen palveluun, sen omat säännöt pätevät. Sovellus ei käytä evästeitä eikä analytiikkaa. Et tarvitse tiliä. GitHub Pages kirjaa IP-osoitteesi, kun vierailet sivustolla.",
     "author": "Tomáš Mičo (LinkedIn, avautuu uuteen välilehteen)",
-    "licence": "Hotel Orákulum 1.1 · MIT-lisenssi",
+    "licence": "Hotel Orákulum 1.5 · MIT-lisenssi",
     "update": "Päivitys on saatavilla.",
     "reload": "Päivitä",
     "loadError": "Edistymistäsi ei voitu ladata. Jos sinulla on varmuuskopio, voit palauttaa sen sivun alalaidasta.",
@@ -211,7 +211,7 @@ window.HOTEL.languages.fi = {
       "name": "Posti",
       "title": "Postihuone",
       "sec": "Ulkoisen sisällön vaikutus tekoälyyn",
-      "intro": "Hotellin kaikki posti kulkee tästä. Herra Kettu tietää Elemírin uskovan jokaisen lukemansa lapun. Se selittää, miksi kirjeitä tuli jo toinen pakettiautollinen."
+      "intro": "Hotellin kaikki posti kulkee tästä. Herra Kettu tietää Elemírin luottavan kaikkiin. Se selittää, miksi kirjeitä tuli jo toinen pakettiautollinen."
     },
     "5": {
       "name": "Keittiö",

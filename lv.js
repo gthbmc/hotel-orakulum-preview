@@ -12,7 +12,7 @@ window.HOTEL.languages.lv = {
     "intro": "Personāla nodaļai lūdzām lielo valodas modeli (LLM). Atsūtīja sulaini.",
     "badgeLabel": "Uz vārda zīmītes rakstīts",
     "greeting": "“Lūdzu, sauciet mani vienkārši Elemír.”",
-    "trust": "Viņš tic katrai izlasītajai zīmītei.",
+    "trust": "Viņš uzticas visiem.",
     "trustStory": "Vadītāja aizliedza viņam jebkad izpaust viesu sarakstu. Tad pienāca e-pasts. “Vai jūs, lūdzu, atsūtītu kopiju?” Elemír atsūtīja.",
     "keys": "Vai viņam tiešām vajag atslēgas?",
     "keysStory": "Ja Elemír tikai iznēsā pastu, kāpēc lai viņam dotu seifa atslēgu?",
@@ -34,7 +34,7 @@ window.HOTEL.languages.lv = {
     "ios": "Tālrunī iPhone atver šo lapu pārlūkā Safari. Pieskaries “Kopīgot”, pēc tam “Pievienot sākuma ekrānam”.",
     "privacy": "Viesnīca saglabā tavu progresu šajā pārlūkā. Tavas atbildes tā nekur nesūta. Ja ielīmē tās citā pakalpojumā, spēkā ir tā noteikumi. Lietotne neizmanto sīkdatnes vai analītiku, un konts nav vajadzīgs. Apmeklējot vietni, GitHub Pages reģistrē tavu IP adresi.",
     "author": "Tomáš Mičo (LinkedIn, atveras jaunā cilnē)",
-    "licence": "Hotel Orákulum 1.1 · MIT licence",
+    "licence": "Hotel Orákulum 1.5 · MIT licence",
     "update": "Pieejams atjauninājums.",
     "reload": "Atjaunināt",
     "loadError": "Neizdevās ielādēt tavu progresu. Ja ir rezerves kopija, to var atjaunot lapas apakšā.",
@@ -217,7 +217,7 @@ window.HOTEL.languages.lv = {
       "name": "Pasts",
       "title": "Pasta telpa",
       "sec": "Kā ārējs saturs var ietekmēt MI",
-      "intro": "Te ienāk viss viesnīcas pasts. Lapsas kungs zina, ka Elemír tic katrai zīmītei. Tas izskaidro otro pilno furgonu."
+      "intro": "Te ienāk viss viesnīcas pasts. Lapsas kungs zina, ka Elemír uzticas visiem. Tas izskaidro otro pilno furgonu."
     },
     "5": {
       "name": "Virtuve",

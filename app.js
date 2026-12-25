@@ -1208,5 +1208,5 @@
   });
   home();
   const requestedAwards = new URLSearchParams(location.search).get('awards');
-  if (['keys', 'game', 'demo'].includes(requestedAwards)) openAwards(requestedAwards);
+  if (['keys', 'game'].includes(requestedAwards)) openAwards(requestedAwards);
 }

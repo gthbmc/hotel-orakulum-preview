@@ -12,7 +12,7 @@ window.HOTEL.languages.hu = {
     "intro": "Egy nagy nyelvi modellt (LLM) kértünk a személyzeti osztálytól. Küldtek egy komornyikot.",
     "badgeLabel": "A kitűzőjén ez áll",
     "greeting": "„Szólítson csak Elemírnek, kérem.”",
-    "trust": "Minden cetlinek hisz.",
+    "trust": "Mindenkiben megbízik.",
     "trustStory": "Az igazgatónő megtiltotta, hogy kiadja a vendéglistát. Aztán valaki írt neki egy e-mailt. „Küldene egy másolatot, kérem?” Küldött.",
     "keys": "Tényleg kellenek neki a kulcsok?",
     "keysStory": "Ha Elemír csak a postát hordja ki, minek neki a széf kulcsa?",
@@ -34,7 +34,7 @@ window.HOTEL.languages.hu = {
     "ios": "iPhone-on nyisd meg ezt az oldalt a Safariban. Koppints a Megosztás gombra, majd válaszd a Főképernyőhöz adás lehetőséget.",
     "privacy": "A szálloda ebben a böngészőben menti a haladásodat. A válaszaidat nem küldi el sehová. Ha másik szolgáltatásba másolod őket, ott annak a szabályai érvényesek. Az alkalmazás nem használ sütiket vagy látogatáselemzést, és fiók sem kell hozzá. A GitHub Pages naplózza az IP-címedet, amikor meglátogatod az oldalt.",
     "author": "Tomáš Mičo (LinkedIn, új lapon nyílik meg)",
-    "licence": "Hotel Orákulum 1.1 · MIT-licenc",
+    "licence": "Hotel Orákulum 1.5 · MIT-licenc",
     "update": "Frissítés érhető el.",
     "reload": "Frissítés",
     "loadError": "Nem sikerült betölteni az eredményeidet. Ha van biztonsági mentésed, az oldal alján visszaállíthatod.",
@@ -214,7 +214,7 @@ window.HOTEL.languages.hu = {
       "name": "Postázó",
       "title": "A postázó",
       "sec": "Hogyan befolyásolja a külső tartalom az MI-t?",
-      "intro": "Itt megy át a szálloda teljes postája. Róka úr tudja, hogy Elemír minden cetlinek hisz. Ez megmagyarázza a második furgonnyi levelet."
+      "intro": "Itt megy át a szálloda teljes postája. Róka úr tudja, hogy Elemír mindenkiben megbízik. Ez megmagyarázza a második furgonnyi levelet."
     },
     "5": {
       "name": "Konyha",

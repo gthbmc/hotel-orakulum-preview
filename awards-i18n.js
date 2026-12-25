@@ -23,7 +23,7 @@ window.HOTEL.awards = {
     "stage": "Etapa",
     "teaser": "Zveril by si AI kľúče od hotela?",
     "course": "Hra o bezpečnosti AI",
-    "invite": "Skús Hotel Orákulum. Elemír už raz rozposlal zoznam hostí. Teraz máš službu ty.",
+    "invite": "Komorník Elemír verí každému. Niekto ho e-mailom poprosil o zoznam hostí. Poslal ho.",
     "tab": "Certifikát",
     "who": "Meno a priezvisko (nepovinné)",
     "areas": [
@@ -46,8 +46,7 @@ window.HOTEL.awards = {
     "copied": "Odkaz je skopírovaný.",
     "retry": "Skúsiť znova",
     "error": "Súbor sa nepodarilo vytvoriť.",
-    "open": "Otvoriť certifikát",
-    "demo": "Ukážka"
+    "open": "Otvoriť certifikát"
   },
   "en": {
     "k": [
@@ -73,7 +72,7 @@ window.HOTEL.awards = {
     "stage": "Stage",
     "teaser": "Would you trust AI with the keys to your hotel?",
     "course": "A game about AI security",
-    "invite": "Try Hotel Orákulum. The butler has already shared the guest list once. Your shift starts now.",
+    "invite": "Elemír, the hotel butler, trusts everyone. Someone emailed him asking for the guest list. He sent it.",
     "tab": "Certificate",
     "who": "Full name (optional)",
     "areas": [
@@ -96,8 +95,7 @@ window.HOTEL.awards = {
     "copied": "Link copied.",
     "retry": "Try again",
     "error": "Couldn’t create the file.",
-    "open": "Open certificate",
-    "demo": "Sample"
+    "open": "Open certificate"
   },
   "bg": {
     "k": [
@@ -121,9 +119,9 @@ window.HOTEL.awards = {
     "save": "Запази изображението",
     "all": "Целият курс",
     "stage": "Етап",
-    "teaser": "Икономът вярва на всяка бележка. Да му дадем ли ключовете?",
+    "teaser": "Би ли поверил ключовете на хотела на ИИ?",
     "course": "Игра за сигурността на ИИ",
-    "invite": "Опитай Hotel Orákulum, игра за сигурността на ИИ.",
+    "invite": "Хотелският иконом Елемир вярва на всеки. Някой го помоли по имейл да му изпрати списъка с гостите. И той го изпрати.",
     "tab": "Сертификат",
     "who": "Име и фамилия (по желание)",
     "areas": [
@@ -146,8 +144,7 @@ window.HOTEL.awards = {
     "copied": "Връзката е копирана.",
     "retry": "Опитай отново",
     "error": "Файлът не беше създаден.",
-    "open": "Отвори удостоверението",
-    "demo": "Образец"
+    "open": "Отвори удостоверението"
   },
   "cs": {
     "k": [
@@ -171,9 +168,9 @@ window.HOTEL.awards = {
     "save": "Uložit obrázek",
     "all": "Celý kurz",
     "stage": "Etapa",
-    "teaser": "Komorník věří každému lístečku. Svěříš mu klíče?",
+    "teaser": "Svěřil bys AI klíče od hotelu?",
     "course": "Hra o bezpečnosti AI",
-    "invite": "Vyzkoušej Hotel Orákulum, hru o bezpečnosti AI.",
+    "invite": "Hotelový komorník Elemír věří každému. Někdo ho e-mailem požádal o seznam hostů. Obratem ho poslal.",
     "tab": "Certifikát",
     "who": "Jméno a příjmení (nepovinné)",
     "areas": [
@@ -196,8 +193,7 @@ window.HOTEL.awards = {
     "copied": "Odkaz je zkopírovaný.",
     "retry": "Zkusit znovu",
     "error": "Soubor se nepodařilo vytvořit.",
-    "open": "Otevřít certifikát",
-    "demo": "Ukázka"
+    "open": "Otevřít certifikát"
   },
   "hr": {
     "k": [
@@ -221,9 +217,9 @@ window.HOTEL.awards = {
     "save": "Spremi sliku",
     "all": "Cijeli tečaj",
     "stage": "Etapa",
-    "teaser": "Batler vjeruje svakoj poruci. Hoćeš li mu povjeriti ključeve?",
+    "teaser": "Bi li umjetnoj inteligenciji povjerio ključeve hotela?",
     "course": "Igra o sigurnosti umjetne inteligencije",
-    "invite": "Isprobaj Hotel Orákulum, igru o sigurnosti umjetne inteligencije.",
+    "invite": "Hotelski batler Elemír vjeruje svakome. Netko ga je e-poštom zamolio za popis gostiju. Poslao ga je.",
     "tab": "Potvrda",
     "who": "Ime i prezime (neobavezno)",
     "areas": [
@@ -246,8 +242,7 @@ window.HOTEL.awards = {
     "copied": "Poveznica je kopirana.",
     "retry": "Pokušaj ponovno",
     "error": "Nije moguće izraditi datoteku.",
-    "open": "Otvori potvrdu",
-    "demo": "Primjer"
+    "open": "Otvori potvrdu"
   },
   "hu": {
     "k": [
@@ -271,9 +266,9 @@ window.HOTEL.awards = {
     "save": "Kép mentése",
     "all": "Teljes képzés",
     "stage": "Szakasz",
-    "teaser": "A komornyik minden cetlinek hisz. Rábíznád a kulcsokat?",
+    "teaser": "Rábíznád a szálloda kulcsait a mesterséges intelligenciára?",
     "course": "Játék az MI biztonságáról",
-    "invite": "Próbáld ki a Hotel Orákulum játékot az MI biztonságáról!",
+    "invite": "Elemír, a szálloda komornyikja mindenkiben megbízik. Valaki e-mailben elkérte tőle a vendéglistát. Elküldte.",
     "tab": "Tanúsítvány",
     "who": "Teljes név (nem kötelező)",
     "areas": [
@@ -296,8 +291,7 @@ window.HOTEL.awards = {
     "copied": "Hivatkozás kimásolva.",
     "retry": "Újra",
     "error": "Nem sikerült létrehozni a fájlt.",
-    "open": "Tanúsítvány megnyitása",
-    "demo": "Minta"
+    "open": "Tanúsítvány megnyitása"
   },
   "pl": {
     "k": [
@@ -321,9 +315,9 @@ window.HOTEL.awards = {
     "save": "Zapisz obraz",
     "all": "Cały kurs",
     "stage": "Etap",
-    "teaser": "Kamerdyner wierzy każdej karteczce. Powierzysz mu klucze?",
+    "teaser": "Czy powierzysz sztucznej inteligencji klucze do hotelu?",
     "course": "Gra o bezpieczeństwie AI",
-    "invite": "Wypróbuj Hotel Orákulum, grę o bezpieczeństwie AI.",
+    "invite": "Hotelowy kamerdyner Elemír ufa każdemu. Ktoś poprosił go w e-mailu o listę gości. Wysłał ją.",
     "tab": "Zaświadczenie",
     "who": "Imię i nazwisko (opcjonalnie)",
     "areas": [
@@ -346,8 +340,7 @@ window.HOTEL.awards = {
     "copied": "Link skopiowany.",
     "retry": "Spróbuj ponownie",
     "error": "Nie udało się utworzyć pliku.",
-    "open": "Otwórz zaświadczenie",
-    "demo": "Wzór"
+    "open": "Otwórz zaświadczenie"
   },
   "ro": {
     "k": [
@@ -371,9 +364,9 @@ window.HOTEL.awards = {
     "save": "Salvează imaginea",
     "all": "Curs complet",
     "stage": "Etapa",
-    "teaser": "Majordomul crede tot ce scrie pe bilețele. I-ai da cheile?",
+    "teaser": "Ai încredința cheile hotelului unei inteligențe artificiale?",
     "course": "Un joc despre securitatea IA",
-    "invite": "Încearcă Hotel Orákulum, un joc despre securitatea IA.",
+    "invite": "Elemír, majordomul hotelului, are încredere în toată lumea. Cineva i-a cerut prin e-mail lista oaspeților. Iar el a trimis-o.",
     "tab": "Certificat",
     "who": "Nume complet (opțional)",
     "areas": [
@@ -396,8 +389,7 @@ window.HOTEL.awards = {
     "copied": "Linkul a fost copiat.",
     "retry": "Încearcă din nou",
     "error": "Fișierul nu a putut fi creat.",
-    "open": "Deschide certificatul",
-    "demo": "Model"
+    "open": "Deschide certificatul"
   },
   "sl": {
     "k": [
@@ -421,9 +413,9 @@ window.HOTEL.awards = {
     "save": "Shrani sliko",
     "all": "Celoten tečaj",
     "stage": "Stopnja",
-    "teaser": "Strežaj verjame vsakemu listku. Mu zaupaš ključe?",
+    "teaser": "Bi umetni inteligenci zaupal ključe hotela?",
     "course": "Igra o varnosti umetne inteligence",
-    "invite": "Preizkusi Hotel Orákulum, igro o varnosti umetne inteligence.",
+    "invite": "Hotelski strežaj Elemír zaupa vsakomur. Nekdo ga je po e-pošti prosil za seznam gostov. Pa mu ga je poslal.",
     "tab": "Potrdilo",
     "who": "Ime in priimek (neobvezno)",
     "areas": [
@@ -446,8 +438,7 @@ window.HOTEL.awards = {
     "copied": "Povezava je kopirana.",
     "retry": "Poskusi znova",
     "error": "Datoteke ni bilo mogoče ustvariti.",
-    "open": "Odpri potrdilo",
-    "demo": "Vzorec"
+    "open": "Odpri potrdilo"
   },
   "de": {
     "k": [
@@ -473,7 +464,7 @@ window.HOTEL.awards = {
     "stage": "Etappe",
     "teaser": "Würdest du einer KI die Schlüssel zu deinem Hotel anvertrauen?",
     "course": "Ein Spiel über KI-Sicherheit",
-    "invite": "Probier Hotel Orákulum aus, ein Spiel über KI-Sicherheit.",
+    "invite": "Elemír, der Butler im Hotel, vertraut jedem. Jemand bat ihn per E-Mail um die Gästeliste. Er hat sie verschickt.",
     "tab": "Zertifikat",
     "who": "Vor- und Nachname (optional)",
     "areas": [
@@ -496,8 +487,7 @@ window.HOTEL.awards = {
     "copied": "Link kopiert.",
     "retry": "Erneut versuchen",
     "error": "Die Datei konnte nicht erstellt werden.",
-    "open": "Zertifikat öffnen",
-    "demo": "Muster"
+    "open": "Zertifikat öffnen"
   },
   "fr": {
     "k": [
@@ -523,7 +513,7 @@ window.HOTEL.awards = {
     "stage": "Étape",
     "teaser": "Confierais-tu les clés de ton hôtel à une IA ?",
     "course": "Un jeu sur la sécurité de l’IA",
-    "invite": "Essaie Hotel Orákulum, un jeu sur la sécurité de l’IA.",
+    "invite": "Elemír, le majordome de l’hôtel, fait confiance à tout le monde. On lui a demandé la liste des clients par courriel. Il l’a envoyée.",
     "tab": "Attestation",
     "who": "Prénom et nom (facultatif)",
     "areas": [
@@ -546,8 +536,7 @@ window.HOTEL.awards = {
     "copied": "Lien copié.",
     "retry": "Réessayer",
     "error": "Impossible de créer le fichier.",
-    "open": "Ouvrir l’attestation",
-    "demo": "Exemple"
+    "open": "Ouvrir l’attestation"
   },
   "es": {
     "k": [
@@ -573,7 +562,7 @@ window.HOTEL.awards = {
     "stage": "Etapa",
     "teaser": "¿Le confiarías las llaves de tu hotel a una IA?",
     "course": "Un juego sobre seguridad de la IA",
-    "invite": "Prueba Hotel Orákulum, un juego sobre seguridad de la IA.",
+    "invite": "Elemír, el mayordomo del hotel, se fía de todo el mundo. Alguien le pidió la lista de huéspedes por correo. Y él se la mandó.",
     "tab": "Certificado",
     "who": "Nombre y apellidos (opcional)",
     "areas": [
@@ -596,8 +585,7 @@ window.HOTEL.awards = {
     "copied": "Enlace copiado.",
     "retry": "Volver a intentar",
     "error": "No se ha podido crear el archivo.",
-    "open": "Abrir certificado",
-    "demo": "Ejemplo"
+    "open": "Abrir certificado"
   },
   "it": {
     "k": [
@@ -623,7 +611,7 @@ window.HOTEL.awards = {
     "stage": "Tappa",
     "teaser": "Affideresti le chiavi del tuo hotel a un’IA?",
     "course": "Un gioco sulla sicurezza dell’IA",
-    "invite": "Prova Hotel Orákulum, un gioco sulla sicurezza dell’IA.",
+    "invite": "Elemír, il maggiordomo dell’hotel, si fida di tutti. Qualcuno gli ha chiesto per email la lista degli ospiti. E lui gliel’ha mandata.",
     "tab": "Attestato",
     "who": "Nome e cognome (facoltativi)",
     "areas": [
@@ -646,8 +634,7 @@ window.HOTEL.awards = {
     "copied": "Link copiato.",
     "retry": "Riprova",
     "error": "Impossibile creare il file.",
-    "open": "Apri attestato",
-    "demo": "Esempio"
+    "open": "Apri attestato"
   },
   "pt": {
     "k": [
@@ -673,7 +660,7 @@ window.HOTEL.awards = {
     "stage": "Etapa",
     "teaser": "Confiarias as chaves do teu hotel a uma IA?",
     "course": "Um jogo sobre segurança da IA",
-    "invite": "Experimenta Hotel Orákulum, um jogo sobre segurança da IA.",
+    "invite": "O Elemír, o mordomo do hotel, confia em toda a gente. Alguém lhe pediu a lista dos hóspedes por e-mail. E ele enviou-a.",
     "tab": "Certificado",
     "who": "Nome completo (opcional)",
     "areas": [
@@ -696,8 +683,7 @@ window.HOTEL.awards = {
     "copied": "Ligação copiada.",
     "retry": "Tentar novamente",
     "error": "Não foi possível criar o ficheiro.",
-    "open": "Abrir certificado",
-    "demo": "Exemplo"
+    "open": "Abrir certificado"
   },
   "nl": {
     "k": [
@@ -723,7 +709,7 @@ window.HOTEL.awards = {
     "stage": "Etappe",
     "teaser": "Zou jij de sleutels van je hotel aan AI toevertrouwen?",
     "course": "Een spel over AI-beveiliging",
-    "invite": "Probeer Hotel Orákulum, een spel over AI-beveiliging.",
+    "invite": "Elemír, de butler van het hotel, vertrouwt iedereen. Iemand vroeg hem per mail om de gastenlijst. Hij stuurde die meteen op.",
     "tab": "Certificaat",
     "who": "Volledige naam (optioneel)",
     "areas": [
@@ -746,8 +732,7 @@ window.HOTEL.awards = {
     "copied": "Link gekopieerd.",
     "retry": "Opnieuw proberen",
     "error": "Het bestand kon niet worden gemaakt.",
-    "open": "Certificaat openen",
-    "demo": "Voorbeeld"
+    "open": "Certificaat openen"
   },
   "sv": {
     "k": [
@@ -773,7 +758,7 @@ window.HOTEL.awards = {
     "stage": "Etapp",
     "teaser": "Skulle du anförtro en AI nycklarna till ditt hotell?",
     "course": "Ett spel om AI-säkerhet",
-    "invite": "Prova Hotel Orákulum, ett spel om AI-säkerhet.",
+    "invite": "Hotellets butler Elemír litar på alla. Någon mejlade och bad om gästlistan. Han skickade den.",
     "tab": "Kursintyg",
     "who": "Fullständigt namn (valfritt)",
     "areas": [
@@ -796,8 +781,7 @@ window.HOTEL.awards = {
     "copied": "Länken har kopierats.",
     "retry": "Försök igen",
     "error": "Det gick inte att skapa filen.",
-    "open": "Öppna intyget",
-    "demo": "Exempel"
+    "open": "Öppna intyget"
   },
   "da": {
     "k": [
@@ -823,7 +807,7 @@ window.HOTEL.awards = {
     "stage": "Etape",
     "teaser": "Ville du betro en AI nøglerne til dit hotel?",
     "course": "Et spil om AI-sikkerhed",
-    "invite": "Prøv Hotel Orákulum, et spil om AI-sikkerhed.",
+    "invite": "Hotellets butler Elemír stoler på alle. En dag fik han en mail fra en, der bad om gæstelisten. Han sendte den.",
     "tab": "Kursusbevis",
     "who": "Fulde navn (valgfrit)",
     "areas": [
@@ -846,8 +830,7 @@ window.HOTEL.awards = {
     "copied": "Linket er kopieret.",
     "retry": "Prøv igen",
     "error": "Filen kunne ikke oprettes.",
-    "open": "Åbn kursusbevis",
-    "demo": "Eksempel"
+    "open": "Åbn kursusbevis"
   },
   "el": {
     "k": [
@@ -871,9 +854,9 @@ window.HOTEL.awards = {
     "save": "Αποθήκευση εικόνας",
     "all": "Όλο το πρόγραμμα",
     "stage": "Στάδιο",
-    "teaser": "Ο μπάτλερ πιστεύει κάθε σημείωμα. Θα του έδινες τα κλειδιά;",
+    "teaser": "Θα εμπιστευόσουν τα κλειδιά του ξενοδοχείου σε μια τεχνητή νοημοσύνη;",
     "course": "Ένα παιχνίδι για την ασφάλεια της ΤΝ",
-    "invite": "Δοκίμασε το Hotel Orákulum, ένα παιχνίδι για την ασφάλεια της ΤΝ.",
+    "invite": "Ο Ελεμίρ, ο μπάτλερ του ξενοδοχείου, εμπιστεύεται τους πάντες. Κάποιος του ζήτησε με email τη λίστα των πελατών. Κι εκείνος την έστειλε.",
     "tab": "Βεβαίωση",
     "who": "Ονοματεπώνυμο (προαιρετικό)",
     "areas": [
@@ -896,8 +879,7 @@ window.HOTEL.awards = {
     "copied": "Ο σύνδεσμος αντιγράφηκε.",
     "retry": "Δοκιμή ξανά",
     "error": "Δεν ήταν δυνατή η δημιουργία του αρχείου.",
-    "open": "Άνοιγμα βεβαίωσης",
-    "demo": "Δείγμα"
+    "open": "Άνοιγμα βεβαίωσης"
   },
   "fi": {
     "k": [
@@ -921,9 +903,9 @@ window.HOTEL.awards = {
     "save": "Tallenna kuva",
     "all": "Koko kurssi",
     "stage": "Vaihe",
-    "teaser": "Hovimestari uskoo kaiken lukemansa. Antaisitko hänelle avaimet?",
+    "teaser": "Antaisitko hotellin avaimet tekoälylle?",
     "course": "Peli tekoälyn tietoturvasta",
-    "invite": "Kokeile Hotel Orákulum -peliä, jossa opit tekoälyn tietoturvasta.",
+    "invite": "Hotellin hovimestari Elemír luottaa kaikkiin. Joku pyysi häneltä sähköpostitse vierasluetteloa. Hän lähetti sen.",
     "tab": "Todistus",
     "who": "Koko nimi (valinnainen)",
     "areas": [
@@ -946,8 +928,7 @@ window.HOTEL.awards = {
     "copied": "Linkki kopioitu.",
     "retry": "Yritä uudelleen",
     "error": "Tiedostoa ei voitu luoda.",
-    "open": "Avaa todistus",
-    "demo": "Malli"
+    "open": "Avaa todistus"
   },
   "lt": {
     "k": [
@@ -971,9 +952,9 @@ window.HOTEL.awards = {
     "save": "Išsaugoti paveikslėlį",
     "all": "Visas kursas",
     "stage": "Etapas",
-    "teaser": "Liokajus tiki kiekvienu rašteliu. Ar patikėtum jam raktus?",
+    "teaser": "Ar patikėtum viešbučio raktus dirbtiniam intelektui?",
     "course": "Žaidimas apie DI saugumą",
-    "invite": "Išbandyk „Hotel Orákulum“ – žaidimą apie DI saugumą.",
+    "invite": "Viešbučio liokajus Elemír pasitiki visais. Kažkas elektroniniu paštu paprašė svečių sąrašo. Jis išsiuntė.",
     "tab": "Pažymėjimas",
     "who": "Vardas ir pavardė (neprivaloma)",
     "areas": [
@@ -996,8 +977,7 @@ window.HOTEL.awards = {
     "copied": "Nuoroda nukopijuota.",
     "retry": "Bandyti dar kartą",
     "error": "Nepavyko sukurti failo.",
-    "open": "Atverti pažymėjimą",
-    "demo": "Pavyzdys"
+    "open": "Atverti pažymėjimą"
   },
   "lv": {
     "k": [
@@ -1021,9 +1001,9 @@ window.HOTEL.awards = {
     "save": "Saglabāt attēlu",
     "all": "Viss kurss",
     "stage": "Posms",
-    "teaser": "Sulainis tic katrai zīmītei. Vai tu viņam uzticētu atslēgas?",
+    "teaser": "Vai tu uzticētu viesnīcas atslēgas mākslīgajam intelektam?",
     "course": "Spēle par MI drošību",
-    "invite": "Izmēģini “Hotel Orákulum” – spēli par MI drošību.",
+    "invite": "Viesnīcas sulainis Elemír uzticas visiem. Kāds e-pastā palūdza viesu sarakstu. Viņš to aizsūtīja.",
     "tab": "Apliecība",
     "who": "Vārds un uzvārds (nav obligāti)",
     "areas": [
@@ -1046,8 +1026,7 @@ window.HOTEL.awards = {
     "copied": "Saite nokopēta.",
     "retry": "Mēģināt vēlreiz",
     "error": "Neizdevās izveidot failu.",
-    "open": "Atvērt apliecību",
-    "demo": "Paraugs"
+    "open": "Atvērt apliecību"
   },
   "et": {
     "k": [
@@ -1071,9 +1050,9 @@ window.HOTEL.awards = {
     "save": "Salvesta pilt",
     "all": "Kogu kursus",
     "stage": "Etapp",
-    "teaser": "Ülemteener usub iga sedelit, mida loeb. Kas usaldaksid talle võtmed?",
+    "teaser": "Kas usaldaksid hotelli võtmed tehisintellekti kätte?",
     "course": "Mäng tehisintellekti turvalisusest",
-    "invite": "Proovi mängu „Hotel Orákulum“ ja õpi tundma tehisintellekti turvariske.",
+    "invite": "Hotelli ülemteener Elemír usaldab kõiki. Keegi palus tal meili teel külaliste nimekirja saata. Ta saatiski.",
     "tab": "Tunnistus",
     "who": "Ees- ja perekonnanimi (valikuline)",
     "areas": [
@@ -1096,7 +1075,6 @@ window.HOTEL.awards = {
     "copied": "Link on kopeeritud.",
     "retry": "Proovi uuesti",
     "error": "Faili ei õnnestunud luua.",
-    "open": "Ava tunnistus",
-    "demo": "Näidis"
+    "open": "Ava tunnistus"
   }
 };

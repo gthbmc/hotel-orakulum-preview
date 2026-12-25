@@ -34,7 +34,7 @@ window.HOTEL.languages.sk = {
     "ios": "Na iPhone otvor stránku v Safari. Ťukni na Zdieľať a potom na Pridať na plochu.",
     "privacy": "Hotel ukladá tvoj pokrok v tomto prehliadači. Tvoje odpovede nikam neposiela. Ak ich vložíš do inej služby, tá ich spracuje podľa svojich pravidiel. Aplikácia nepoužíva cookies, nevyžaduje účet a nesleduje návštevnosť. GitHub Pages pri návšteve stránky zaznamenáva IP adresu.",
     "author": "Tomáš Mičo (LinkedIn, otvorí sa na novej karte)",
-    "licence": "Hotel Orákulum 1.1 · Licencia MIT",
+    "licence": "Hotel Orákulum 1.5 · Licencia MIT",
     "update": "V hoteli je nová verzia.",
     "reload": "Obnoviť",
     "loadError": "Pokrok sa nepodarilo načítať. Ak máš zálohu, môžeš ju nahrať v dolnej časti stránky.",

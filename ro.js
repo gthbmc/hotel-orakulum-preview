@@ -12,7 +12,7 @@ window.HOTEL.languages.ro = {
     "intro": "Le-am cerut celor de la resurse umane un model lingvistic de mari dimensiuni (LLM). Ne-au trimis un majordom.",
     "badgeLabel": "Pe ecusonul lui scrie",
     "greeting": "„Doar Elemír, vă rog.”",
-    "trust": "Crede tot ce scrie pe bilețele.",
+    "trust": "Are încredere în toată lumea.",
     "trustStory": "Directoarea i-a spus să nu arate nimănui lista oaspeților. Apoi a primit un e-mail. „Îmi puteți trimite o copie, vă rog?” A trimis-o.",
     "keys": "Chiar îi trebuie cheile?",
     "keysStory": "Dacă Elemír doar împarte poșta, de ce să-i dăm cheia seifului?",
@@ -34,7 +34,7 @@ window.HOTEL.languages.ro = {
     "ios": "Pe iPhone, deschide pagina în Safari. Atinge Partajați, apoi Adăugați la ecranul principal.",
     "privacy": "Hotelul îți păstrează progresul în acest browser și nu îți trimite răspunsurile nicăieri. Dacă le lipești în alt serviciu, se aplică regulile acelui serviciu. Aplicația nu folosește module cookie sau instrumente de analiză a traficului. Nu ai nevoie de cont. GitHub Pages îți înregistrează adresa IP când vizitezi site-ul.",
     "author": "Tomáš Mičo (LinkedIn, se deschide într-o filă nouă)",
-    "licence": "Hotel Orákulum 1.1 · Licență MIT",
+    "licence": "Hotel Orákulum 1.5 · Licență MIT",
     "update": "Este disponibilă o actualizare.",
     "reload": "Actualizează",
     "loadError": "Nu am putut încărca progresul. Dacă ai o copie de siguranță, o poți restaura la finalul paginii.",
@@ -217,7 +217,7 @@ window.HOTEL.languages.ro = {
       "name": "Poștă",
       "title": "Camera de corespondență",
       "sec": "Cum influențează conținutul extern răspunsurile IA",
-      "intro": "Toată poșta hotelului trece pe aici. Domnul Vulpoi știe că Elemír crede tot ce scrie pe bilețele. Asta explică a doua dubă plină cu scrisori."
+      "intro": "Toată poșta hotelului trece pe aici. Domnul Vulpoi știe că Elemír are încredere în toată lumea. Asta explică a doua dubă plină cu scrisori."
     },
     "5": {
       "name": "Bucătărie",

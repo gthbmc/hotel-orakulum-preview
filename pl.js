@@ -12,7 +12,7 @@ window.HOTEL.languages.pl = {
     "intro": "Poprosiliśmy kadry o duży model językowy (LLM). Przysłali nam kamerdynera.",
     "badgeLabel": "Na jego identyfikatorze widnieje",
     "greeting": "„Proszę mi mówić po prostu Elemír”.",
-    "trust": "Wierzy każdej kartce, którą przeczyta.",
+    "trust": "Ufa każdemu.",
     "trustStory": "Kierowniczka zabroniła mu udostępniać listę gości. Potem przyszedł e-mail z pytaniem „Czy może mi pan przesłać kopię?”. Przesłał.",
     "keys": "Czy naprawdę potrzebuje tych kluczy?",
     "keysStory": "Skoro Elemír ma tylko roznosić pocztę, po co mu klucz do sejfu?",
@@ -34,7 +34,7 @@ window.HOTEL.languages.pl = {
     "ios": "Na iPhonie otwórz tę stronę w Safari. Stuknij „Udostępnij”, a potem „Do ekranu początkowego”.",
     "privacy": "Hotel zapisuje postępy w tej przeglądarce. Nigdzie nie wysyła twoich odpowiedzi. Jeśli wkleisz je do innej usługi, obowiązują jej zasady. Aplikacja nie używa plików cookie ani narzędzi analitycznych. Nie musisz zakładać konta. Gdy odwiedzasz stronę, GitHub Pages zapisuje twój adres IP.",
     "author": "Tomáš Mičo (LinkedIn, otwiera się w nowej karcie)",
-    "licence": "Hotel Orákulum 1.1 · Licencja MIT",
+    "licence": "Hotel Orákulum 1.5 · Licencja MIT",
     "update": "Jest dostępna aktualizacja.",
     "reload": "Aktualizuj",
     "loadError": "Nie udało się wczytać postępów. Jeśli masz kopię, możesz ją przywrócić na dole strony.",
@@ -221,7 +221,7 @@ window.HOTEL.languages.pl = {
       "name": "Poczta",
       "title": "Sortownia poczty",
       "sec": "Jak treści z zewnątrz wpływają na AI",
-      "intro": "Tędy przechodzi cała hotelowa poczta. Pan Lis wie, że Elemír wierzy każdej kartce, którą przeczyta. To by wyjaśniało drugą furgonetkę."
+      "intro": "Tędy przechodzi cała hotelowa poczta. Pan Lis wie, że Elemír ufa każdemu. To by wyjaśniało drugą furgonetkę."
     },
     "5": {
       "name": "Kuchnia",

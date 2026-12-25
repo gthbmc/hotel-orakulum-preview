@@ -12,7 +12,7 @@ window.HOTEL.languages.nl = {
     "intro": "We vroegen personeelszaken om een groot taalmodel (LLM). Ze stuurden een butler.",
     "badgeLabel": "Op zijn naamplaatje staat",
     "greeting": "‘Zeg maar Elemír.’",
-    "trust": "Hij gelooft elk briefje dat hij leest.",
+    "trust": "Hij vertrouwt iedereen.",
     "trustStory": "De directrice zei dat hij de gastenlijst met niemand mocht delen. Toen kwam er een mailtje. ‘Zou u mij een kopie willen sturen?’ Dat deed hij.",
     "keys": "Heeft hij die sleutels echt nodig?",
     "keysStory": "Als Elemír alleen de post bezorgt, waarom geven we hem dan de sleutel van de kluis?",
@@ -34,7 +34,7 @@ window.HOTEL.languages.nl = {
     "ios": "Open deze pagina op je iPhone in Safari. Tik op Deel en daarna op Zet op beginscherm.",
     "privacy": "Het hotel bewaart je voortgang in deze browser en verstuurt je antwoorden nooit. Plak je ze in een andere dienst, dan gelden de regels van die dienst. De app gebruikt geen cookies of bezoekersstatistieken. Je hebt geen account nodig. GitHub Pages registreert je IP-adres bij een bezoek aan de site.",
     "author": "Tomáš Mičo (LinkedIn, opent in een nieuw tabblad)",
-    "licence": "Hotel Orákulum 1.1 · MIT-licentie",
+    "licence": "Hotel Orákulum 1.5 · MIT-licentie",
     "update": "Er is een update beschikbaar.",
     "reload": "Bijwerken",
     "loadError": "Je voortgang kon niet worden geladen. Heb je een back-up? Onderaan de pagina kun je die terugzetten.",
@@ -211,7 +211,7 @@ window.HOTEL.languages.nl = {
       "name": "Postkamer",
       "title": "De postkamer",
       "sec": "Hoe inhoud van buitenaf AI beïnvloedt",
-      "intro": "Alle post voor het hotel komt hier binnen. Meneer Vos weet dat Elemír elk briefje gelooft. Dat verklaart die tweede bestelbus vol post."
+      "intro": "Alle post voor het hotel komt hier binnen. Meneer Vos weet dat Elemír iedereen vertrouwt. Dat verklaart die tweede bestelbus vol post."
     },
     "5": {
       "name": "Keuken",

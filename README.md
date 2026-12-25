@@ -25,7 +25,7 @@
   · <strong><a href="https://gthbmc.github.io/hotel-orakulum-preview/?lang=bg" lang="bg">Български</a></strong>
 </p>
 
-## A butler who trusts every note
+## A butler who trusts everyone
 
 Meet Elemír, the butler at Hotel Orákulum. His references were glowing. He wrote them himself.
 
@@ -52,7 +52,7 @@ The game requires no account and uses no cookies or analytics. Answers stay in y
 
 </details>
 
-## Komorník, který věří každému lístečku
+## Komorník, který věří každému
 
 „Snídaně je do deseti,“ říkával Elemír. Pak se týden učil odpovídat podle vzorů jedné advokátní kanceláře. „Úderem desáté hodiny vám zaniká nárok na snídani,“ oznamuje teď hostům.
 

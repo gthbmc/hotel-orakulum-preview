@@ -12,7 +12,7 @@ window.HOTEL.languages.hr = {
     "intro": "Od kadrovske službe tražili smo veliki jezični model (LLM). Poslali su nam batlera.",
     "badgeLabel": "Na znački mu piše",
     "greeting": "„Samo Elemír, molim.”",
-    "trust": "Vjeruje svakoj poruci koju pročita.",
+    "trust": "Vjeruje svakome.",
     "trustStory": "Direktorica mu je rekla da nikomu ne daje popis gostiju. Onda mu je stigla poruka. „Možete li mi, molim vas, poslati kopiju?” Poslao je.",
     "keys": "Trebaju li mu doista ključevi?",
     "keysStory": "Ako Elemír samo raznosi poštu, zašto bismo mu dali ključ sefa?",
@@ -34,7 +34,7 @@ window.HOTEL.languages.hr = {
     "ios": "Na iPhoneu otvori ovu stranicu u Safariju. Dodirni Dijeli, zatim Dodaj na početni zaslon.",
     "privacy": "Hotel čuva tvoj napredak u ovom pregledniku. Tvoje odgovore ne šalje nikamo. Ako ih zalijepiš u drugu uslugu, vrijede njezina pravila. Aplikacija ne koristi kolačiće ni analitiku i ne trebaš korisnički račun. GitHub Pages bilježi tvoju IP adresu kad posjetiš stranicu.",
     "author": "Tomáš Mičo (LinkedIn, otvara se u novoj kartici)",
-    "licence": "Hotel Orákulum 1.1 · Licencija MIT",
+    "licence": "Hotel Orákulum 1.5 · Licencija MIT",
     "update": "Dostupno je ažuriranje.",
     "reload": "Ažuriraj",
     "loadError": "Nismo uspjeli učitati tvoj napredak. Ako imaš sigurnosnu kopiju, možeš je vratiti na dnu stranice.",
@@ -216,7 +216,7 @@ window.HOTEL.languages.hr = {
       "name": "Pošta",
       "title": "Poštanski ured",
       "sec": "Kako vanjski sadržaj utječe na umjetnu inteligenciju",
-      "intro": "Ovuda prolazi sva hotelska pošta. Gospodin Lisac zna da Elemír vjeruje svakoj poruci. To bi objasnilo i drugi kombi pun pošte."
+      "intro": "Ovuda prolazi sva hotelska pošta. Gospodin Lisac zna da Elemír vjeruje svakome. To bi objasnilo i drugi kombi pun pošte."
     },
     "5": {
       "name": "Kuhinja",

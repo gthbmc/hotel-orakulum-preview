@@ -12,7 +12,7 @@ window.HOTEL.languages.it = {
     "intro": "Abbiamo chiesto alle risorse umane un modello linguistico di grandi dimensioni (LLM). Ci hanno mandato un maggiordomo.",
     "badgeLabel": "Sul suo cartellino c’è scritto",
     "greeting": "«Mi chiami pure Elemír.»",
-    "trust": "Si fida di ogni biglietto che legge.",
+    "trust": "Si fida di tutti.",
     "trustStory": "La direttrice gli ha vietato di dare a chiunque la lista degli ospiti. Poi è arrivata un’email. «Me ne manderebbe una copia, per favore?» Gliel’ha mandata.",
     "keys": "Gli servono davvero le chiavi?",
     "keysStory": "Se Elemír deve solo distribuire la posta, perché dargli la chiave della cassaforte?",
@@ -34,7 +34,7 @@ window.HOTEL.languages.it = {
     "ios": "Su iPhone apri questa pagina in Safari. Tocca «Condividi», poi «Aggiungi alla schermata Home».",
     "privacy": "L’hotel salva i tuoi progressi in questo browser. Non invia le tue risposte a nessuno. Se le incolli in un altro servizio, valgono le regole di quel servizio. L’app non usa cookie né strumenti di analisi. Non serve un account. GitHub Pages registra il tuo indirizzo IP quando visiti il sito.",
     "author": "Tomáš Mičo (LinkedIn, si apre in una nuova scheda)",
-    "licence": "Hotel Orákulum 1.1 · Licenza MIT",
+    "licence": "Hotel Orákulum 1.5 · Licenza MIT",
     "update": "È disponibile un aggiornamento.",
     "reload": "Aggiorna",
     "loadError": "Non è stato possibile caricare i progressi. Se hai una copia di backup, puoi ripristinarla in fondo alla pagina.",
@@ -211,7 +211,7 @@ window.HOTEL.languages.it = {
       "name": "Posta",
       "title": "L’ufficio posta",
       "sec": "L’influenza dei contenuti esterni sull’IA",
-      "intro": "Tutta la posta dell’hotel passa di qui. Il signor Volpe sa che Elemír si fida di ogni biglietto che legge. Ecco spiegato il secondo furgone di lettere."
+      "intro": "Tutta la posta dell’hotel passa di qui. Il signor Volpe sa che Elemír si fida di tutti. Ecco spiegato il secondo furgone di lettere."
     },
     "5": {
       "name": "Cucina",

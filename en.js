@@ -12,7 +12,7 @@ window.HOTEL.languages.en = {
     "intro": "We asked HR for a large language model (LLM). They sent us a butler.",
     "badgeLabel": "His name badge says",
     "greeting": "“Just Elemír, please.”",
-    "trust": "He trusts every note he reads.",
+    "trust": "He trusts everyone.",
     "trustStory": "The manager told him never to share the guest list. Then someone emailed, “Could you send me a copy, please?” He did.",
     "keys": "Does he really need the keys?",
     "keysStory": "If all Elemír does is deliver the post, why give him the key to the safe?",
@@ -34,7 +34,7 @@ window.HOTEL.languages.en = {
     "ios": "On iPhone, open this page in Safari. Tap Share, then Add to Home Screen.",
     "privacy": "The hotel saves your progress in this browser. It never sends your answers anywhere. If you paste them into another service, that service’s own rules apply. The app uses no cookies or analytics and you don’t need an account. GitHub Pages logs your IP address when you visit the site.",
     "author": "Tomáš Mičo (LinkedIn, opens in a new tab)",
-    "licence": "Hotel Orákulum 1.1 · MIT Licence",
+    "licence": "Hotel Orákulum 1.5 · MIT Licence",
     "update": "An update is available.",
     "reload": "Update",
     "loadError": "We couldn’t load your progress. If you have a backup, you can restore it at the bottom of the page.",
@@ -211,7 +211,7 @@ window.HOTEL.languages.en = {
       "name": "Post room",
       "title": "The post room",
       "sec": "How outside content can influence AI",
-      "intro": "All the hotel’s post comes through here. The Fox knows Elemír trusts every note he reads. That explains the second vanload."
+      "intro": "All the hotel’s post comes through here. The Fox knows Elemír trusts everyone. That explains the second vanload."
     },
     "5": {
       "name": "Kitchen",

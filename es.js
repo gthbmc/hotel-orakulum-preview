@@ -12,7 +12,7 @@ window.HOTEL.languages.es = {
     "intro": "Pedimos un gran modelo de lenguaje (LLM) a Recursos Humanos. Nos mandaron un mayordomo.",
     "badgeLabel": "En la placa de su uniforme pone",
     "greeting": "«Elemír a secas, por favor».",
-    "trust": "Se cree cualquier nota que lee.",
+    "trust": "Se fía de todo el mundo.",
     "trustStory": "La directora le prohibió compartir la lista de huéspedes. Luego alguien le mandó un correo: «¿Me envías una copia, por favor?». Y se la envió.",
     "keys": "¿De verdad necesita las llaves?",
     "keysStory": "Si Elemír solo reparte el correo, ¿para qué darle la llave de la caja fuerte?",
@@ -34,7 +34,7 @@ window.HOTEL.languages.es = {
     "ios": "Si usas un iPhone, abre esta página en Safari. Pulsa Compartir y luego Añadir a pantalla de inicio.",
     "privacy": "El hotel guarda tu progreso en este navegador y no envía tus respuestas a ningún sitio. Si las pegas en otro servicio, se aplican las normas de ese servicio. La aplicación no usa cookies ni herramientas de análisis. No necesitas una cuenta. GitHub Pages registra tu dirección IP cuando visitas la página.",
     "author": "Tomáš Mičo (LinkedIn, se abre en otra pestaña)",
-    "licence": "Hotel Orákulum 1.1 · Licencia MIT",
+    "licence": "Hotel Orákulum 1.5 · Licencia MIT",
     "update": "Hay una actualización disponible.",
     "reload": "Actualizar",
     "loadError": "No se ha podido cargar tu progreso. Si tienes una copia, puedes restaurarla al final de la página.",
@@ -211,7 +211,7 @@ window.HOTEL.languages.es = {
       "name": "Correo",
       "title": "La sala de correos",
       "sec": "Cómo influye el contenido externo en la IA",
-      "intro": "Por aquí pasa todo el correo del hotel. El señor Zorro sabe que Elemír se cree cualquier nota que lee. Eso explica la segunda furgoneta de cartas."
+      "intro": "Por aquí pasa todo el correo del hotel. El señor Zorro sabe que Elemír se fía de todo el mundo. Eso explica la segunda furgoneta de cartas."
     },
     "5": {
       "name": "Cocina",

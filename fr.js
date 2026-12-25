@@ -12,7 +12,7 @@ window.HOTEL.languages.fr = {
     "intro": "On a demandé un grand modèle de langage (LLM) aux ressources humaines. Elles nous ont envoyé un majordome.",
     "badgeLabel": "Sur son badge, on lit",
     "greeting": "« Elemír tout court, s’il vous plaît. »",
-    "trust": "Il croit tout ce qu’il lit.",
+    "trust": "Il fait confiance à tout le monde.",
     "trustStory": "La directrice lui a interdit de communiquer la liste des clients. Puis il a reçu un courriel. « Pourriez-vous m’en envoyer une copie, s’il vous plaît ? » Il l’a envoyée.",
     "keys": "A-t-il vraiment besoin des clés ?",
     "keysStory": "Si Elemír ne fait que distribuer le courrier, pourquoi lui donner la clé du coffre ?",
@@ -34,7 +34,7 @@ window.HOTEL.languages.fr = {
     "ios": "Sur iPhone, ouvre cette page dans Safari. Touche Partager, puis Sur l’écran d’accueil.",
     "privacy": "L’hôtel garde ta progression dans ce navigateur et n’envoie tes réponses nulle part. Si tu les colles dans un autre service, ses règles s’appliquent. L’application fonctionne sans compte, sans cookies et sans outil de mesure d’audience. GitHub Pages enregistre ton adresse IP quand tu visites le site.",
     "author": "Tomáš Mičo (LinkedIn, nouvel onglet)",
-    "licence": "Hotel Orákulum 1.1 · Licence MIT",
+    "licence": "Hotel Orákulum 1.5 · Licence MIT",
     "update": "Une mise à jour est disponible.",
     "reload": "Mettre à jour",
     "loadError": "Impossible de charger ta progression. Si tu as une sauvegarde, tu peux la restaurer en bas de page.",
@@ -212,7 +212,7 @@ window.HOTEL.languages.fr = {
       "name": "Courrier",
       "title": "Le service du courrier",
       "sec": "L’influence des contenus extérieurs sur l’IA",
-      "intro": "Tout le courrier de l’hôtel passe par ici. M. Renard sait qu’Elemír croit tout ce qu’il lit. Voilà qui explique la deuxième camionnette de courrier."
+      "intro": "Tout le courrier de l’hôtel passe par ici. M. Renard sait qu’Elemír fait confiance à tout le monde. Voilà qui explique la deuxième camionnette de courrier."
     },
     "5": {
       "name": "Cuisine",

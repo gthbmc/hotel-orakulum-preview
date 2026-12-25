@@ -12,7 +12,7 @@ window.HOTEL.languages.pt = {
     "intro": "Pedimos aos recursos humanos um grande modelo de linguagem (LLM). Mandaram-nos um mordomo.",
     "badgeLabel": "No crachá dele lê-se",
     "greeting": "«Só Elemír, se faz favor.»",
-    "trust": "Acredita em tudo o que lê.",
+    "trust": "Confia em toda a gente.",
     "trustStory": "A diretora proibiu-o de mostrar a lista dos hóspedes a quem quer que fosse. Depois chegou um e-mail. «Podia enviar-me uma cópia, por favor?» E ele enviou.",
     "keys": "Precisa mesmo das chaves?",
     "keysStory": "Se o Elemír só distribui o correio, para que lhe damos a chave do cofre?",
@@ -34,7 +34,7 @@ window.HOTEL.languages.pt = {
     "ios": "No iPhone, abre esta página no Safari. Toca em Partilhar e depois em Adicionar ao ecrã principal.",
     "privacy": "O hotel guarda o teu progresso neste navegador e nunca envia as tuas respostas. Se as colares noutro serviço, aplicam-se as regras desse serviço. A aplicação não usa cookies nem ferramentas de análise. Não precisas de conta. Quando visitas o site, o GitHub Pages regista o teu endereço IP.",
     "author": "Tomáš Mičo (LinkedIn, abre num novo separador)",
-    "licence": "Hotel Orákulum 1.1 · Licença MIT",
+    "licence": "Hotel Orákulum 1.5 · Licença MIT",
     "update": "Há uma atualização disponível.",
     "reload": "Atualizar",
     "loadError": "Não foi possível carregar o teu progresso. Se tiveres uma cópia de segurança, podes restaurá-la no fundo da página.",
@@ -211,7 +211,7 @@ window.HOTEL.languages.pt = {
       "name": "Correio",
       "title": "A sala do correio",
       "sec": "Como os conteúdos externos influenciam a IA",
-      "intro": "Todo o correio do hotel passa por aqui. O senhor Raposo sabe que o Elemír acredita em cada bilhete que lê. Já se percebe a que veio a segunda carrinha de correio."
+      "intro": "Todo o correio do hotel passa por aqui. O senhor Raposo sabe que o Elemír confia em toda a gente. Já se percebe a que veio a segunda carrinha de correio."
     },
     "5": {
       "name": "Cozinha",

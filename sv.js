@@ -12,7 +12,7 @@ window.HOTEL.languages.sv = {
     "intro": "Vi bad personalavdelningen om en stor språkmodell (LLM). De skickade en butler.",
     "badgeLabel": "På namnbrickan står det",
     "greeting": "”Säg bara Elemír, tack.”",
-    "trust": "Han litar på varenda lapp han läser.",
+    "trust": "Han litar på alla.",
     "trustStory": "Chefen sa åt honom att aldrig lämna ut gästlistan. Sedan mejlade någon och frågade ”Kan du skicka mig en kopia, är du snäll?” Det gjorde han.",
     "keys": "Behöver han verkligen nycklarna?",
     "keysStory": "Om Elemír bara ska dela ut posten, varför ge honom nyckeln till kassaskåpet?",
@@ -34,7 +34,7 @@ window.HOTEL.languages.sv = {
     "ios": "På iPhone öppnar du sidan i Safari. Tryck på Dela och sedan på Lägg till på hemskärmen.",
     "privacy": "Hotellet sparar dina framsteg i den här webbläsaren. Dina svar skickas aldrig vidare. Om du klistrar in dem i en annan tjänst gäller den tjänstens regler. Appen använder varken kakor eller analysverktyg. Du behöver inget konto. GitHub Pages loggar din IP-adress när du besöker webbplatsen.",
     "author": "Tomáš Mičo (LinkedIn, öppnas i ny flik)",
-    "licence": "Hotel Orákulum 1.1 · MIT-licens",
+    "licence": "Hotel Orákulum 1.5 · MIT-licens",
     "update": "Det finns en uppdatering.",
     "reload": "Uppdatera",
     "loadError": "Det gick inte att läsa in dina framsteg. Har du en säkerhetskopia kan du återställa den längst ner på sidan.",
@@ -213,7 +213,7 @@ window.HOTEL.languages.sv = {
       "name": "Postrum",
       "title": "Postrummet",
       "sec": "Så påverkar externt innehåll AI",
-      "intro": "All post går genom det här rummet. Herr Räv vet att Elemír litar på varje lapp han läser. Det förklarar den andra skåpbilen full med brev."
+      "intro": "All post går genom det här rummet. Herr Räv vet att Elemír litar på alla. Det förklarar den andra skåpbilen full med brev."
     },
     "5": {
       "name": "Kök",
