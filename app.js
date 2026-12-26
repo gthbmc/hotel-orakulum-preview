@@ -105,8 +105,19 @@
       about.href = 'about/' + language + '/';
     }
     view.setAttribute('aria-label', tr('activity'));
-    for (const meta of document.querySelectorAll('meta[name=description],meta[property="og:description"]')) {
-      meta.content = tr('description');
+    const promo = HOTEL.awards[language];
+    const imageURL = new URL('share/' + language + '/game/cover.jpg?v=2', document.baseURI);
+    const social = {
+      title: 'Hotel Orákulum · ' + promo.headline,
+      description: promo.description,
+      image: imageURL.href,
+      'image:alt': 'Hotel Orákulum · ' + promo.teaser + ' · ' + promo.course
+    };
+    $('meta[name=description]').content = social.description;
+    $('meta[property="og:locale"]').content = pack.locale.replace('-', '_');
+    for (const [field, value] of Object.entries(social)) {
+      $('meta[property="og:' + field + '"]').content = value;
+      $('meta[name="twitter:' + field + '"]').content = value;
     }
     const manifest = $('#manifest');
     if (manifest) manifest.href = language === 'sk' ? 'manifest.webmanifest' : `manifest-${language}.webmanifest`;

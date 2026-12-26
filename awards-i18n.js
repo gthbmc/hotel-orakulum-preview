@@ -21,8 +21,8 @@ window.HOTEL.awards = {
     "save": "Uložiť obrázok",
     "all": "Celý kurz",
     "stage": "Etapa",
-    "teaser": "Zveril by si AI kľúče od hotela?",
-    "course": "Hra o bezpečnosti AI",
+    "teaser": "Ako funguje AI a ako sa dá zneužiť?",
+    "course": "Bezpečnosť AI a riadenie rizík",
     "invite": "Komorník Elemír verí každému. Niekto ho e-mailom poprosil o zoznam hostí. Poslal ho.",
     "tab": "Certifikát",
     "who": "Meno a priezvisko (nepovinné)",
@@ -46,7 +46,9 @@ window.HOTEL.awards = {
     "copied": "Odkaz je skopírovaný.",
     "retry": "Skúsiť znova",
     "error": "Súbor sa nepodarilo vytvoriť.",
-    "open": "Otvoriť certifikát"
+    "open": "Otvoriť certifikát",
+    "headline": "Bezpečnosť AI a riadenie rizík",
+    "description": "Ako funguje AI, ako sa dá zneužiť a ako riadiť jej riziká? 149 pojmov v hre pre DPO, právnikov, ľudí z IT, bezpečnosti, compliance aj nákupu."
   },
   "en": {
     "k": [
@@ -70,8 +72,8 @@ window.HOTEL.awards = {
     "save": "Save image",
     "all": "Full course",
     "stage": "Stage",
-    "teaser": "Would you trust AI with the keys to your hotel?",
-    "course": "A game about AI security",
+    "teaser": "How does AI work and how can it be misused?",
+    "course": "AI security and governance",
     "invite": "Elemír, the hotel butler, trusts everyone. Someone emailed him asking for the guest list. He sent it.",
     "tab": "Certificate",
     "who": "Full name (optional)",
@@ -95,7 +97,9 @@ window.HOTEL.awards = {
     "copied": "Link copied.",
     "retry": "Try again",
     "error": "Couldn’t create the file.",
-    "open": "Open certificate"
+    "open": "Open certificate",
+    "headline": "AI security and governance",
+    "description": "How does AI work, how can it be misused and how do you manage the risks? A game covering 149 concepts for privacy, legal, IT, security, compliance and procurement teams."
   },
   "bg": {
     "k": [
@@ -119,8 +123,8 @@ window.HOTEL.awards = {
     "save": "Запази изображението",
     "all": "Целият курс",
     "stage": "Етап",
-    "teaser": "Би ли поверил ключовете на хотела на ИИ?",
-    "course": "Игра за сигурността на ИИ",
+    "teaser": "Как работи ИИ и какво може да се обърка?",
+    "course": "Сигурност и управление на ИИ",
     "invite": "Хотелският иконом Елемир вярва на всеки. Някой го помоли по имейл да му изпрати списъка с гостите. И той го изпрати.",
     "tab": "Сертификат",
     "who": "Име и фамилия (по желание)",
@@ -144,7 +148,9 @@ window.HOTEL.awards = {
     "copied": "Връзката е копирана.",
     "retry": "Опитай отново",
     "error": "Файлът не беше създаден.",
-    "open": "Отвори удостоверението"
+    "open": "Отвори удостоверението",
+    "headline": "Сигурност и управление на ИИ",
+    "description": "Как работи ИИ и как може да се злоупотреби с него? Запознай се със 149 понятия в игра за юристи и специалисти по защита на данните, ИТ, съответствие и снабдяване."
   },
   "cs": {
     "k": [
@@ -168,8 +174,8 @@ window.HOTEL.awards = {
     "save": "Uložit obrázek",
     "all": "Celý kurz",
     "stage": "Etapa",
-    "teaser": "Svěřil bys AI klíče od hotelu?",
-    "course": "Hra o bezpečnosti AI",
+    "teaser": "Jak AI funguje a co se může pokazit?",
+    "course": "Bezpečnost a řízení AI",
     "invite": "Hotelový komorník Elemír věří každému. Někdo ho e-mailem požádal o seznam hostů. Obratem ho poslal.",
     "tab": "Certifikát",
     "who": "Jméno a příjmení (nepovinné)",
@@ -193,7 +199,9 @@ window.HOTEL.awards = {
     "copied": "Odkaz je zkopírovaný.",
     "retry": "Zkusit znovu",
     "error": "Soubor se nepodařilo vytvořit.",
-    "open": "Otevřít certifikát"
+    "open": "Otevřít certifikát",
+    "headline": "Bezpečnost a řízení AI",
+    "description": "Jak AI funguje a kde hrozí zneužití? Poznej 149 pojmů v hotelové hře pro právníky, pověřence pro ochranu osobních údajů i specialisty na IT, compliance a nákup."
   },
   "hr": {
     "k": [
@@ -217,8 +225,8 @@ window.HOTEL.awards = {
     "save": "Spremi sliku",
     "all": "Cijeli tečaj",
     "stage": "Etapa",
-    "teaser": "Bi li umjetnoj inteligenciji povjerio ključeve hotela?",
-    "course": "Igra o sigurnosti umjetne inteligencije",
+    "teaser": "Kako radi AI i što može poći po zlu?",
+    "course": "Sigurnost AI-ja i upravljanje njime",
     "invite": "Hotelski batler Elemír vjeruje svakome. Netko ga je e-poštom zamolio za popis gostiju. Poslao ga je.",
     "tab": "Potvrda",
     "who": "Ime i prezime (neobavezno)",
@@ -242,7 +250,9 @@ window.HOTEL.awards = {
     "copied": "Poveznica je kopirana.",
     "retry": "Pokušaj ponovno",
     "error": "Nije moguće izraditi datoteku.",
-    "open": "Otvori potvrdu"
+    "open": "Otvori potvrdu",
+    "headline": "Sigurnost AI-ja i upravljanje njime",
+    "description": "Kako radi umjetna inteligencija i kako je netko može zloupotrijebiti? Upoznaj 149 pojmova u igri za stručnjake za zaštitu podataka, pravo, IT, usklađenost i nabavu."
   },
   "hu": {
     "k": [
@@ -266,8 +276,8 @@ window.HOTEL.awards = {
     "save": "Kép mentése",
     "all": "Teljes képzés",
     "stage": "Szakasz",
-    "teaser": "Rábíznád a szálloda kulcsait a mesterséges intelligenciára?",
-    "course": "Játék az MI biztonságáról",
+    "teaser": "Hogyan működik az MI, és mi romolhat el?",
+    "course": "Az MI biztonsága és irányítása",
     "invite": "Elemír, a szálloda komornyikja mindenkiben megbízik. Valaki e-mailben elkérte tőle a vendéglistát. Elküldte.",
     "tab": "Tanúsítvány",
     "who": "Teljes név (nem kötelező)",
@@ -291,7 +301,9 @@ window.HOTEL.awards = {
     "copied": "Hivatkozás kimásolva.",
     "retry": "Újra",
     "error": "Nem sikerült létrehozni a fájlt.",
-    "open": "Tanúsítvány megnyitása"
+    "open": "Tanúsítvány megnyitása",
+    "headline": "Az MI biztonsága és irányítása",
+    "description": "Hogyan működik az MI, és hogyan lehet visszaélni vele? Ismerj meg 149 fogalmat az adatvédelem, a jog, az IT, a megfelelés és a beszerzés szakembereinek szóló játékban."
   },
   "pl": {
     "k": [
@@ -315,8 +327,8 @@ window.HOTEL.awards = {
     "save": "Zapisz obraz",
     "all": "Cały kurs",
     "stage": "Etap",
-    "teaser": "Czy powierzysz sztucznej inteligencji klucze do hotelu?",
-    "course": "Gra o bezpieczeństwie AI",
+    "teaser": "Jak działa AI i co może pójść nie tak?",
+    "course": "Bezpieczeństwo AI i ocena ryzyka",
     "invite": "Hotelowy kamerdyner Elemír ufa każdemu. Ktoś poprosił go w e-mailu o listę gości. Wysłał ją.",
     "tab": "Zaświadczenie",
     "who": "Imię i nazwisko (opcjonalnie)",
@@ -340,7 +352,9 @@ window.HOTEL.awards = {
     "copied": "Link skopiowany.",
     "retry": "Spróbuj ponownie",
     "error": "Nie udało się utworzyć pliku.",
-    "open": "Otwórz zaświadczenie"
+    "open": "Otwórz zaświadczenie",
+    "headline": "Bezpieczeństwo AI i zarządzanie ryzykiem",
+    "description": "Jak działa AI i jak można jej nadużyć? Poznaj 149 pojęć w hotelowej grze dla prawników, inspektorów ochrony danych i specjalistów od IT, compliance i zakupów."
   },
   "ro": {
     "k": [
@@ -364,8 +378,8 @@ window.HOTEL.awards = {
     "save": "Salvează imaginea",
     "all": "Curs complet",
     "stage": "Etapa",
-    "teaser": "Ai încredința cheile hotelului unei inteligențe artificiale?",
-    "course": "Un joc despre securitatea IA",
+    "teaser": "Cum funcționează IA și ce poate merge prost?",
+    "course": "Securitatea și guvernanța IA",
     "invite": "Elemír, majordomul hotelului, are încredere în toată lumea. Cineva i-a cerut prin e-mail lista oaspeților. Iar el a trimis-o.",
     "tab": "Certificat",
     "who": "Nume complet (opțional)",
@@ -389,7 +403,9 @@ window.HOTEL.awards = {
     "copied": "Linkul a fost copiat.",
     "retry": "Încearcă din nou",
     "error": "Fișierul nu a putut fi creat.",
-    "open": "Deschide certificatul"
+    "open": "Deschide certificatul",
+    "headline": "Securitatea și guvernanța IA",
+    "description": "Cum funcționează IA și cum poate fi folosită abuziv? Descoperă 149 de concepte într-un joc pentru specialiști în protecția datelor, drept, IT, conformitate și achiziții."
   },
   "sl": {
     "k": [
@@ -413,8 +429,8 @@ window.HOTEL.awards = {
     "save": "Shrani sliko",
     "all": "Celoten tečaj",
     "stage": "Stopnja",
-    "teaser": "Bi umetni inteligenci zaupal ključe hotela?",
-    "course": "Igra o varnosti umetne inteligence",
+    "teaser": "Kako deluje UI in kaj gre lahko narobe?",
+    "course": "Varnost in upravljanje UI",
     "invite": "Hotelski strežaj Elemír zaupa vsakomur. Nekdo ga je po e-pošti prosil za seznam gostov. Pa mu ga je poslal.",
     "tab": "Potrdilo",
     "who": "Ime in priimek (neobvezno)",
@@ -438,7 +454,9 @@ window.HOTEL.awards = {
     "copied": "Povezava je kopirana.",
     "retry": "Poskusi znova",
     "error": "Datoteke ni bilo mogoče ustvariti.",
-    "open": "Odpri potrdilo"
+    "open": "Odpri potrdilo",
+    "headline": "Varnost in upravljanje umetne inteligence",
+    "description": "Kako deluje umetna inteligenca in kako jo je mogoče zlorabiti? Spoznaj 149 pojmov v igri za pravnike in strokovnjake za varstvo podatkov, IT, skladnost in nabavo."
   },
   "de": {
     "k": [
@@ -462,8 +480,8 @@ window.HOTEL.awards = {
     "save": "Bild speichern",
     "all": "Gesamter Kurs",
     "stage": "Etappe",
-    "teaser": "Würdest du einer KI die Schlüssel zu deinem Hotel anvertrauen?",
-    "course": "Ein Spiel über KI-Sicherheit",
+    "teaser": "Wie funktioniert KI und wo liegen die Risiken?",
+    "course": "KI-Sicherheit und Governance",
     "invite": "Elemír, der Butler im Hotel, vertraut jedem. Jemand bat ihn per E-Mail um die Gästeliste. Er hat sie verschickt.",
     "tab": "Zertifikat",
     "who": "Vor- und Nachname (optional)",
@@ -487,7 +505,9 @@ window.HOTEL.awards = {
     "copied": "Link kopiert.",
     "retry": "Erneut versuchen",
     "error": "Die Datei konnte nicht erstellt werden.",
-    "open": "Zertifikat öffnen"
+    "open": "Zertifikat öffnen",
+    "headline": "KI-Sicherheit und Governance",
+    "description": "Wie funktioniert KI und wie lässt sie sich missbrauchen? Ein Lernspiel mit 149 Begriffen für Fachleute aus Datenschutz, Recht, IT, Compliance und Einkauf."
   },
   "fr": {
     "k": [
@@ -511,8 +531,8 @@ window.HOTEL.awards = {
     "save": "Enregistrer l’image",
     "all": "Formation complète",
     "stage": "Étape",
-    "teaser": "Confierais-tu les clés de ton hôtel à une IA ?",
-    "course": "Un jeu sur la sécurité de l’IA",
+    "teaser": "Comment fonctionne l’IA et où sont les risques ?",
+    "course": "Sécurité et gouvernance de l’IA",
     "invite": "Elemír, le majordome de l’hôtel, fait confiance à tout le monde. On lui a demandé la liste des clients par courriel. Il l’a envoyée.",
     "tab": "Attestation",
     "who": "Prénom et nom (facultatif)",
@@ -536,7 +556,9 @@ window.HOTEL.awards = {
     "copied": "Lien copié.",
     "retry": "Réessayer",
     "error": "Impossible de créer le fichier.",
-    "open": "Ouvrir l’attestation"
+    "open": "Ouvrir l’attestation",
+    "headline": "Sécurité et gouvernance de l’IA",
+    "description": "Comment fonctionne l’IA et comment peut-on la détourner ? Un jeu de 149 notions pour les DPO, juristes et spécialistes de l’informatique, de la conformité et des achats."
   },
   "es": {
     "k": [
@@ -560,8 +582,8 @@ window.HOTEL.awards = {
     "save": "Guardar imagen",
     "all": "Curso completo",
     "stage": "Etapa",
-    "teaser": "¿Le confiarías las llaves de tu hotel a una IA?",
-    "course": "Un juego sobre seguridad de la IA",
+    "teaser": "¿Cómo funciona la IA y qué puede salir mal?",
+    "course": "Seguridad y gobernanza de la IA",
     "invite": "Elemír, el mayordomo del hotel, se fía de todo el mundo. Alguien le pidió la lista de huéspedes por correo. Y él se la mandó.",
     "tab": "Certificado",
     "who": "Nombre y apellidos (opcional)",
@@ -585,7 +607,9 @@ window.HOTEL.awards = {
     "copied": "Enlace copiado.",
     "retry": "Volver a intentar",
     "error": "No se ha podido crear el archivo.",
-    "open": "Abrir certificado"
+    "open": "Abrir certificado",
+    "headline": "Seguridad y gobernanza de la IA",
+    "description": "¿Cómo funciona la IA y qué riesgos entraña? Un juego con 149 conceptos para profesionales de la privacidad, el derecho, la informática, el cumplimiento y las compras."
   },
   "it": {
     "k": [
@@ -609,8 +633,8 @@ window.HOTEL.awards = {
     "save": "Salva immagine",
     "all": "Corso completo",
     "stage": "Tappa",
-    "teaser": "Affideresti le chiavi del tuo hotel a un’IA?",
-    "course": "Un gioco sulla sicurezza dell’IA",
+    "teaser": "Come funziona l’IA e cosa può andare storto?",
+    "course": "Sicurezza e governance dell’IA",
     "invite": "Elemír, il maggiordomo dell’hotel, si fida di tutti. Qualcuno gli ha chiesto per email la lista degli ospiti. E lui gliel’ha mandata.",
     "tab": "Attestato",
     "who": "Nome e cognome (facoltativi)",
@@ -634,7 +658,9 @@ window.HOTEL.awards = {
     "copied": "Link copiato.",
     "retry": "Riprova",
     "error": "Impossibile creare il file.",
-    "open": "Apri attestato"
+    "open": "Apri attestato",
+    "headline": "Sicurezza e governance dell’IA",
+    "description": "Come funziona l’IA e quali rischi comporta? Un gioco con 149 concetti per DPO, avvocati e professionisti di informatica, compliance e acquisti."
   },
   "pt": {
     "k": [
@@ -658,8 +684,8 @@ window.HOTEL.awards = {
     "save": "Guardar imagem",
     "all": "Curso completo",
     "stage": "Etapa",
-    "teaser": "Confiarias as chaves do teu hotel a uma IA?",
-    "course": "Um jogo sobre segurança da IA",
+    "teaser": "Como funciona a IA e o que pode correr mal?",
+    "course": "Segurança e governação da IA",
     "invite": "O Elemír, o mordomo do hotel, confia em toda a gente. Alguém lhe pediu a lista dos hóspedes por e-mail. E ele enviou-a.",
     "tab": "Certificado",
     "who": "Nome completo (opcional)",
@@ -683,7 +709,9 @@ window.HOTEL.awards = {
     "copied": "Ligação copiada.",
     "retry": "Tentar novamente",
     "error": "Não foi possível criar o ficheiro.",
-    "open": "Abrir certificado"
+    "open": "Abrir certificado",
+    "headline": "Segurança e governação da IA",
+    "description": "Como funciona a IA e que riscos implica? Um jogo com 149 conceitos para profissionais de proteção de dados, direito, informática, conformidade e compras."
   },
   "nl": {
     "k": [
@@ -707,8 +735,8 @@ window.HOTEL.awards = {
     "save": "Afbeelding opslaan",
     "all": "Volledige cursus",
     "stage": "Etappe",
-    "teaser": "Zou jij de sleutels van je hotel aan AI toevertrouwen?",
-    "course": "Een spel over AI-beveiliging",
+    "teaser": "Hoe werkt AI en wat kan er misgaan?",
+    "course": "AI-beveiliging en governance",
     "invite": "Elemír, de butler van het hotel, vertrouwt iedereen. Iemand vroeg hem per mail om de gastenlijst. Hij stuurde die meteen op.",
     "tab": "Certificaat",
     "who": "Volledige naam (optioneel)",
@@ -732,7 +760,9 @@ window.HOTEL.awards = {
     "copied": "Link gekopieerd.",
     "retry": "Opnieuw proberen",
     "error": "Het bestand kon niet worden gemaakt.",
-    "open": "Certificaat openen"
+    "open": "Certificaat openen",
+    "headline": "AI-beveiliging en governance",
+    "description": "Hoe werkt AI en hoe kan iemand er misbruik van maken? Ontdek 149 begrippen in een spel voor professionals op het gebied van privacy, recht, IT, compliance en inkoop."
   },
   "sv": {
     "k": [
@@ -756,8 +786,8 @@ window.HOTEL.awards = {
     "save": "Spara bild",
     "all": "Hela kursen",
     "stage": "Etapp",
-    "teaser": "Skulle du anförtro en AI nycklarna till ditt hotell?",
-    "course": "Ett spel om AI-säkerhet",
+    "teaser": "Hur fungerar AI och vad kan gå fel?",
+    "course": "Säkerhet och styrning av AI",
     "invite": "Hotellets butler Elemír litar på alla. Någon mejlade och bad om gästlistan. Han skickade den.",
     "tab": "Kursintyg",
     "who": "Fullständigt namn (valfritt)",
@@ -781,7 +811,9 @@ window.HOTEL.awards = {
     "copied": "Länken har kopierats.",
     "retry": "Försök igen",
     "error": "Det gick inte att skapa filen.",
-    "open": "Öppna intyget"
+    "open": "Öppna intyget",
+    "headline": "Säkerhet och styrning av AI",
+    "description": "Hur fungerar AI och hur kan den missbrukas? Lär dig 149 begrepp i ett spel för dig som arbetar med dataskydd, juridik, it, regelefterlevnad eller inköp."
   },
   "da": {
     "k": [
@@ -805,8 +837,8 @@ window.HOTEL.awards = {
     "save": "Gem billede",
     "all": "Hele kurset",
     "stage": "Etape",
-    "teaser": "Ville du betro en AI nøglerne til dit hotel?",
-    "course": "Et spil om AI-sikkerhed",
+    "teaser": "Hvordan virker AI, og hvad kan gå galt?",
+    "course": "Sikkerhed og styring af AI",
     "invite": "Hotellets butler Elemír stoler på alle. En dag fik han en mail fra en, der bad om gæstelisten. Han sendte den.",
     "tab": "Kursusbevis",
     "who": "Fulde navn (valgfrit)",
@@ -830,7 +862,9 @@ window.HOTEL.awards = {
     "copied": "Linket er kopieret.",
     "retry": "Prøv igen",
     "error": "Filen kunne ikke oprettes.",
-    "open": "Åbn kursusbevis"
+    "open": "Åbn kursusbevis",
+    "headline": "Sikkerhed og styring af AI",
+    "description": "Hvordan virker AI, og hvordan kan den misbruges? Lær 149 begreber i et spil for dig, der arbejder med databeskyttelse, jura, it, compliance eller indkøb."
   },
   "el": {
     "k": [
@@ -854,8 +888,8 @@ window.HOTEL.awards = {
     "save": "Αποθήκευση εικόνας",
     "all": "Όλο το πρόγραμμα",
     "stage": "Στάδιο",
-    "teaser": "Θα εμπιστευόσουν τα κλειδιά του ξενοδοχείου σε μια τεχνητή νοημοσύνη;",
-    "course": "Ένα παιχνίδι για την ασφάλεια της ΤΝ",
+    "teaser": "Πώς λειτουργεί η ΤΝ και τι μπορεί να πάει στραβά;",
+    "course": "Ασφάλεια και διακυβέρνηση της ΤΝ",
     "invite": "Ο Ελεμίρ, ο μπάτλερ του ξενοδοχείου, εμπιστεύεται τους πάντες. Κάποιος του ζήτησε με email τη λίστα των πελατών. Κι εκείνος την έστειλε.",
     "tab": "Βεβαίωση",
     "who": "Ονοματεπώνυμο (προαιρετικό)",
@@ -879,7 +913,9 @@ window.HOTEL.awards = {
     "copied": "Ο σύνδεσμος αντιγράφηκε.",
     "retry": "Δοκιμή ξανά",
     "error": "Δεν ήταν δυνατή η δημιουργία του αρχείου.",
-    "open": "Άνοιγμα βεβαίωσης"
+    "open": "Άνοιγμα βεβαίωσης",
+    "headline": "Ασφάλεια και διακυβέρνηση της ΤΝ",
+    "description": "Πώς λειτουργεί η ΤΝ και τι κινδύνους κρύβει; Ένα παιχνίδι με 149 έννοιες για DPO, νομικούς και στελέχη πληροφορικής, κανονιστικής συμμόρφωσης και προμηθειών."
   },
   "fi": {
     "k": [
@@ -903,8 +939,8 @@ window.HOTEL.awards = {
     "save": "Tallenna kuva",
     "all": "Koko kurssi",
     "stage": "Vaihe",
-    "teaser": "Antaisitko hotellin avaimet tekoälylle?",
-    "course": "Peli tekoälyn tietoturvasta",
+    "teaser": "Miten tekoäly toimii ja mikä voi mennä pieleen?",
+    "course": "Tekoälyn tietoturva ja hallinta",
     "invite": "Hotellin hovimestari Elemír luottaa kaikkiin. Joku pyysi häneltä sähköpostitse vierasluetteloa. Hän lähetti sen.",
     "tab": "Todistus",
     "who": "Koko nimi (valinnainen)",
@@ -928,7 +964,9 @@ window.HOTEL.awards = {
     "copied": "Linkki kopioitu.",
     "retry": "Yritä uudelleen",
     "error": "Tiedostoa ei voitu luoda.",
-    "open": "Avaa todistus"
+    "open": "Avaa todistus",
+    "headline": "Tekoälyn tietoturva ja hallinta",
+    "description": "Miten tekoäly toimii ja miten sitä voi käyttää väärin? Opi 149 käsitettä pelissä, joka on suunnattu tietosuojan, juridiikan, IT:n, valvonnan ja hankintojen ammattilaisille."
   },
   "lt": {
     "k": [
@@ -952,8 +990,8 @@ window.HOTEL.awards = {
     "save": "Išsaugoti paveikslėlį",
     "all": "Visas kursas",
     "stage": "Etapas",
-    "teaser": "Ar patikėtum viešbučio raktus dirbtiniam intelektui?",
-    "course": "Žaidimas apie DI saugumą",
+    "teaser": "Kaip veikia DI ir kas gali nepavykti?",
+    "course": "DI saugumas ir valdysena",
     "invite": "Viešbučio liokajus Elemír pasitiki visais. Kažkas elektroniniu paštu paprašė svečių sąrašo. Jis išsiuntė.",
     "tab": "Pažymėjimas",
     "who": "Vardas ir pavardė (neprivaloma)",
@@ -977,7 +1015,9 @@ window.HOTEL.awards = {
     "copied": "Nuoroda nukopijuota.",
     "retry": "Bandyti dar kartą",
     "error": "Nepavyko sukurti failo.",
-    "open": "Atverti pažymėjimą"
+    "open": "Atverti pažymėjimą",
+    "headline": "DI saugumas ir valdysena",
+    "description": "Kaip veikia DI ir kaip juo galima piktnaudžiauti? Atrask 149 sąvokas žaidime, skirtame duomenų apsaugos, teisės, IT, atitikties ir pirkimų specialistams."
   },
   "lv": {
     "k": [
@@ -1001,8 +1041,8 @@ window.HOTEL.awards = {
     "save": "Saglabāt attēlu",
     "all": "Viss kurss",
     "stage": "Posms",
-    "teaser": "Vai tu uzticētu viesnīcas atslēgas mākslīgajam intelektam?",
-    "course": "Spēle par MI drošību",
+    "teaser": "Kā darbojas MI un kas var noiet greizi?",
+    "course": "MI drošība un pārvaldība",
     "invite": "Viesnīcas sulainis Elemír uzticas visiem. Kāds e-pastā palūdza viesu sarakstu. Viņš to aizsūtīja.",
     "tab": "Apliecība",
     "who": "Vārds un uzvārds (nav obligāti)",
@@ -1026,7 +1066,9 @@ window.HOTEL.awards = {
     "copied": "Saite nokopēta.",
     "retry": "Mēģināt vēlreiz",
     "error": "Neizdevās izveidot failu.",
-    "open": "Atvērt apliecību"
+    "open": "Atvērt apliecību",
+    "headline": "MI drošība un pārvaldība",
+    "description": "Kā darbojas MI un kā to var ļaunprātīgi izmantot? Apgūsti 149 jēdzienus spēlē, kas paredzēta datu aizsardzības, tiesību, IT, atbilstības un iepirkumu speciālistiem."
   },
   "et": {
     "k": [
@@ -1050,8 +1092,8 @@ window.HOTEL.awards = {
     "save": "Salvesta pilt",
     "all": "Kogu kursus",
     "stage": "Etapp",
-    "teaser": "Kas usaldaksid hotelli võtmed tehisintellekti kätte?",
-    "course": "Mäng tehisintellekti turvalisusest",
+    "teaser": "Kuidas tehisintellekt töötab ja mis võib viltu minna?",
+    "course": "Tehisaru turvalisus ja juhtimine",
     "invite": "Hotelli ülemteener Elemír usaldab kõiki. Keegi palus tal meili teel külaliste nimekirja saata. Ta saatiski.",
     "tab": "Tunnistus",
     "who": "Ees- ja perekonnanimi (valikuline)",
@@ -1075,6 +1117,8 @@ window.HOTEL.awards = {
     "copied": "Link on kopeeritud.",
     "retry": "Proovi uuesti",
     "error": "Faili ei õnnestunud luua.",
-    "open": "Ava tunnistus"
+    "open": "Ava tunnistus",
+    "headline": "Tehisintellekti turvalisus ja juhtimine",
+    "description": "Kuidas tehisintellekt töötab ja kuidas saab seda kuritarvitada? Õpi mängus 149 mõistet, mida vajavad andmekaitse, õiguse, IT, vastavuskontrolli ja hangete spetsialistid."
   }
 };
