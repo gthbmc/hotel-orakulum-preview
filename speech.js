@@ -54,6 +54,7 @@
     el('output').textContent=fmt(bytes)+' / '+fmt(size)+' MB'+(failed?' · '+t[11]:'');
     el('.download').textContent=loading?t[8]:t[6];
     el('.download').disabled=!cache||bytes===size;
+    el('.remove').textContent=t[7];
     el('.remove').disabled=!cache||!bytes||!!loading;
   }
   async function refresh(){
