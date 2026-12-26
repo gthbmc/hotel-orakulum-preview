@@ -97,7 +97,13 @@
     $('#languages').innerHTML = languageMenu();
     $('#q').placeholder = tr('search', { n: languageList.length });
     $('#q').setAttribute('aria-label', tr('searchLabel'));
-    $('.foot a').setAttribute('aria-label', tr('author'));
+    $('.foot a[href*="linkedin.com"]').setAttribute('aria-label', tr('author'));
+    const about = $('#about-game');
+    if (about) {
+      const labels = {"bg": "За играта", "cs": "O hře", "da": "Om spillet", "de": "Über das Spiel", "el": "Σχετικά με το παιχνίδι", "en": "About the game", "es": "Sobre el juego", "et": "Mängust", "fi": "Tietoa pelistä", "fr": "À propos du jeu", "hr": "O igri", "hu": "A játékról", "it": "Il gioco", "lt": "Apie žaidimą", "lv": "Par spēli", "nl": "Over het spel", "pl": "O grze", "pt": "Sobre o jogo", "ro": "Despre joc", "sk": "O hre", "sl": "O igri", "sv": "Om spelet"};
+      about.textContent = labels[language];
+      about.href = 'about/' + language + '/';
+    }
     view.setAttribute('aria-label', tr('activity'));
     for (const meta of document.querySelectorAll('meta[name=description],meta[property="og:description"]')) {
       meta.content = tr('description');

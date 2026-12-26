@@ -1179,3 +1179,5 @@ html[lang="en"] .t summary .w {
     font-size: 14px;
   }
 }
+
+#about-game { display:inline-flex; align-items:center; min-height:44px; color:var(--lemon); text-underline-offset:3px; font-weight:600; }

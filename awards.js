@@ -1,6 +1,6 @@
 window.HotelAwards = function createAwards({view, show, elemir, litOnce, escapeHtml: esc, context, active}) {
   const brand = 'hotel-orakulum.eu';
-  const shareRoot = new URL('https://gthbmc.github.io/hotel-orakulum-preview/share/');
+  const shareRoot = new URL('https://gthbmc.github.io/hotel-orakulum-preview/about/');
   const stages = [[1,2], [3,4], [5,6,7], [8,9], [10,11]];
   const groups = stages.map(group => group.flatMap(n => HOTEL.floors[n - 1].ids));
   const metals = ['#ca8959','#9cabb8','#d59f2a','#b0cdd1','#f0c66c'];
