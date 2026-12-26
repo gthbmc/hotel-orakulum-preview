@@ -2,7 +2,7 @@
 <html lang="sk">
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self'; media-src blob:; base-uri 'none'; form-action 'none'">
     <meta name="referrer" content="no-referrer">
     <title>Hotel Orákulum</title>
     <meta name="description" content="149 pojmov z bezpečnosti AI v jednom hoteli. Spoznaj komorníka Elemíra a rozsvieť všetky okná.">
@@ -33,6 +33,7 @@
     <meta name="twitter:image:alt" content="Hotel Orákulum · Zveril by si AI kľúče od hotela?">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="awards.css">
+    <link rel="stylesheet" href="speech.css">
   </head>
   <body>
     <main id="home">
@@ -84,6 +85,7 @@
                 <span data-text="badgeLabel">Na menovke má</span> <span class="name-badge" translate="no" dir="ltr">e<b>LL</b>e<b>M</b>ír</span>.<br>
                 <span data-text="greeting">„Stačí Elemír, prosím.“</span>
               </p>
+              <div id="sound-demo"></div>
             </div>
           </div>
           <div class="key">
@@ -154,7 +156,7 @@
           <p data-text="privacy">Hotel ukladá tvoj pokrok v tomto prehliadači. Tvoje odpovede nikam neposiela. Ak ich vložíš do inej služby, tá ich spracuje podľa svojich pravidiel. Aplikácia nepoužíva cookies, nevyžaduje účet a nesleduje návštevnosť. GitHub Pages pri návšteve stránky zaznamenáva IP adresu.</p>
           <p class="row" style="gap:0 24px">
             <span>© 2026 <a href="https://www.linkedin.com/in/tomas-mico/" target="_blank" rel="noopener noreferrer" aria-label="Tomáš Mičo (LinkedIn, otvorí sa na novej karte)" style="display:inline-block;padding-block:11px;color:var(--lemon);text-underline-offset:3px">Tomáš Mičo (LinkedIn) <span aria-hidden="true">↗</span></a></span>
-            <span data-text="licence">Hotel Orákulum 1.5 · Licencia MIT</span>
+            <span data-text="licence">Hotel Orákulum 1.6 · Licencia MIT</span>
           </p>
         </div>
       </footer>
@@ -214,6 +216,9 @@
     <script defer src="awards-i18n.js"></script>
     <script defer src="awards-art.js"></script>
     <script defer src="awards.js"></script>
+    <script defer src="speech-i18n.js"></script>
+    <script defer src="speech-index.js"></script>
+    <script defer src="speech.js"></script>
     <script defer src="app.js"></script>
   </body>
 </html>

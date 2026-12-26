@@ -1,0 +1,51 @@
+.language-home{display:flex;align-items:center;gap:8px}
+.sound-toggle,.bar .sound-toggle,.voice,.opts .voice{
+  display:inline-grid;place-items:center;vertical-align:middle;flex:none;
+  width:36px;height:36px;padding:0;border:1px solid #9a713955;border-radius:50%;
+  color:#72451b;background:#ffedc8;cursor:pointer;line-height:1;
+  margin:-5px 0 -4px 7px;font:600 15px/1.2 Jost,system-ui,sans-serif;
+}
+.voice svg,.sound-toggle svg{width:20px;height:20px}
+.sound-toggle,.bar .sound-toggle{width:42px;height:42px;background:#401d30;color:var(--lemon);border-color:#ffe27a77;margin:0}
+.sound-toggle .mute,html[data-sound="0"] .sound-toggle .waves,.voice .mute{display:none}
+html[data-sound="0"] .sound-toggle .mute{display:block}
+html[data-sound="0"] .voice:not(.sample):not(.pronounce),
+html[data-sound="0"] .choice .voice{display:none}
+.voice:hover,.opts .voice:hover,.voice.speaking,.opts .voice.speaking{color:var(--wine);background:var(--lemon);border-color:#996317}
+.voice.speaking .waves{animation:voicepulse .85s ease-in-out infinite alternate}
+@keyframes voicepulse{to{opacity:.22}}
+:is(p,dd,h3):has(>.speaking){background-color:#ffe27a47;border-radius:5px}
+#sound-demo .voice{display:inline-flex;gap:8px;width:auto;height:auto;min-height:40px;padding:8px 14px;border-radius:22px;margin:12px 0 0;text-align:left}
+#sound-demo svg{flex:none}
+.t summary .voice{grid-column:3;grid-row:1/3;align-self:center;margin:0}
+.t summary b,.t summary small{grid-column:2;overflow-wrap:anywhere}
+.choice{display:flex;align-items:center}
+.opts .choice>button:first-child{flex:1;align-self:stretch;overflow-wrap:anywhere}
+.opts .choice .voice{width:34px;height:34px;flex:none;margin:0 0 0 5px}
+.sound-panel{position:fixed;inset:0;margin:auto;width:min(410px,94vw);max-height:90dvh;padding:22px;border:1px solid #bc8834;border-radius:18px;background:var(--paper);color:var(--wine);box-shadow:0 14px 80px #19061555;overscroll-behavior:contain}
+.sound-panel::backdrop{background:#1b071db3}
+.sound-panel header,.sound-panel .speed{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.sound-panel h2{font:700 24px/1.12 Jost,system-ui,sans-serif;overflow-wrap:anywhere}
+.sound-panel .dismiss{font-size:30px;text-align:center;width:40px;height:40px;flex:none}
+.sound-panel small,.sound-panel output,.sound-panel .hint{font-size:15px;color:var(--soft)}
+.sound-panel label{cursor:pointer;display:flex;gap:10px;align-items:center;min-height:43px}
+.sound-panel input{accent-color:var(--wine);width:18px;height:18px}
+.sound-panel .modes-audio,.sound-panel .speed{border-top:1px solid #c9a987;margin-top:12px;padding-top:10px}
+.sound-panel .modes-audio label:has(:checked){font-weight:650;background:var(--paper2);border-radius:8px}
+.sound-panel select{background:var(--paper);font:inherit;color:inherit;padding:5px;border:1px solid #aa8555;border-radius:6px}
+.sound-panel progress{width:100%;height:13px;margin-top:20px;accent-color:#165766}
+.sound-panel output{display:block}
+.sound-panel :is(.remove,.download){display:block;width:100%;text-align:center;font-weight:600;min-height:42px;border-radius:10px;margin-top:6px;padding:7px}
+.sound-panel .download{background:var(--wine);color:var(--paper)}
+.sound-panel button:disabled{opacity:.55;cursor:default}
+.sound-error:not(:empty){position:fixed;bottom:15%;left:50%;transform:translateX(-50%);background:var(--wine);color:var(--paper);border:1px solid var(--lemon);padding:10px 20px;z-index:9999;border-radius:14px;pointer-events:none}
+@media(max-width:480px){.bar .sound-toggle{width:36px;height:36px}.bar .language-switch{padding-inline:6px}.bar .ti{overflow-wrap:anywhere}}
+#view .opts .choice .voice{min-height:34px;padding:0}
+.sound-panel .remove{color:var(--wine);border:1px solid #c9a987}
+@media(prefers-reduced-motion:reduce){.voice.speaking .waves{animation:none}}
+@media(max-width:500px){html:not([data-sound="0"]) .opts.two:has(.choice){grid-template-columns:1fr}}
+@media(max-width:355px){.language-home{gap:4px}.language-home .language-switch{padding-inline:7px}.language-home .language-switch svg{display:none}}
+.modes li{position:relative}
+.modes li .voice{position:absolute;top:14px;right:12px;width:36px;height:36px;padding:0;align-content:center;border-radius:50%;margin:0;color:var(--lemon);border:1px solid #ffe27a77}
+.modes li .voice.speaking{color:var(--wine);background:var(--lemon)}
+html:not([data-sound="0"]) .modes strong{padding-right:36px;overflow-wrap:anywhere}

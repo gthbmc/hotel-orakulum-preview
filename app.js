@@ -9,6 +9,10 @@
     }
     return a;
   };
+  const speech = window.HotelSpeech || {stop(){},auto(){},home(){},button:()=>'',settings:()=>''};
+  const voice = (id, label='', kind='') => speech.button(id,label,kind);
+  const say = (t, part, label='') => voice('terms.'+t.id+'.'+part,label,part==='en'?'pronounce':'');
+  let translating = false;
   const { languages } = HOTEL;
   const termIds = HOTEL.floors.flatMap(f => f.ids);
   const languageKey = 'orakulum-language';
@@ -76,7 +80,7 @@
     const options = languageList.map(([code, lang]) =>
       `<option lang="${code}" value="${code}"${code === language ? ' selected' : ''}>${lang.name}</option>`
     ).join('');
-    return `<label class="language-switch">
+    return `${speech.settings()}<label class="language-switch">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
         <circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19"/>
       </svg>
@@ -86,6 +90,10 @@
   }
   function localizePage() {
     for (const el of document.querySelectorAll('[data-text]')) el.textContent = tr(el.dataset.text);
+    const licence = $('[data-text="licence"]');
+    const code = {sk:'Kód',cs:'Kód',en:'Code',de:'Code',fr:'Code',pl:'Kod',es:'Código',it:'Codice',pt:'Código',el:'Κώδικας',hu:'Kód',bg:'Код',da:'Kode',et:'Kood',fi:'Koodi',hr:'Kôd',lt:'Kodas',lv:'Kods',nl:'Code',ro:'Cod',sl:'Koda',sv:'Kod'};
+    licence.textContent = 'Hotel Orákulum 1.6 · '+code[language]+' (MIT)';
+    speech.home();
     $('#languages').innerHTML = languageMenu();
     $('#q').placeholder = tr('search', { n: languageList.length });
     $('#q').setAttribute('aria-label', tr('searchLabel'));
@@ -107,7 +115,7 @@
   const shortName = t => t.en.replace(/ \((ASI\d+)\)/, '');
   const localLabel = (label, tag = 'small') =>
     language !== 'en' && label ? `<${tag} class="translation">${label}</${tag}>` : '';
-  const termHeading = t => `<div><h3 class="term" lang="en">${t.en}</h3>${localLabel(t.label, 'p')}</div>`;
+  const termHeading = t => `<div><h3 class="term" lang="en">${t.en}${say(t,'en',t.en)}</h3>${localLabel(t.label, 'p')}</div>`;
   selectLanguage(initialLanguage());
   rememberLanguage();
   syncLink();
@@ -312,6 +320,7 @@
   ].filter(Boolean).join(', ');
 
   function home() {
+    speech.stop();
     view.hidden = true;
     view.innerHTML = '';
     document.body.style.overflow = '';
@@ -354,12 +363,12 @@
   function termDetails(t) {
     const related = t.x.map(i => shortName(terms[i])).join(', ');
     return `<details class="t" data-term="${t.id}">
-      <summary><span class="w l${lightLevel(level(t.id))}"></span><b lang="en">${t.en}</b>${localLabel(t.label)}</summary>
+      <summary><span class="w l${lightLevel(level(t.id))}"></span><b lang="en">${t.en}</b>${localLabel(t.label)}${say(t,'en',t.en)}</summary>
       <dl>
-        <div><dt>${tr('image')}</dt><dd>${t.s}</dd></div>
-        <div><dt>${tr('definition')}</dt><dd>${t.d}</dd></div>
-        <div><dt>${tr('case')}</dt><dd>${t.c}</dd></div>
-        <div><dt>${tr('sentence')}</dt><dd>${t.u}</dd></div>
+        <div><dt>${tr('image')}</dt><dd>${t.s}${say(t,'s',tr('image'))}</dd></div>
+        <div><dt>${tr('definition')}</dt><dd>${t.d}${say(t,'d',tr('definition'))}</dd></div>
+        <div><dt>${tr('case')}</dt><dd>${t.c}${say(t,'c',tr('case'))}</dd></div>
+        <div><dt>${tr('sentence')}</dt><dd>${t.u}${say(t,'u',tr('sentence'))}</dd></div>
         ${related ? `<div><dt>${tr('similar')}</dt><dd lang="en">${related}</dd></div>` : ''}
       </dl></details>`;
   }
@@ -417,6 +426,8 @@
 
   function changeLanguage(code) {
     if (!supported(code) || language === code) return;
+    speech.stop();
+    translating = true;
     const modal = !view.hidden;
     const open = [...document.querySelectorAll('details[open]')].map(el => [
       el.closest('#view') ? view : $('#home'),
@@ -449,6 +460,7 @@
       const row = parent.querySelector(selector);
       if (row) row.open = true;
     }
+    translating = false;
     if (modal) view.querySelector('.body').scrollTop = scroll;
     (modal ? view : $('#home')).querySelector('[data-language]').focus({ preventScroll: true });
   }
@@ -482,7 +494,37 @@
     }
   });
 
+  function narrate() {
+    if (translating) return;
+    const v = screenState;
+    if (round) {
+      const s = round.q[round.i];
+      if (!s) return;
+      const id = 'terms.' + s.id + '.';
+      if (s.k === 'm') return speech.auto(s.open ? id+'en '+id+'d '+id+'u' : id+'s', true);
+      if (s.k === 's' || s.k === 'c') {
+        if (s.a == null) return speech.auto(id+s.k);
+        const correct = s.a === s.id;
+        return speech.auto(id+'en '+id+'d'+(correct?' '+id+'u':''), !correct && round.misses[s.id]===1);
+      }
+      return speech.auto(s.open ? id+'en '+id+'d '+id+'u' : id+(s.k==='r'?'c':'en'));
+    }
+    if (!v) return;
+    if (v.k==='duel' && v.n<4) {
+      const d=DUELS[v.i], i=v.q[v.n], id='duels.'+d.id+'.';
+      speech.auto(v.a==null ? id+'q.'+i : id+(d.q[i][1]?'b':'a')+' '+id+'rule');
+    }
+    if (v.k==='meet' && v.n<10) {
+      const i=v.q[v.n], id='meeting.'+i+'.';
+      speech.auto(v.a==null ? id+'claim' : (MEETING[i][1]?'ui.isTrue ':'ui.isFalse ')+id+'explanation',true);
+    }
+    if (v.k==='floor') speech.auto('floors.'+v.n+'.title floors.'+v.n+'.intro');
+    if (v.k==='duels') speech.auto('ui.which ui.choosePair');
+    if (v.k==='def') speech.auto('terms.'+v.id+(v.open?'.d terms.'+v.id+'.u':'.en'));
+  }
+
   function show(head, body, act) {
+    speech.stop();
     if (view.hidden) {
       const d = document.activeElement?.dataset;
       returnTo = d?.floor ? `[data-floor="${d.floor}"]` : d?.go ? `[data-go="${d.go}"]` :
@@ -497,6 +539,7 @@
     document.body.style.overflow = 'hidden';
     const notice = storageNotice.hidden ? '' : `<p class="save-warning" role="alert">${escapeHtml(storageNotice.textContent)}</p>`;
     view.innerHTML = `<div class="bar">${closeButton()}${head}${languageMenu()}</div><div class="body">${notice}${body}</div><div class="act">${act ? `<div>${act}</div>` : ''}</div>`;
+    narrate();
     const title = view.querySelector('.ti,.bar span');
     if (title) {
       title.id = 'view-title';
@@ -610,8 +653,8 @@
     };
     step();
   }
-  const usage = t => `<p class="use"><b>${tr('usage')}</b>${t.u}</p>`;
-  const termInfo = t => `${termHeading(t)}<p>${t.d}</p>${usage(t)}`;
+  const usage = t => `<p class="use"><b>${tr('usage')}</b>${t.u}${say(t,'u',tr('usage'))}</p>`;
+  const termInfo = t => `${termHeading(t)}<p>${t.d}${say(t,'d',tr('definition'))}</p>${usage(t)}`;
 
   function step() {
     const s = round.q[round.i];
@@ -620,12 +663,12 @@
     if (s.k === 'm') {
       if (s.open) {
         return show(h, stage(f, 'ok', 1) +
-          `<div class="pad pop">${termInfo(t)}<p class="kind">${tr('picture')} ${t.s}</p></div>`,
+          `<div class="pad pop">${termInfo(t)}<p class="kind">${tr('picture')} ${t.s}${say(t,'s',tr('image'))}</p></div>`,
           actionButton('next', tr('gotIt'), 'dark'));
       }
-      const hint = round.first && round.i === 0 ? `<p class="hint">${tr('hint')}</p>` : '';
+      const hint = round.first && round.i === 0 ? `<p class="hint">${tr('hint')}${voice('ui.hint')}</p>` : '';
       return show(h, stage(f) +
-        `<div class="pad">${hint}<p class="kind">${tr('new')}</p><p class="say">${t.s}</p></div>`,
+        `<div class="pad">${hint}<p class="kind">${tr('new')}</p><p class="say">${t.s}${say(t,'s',tr('image'))}</p></div>`,
         actionButton('open', tr('reveal')));
     }
     if (s.k === 's' || s.k === 'c') {
@@ -633,29 +676,29 @@
       const done = s.a != null, ok = s.a === s.id;
       const choices = s.o.map(i => {
         const state = !done ? '' : i === s.id ? 'ok' : i === s.a ? 'no' : 'dim';
-        return `<button data-opt="${i}" ${done ? 'disabled' : ''} class="${state}"><b lang="en">${terms[i].en}</b>${localLabel(terms[i].label)}</button>`;
+        return `<div class="choice"><button data-opt="${i}" ${done ? 'disabled' : ''} class="${state}"><b lang="en">${terms[i].en}</b>${localLabel(terms[i].label)}</button>${say(terms[i],'en',terms[i].en)}</div>`;
       }).join('');
       const feedback = done ? `<div class="fb pop">
         <h3>${ok ? tr('right') : tr('answer', { term: shortName(t) })}</h3>
-        <p>${t.d}</p>
-        ${ok ? usage(t) : `<div class="diff"><p><strong lang="en">${shortName(terms[s.a])}</strong></p><p>${terms[s.a].d}</p></div>`}
+        <p>${t.d}${say(t,'d',tr('definition'))}</p>
+        ${ok ? usage(t) : `<div class="diff"><p><strong lang="en">${shortName(terms[s.a])}</strong></p><p>${terms[s.a].d}${say(terms[s.a],'d',terms[s.a].en)}</p></div>`}
       </div>` : '';
       const deferred = done && round.deferred.includes(s.id) ? `<p class="defer">${tr('defer')}</p>` : '';
       const scene = s.k === 's';
       show(h, stage(f, done ? ok ? 'ok' : 'bad' : '', 1) +
         `<div class="pad">
           <p class="kind">${tr(scene ? 'sceneQuestion' : 'caseQuestion')}</p>
-          <p class="say">${scene ? t.s : t.c}</p>
+          <p class="say">${scene ? t.s : t.c}${say(t,scene?'s':'c')}</p>
           ${feedback}${deferred}<div class="opts">${choices}</div>
         </div>`, done ? actionButton('next', tr('next'), 'dark') : '');
       return;
     }
     const q = s.k === 'r'
-      ? `<p class="kind">${tr('noHint')}</p><p class="say">${t.c}</p>`
-      : `<p class="kind">${tr('explain')}</p><h3 class="term" lang="en">${t.en}</h3>`;
+      ? `<p class="kind">${tr('noHint')}${voice('ui.noHint')}</p><p class="say">${t.c}${say(t,'c',tr('case'))}</p>`
+      : `<p class="kind">${tr('explain')}${voice('ui.explain')}</p><h3 class="term" lang="en">${t.en}${say(t,'en',t.en)}</h3>`;
     if (!s.open) return show(h, stage(f) + `<div class="pad">${q}</div>`, actionButton('open', tr('showAnswer')));
     show(h, stage(f, 'ok', 1) +
-      `<div class="pad pop">${s.k === 'r' ? `<p>${t.c}</p>` : ''}${termInfo(t)}<p class="kind">${tr('image')}: ${t.s}</p></div>`,
+      `<div class="pad pop">${s.k === 'r' ? `<p>${t.c}${say(t,'c',tr('case'))}</p>` : ''}${termInfo(t)}<p class="kind">${tr('image')}: ${t.s}${say(t,'s',tr('image'))}</p></div>`,
       actionButton('g0', tr('unknown'), 'g g0') + actionButton('g5', tr('almost'), 'g g1') + actionButton('g1', tr('known'), 'g'));
   }
 
@@ -728,8 +771,8 @@
     screenState = { k: 'floor', n };
     const nw = f.ids.filter(i => !level(i)).length, du = f.ids.filter(isDue).length;
     show(heading('floor', { floor: n }), stage(f) +
-      `<div class="pad"><div><h2 style="font-size:34px">${f.title}</h2><p class="topic">${f.sec}</p></div>
-        <p>${f.intro}</p><div>${f.ids.map(i => termDetails(terms[i])).join('')}</div></div>`,
+      `<div class="pad"><div><h2 style="font-size:34px">${f.title}${voice('floors.'+n+'.title')}</h2><p class="topic">${f.sec}${voice('floors.'+n+'.sec')}</p></div>
+        <p>${f.intro}${voice('floors.'+n+'.intro')}</p><div>${f.ids.map(i => termDetails(terms[i])).join('')}</div></div>`,
       `<button class="cta" data-start="${n}">${tr(nw || du ? 'here' : 'practise')}<small>${nw || du ? roundSize(du, nw) : tr('cases')}</small></button>`);
   }
 
@@ -739,8 +782,8 @@
       const score = stats.duels[d.id];
       return `<button data-duel="${i}">${d.a} × ${d.b}<span>${score != null ? tr('score', { n: score }) : tr('fresh')}</span></button>`;
     }).join('');
-    show(heading('duels'), `<div class="pad"><h2 style="font-size:32px">${tr('which')}</h2>
-      <p>${tr('choosePair')}</p><div class="rows">${rows}</div></div>`, '');
+    show(heading('duels'), `<div class="pad"><h2 style="font-size:32px">${tr('which')}${voice('ui.which')}</h2>
+      <p>${tr('choosePair')}${voice('ui.choosePair')}</p><div class="rows">${rows}</div></div>`, '');
   }
 
   function duel(i) {
@@ -757,20 +800,20 @@
         saveProgress();
       }
       return show(heading('duels'),
-        `<div class="pad"><p class="big">${v.ok} / 4</p><p class="kind" lang="en">${d.a} × ${d.b}</p><p class="say">${d.rule}</p></div>`,
+        `<div class="pad"><p class="big">${v.ok} / 4</p><p class="kind" lang="en">${d.a} × ${d.b}</p><p class="say">${d.rule}${voice('duels.'+d.id+'.rule')}</p></div>`,
         actionButton('duels', tr('backPairs'), 'g1') + actionButton('nextduel', tr('nextPair')));
     }
     const [situation, correct] = d.q[v.q[v.n]], done = v.a != null;
     const names = [d.a, d.b];
     const buttons = names.map((x, k) => {
       const state = !done ? '' : k === correct ? 'ok' : k === v.a ? 'no' : 'dim';
-      return `<button data-side="${k}" ${done ? 'disabled' : ''} class="${state}"><b lang="en">${x}</b>${localLabel(d.labels?.[k])}</button>`;
+      return `<div class="choice"><button data-side="${k}" ${done ? 'disabled' : ''} class="${state}"><b lang="en">${x}</b>${localLabel(d.labels?.[k])}</button>${voice('duels.'+d.id+'.'+(k?'b':'a'),x)}</div>`;
     }).join('');
     const message = v.a === correct ? tr('exact') : tr('better', { term: names[correct] });
     show(progressBar(v.n, 4), `<div class="pad" style="padding-top:28px">
-      <p class="kind">${tr('pairQuestion')}</p><p class="say" style="min-height:4.2em">${situation}</p>
+      <p class="kind">${tr('pairQuestion')}</p><p class="say" style="min-height:4.2em">${situation}${voice('duels.'+d.id+'.q.'+v.q[v.n])}</p>
       <div class="opts two">${buttons}</div>
-      ${done ? `<div class="fb pop"><h3>${message}</h3><p>${d.rule}</p></div>` : ''}</div>`,
+      ${done ? `<div class="fb pop"><h3>${message}</h3><p>${d.rule}${voice('duels.'+d.id+'.rule')}</p></div>` : ''}</div>`,
       done ? actionButton('dn', tr('next'), 'dark') : '');
   }
 
@@ -800,9 +843,9 @@
     }).join('');
     const message = tr(v.a === correct ? 'wellSpotted' : correct ? 'isTrue' : 'isFalse');
     show(progressBar(v.n, 10), `<div class="pad" style="padding-top:28px">
-      <p class="kind">${tr('said')}</p><p class="say" style="min-height:4.2em">${tr('quote', { text: statement })}</p>
+      <p class="kind">${tr('said')}</p><p class="say" style="min-height:4.2em">${tr('quote', { text: statement })}${voice('meeting.'+v.q[v.n]+'.claim')}</p>
       <div class="opts two">${buttons}</div>
-      ${done ? `<div class="fb pop"><h3>${message}</h3><p>${explanation}</p></div>` : ''}</div>`,
+      ${done ? `<div class="fb pop"><h3>${message}</h3><p>${explanation}${voice('meeting.'+v.q[v.n]+'.explanation')}</p></div>` : ''}</div>`,
       done ? actionButton('mn', tr('next'), 'dark') : '');
   }
 
@@ -830,18 +873,18 @@
     const v = screenState, t = terms[v.id], head = termHeading(t);
     if (!v.open) {
       show(heading('defence'), stage(t.f, '', 1) +
-        `<div class="pad"><p class="kind">${tr('atMeeting')}</p>${head}
-          <p class="kind" id="privacy-note">${tr('privacyNote')}</p>
+        `<div class="pad"><p class="kind">${tr('atMeeting')}${voice('ui.atMeeting')}</p>${head}
+          <p class="kind" id="privacy-note">${tr('privacyNote')}${voice('ui.privacyNote')}</p>
           <textarea id="ans" aria-label="${tr('yourAnswer')}" aria-describedby="privacy-note" placeholder="${tr('placeholder')}" autocomplete="off" spellcheck="false"></textarea>
         </div>`, actionButton('defnew', tr('otherTerm'), 'g1') + actionButton('judge', tr('defend')));
       $('#ans').value = v.text;
       return;
     }
-    const compare = t.x.map(i => `<p><strong lang="en">${shortName(terms[i])}:</strong> ${terms[i].d}</p>`).join('');
+    const compare = t.x.map(i => `<p><strong lang="en">${shortName(terms[i])}:</strong> ${terms[i].d}${say(terms[i],'d',terms[i].en)}</p>`).join('');
     show(heading('defence'), stage(t.f, 'ok', 1) +
       `<div class="pad pop">${head}
         <div><p class="kind">${tr('yourAnswer')}</p><p>${escapeHtml(v.text)}</p></div>
-        <div class="diff"><p class="kind">${tr('sample')}</p><p>${t.d}</p></div>
+        <div class="diff"><p class="kind">${tr('sample')}</p><p>${t.d}${say(t,'d',tr('definition'))}</p></div>
         ${usage(t)}
         ${compare ? `<div><p class="kind">${tr('difference')}</p>${compare}</div>` : ''}
         <div><p class="kind">${tr('copyInfo')}</p>
@@ -1064,7 +1107,7 @@
       return;
     }
     if (/^[1-4]$/.test(e.key)) {
-      const o = view.querySelectorAll('.opts button:not(:disabled)')[e.key - 1];
+      const o = view.querySelectorAll('.opts button:not(:disabled):not(.voice)')[e.key - 1];
       if (o) {
         e.preventDefault();
         o.click();

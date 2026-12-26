@@ -1,5 +1,6 @@
-const VERSION = 'orakulum-preview-1.5';
+const VERSION = 'orakulum-preview-1.6.0';
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'catalogue.js', 'sk.js', 'en.js', 'cs.js',
+  'speech.css', 'speech-i18n.js', 'speech-index.js', 'speech.js',
   'awards.css', 'awards-i18n.js', 'awards-art.js', 'awards.js',
   'de.js', 'pl.js', 'fr.js', 'es.js', 'hu.js', 'it.js', 'el.js',
   'bg.js', 'da.js', 'et.js', 'fi.js', 'hr.js', 'lt.js',
@@ -33,6 +34,7 @@ self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
   // A shared page has its own localized content and must never return the game shell.
   if (url.href.startsWith(new URL('share/', self.registration.scope).href)) return;
+  if (url.href.startsWith(new URL('speech/', self.registration.scope).href)) return;
   const want = e.request.mode === 'navigate' ? './' : e.request;
   e.respondWith(caches.open(VERSION).then(c => c.match(want, { ignoreSearch: true })).then(hit => hit || fetch(e.request)));
 });
