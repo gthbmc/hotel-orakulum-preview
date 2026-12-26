@@ -132,7 +132,7 @@
     stop();const t=labels();
     const close=HOTEL.languages[document.documentElement.lang].ui.close;
     dialog.innerHTML='<header><h2 id="sound-heading">'+t[0]+'</h2><button aria-label="'+close+'" class="dismiss">×</button></header>'+
-      '<small>EN · '+t[12]+'<br>ZipVoice · Kokoro · Pocket TTS</small><div class="modes-audio">'+t.slice(1,5).map((s,i)=>'<label><input name="listening" type="radio" value="'+i+'" '+(i===mode?'checked':'')+'>'+s+'</label>').join('')+'</div>'+
+      '<small>EN · '+t[12]+'<br>k2-fsa ZipVoice · Kokoro<br>Kyutai Pocket TTS · OpenAI Sound</small><div class="modes-audio">'+t.slice(1,5).map((s,i)=>'<label><input name="listening" type="radio" value="'+i+'" '+(i===mode?'checked':'')+'>'+s+'</label>').join('')+'</div>'+
       '<p class="hint">'+t[13]+'</p><label class="speed">'+t[5]+'<select>'+speeds.map(s=>'<option value="'+s+'" '+(s===speed?'selected':'')+'>'+s.toLocaleString(document.documentElement.lang)+'×</option>').join('')+'</select></label>'+
       '<progress max="1" value="0"></progress><output></output><button class="download"></button><button class="remove"></button>';
     el('.hint').hidden=mode!==2;
@@ -187,7 +187,7 @@
   window.addEventListener('pagehide',stop);
   document.documentElement.dataset.sound=mode;
   window.HotelSpeech={button,settings,stop,auto(ids,learn){if(mode===3||mode===2&&learn)play(ids)},home(){
-    document.getElementById('sound-demo').innerHTML=button('ui.intro ui.badge ui.greeting',labels()[9],'sample');
+    document.getElementById('sound-demo').innerHTML=button('ui.intro ui.badge ui.greeting',labels()[9],'sample')+'<small style="display:block;margin-top:5px">'+labels()[12]+'</small>';
     for(const b of document.querySelectorAll('.modes [data-go]')){
       b.parentElement.querySelector('.voice')?.remove();
       b.insertAdjacentHTML('afterend',button('ui.'+b.dataset.go+' ui.'+b.dataset.go+'Intro',b.querySelector('strong').textContent));
