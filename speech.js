@@ -157,7 +157,17 @@
         if(!stored.has(index))await get(index,batch.signal,true);
       }
     }
-    try{await Promise.all([worker(),worker(),worker()])}
+    try{
+      await Promise.all([worker(),worker(),worker()]);
+      // Retire superseded packs only after an explicit, successful offline download.
+      if(!batch.signal.aborted && stored.size===packs.length){
+        const valid=new Set(urls);
+        for(const req of await cache.keys()){
+          if(batch.signal.aborted)break;
+          if(!valid.has(req.url))await cache.delete(req);
+        }
+      }
+    }
     catch{if(!batch.signal.aborted)failed=true;batch.abort()}
     finally{loading=null;await refresh()}
   }
@@ -183,7 +193,7 @@
       b.insertAdjacentHTML('afterend',button('ui.'+b.dataset.go+' ui.'+b.dataset.go+'Intro',b.querySelector('strong').textContent));
     }
     for(const k of ['trustStory','keysStory','lockStory']){
-      document.querySelector('[data-text="'+k+'"]').insertAdjacentHTML('beforeend',button(k==='trustStory'?'ui.trustStory':'ui.'+k.replace('Story','')+' ui.'+k));
+      document.querySelector('[data-text="'+k+'"]').insertAdjacentHTML('beforeend',button('ui.'+k.replace('Story','')+' ui.'+k));
     }
   }};
 })();
