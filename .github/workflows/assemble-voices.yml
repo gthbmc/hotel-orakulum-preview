@@ -1,0 +1,54 @@
+name: Verify preview voice assets
+on:
+  push:
+    branches: [codex/preview-voices-20261227]
+    paths: ['.github/workflows/assemble-voices.yml']
+permissions:
+  contents: write
+jobs:
+  assemble:
+    if: github.repository == 'gthbmc/hotel-orakulum-preview' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reassemble and check audio against both indexes
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json,hashlib,re
+          chunks=Path('voice-transfer')
+          handles={}
+          for row in (chunks/'list').read_text().splitlines():
+              path,n,h,part=row.split()
+              assert re.fullmatch(r'speech/[0-9a-f]{20}\.bin',path)
+              assert re.fullmatch(r'part\d{3}',part)
+              if part not in handles:handles[part]=(chunks/part).open('rb')
+              data=handles[part].read(int(n))
+              assert hashlib.sha1(b'blob '+n.encode()+b'\0'+data).hexdigest()==h
+              Path(path).write_bytes(data)
+          assert all(not f.read() for f in handles.values())
+          tracks=json.loads(Path('speech-index.js').read_text().split('=',1)[1].split(';')[0])
+          ids=json.loads(Path('catalogue.js').read_text().split('=',1)[1].strip().rstrip(';'))['floors'][0]['ids']
+          for lang,count in [('sk',1189),('en',1004)]:
+              t=tracks[lang]
+              assert len(t['clips'])==count
+              out=Path('speech/direct')/lang
+              out.mkdir(parents=True,exist_ok=True)
+              packs=[]
+              for h,n in t['packs']:
+                  assert re.fullmatch('[a-f0-9]{64}',h)
+                  data=Path('speech/'+h[:20]+'.bin').read_bytes()
+                  assert len(data)==n and hashlib.sha256(data).hexdigest()==h
+                  packs.append(data)
+              for k,(i,a,n) in t['clips'].items():
+                  b=packs[i][a:a+n]
+                  assert len(b)==n and b.startswith(b'ID3')
+                  if k.startswith(('floors.1.','ui.')) or (k.startswith('terms.') and k.split('.')[1] in ids):
+                      assert re.fullmatch('[a-zA-Z0-9._-]+', k)
+                      (out/(k+'.mp3')).write_bytes(b)
+              print(lang,len(packs),count,len(list(out.iterdir())))
+          PY
+          git add -- speech/
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Verify and assemble English and Slovak preview audio'
+          git push origin HEAD:refs/heads/codex/preview-voices-20261227

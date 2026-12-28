@@ -65,16 +65,20 @@ LANGS = 'sk en cs de pl fr es hu it el bg da et fi hr lt lv nl pt ro sl sv'.spli
 def test(p, base):
     p.add_init_script("window.Audio=class extends Audio{constructor(...a){super(...a);this.addEventListener('playing',()=>window.didPlay=true)}}")
     p.goto(base+'?lang=en')
-    index = p.evaluate('window.hotelSpeechIndex')
-    for num, (digest, size) in enumerate(index['packs']):
-        data = Path('speech', digest[:20]+'.bin').read_bytes()
-        assert len(data)==size and hashlib.sha256(data).hexdigest()==digest, num
-    for key, (i, start, size) in index['clips'].items():
-        assert 0<=i<len(index['packs']) and start>=0 and size>0 and start+size<=index['packs'][i][1],key
-    print(len(index['packs']), 'packs,',len(index['clips']),'clips')
+    tracks = p.evaluate('window.hotelSpeechTracks')
+    assert set(tracks)=={'sk','en'}
+    assert tracks['en']['clips'].keys() <= tracks['sk']['clips'].keys()
+    for lang,index in tracks.items():
+        for num, (digest, size) in enumerate(index['packs']):
+            data = Path('speech', digest[:20]+'.bin').read_bytes()
+            assert len(data)==size and hashlib.sha256(data).hexdigest()==digest, num
+        for key, (i, start, size) in index['clips'].items():
+            assert 0<=i<len(index['packs']) and start>=0 and size>0 and start+size<=index['packs'][i][1],key
+        print(len(index['packs']), 'packs,',len(index['clips']),'clips')
     assert set(p.evaluate('Object.keys(HOTEL.languages)'))==set(LANGS)
     for code in LANGS:
         p.goto(base+'?lang='+code)
+        assert p.evaluate('lang=>hotelSpeechIndex===hotelSpeechTracks[lang]', 'sk' if code=='sk' else 'en'),code
         assert p.locator('html').get_attribute('lang')==code,code
         assert p.locator('.floor').count()==11 and p.locator('#list [data-term]').count()==149,code
         assert p.evaluate("""lang=>{

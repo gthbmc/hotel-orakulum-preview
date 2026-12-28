@@ -39,6 +39,7 @@
     pack = languages[code];
     plural = new Intl.PluralRules(pack.locale);
     document.documentElement.lang = code;
+    speech.select?.(code);
     FLOORS = HOTEL.floors.map(f => ({ ...f, ...pack.floors[f.n] }));
     terms = {};
     for (const f of FLOORS) {
