@@ -11,6 +11,7 @@
     loading?.abort();
     loading=null;
     ++storageEpoch;
+    checking=false;
     track=next;
     window.hotelSpeechIndex=tracks[track];
     ({packs,clips}=tracks[track]);
@@ -19,13 +20,14 @@
     stored=new Set();
     cache=null;
     failed=false;
+    refresh();
   }
   const labels = () => (window.hotelSpeechLabels[document.documentElement.lang] || window.hotelSpeechLabels.en).split('|');
   const speeds = [.85, 1, 1.15, 1.3];
   const key = 'hotel-speech:' + location.pathname.replace(/[^/]*$/, '');
   const player = new Audio();
   let mode = 0, speed = 1, generation = 0, objectURL, current, controller, loading, storageEpoch = 0;
-  let stored = new Set(), cache, failed = false;
+  let stored = new Set(), cache, failed = false, checking=false, refreshId=0;
   try {
     const saved = JSON.parse(localStorage.getItem(key));
     for(const lang of Object.keys(HOTEL.languages)){
@@ -74,20 +76,40 @@
     el('progress').value=bytes/size;
     el('output').textContent=fmt(bytes)+' / '+fmt(size)+' MB'+(failed?' · '+t[11]:'');
     el('.download').textContent=loading?t[8]:t[6];
-    el('.download').disabled=!cache||bytes===size;
+    el('.download').disabled=checking||!cache||bytes===size;
     el('.remove').textContent=t[7];
-    el('.remove').disabled=!cache||!bytes||!!loading;
+    el('.remove').disabled=checking||!cache||!bytes||!!loading;
   }
-  async function refresh(){
+  async function validPack(bytes,pack){
+    if(bytes.byteLength!==pack[1])return false;
+    if(!window.crypto?.subtle)return true;
+    const hash=await crypto.subtle.digest('SHA-256',bytes);
+    return Array.from(new Uint8Array(hash),v=>v.toString(16).padStart(2,'0')).join('')===pack[0];
+  }
+  async function refresh(verify=false){
+    const files=urls, expected=packs, run=++refreshId;
+    checking=verify;paint();
     const epoch=storageEpoch;
     try{
       const c=await caches.open(key);
       const keys=new Set((await c.keys()).map(x=>x.url));
-      if(epoch!==storageEpoch)return;
+      if(epoch!==storageEpoch||run!==refreshId)return;
+      const found=new Set(files.flatMap((u,i)=>keys.has(u)?[i]:[]));
+      if(verify){
+        for(const i of found){
+          if(epoch!==storageEpoch||run!==refreshId)return;
+          const hit=await c.match(files[i]);
+          if(!hit || !await validPack(await hit.arrayBuffer(),expected[i])){
+            found.delete(i);
+            if(hit)await c.delete(files[i]);
+          }
+        }
+      }
+      if(epoch!==storageEpoch||run!==refreshId)return;
       cache=c;
-      stored=new Set(urls.flatMap((u,i)=>keys.has(u)?[i]:[]));
-    } catch {if(epoch!==storageEpoch)return;cache=null;failed=true}
-    paint();
+      stored=found;
+    } catch {if(epoch!==storageEpoch||run!==refreshId)return;cache=null;failed=true}
+    checking=false;paint();
   }
   async function get(i,signal,required=false){
     const u=urls[i], epoch=storageEpoch, pack=packs[i];
@@ -95,16 +117,23 @@
     const hit=await c?.match(u).catch(()=>null);
     if(hit){
       const bytes=await hit.arrayBuffer();
-      if(bytes.byteLength===pack[1])return bytes;
-      await c.delete(u);if(epoch===storageEpoch)stored.delete(i);
+      if(await validPack(bytes,pack))return bytes;
+      await c.delete(u);if(epoch===storageEpoch){stored.delete(i);paint()}
     }
-    const res=await fetch(u,{signal,cache:'no-store'});
-    if(!res.ok)throw Error('HTTP '+res.status);
-    const data=await res.arrayBuffer();
-    if(data.byteLength!==pack[1])throw Error('length');
-    if(window.crypto?.subtle){
-      const hash=await crypto.subtle.digest('SHA-256',data);
-      if(Array.from(new Uint8Array(hash),v=>v.toString(16).padStart(2,'0')).join('')!==pack[0])throw Error('digest');
+    if(signal.aborted)throw new DOMException('Aborted','AbortError');
+    const req=new AbortController();
+    const cancel=()=>req.abort();
+    signal.addEventListener('abort',cancel,{once:true});
+    const timeout=setTimeout(cancel,required?30000:10000);
+    let data;
+    try{
+      const res=await fetch(u,{signal:req.signal,cache:'no-store'});
+      if(!res.ok)throw Error('HTTP '+res.status);
+      data=await res.arrayBuffer();
+      if(!await validPack(data,pack))throw Error('digest');
+    }finally{
+      clearTimeout(timeout);
+      signal.removeEventListener('abort',cancel);
     }
     if(!signal.aborted && epoch===storageEpoch && c){
       try{await c.put(u,new Response(data));if(epoch===storageEpoch){stored.add(i);paint()}}catch(e){if(required)throw e}
@@ -140,20 +169,21 @@
       }
       if(b){b.classList.add('speaking');b.setAttribute('aria-pressed','true');b.title=labels()[8]}
       const [i,startOffset,length]=clips[id];
-      const direct=id.startsWith('ui.') || id.startsWith('floors.1.') ||
-        (id.startsWith('terms.') && HOTEL.floors[0].ids.includes(id.split('.')[1]));
-      // A tap can start native playback synchronously, without waiting for a pack.
-      const nativeFirst=direct && navigator.onLine!==false && !stored.has(i);
-      const routes=direct ? [nativeFirst,!nativeFirst] : [false,false];
+      // Preserve the tap gesture when online. Prefer verified offline packs when present.
+      const nativeFirst=navigator.onLine!==false && !stored.has(i);
+      const routes=[nativeFirst,!nativeFirst];
       let attempt=0;
       async function start(){
         if(token!==generation)return;
         const native=routes[attempt++];
-        let handled=false;
+        let handled=false, watchdog;
+        const clear=()=>clearTimeout(watchdog);
         function retry(e){
           if(handled || token!==generation)return;
           handled=true;
+          clear();
           player.onerror=player.onended=null;
+          player.pause();
           if(attempt<routes.length && e?.name!=='NotAllowedError')return start();
           failure(e);
         }
@@ -168,10 +198,12 @@
           if(objectURL)URL.revokeObjectURL(objectURL);
           objectURL=native?null:src;
           player.onerror=retry;
+          watchdog=setTimeout(()=>retry(new Error('timeout')),8000);
           player.onended=()=>{handled=true;next().catch(failure)};
           player.src=src;
           player.playbackRate=speed;
           await player.play();
+          clear();
         }catch(e){return retry(e)}
       }
       await start();
@@ -203,7 +235,7 @@
       apply();
       updateDemo();
       paint();
-      refresh();
+      refresh(true);
     };
     el('.speed:not(.track) select').onchange=e=>{speed=+e.target.value;apply()};
     el('.modes-audio').onchange=e=>{mode=+e.target.value;apply()};
@@ -223,7 +255,7 @@
       finally{if(epoch===storageEpoch)await refresh()}
 
     };
-    dialog.showModal();paint();refresh();
+    dialog.showModal();paint();refresh(!loading);
   }
   async function download(){
     if(loading){loading.abort();return}

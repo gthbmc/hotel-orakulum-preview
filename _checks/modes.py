@@ -1,0 +1,68 @@
+"""Navigation, automatic playback and audio language presets on narrow screens."""
+import browser as b
+
+def test(p,base):
+ p.add_init_script("""window.played=[];window.Audio=class extends Audio{constructor(){super();window.testAudio=this;this.addEventListener('playing',()=>played.push(this.currentSrc))}}""")
+ p.set_viewport_size(dict(width=360,height=800))
+ p.goto(base+'?lang=sk')
+ def open_panel():
+  p.locator('.sound-toggle:visible').first.click()
+ def close():
+  p.click('dialog .dismiss')
+ def played():
+  b.wait_until(p,'played.length>0')
+  return p.evaluate('played.at(-1)')
+ for code in b.LANGS:
+  p.select_option('#home [data-language]',code)
+  open_panel()
+  assert p.evaluate('document.querySelector("dialog").scrollWidth<=document.querySelector("dialog").clientWidth+1'),code
+  default='sk' if code=='sk' else 'en'
+  assert p.input_value('dialog .track select')==default
+  p.select_option('dialog .track select','en' if default=='sk' else 'sk')
+  close()
+  p.evaluate('played.length=0')
+  p.click('#sound-demo button')
+  assert ('/en/' if default=='sk' else '/sk/') in played()
+  open_panel()
+  assert p.evaluate('testAudio.paused')
+  p.select_option('dialog .track select',default)
+  close()
+ print('22 UI languages: defaults, manual switching, stop and dialog width OK',flush=True)
+ for lang in ['sk','en']:
+  p.goto(base+'?lang='+lang)
+  open_panel()
+  p.check('input[name=listening][value="3"]')
+  close()
+  p.click('[data-floor="11"]')
+  assert 'floors.11.title' in played()
+  p.select_option('#view [data-language]','cs')
+  assert p.evaluate('testAudio.paused')
+  p.click('#view [data-home]')
+  p.select_option('#home [data-language]',lang)
+  p.evaluate('played.length=0')
+  p.click('[data-go="meeting"]')
+  assert '.claim' in played()
+  p.evaluate('played.length=0')
+  p.click('[data-meet="1"]')
+  assert 'ui.is' in played()
+  b.wait_until(p,'played.length>=2')
+  assert '.explanation' in played()
+  p.click('#view [data-home]')
+  open_panel()
+  p.check('input[name=listening][value="2"]')
+  close()
+  p.evaluate('played.length=0')
+  p.click('[data-floor="1"]')
+  assert p.evaluate('testAudio.paused')
+  p.click('[data-start="1"]')
+  assert '/terms.' in played()
+  p.click('#view [data-home]')
+  open_panel()
+  p.check('input[name=listening][value="0"]')
+  close()
+  p.click('[data-floor="1"]')
+  p.click('[data-start="1"]')
+  assert p.evaluate('testAudio.paused')
+  p.click('#view [data-home]')
+  print(lang,'automatic, learning, mute, interruptions and meeting sequence OK',flush=True)
+if __name__=='__main__':b.run(test)
