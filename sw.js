@@ -1,4 +1,4 @@
-const VERSION = 'orakulum-preview-1.6.6';
+const VERSION = 'orakulum-preview-1.7.1';
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'catalogue.js', 'sk.js', 'en.js', 'cs.js',
   'speech.css', 'speech-i18n.js', 'speech-index.js', 'speech.js',
   'awards.css', 'awards-i18n.js', 'awards-art.js', 'awards.js',
@@ -19,7 +19,7 @@ const FILES = ['./', 'index.html', 'style.css', 'app.js', 'catalogue.js', 'sk.js
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png'];
 
 // The hotel guide is available offline in the same languages as the game.
-const guide = ['about/', 'about/about.css', 'about/hotel.svg', 'about/about.js', 'about/breakfast.mp3',
+const guide = ['about/', 'about/about.css', 'about/hotel.svg', 'about/about.js', 'about/breakfast.mp3', 'about/breakfast-sk.mp3',
   ...FILES.filter(f => /^[a-z]{2}\.js$/.test(f) && f !== 'sw.js').map(f => 'about/' + f.slice(0, 2) + '/')];
 FILES.push(...guide);
 

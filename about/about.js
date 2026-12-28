@@ -64,12 +64,14 @@
   const button = document.querySelector('.listen');
   const label = button.querySelector('span');
   const time = button.querySelector('small');
+  const durationLabel = '0:14';
+  time.textContent = durationLabel;
   const jump = document.querySelector('.listen-link');
   if (!clip.canPlayType('audio/mpeg')) return;
   function show(playing) {
     button.classList.toggle('playing', playing);
     label.textContent = playing ? button.dataset.stop : button.dataset.play;
-    if (!playing) time.textContent = '0:15';
+    if (!playing) time.textContent = durationLabel;
   }
   function stop() {
     clip.pause();
