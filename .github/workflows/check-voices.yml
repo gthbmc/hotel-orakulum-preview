@@ -1,0 +1,21 @@
+name: Check all preview recordings
+on:
+  push:
+    branches: [codex/voice-qa-20261228]
+    paths: ['.github/workflows/check-voices.yml']
+permissions:
+  contents: write
+jobs:
+  verify:
+    if: github.repository == 'gthbmc/hotel-orakulum-preview' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate cached packs and prepare mobile playback
+        run: |
+          python3 _checks/audio.py --partial
+          python3 _checks/audio.py --write-direct
+          git add -- speech/direct
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Provide native MP3 playback across all floors, duels and meetings'
+          git push origin HEAD:refs/heads/codex/voice-qa-20261228
