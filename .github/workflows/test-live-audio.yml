@@ -1,0 +1,19 @@
+name: Test preview voice delivery
+on:
+  push:
+    branches: [codex/voice-qa-20261228]
+    paths: ['.github/workflows/test-live-audio.yml']
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium webkit
+      - run: python3 _checks/touch.py
+      - if: always()
+        run: python3 _checks/published.py
