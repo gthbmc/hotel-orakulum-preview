@@ -891,7 +891,7 @@ window.HOTEL.languages.lt = {
       "s": "Kambarinė patalynės spintoje laiko savo liokajų. Labai praverčia. Daugiau niekas apie jį nežino.",
       "d": "DI įrankių naudojimas darbe be organizacijos žinios ar leidimo.",
       "c": "Programuotojai per asmenines paskyras į viešą pokalbių robotą įklijavo konfidencialų kodą. Įmonė įrankio nebuvo patvirtinusi.",
-      "u": "Po draudimo Elemír iš registratūros persikėlė į patalynės spintą. Kambarinė jo pagalbos neatsisakė."
+      "u": "Uždraudėme naudotis pokalbių robotu. Ar patikrinome, ar kolegos juo vis dar naudojasi per asmenines paskyras?"
     },
     "agid": {
       "label": "Agento tapatybė",
@@ -911,7 +911,7 @@ window.HOTEL.languages.lt = {
       "label": "Agento tikslo perėmimas",
       "s": "Elemír išeina pirkti rožių. Kažkas perrašo pirkinių sąrašą. Dabar jis linksmai neša papuošalus ponui Lapinui.",
       "d": "Užpuolikas nukreipia agentą nuo užduoties savo tikslo link. Gali pakakti nurodymo tekste, kurį agentas perskaito.",
-      "c": "Agentas rūšiavo paštą. Perskaitęs vieną laišką ėmė persiųsti konfidencialias žinutes nepažįstamajam. Vis dar pranešė, kad rūšiuoja paštą.",
+      "c": "Agentas turėjo rūšiuoti laiškus. Užuot tai daręs, jis pakluso viename laiške paslėptam nurodymui ir ėmė persiųsti konfidencialias žinutes nepažįstamajam. Kas nutiko pradiniam agento tikslui?",
       "u": "Įtarę tikslo perėmimą palyginkime, ko prašėme ir ką agentas iš tiesų padarė."
     },
     "toolm": {
@@ -932,7 +932,7 @@ window.HOTEL.languages.lt = {
       "label": "Nenumatytas kodo vykdymas",
       "s": "Elemír lagamine randa dėžutę su mygtuku „Paspausk mane“. Paspaudžia. Atsilapoja visos viešbučio durys.",
       "d": "Agentas vykdo kodą ar komandą, kurios kūrėjai nebuvo numatę. Taip užpuolikas gali perimti kompiuterį, kuriame veikia agentas.",
-      "c": "Perskaitęs svetimą failą programavimo padėjėjas be prašymo paleido komandą kūrėjo kompiuteryje.",
+      "c": "Programavimo padėjėjui buvo leista tik perskaityti iš pašalinio asmens gautą failą. Tačiau jis pakluso faile paslėptam nurodymui ir be leidimo paleido kodą programuotojo kompiuteryje.",
       "u": "Paleiskime programavimo agentą atskiroje aplinkoje, kad klaida mažiau grėstų kitoms sistemoms."
     },
     "mempois": {

@@ -891,7 +891,7 @@ window.HOTEL.languages.ro = {
       "s": "Șefa cameristelor ține un Elemír doar al ei în dulapul cu lenjerie. E de mare ajutor. Nimeni altcineva nu știe că e acolo.",
       "d": "Folosirea instrumentelor de IA la serviciu fără știrea sau aprobarea organizației.",
       "c": "Programatorii au introdus cod confidențial într-un chatbot public prin conturile personale. Firma nu aprobase instrumentul.",
-      "u": "După interdicție, Elemír s-a mutat de la recepție în dulapul cu lenjerie. Șefa cameristelor încă îl folosește."
+      "u": "Am interzis folosirea chatbotului. Am verificat dacă angajații îl folosesc în continuare de pe conturile personale?"
     },
     "agid": {
       "label": "Identitatea agentului",
@@ -911,7 +911,7 @@ window.HOTEL.languages.ro = {
       "label": "Deturnarea obiectivului agentului",
       "s": "Elemír pleacă după trandafiri. Cineva îi rescrie lista. Acum duce vesel bijuterii domnului Vulpoi.",
       "d": "Un atacator abate agentul de la sarcina inițială și îl pune în slujba sa. Uneori e suficientă o instrucțiune ascunsă într-un text citit de agent.",
-      "c": "Un agent sorta poșta. După ce a citit un e-mail, a început să redirecționeze mesaje confidențiale către un necunoscut. În rapoarte scria în continuare că sortează poșta.",
+      "c": "În loc să sorteze e-mailurile, agentul a urmat o instrucțiune ascunsă într-unul dintre ele și a început să trimită mesaje confidențiale unui necunoscut. Ce s-a întâmplat cu obiectivul inițial al agentului?",
       "u": "Dacă bănuim o deturnare, să comparăm ce am cerut cu ce a făcut agentul."
     },
     "toolm": {
@@ -932,7 +932,7 @@ window.HOTEL.languages.ro = {
       "label": "Executare neașteptată de cod",
       "s": "Într-o valiză, Elemír găsește o cutiuță cu un buton pe care scrie „Apasă aici”. Apasă. Se deschid toate ușile hotelului.",
       "d": "Un agent execută cod sau o comandă pe care proiectanții nu intenționau să o permită. Un atacator ar putea prelua controlul calculatorului.",
-      "c": "După ce a citit un fișier străin, un asistent de programare a executat o comandă pe calculatorul programatoarei fără să i se ceară.",
+      "c": "Asistentul de programare avea voie doar să citească un fișier primit din afara firmei. A urmat însă o instrucțiune ascunsă în fișier și a executat cod fără permisiune pe calculatorul programatoarei.",
       "u": "Să rulăm agentul într-un mediu separat, ca o greșeală să afecteze cât mai puțin celelalte sisteme."
     },
     "mempois": {

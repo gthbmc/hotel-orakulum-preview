@@ -885,7 +885,7 @@ window.HOTEL.languages.es = {
       "s": "La camarera de pisos tiene un Elemír propio en el armario de la ropa blanca. Le ahorra mucho trabajo. Nadie más sabe que está ahí.",
       "d": "Uso de herramientas de IA en el trabajo sin conocimiento o autorización de la organización.",
       "c": "Unos programadores pegaron código confidencial en un chatbot público desde sus cuentas personales. La empresa no había aprobado la herramienta.",
-      "u": "Tras la prohibición, Elemír pasó de recepción al armario de la ropa blanca. La camarera sigue usándolo."
+      "u": "Prohibimos usar ese chatbot. ¿Hemos comprobado si alguien del equipo sigue usándolo con su cuenta personal?"
     },
     "agid": {
       "label": "identidad del agente",
@@ -905,7 +905,7 @@ window.HOTEL.languages.es = {
       "label": "secuestro del objetivo del agente",
       "s": "Elemír sale a comprar rosas. Alguien le cambia la lista y ahí va, tan contento, a entregarle unas joyas al señor Zorro.",
       "d": "Un atacante consigue que el agente abandone su tarea y haga lo que él quiere. Puede bastar una orden oculta en algo que el agente lee.",
-      "c": "Un agente clasificaba correos. Tras leer uno de ellos empezó a reenviar mensajes confidenciales a un desconocido. En sus informes seguía diciendo que clasificaba correo.",
+      "c": "Un agente debía clasificar correos. En vez de hacerlo, siguió una instrucción oculta en uno de ellos y empezó a reenviar mensajes confidenciales a un desconocido. ¿Qué pasó con el objetivo original del agente?",
       "u": "Si sospechamos que alguien ha desviado al agente de su objetivo, comparemos el encargo con lo que hizo."
     },
     "toolm": {
@@ -926,7 +926,7 @@ window.HOTEL.languages.es = {
       "label": "ejecución inesperada de código",
       "s": "Elemír encuentra una cajita en una maleta. El botón dice «Púlsame». Lo pulsa. Se abren de golpe todas las puertas del hotel.",
       "d": "Un agente ejecuta código o una orden que sus creadores no habían previsto. Un atacante podría llegar a controlar el equipo donde se ejecuta.",
-      "c": "Tras leer un archivo ajeno, un asistente de programación ejecutó una orden en el equipo de una desarrolladora sin que ella se lo pidiera.",
+      "c": "Un asistente de programación solo debía revisar un archivo recibido de un tercero. Siguió una instrucción oculta en el archivo y ejecutó código sin permiso en el equipo de una desarrolladora.",
       "u": "Ejecutemos el agente en un entorno separado para reducir el riesgo de que un error afecte a los demás sistemas."
     },
     "mempois": {

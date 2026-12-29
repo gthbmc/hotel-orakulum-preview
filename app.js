@@ -93,7 +93,7 @@
     for (const el of document.querySelectorAll('[data-text]')) el.textContent = tr(el.dataset.text);
     const licence = $('[data-text="licence"]');
     const code = {sk:'Kód',cs:'Kód',en:'Code',de:'Code',fr:'Code',pl:'Kod',es:'Código',it:'Codice',pt:'Código',el:'Κώδικας',hu:'Kód',bg:'Код',da:'Kode',et:'Kood',fi:'Koodi',hr:'Kôd',lt:'Kodas',lv:'Kods',nl:'Code',ro:'Cod',sl:'Koda',sv:'Kod'};
-    licence.textContent = 'Hotel Orákulum 1.6 · '+code[language]+' (MIT)';
+    licence.textContent = 'Hotel Orákulum 1.7.4 · '+code[language]+' (MIT)';
     speech.home();
     $('#languages').innerHTML = languageMenu();
     $('#q').placeholder = tr('search', { n: languageList.length });
@@ -521,7 +521,7 @@
       const id = 'terms.' + s.id + '.';
       if (s.k === 'm') return speech.auto(s.open ? id+'en '+id+'d '+id+'u' : id+'s', true);
       if (s.k === 's' || s.k === 'c') {
-        if (s.a == null) return speech.auto(id+s.k);
+        if (s.a == null) return speech.auto(id+s.k+(needsContext(s) ? ' '+id+'d' : ''));
         const correct = s.a === s.id;
         return speech.auto(id+'en '+id+'d'+(correct?' '+id+'u':''), !correct && round.misses[s.id]===1);
       }
@@ -581,8 +581,21 @@
     return l < 2 ? 's' : l < 3 ? 'c' : l === 3 ? 'r' : l % 2 ? 'r' : 'x';
   };
 
-  function options(id) {
-    const t = terms[id], bad = o => o === id || t.n.includes(o) || terms[o].n.includes(id);
+  // A rival can fit one particular vignette while being useful in the reverse
+  // direction or in the later, more specific workplace case.
+  const sceneConflicts = {
+    hall: ['misinfo'], invt: ['shadow'], rai: ['gov', 'audit'],
+    dpi: ['jail'], jail: ['dpi', 'pi'], zpi: ['exfil', 'sid'],
+    uce: ['toolm'], distat: ['dist', 'theft'], coder: ['tool'],
+    browser: ['hitl'], ml: ['train']
+  };
+  const caseConflicts = { rai: ['gov', 'audit', 'impact', 'high'], uce: ['toolm', 'ioh'] };
+  // The framed code and the rival hotel alone don't establish responsibility or abuse.
+  const needsContext = s => s.k === 's' && (s.id === 'rai' || s.id === 'distat');
+
+  function options(id, kind) {
+    const omit = (kind === 's' ? sceneConflicts : caseConflicts)[id] || [];
+    const t = terms[id], bad = o => o === id || t.n.includes(o) || terms[o].n.includes(id) || omit.includes(o);
     const near = shuffle(t.x.filter(o => !bad(o))), same = shuffle(t.f.ids.filter(o => !bad(o) && !near.includes(o))), any = shuffle(termIds.filter(o => !bad(o) && terms[o].f !== t.f));
     return shuffle([ id, ...[ ...near.slice(0, 2), ...same, ...any ].slice(0, 3) ]);
   }
@@ -690,7 +703,7 @@
         actionButton('open', tr('reveal')));
     }
     if (s.k === 's' || s.k === 'c') {
-      s.o ??= options(s.id);
+      s.o ??= options(s.id, s.k);
       const done = s.a != null, ok = s.a === s.id;
       const choices = s.o.map(i => {
         const state = !done ? '' : i === s.id ? 'ok' : i === s.a ? 'no' : 'dim';
@@ -707,6 +720,7 @@
         `<div class="pad">
           <p class="kind">${tr(scene ? 'sceneQuestion' : 'caseQuestion')}</p>
           <p class="say">${scene ? t.s : t.c}${say(t,scene?'s':'c')}</p>
+          ${!done && needsContext(s) ? `<p>${t.d}${say(t,'d',tr('definition'))}</p>` : ''}
           ${feedback}${deferred}<div class="opts">${choices}</div>
         </div>`, done ? actionButton('next', tr('next'), 'dark') : '');
       return;

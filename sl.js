@@ -895,7 +895,7 @@ window.HOTEL.languages.sl = {
       "s": "Hotelska gospodinja ima v omari za posteljnino svojega Elemírja. Zelo ji pomaga. Nihče drug ne ve zanj.",
       "d": "Uporaba orodij z UI v službi brez vednosti ali odobritve organizacije.",
       "c": "Razvijalci so se v javni klepetalnik prijavili z osebnimi računi in v klepet prilepili zaupno kodo. Podjetje orodja ni odobrilo.",
-      "u": "Po prepovedi se je Elemír z recepcije preselil v omaro za posteljnino. Gospodinja ga še vedno uporablja."
+      "u": "Prepovedali smo uporabo klepetalnika. Smo preverili, ali ga sodelavci še vedno uporabljajo prek osebnih računov?"
     },
     "agid": {
       "label": "Identiteta agenta (nečloveška identiteta)",
@@ -915,7 +915,7 @@ window.HOTEL.languages.sl = {
       "label": "Ugrabitev cilja agenta",
       "s": "Elemír gre po vrtnice. Nekdo mu popravi nakupovalni seznam. Zdaj veselo dostavlja nakit gospodu Lisjaku.",
       "d": "Napadalec preusmeri agenta od prvotne naloge k svojemu cilju. Zadošča lahko navodilo v gradivu, ki ga agent bere.",
-      "c": "Agent je razvrščal pošto. Po branju enega sporočila je začel neznancu posredovati zaupna sporočila. Še vedno je poročal, da razvršča pošto.",
+      "c": "Agent bi moral razvrščati pošto. Namesto tega je sledil navodilu, ki ga je nekdo skril v eno od sporočil, in začel neznancu posredovati zaupna sporočila. Kaj se je zgodilo s prvotnim ciljem agenta?",
       "u": "Ob sumu ugrabitve cilja primerjajmo, kaj smo agentu naročili in kaj je dejansko storil."
     },
     "toolm": {
@@ -936,7 +936,7 @@ window.HOTEL.languages.sl = {
       "label": "Nepričakovano izvajanje kode",
       "s": "Elemír v kovčku najde škatlico z gumbom »Pritisni me«. Pritisne. Vsa vrata v hotelu se na stežaj odprejo.",
       "d": "Agent zažene kodo ali ukaz, ki ga razvijalci niso predvideli. Tako lahko napadalec prevzame nadzor nad računalnikom, na katerem agent deluje.",
-      "c": "Po branju tuje datoteke je programerski pomočnik brez naročila izvedel ukaz na razvijalčevem računalniku.",
+      "c": "Programerski pomočnik je smel le prebrati datoteko, ki jo je poslala oseba zunaj podjetja. Vendar je sledil navodilu, skritemu v datoteki, in brez dovoljenja zagnal kodo na razvijalčevem računalniku.",
       "u": "Programerskega agenta zaženimo v ločenem okolju, da bo napaka težje prizadela druge sisteme."
     },
     "mempois": {

@@ -891,7 +891,7 @@ window.HOTEL.languages.lv = {
       "s": "Istabene veļas skapī tur savu sulaini. Ļoti palīdz. Neviens cits nezina, ka viņš tur ir.",
       "d": "MI rīku izmantošana darbā bez organizācijas ziņas vai apstiprinājuma.",
       "c": "Izstrādātāji no personiskajiem kontiem ielīmēja konfidenciālu kodu publiskā tērzēšanas robotā. Uzņēmums rīku nebija apstiprinājis.",
-      "u": "Pēc aizlieguma Elemír no reģistratūras pārcēlās uz veļas skapi. Istabene joprojām izmanto viņa palīdzību."
+      "u": "Aizliedzām izmantot tērzēšanas robotu. Vai pārbaudījām, vai kolēģi to joprojām izmanto ar saviem personiskajiem kontiem?"
     },
     "agid": {
       "label": "Aģenta identitāte",
@@ -911,7 +911,7 @@ window.HOTEL.languages.lv = {
       "label": "Aģenta mērķa pārņemšana",
       "s": "Elemír dodas pirkt rozes. Kāds pārraksta iepirkumu sarakstu. Tagad viņš priecīgi nes dārglietas Lapsas kungam.",
       "d": "Uzbrucējs novirza aģentu no uzdevuma sava mērķa labā. Var pietikt ar norādījumu kādā aģenta lasītā tekstā.",
-      "c": "Aģents šķiroja e-pastu. Izlasījis vienu vēstuli, sāka pārsūtīt konfidenciālas ziņas svešiniekam. Joprojām ziņoja, ka šķiro pastu.",
+      "c": "Aģentam bija jāšķiro e-pasta vēstules. Tā vietā tas sekoja vienā vēstulē paslēptam norādījumam un sāka pārsūtīt konfidenciālas ziņas svešiniekam. Kas notika ar aģenta sākotnējo mērķi?",
       "u": "Ja ir aizdomas par mērķa pārņemšanu, salīdzināsim uzdoto ar faktiski paveikto."
     },
     "toolm": {
@@ -932,7 +932,7 @@ window.HOTEL.languages.lv = {
       "label": "Neparedzēta koda izpilde",
       "s": "Elemír koferī atrod kārbiņu ar pogu “Nospied mani”. Nospiež. Visas viesnīcas durvis atsprāgst vaļā.",
       "d": "Aģents izpilda kodu vai komandu, ko izstrādātāji nav paredzējuši. Tas var ļaut uzbrucējam pārņemt datoru, kurā aģents darbojas.",
-      "c": "Izlasījis svešu failu, programmēšanas palīgs bez lūguma izpildīja komandu izstrādātāja datorā.",
+      "c": "Programmēšanas palīgs drīkstēja tikai izlasīt no trešās personas saņemtu failu. Tomēr tas sekoja failā paslēptam norādījumam un bez atļaujas izpildīja kodu izstrādātāja datorā.",
       "u": "Darbināsim programmēšanas aģentu atsevišķā vidē, lai kļūda mazāk apdraudētu citas sistēmas."
     },
     "mempois": {

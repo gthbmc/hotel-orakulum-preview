@@ -18,7 +18,10 @@ def inspect(lang):
   assert 0<=i<len(packs) and a>=0 and n>0
   b=packs[i][a:a+n]
   assert len(b)==n and b.startswith(b'ID3'),k
-  p=out/(k+'.mp3')
+  revision=t.get('direct',{}).get(k,'')
+  assert not revision or re.fullmatch(r'[0-9]+(?:\.[0-9]+){1,3}',revision)
+  p=out/revision/(k+'.mp3')
+  if '--write-direct' in sys.argv:p.parent.mkdir(parents=True,exist_ok=True)
   if '--write-direct' in sys.argv and not p.exists():p.write_bytes(b)
   if p.exists():assert p.read_bytes()==b,k
   elif '--partial' not in sys.argv:raise AssertionError(k)
@@ -29,7 +32,8 @@ def inspect(lang):
    assert pos==start
    pos+=n
   assert pos==len(b)
- print(lang,'packs',len(packs),'keys',len(t['clips']),'unique',len(samples),'direct',len(list(out.glob('*.mp3'))),flush=True)
+ assert set(t.get('direct',{}))<=set(t['clips'])
+ print(lang,'packs',len(packs),'keys',len(t['clips']),'unique',len(samples),'direct',sum((out/t.get('direct',{}).get(k,'')/(k+'.mp3')).is_file() for k in t['clips']),flush=True)
  if '--decode' in sys.argv:
   def check(item):
    (i,a,n),k=item

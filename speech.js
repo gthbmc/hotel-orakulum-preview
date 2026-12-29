@@ -2,7 +2,7 @@
   const tracks = window.hotelSpeechTracks;
   const packURL = ([hash]) => new URL('speech/'+hash.slice(0,20)+'.bin', document.baseURI).href;
   const valid = new Set(Object.values(tracks).flatMap(t=>t.packs.map(packURL)));
-  let track, packs, clips, urls, size;
+  let track, packs, clips, urls, size, initialLookup;
   const choices = {};
   function select(code) {
     const next = choices[code] || (code==='sk'?'sk':'en');
@@ -20,7 +20,7 @@
     stored=new Set();
     cache=null;
     failed=false;
-    refresh();
+    initialLookup=refresh();
   }
   const labels = () => (window.hotelSpeechLabels[document.documentElement.lang] || window.hotelSpeechLabels.en).split('|');
   const speeds = [.85, 1, 1.15, 1.3];
@@ -170,6 +170,10 @@
       if(b){b.classList.add('speaking');b.setAttribute('aria-pressed','true');b.title=labels()[8]}
       const [i,startOffset,length]=clips[id];
       // Preserve the tap gesture when online. Prefer verified offline packs when present.
+      // A reload can finish before the first cache inventory. Consult it
+      // before using the network, even when navigator.onLine is misleading.
+      if(!cache && initialLookup)await initialLookup;
+      if(token!==generation)return;
       const nativeFirst=navigator.onLine!==false && !stored.has(i);
       const routes=[nativeFirst,!nativeFirst];
       let attempt=0;
@@ -189,7 +193,11 @@
         }
         try {
           let src;
-          if(native)src=new URL('speech/direct/'+track+'/'+id+'.mp3',document.baseURI).href;
+          if(native){
+            // Preserve the original URLs for tabs still running the older script.
+            const revision=tracks[track].direct?.[id];
+            src=new URL('speech/direct/'+track+'/'+(revision?revision+'/':'')+id+'.mp3',document.baseURI).href;
+          }
           else {
             const data=await get(i,signal);
             if(token!==generation)return;

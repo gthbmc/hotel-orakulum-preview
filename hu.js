@@ -888,7 +888,7 @@ window.HOTEL.languages.hu = {
       "s": "A szobaasszony az ágyneműs szekrényben tartja a saját Elemírjét. Nagy segítség. Más nem is tud róla.",
       "d": "MI-eszközök munkahelyi használata a szervezet tudta vagy jóváhagyása nélkül.",
       "c": "Fejlesztők a saját fiókjukból bizalmas kódot másoltak egy nyilvános csevegőrobotba. A cég nem hagyta jóvá az eszközt.",
-      "u": "A tiltás után Elemír a recepcióról az ágyneműs szekrénybe költözött. A szobaasszony azóta is használja."
+      "u": "Megtiltottuk a csevegőrobot használatát. Megnéztük, hogy a kollégák a saját fiókjukból továbbra is használják-e?"
     },
     "agid": {
       "label": "Az ügynök saját azonosítója",
@@ -908,7 +908,7 @@ window.HOTEL.languages.hu = {
       "label": "Az ügynök céljának eltérítése",
       "s": "Elemír elindul rózsát venni. Valaki átírja a bevásárlólistáját. Most épp boldogan szállít ékszereket Róka úrnak.",
       "d": "A támadó ráveszi az ügynököt, hogy az eredeti feladat helyett az ő célját kövesse. Ehhez elég lehet egy utasítás az ügynök által olvasott szövegben.",
-      "c": "Egy ügynök leveleket válogatott. Az egyik üzenet elolvasása után bizalmas leveleket kezdett továbbítani egy idegennek. Továbbra is azt jelentette, hogy válogat.",
+      "c": "Az ügynöknek leveleket kellett válogatnia. Az egyik levélbe rejtett utasítást követve ehelyett bizalmas üzeneteket kezdett továbbítani egy idegennek. Mi történt az ügynök eredeti céljával?",
       "u": "Ha az ügynök eltérítésére gyanakszunk, vessük össze, mit kértünk tőle, és mit tett valójában."
     },
     "toolm": {
@@ -929,7 +929,7 @@ window.HOTEL.languages.hu = {
       "label": "Váratlan kódfuttatás",
       "s": "Elemír egy bőröndben kis dobozt talál. A gombjára az van írva, hogy „Nyomj meg!” Megnyomja. A szálloda összes ajtaja kivágódik.",
       "d": "Az ügynök olyan kódot vagy parancsot futtat, amelynek futtatására a fejlesztők nem számítottak. Így egy támadó akár az ügynököt futtató számítógép felett is átveheti az irányítást.",
-      "c": "Egy idegentől kapott fájl elolvasása után a programozási asszisztens külön kérés nélkül lefuttatott egy parancsot a fejlesztő gépén.",
+      "c": "A programozási asszisztens csak olvasásra kapott engedélyt. Egy kívülről kapott fájlba rejtett utasítást követve mégis kódot futtatott a fejlesztő gépén.",
       "u": "Futtassuk elkülönített környezetben a programozó ügynököt, hogy egy hiba kisebb eséllyel érintse a többi rendszert."
     },
     "mempois": {

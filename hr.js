@@ -890,7 +890,7 @@ window.HOTEL.languages.hr = {
       "s": "Domaćica hotela drži vlastitog Elemíra u ormaru za posteljinu. Puno joj pomaže. Nitko drugi ne zna za njega.",
       "d": "Uporaba alata umjetne inteligencije na poslu bez znanja ili odobrenja organizacije.",
       "c": "Programeri su se prijavili na javni razgovorni bot s osobnih računa i u razgovor zalijepili povjerljiv kod. Tvrtka nije odobrila taj alat.",
-      "u": "Nakon zabrane Elemír se s recepcije preselio u ormar za posteljinu. Domaćica se njime i dalje služi."
+      "u": "Zabranili smo uporabu razgovornog bota. Jesmo li provjerili koriste li ga kolege i dalje preko osobnih računa?"
     },
     "agid": {
       "label": "Identitet agenta (neljudski identitet)",
@@ -910,7 +910,7 @@ window.HOTEL.languages.hr = {
       "label": "Preotimanje cilja agenta",
       "s": "Elemír krene po ruže. Netko mu prepravi popis za kupnju. Sad veselo dostavlja nakit gospodinu Liscu.",
       "d": "Napadač preusmjerava agenta sa zadanog posla na svoj cilj. Dovoljna može biti uputa podmetnuta u ono što agent čita.",
-      "c": "Agent je razvrstavao poštu. Nakon jedne poruke počeo je prosljeđivati povjerljive poruke neznancu. I dalje je javljao da razvrstava poštu.",
+      "c": "Agent je trebao razvrstavati poštu. Umjesto toga slijedio je uputu koju je netko sakrio u jednoj poruci i počeo prosljeđivati povjerljive poruke neznancu. Što se dogodilo s prvotnim ciljem agenta?",
       "u": "Ako sumnjamo da je netko preoteo cilj, usporedimo što smo tražili s onim što je agent učinio."
     },
     "toolm": {
@@ -931,7 +931,7 @@ window.HOTEL.languages.hr = {
       "label": "Neočekivano izvršavanje koda",
       "s": "Elemír u koferu nađe kutijicu s gumbom „Pritisni me”. Pritisne. Sva se vrata hotela širom otvore.",
       "d": "Agent pokrene kod ili naredbu koju autori nisu predvidjeli. Napadač bi time mogao preuzeti računalo na kojem agent radi.",
-      "c": "Nakon čitanja tuđe datoteke programerski pomoćnik samoinicijativno je pokrenuo naredbu na programerovu računalu.",
+      "c": "Programerski pomoćnik smio je samo pročitati datoteku koju je poslala treća osoba. Ipak je slijedio uputu skrivenu u datoteci i bez dopuštenja pokrenuo kod na programerovu računalu.",
       "u": "Pokrenimo agenta u odvojenom okruženju da pogreška teže zahvati druge sustave."
     },
     "mempois": {
@@ -1015,7 +1015,7 @@ window.HOTEL.languages.hr = {
       "label": "Zlonamjerni program koji koristi jezični model",
       "s": "Provalnik stigne do sefa. Tu mu završava plan. Nazove Elemíra, posluša savjet pa ga opet nazove da pita što dalje.",
       "d": "Zlonamjerni program tijekom rada pita jezični model za savjet i mijenja sljedeće postupke prema odgovorima.",
-      "c": "Analitičari su otkrili da program stalno pita jezični model što dalje. Ponašanje se mijenjalo sa svakim odgovorom.",
+      "c": "Analitičari su otkrili da je zlonamjerni program stalno pitao jezični model što učiniti dalje. Sa svakim odgovorom mijenjao je ponašanje.",
       "u": "Provjerimo je li zlonamjerni program tijekom rada kontaktirao model."
     },
     "jack": {

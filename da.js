@@ -885,7 +885,7 @@ window.HOTEL.languages.da = {
       "s": "Oldfruen har sin egen Elemír i linnedskabet. Han er en stor hjælp. Ingen andre ved, han er der.",
       "d": "Brug af AI på arbejdet uden organisationens viden eller godkendelse.",
       "c": "Udviklere indsatte fortrolig kode i en offentlig chatbot fra deres private konti. Firmaet havde ikke godkendt værktøjet.",
-      "u": "Efter forbuddet flyttede Elemír fra receptionen til linnedskabet. Oldfruen bruger ham stadig."
+      "u": "Vi har forbudt brugen af den chatbot. Har vi tjekket, om nogen i teamet stadig bruger den via en privat konto?"
     },
     "agid": {
       "label": "Agentens identitet",
@@ -905,7 +905,7 @@ window.HOTEL.languages.da = {
       "label": "Kapring af agentens mål",
       "s": "Elemír går ud for at købe roser. Nogen skriver indkøbssedlen om. Nu er han på vej til hr. Ræv med smykker og et stort smil.",
       "d": "En angriber får agenten til at opgive sin opgave og arbejde for angriberen. En instruks i det, agenten læser, kan være nok.",
-      "c": "En agent sorterede post. Efter én bestemt mail begyndte den at videresende fortrolige beskeder til en fremmed. Den meldte stadig, at den sorterede post.",
+      "c": "En agent skulle sortere e-mails. I stedet fulgte den en skjult instruks i en af dem og begyndte at videresende fortrolige beskeder til en fremmed. Hvad skete der med agentens oprindelige mål?",
       "u": "Ved mistanke om kapring bør vi sammenligne det, vi bad om, med det, agenten faktisk gjorde."
     },
     "toolm": {
@@ -926,7 +926,7 @@ window.HOTEL.languages.da = {
       "label": "Uventet kørsel af kode",
       "s": "Elemír finder en lille æske i en kuffert. På en knap står der »Tryk her«. Det gør han. Alle hotellets døre springer op.",
       "d": "En agent kører kode eller en kommando, som udviklerne ikke havde tiltænkt den. En angriber kan måske få kontrol over computeren.",
-      "c": "Efter at have læst en fremmed fil kørte en kodeassistent en kommando på udviklerens computer uden at være blevet bedt om det.",
+      "c": "En kodeassistent skulle kun gennemgå en fil fra en tredjepart. Den fulgte en skjult instruks i filen og kørte kode på udviklerens computer uden tilladelse.",
       "u": "Lad kodeagenten arbejde i et isoleret miljø, så en fejl ikke så let rammer andre systemer."
     },
     "mempois": {

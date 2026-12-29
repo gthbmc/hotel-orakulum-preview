@@ -885,7 +885,7 @@ window.HOTEL.languages.de = {
       "s": "Die Hausdame hält sich im Wäscheschrank einen eigenen Elemír. Er ist eine große Hilfe. Sonst weiß niemand von ihm.",
       "d": "Beschäftigte nutzen bei der Arbeit KI-Werkzeuge ohne Wissen oder Zustimmung ihrer Organisation.",
       "c": "Entwickler fügten über ihre privaten Konten vertraulichen Code in einen öffentlichen Chatbot ein. Die Firma hatte das Werkzeug nicht freigegeben.",
-      "u": "Nach dem Verbot zog Elemír von der Rezeption in den Wäscheschrank um. Die Hausdame nutzt ihn weiter."
+      "u": "Wir haben den Chatbot verboten. Haben wir geprüft, ob ihn jemand im Team über ein privates Konto weiter nutzt?"
     },
     "agid": {
       "label": "Agentenidentität (nichtmenschliche Identität)",
@@ -905,7 +905,7 @@ window.HOTEL.languages.de = {
       "label": "Umlenken des Agentenziels",
       "s": "Elemír geht los, um Rosen zu kaufen. Jemand schreibt seinen Einkaufszettel um. Jetzt liefert er fröhlich Schmuck bei Herrn Fuchs ab.",
       "d": "Ein Angreifer bringt einen Agenten von seiner Aufgabe ab. Der Agent verfolgt nun das Ziel des Angreifers. Dazu kann eine Anweisung in einem Text genügen, den der Agent liest.",
-      "c": "Ein Agent sortierte E-Mails. Nachdem er eine davon gelesen hatte, leitete er vertrauliche Nachrichten an einen Fremden weiter. Laut eigener Auskunft sortierte er weiter die Post.",
+      "c": "Ein Agent sollte E-Mails sortieren. Auf eine versteckte Anweisung in einer Mail hin leitete er stattdessen vertrauliche Nachrichten an einen Fremden weiter. Was ist mit dem ursprünglichen Ziel des Agenten passiert?",
       "u": "Wenn wir vermuten, dass jemand den Agenten umgelenkt hat, vergleichen wir seinen Auftrag mit dem, was er tatsächlich getan hat."
     },
     "toolm": {
@@ -926,7 +926,7 @@ window.HOTEL.languages.de = {
       "label": "Unbeabsichtigte Codeausführung",
       "s": "In einem Koffer findet Elemír eine kleine Schachtel. Auf dem Knopf steht „Drück mich“. Er drückt. Sämtliche Türen im Hotel springen auf.",
       "d": "Ein Agent führt Code oder einen Befehl aus, den seine Entwickler nie dafür vorgesehen haben. So könnte ein Angreifer die Kontrolle über den Rechner des Agenten erlangen.",
-      "c": "Ein Programmierassistent las eine fremde Datei und führte dann ungefragt einen Befehl auf dem Rechner einer Entwicklerin aus.",
+      "c": "Ein Programmierassistent sollte eine fremde Datei nur prüfen. Er folgte einer darin versteckten Anweisung und führte ohne Erlaubnis Code auf dem Rechner einer Entwicklerin aus.",
       "u": "Lassen wir den Programmieragenten in einer isolierten Umgebung laufen. So gefährdet ein Fehler weniger leicht die übrigen Systeme."
     },
     "mempois": {

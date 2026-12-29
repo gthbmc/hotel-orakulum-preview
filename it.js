@@ -885,7 +885,7 @@ window.HOTEL.languages.it = {
       "s": "La governante tiene un Elemír tutto suo nell’armadio della biancheria. Le dà una gran mano. Nessun altro sa che è lì.",
       "d": "Uso di strumenti di IA sul lavoro senza che l’organizzazione lo sappia o lo abbia autorizzato.",
       "c": "Alcuni sviluppatori hanno incollato codice riservato in un chatbot pubblico dai propri account personali. L’azienda non aveva approvato lo strumento.",
-      "u": "Dopo il divieto Elemír si è trasferito dalla reception all’armadio della biancheria. La governante lo usa ancora."
+      "u": "Abbiamo vietato l’uso di quel chatbot. Abbiamo verificato se qualcuno in ufficio continua a usarlo con un account personale?"
     },
     "agid": {
       "label": "Identità dell’agente (identità non umana)",
@@ -905,7 +905,7 @@ window.HOTEL.languages.it = {
       "label": "Dirottamento dell’obiettivo dell’agente",
       "s": "Elemír esce a comprare rose. Qualcuno gli riscrive la lista della spesa. Ora, tutto allegro, consegna gioielli al signor Volpe.",
       "d": "Un aggressore distoglie l’agente dal suo compito e lo mette al proprio servizio. Può bastare un’istruzione nascosta in un documento che l’agente legge.",
-      "c": "Un agente smistava la posta. Dopo aver letto un’email ha iniziato a inoltrare messaggi riservati a uno sconosciuto. Diceva ancora di smistare la posta.",
+      "c": "Un agente doveva smistare le email. Seguendo un’istruzione nascosta in una di esse, ha iniziato invece a inoltrare messaggi riservati a uno sconosciuto. Che fine ha fatto l’obiettivo iniziale dell’agente?",
       "u": "Se sospettiamo un dirottamento, confrontiamo ciò che abbiamo chiesto all’agente con quello che ha fatto davvero."
     },
     "toolm": {
@@ -926,7 +926,7 @@ window.HOTEL.languages.it = {
       "label": "Esecuzione imprevista di codice",
       "s": "Elemír trova una scatoletta in una valigia. C’è un pulsante con la scritta «Premimi». Lo preme. Tutte le porte dell’hotel si spalancano.",
       "d": "Un agente esegue codice o comandi non previsti dai progettisti. Chi attacca potrebbe così prendere il controllo del computer su cui gira l’agente.",
-      "c": "Dopo aver letto un file altrui, un assistente di programmazione ha eseguito un comando sul computer della sviluppatrice senza che nessuno glielo chiedesse.",
+      "c": "Un assistente di programmazione doveva solo esaminare un file ricevuto da terzi. Ha seguito un’istruzione nascosta nel file e ha eseguito del codice senza autorizzazione sul computer della sviluppatrice.",
       "u": "Eseguiamo l’agente di programmazione in un ambiente separato per ridurre il rischio che un errore coinvolga gli altri sistemi."
     },
     "mempois": {

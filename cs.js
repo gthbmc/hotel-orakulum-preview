@@ -902,7 +902,7 @@ window.HOTEL.languages.cs = {
       "s": "Pokojská má ve skříni na prádlo vlastního Elemíra. Ušetří jí spoustu práce. Jen o něm nikdo jiný neví.",
       "d": "Používání nástrojů AI v práci bez vědomí nebo souhlasu organizace.",
       "c": "Vývojáři přes soukromé účty vkládali důvěrný kód do veřejného chatbota. Firma používání tohoto nástroje neschválila.",
-      "u": "Po zákazu se Elemír přestěhoval z recepce do skříně na prádlo. Pokojská ho používá dál."
+      "u": "Používání toho chatbota jsme zakázali. Ověřili jsme, jestli ho kolegové dál nepoužívají přes soukromé účty?"
     },
     "agid": {
       "label": "identita agenta",
@@ -922,7 +922,7 @@ window.HOTEL.languages.cs = {
       "label": "podvržení cíle agenta",
       "s": "Elemír vyrazil pro růže. Cestou mu někdo přepsal nákupní seznam a teď s úsměvem nese panu Lišákovi šperky.",
       "d": "Útočník odvede agenta od původního úkolu a přiměje ho, aby pracoval pro něj. Někdy k tomu stačí pokyn podstrčený v textu, který agent čte.",
-      "c": "Agent měl třídit poštu. Po přečtení jednoho e-mailu začal přeposílat důvěrné zprávy cizímu člověku. Dál ovšem hlásil, že třídí poštu.",
+      "c": "Agent měl třídit e-maily. Na pokyn ukrytý v jednom z nich začal místo toho přeposílat důvěrné zprávy cizímu člověku. Co se stalo s původním cílem agenta?",
       "u": "Pokud máme podezření, že někdo agentovi podvrhl jiný cíl, porovnejme zadání s tím, co agent skutečně udělal."
     },
     "toolm": {
@@ -943,7 +943,7 @@ window.HOTEL.languages.cs = {
       "label": "neočekávané spuštění kódu",
       "s": "Elemír našel v kufru krabičku s tlačítkem a nápisem „Stiskni mě“. Stiskl. V celém hotelu se naráz otevřely dveře.",
       "d": "Agent spustí kód nebo příkaz, který podle záměru tvůrců spouštět neměl. Útočník tak může získat kontrolu nad počítačem, na kterém agent běží.",
-      "c": "Asistent pro programování přečetl cizí soubor a pak na počítači vývojáře spustil příkaz, který mu vývojář nezadal.",
+      "c": "Asistent pro programování měl cizí soubor jen zkontrolovat. Poslechl však pokyn ukrytý v souboru a bez povolení spustil na počítači vývojáře kód.",
       "u": "Spouštějme agenta pro programování v odděleném prostředí, aby svým případným omylem neohrozil ostatní systémy."
     },
     "mempois": {

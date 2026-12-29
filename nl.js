@@ -885,7 +885,7 @@ window.HOTEL.languages.nl = {
       "s": "De huishoudster heeft een eigen Elemír in de linnenkast. Een geweldige hulp. Niemand anders weet dat hij er is.",
       "d": "Op het werk AI gebruiken zonder dat de organisatie ervan weet of toestemming heeft gegeven.",
       "c": "Ontwikkelaars plakten via hun privéaccounts vertrouwelijke code in een openbare chatbot die het bedrijf niet had goedgekeurd.",
-      "u": "Na het verbod verhuisde Elemír van de receptie naar de linnenkast. De huishoudster gebruikt hem nog steeds."
+      "u": "We hebben het gebruik van die chatbot verboden. Hebben we al nagegaan of collega’s hem nog via hun privéaccount gebruiken?"
     },
     "agid": {
       "label": "Identiteit van een agent",
@@ -905,7 +905,7 @@ window.HOTEL.languages.nl = {
       "label": "Kaping van het doel van een agent",
       "s": "Elemír gaat rozen kopen. Iemand verandert zijn boodschappenlijstje. Nu bezorgt hij opgewekt juwelen bij meneer Vos.",
       "d": "Een aanvaller stuurt een agent van zijn taak af en laat hem een ander doel nastreven. Een verborgen instructie in een tekst die de agent leest, kan al genoeg zijn.",
-      "c": "Een agent sorteerde e-mail. Na het lezen van één bericht stuurde hij vertrouwelijke post door naar een vreemde. Hij meldde nog steeds dat hij post sorteerde.",
+      "c": "Een agent moest e-mails sorteren. Door een verborgen instructie in een van de mails stuurde hij in plaats daarvan vertrouwelijke berichten door naar een onbekende. Wat gebeurde er met zijn oorspronkelijke doel?",
       "u": "Vergelijk bij een vermoeden van doelkaping de oorspronkelijke opdracht met wat de agent echt heeft gedaan."
     },
     "toolm": {
@@ -926,7 +926,7 @@ window.HOTEL.languages.nl = {
       "label": "Onverwachte uitvoering van code",
       "s": "Elemír vindt een doosje in een koffer. Op de knop staat ‘Druk hier’. Dat doet hij. Alle deuren van het hotel zwaaien open.",
       "d": "Een agent voert code of een opdracht uit die de makers nooit hebben bedoeld. Een aanvaller kan daardoor mogelijk de computer overnemen.",
-      "c": "Na het lezen van een bestand van een ander voerde een programmeerassistent ongevraagd een opdracht uit op de computer van de ontwikkelaar.",
+      "c": "Een programmeerassistent mocht alleen een bestand van een derde controleren. Hij volgde een verborgen instructie in het bestand en voerde zonder toestemming code uit op de computer van de ontwikkelaar.",
       "u": "Laat de programmeeragent in een aparte omgeving werken. Dan heeft een fout minder snel gevolgen voor onze andere systemen."
     },
     "mempois": {

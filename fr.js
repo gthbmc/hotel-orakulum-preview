@@ -886,7 +886,7 @@ window.HOTEL.languages.fr = {
       "s": "La gouvernante cache son propre Elemír dans l’armoire à linge. Il lui rend bien des services. Personne d’autre ne sait qu’il est là.",
       "d": "Utilisation d’outils d’IA au travail à l’insu de l’organisation ou sans son accord.",
       "c": "Des développeurs ont collé du code confidentiel dans un assistant public via leurs comptes personnels. L’entreprise n’avait pas autorisé cet outil.",
-      "u": "Après l’interdiction, Elemír est passé de la réception à l’armoire à linge. La gouvernante s’en sert toujours."
+      "u": "On a interdit ce chatbot. A-t-on vérifié si des collègues continuent à l’utiliser avec leur compte personnel ?"
     },
     "agid": {
       "label": "Identité de l’agent (identité non humaine)",
@@ -906,7 +906,7 @@ window.HOTEL.languages.fr = {
       "label": "Détournement de l’objectif d’un agent",
       "s": "Elemír part acheter des roses. Quelqu’un modifie sa liste de courses. Le voilà tout content de livrer des bijoux à M. Renard.",
       "d": "L’attaquant détourne l’agent de sa mission pour lui faire poursuivre son propre objectif. Une consigne glissée dans un texte que l’agent lit peut suffire.",
-      "c": "Un agent triait le courrier. À la lecture d’un message, il s’est mis à transférer des courriels confidentiels à un inconnu. Il disait toujours faire du tri.",
+      "c": "Un agent devait trier les courriels. En suivant une consigne cachée dans l’un d’eux, il s’est mis à transférer des messages confidentiels à un inconnu au lieu de les trier. Qu’est devenu l’objectif initial de l’agent ?",
       "u": "Si on soupçonne un détournement, comparons ce qu’on a demandé à l’agent et ce qu’il a réellement fait."
     },
     "toolm": {
@@ -927,7 +927,7 @@ window.HOTEL.languages.fr = {
       "label": "Exécution de code imprévue",
       "s": "Dans une valise, Elemír trouve un petit boîtier muni d’un bouton « Appuyez ici ». Il appuie. Toutes les portes de l’hôtel s’ouvrent en grand.",
       "d": "Un agent exécute du code ou une commande que ses concepteurs n’avaient pas prévu de lui faire exécuter. Un attaquant pourrait ainsi prendre la main sur l’ordinateur qui héberge l’agent.",
-      "c": "Après avoir lu un fichier reçu d’un tiers, un assistant de programmation a exécuté une commande sur l’ordinateur d’une développeuse sans qu’elle le lui demande.",
+      "c": "Un assistant de programmation devait seulement examiner un fichier reçu d’un tiers. Il a suivi une consigne cachée dans le fichier et a exécuté du code sans autorisation sur l’ordinateur d’une développeuse.",
       "u": "Faisons tourner l’agent de programmation dans un environnement séparé pour limiter les effets d’une erreur sur nos autres systèmes."
     },
     "mempois": {

@@ -888,7 +888,7 @@ window.HOTEL.languages.et = {
       "s": "Toateenijal on pesukapis oma Elemír. Temast on suur abi. Keegi teine ei tea ta olemasolust.",
       "d": "Tehisintellektitööriistade kasutamine tööl organisatsiooni teadmata või loata.",
       "c": "Arendajad kleepisid oma isiklike kontode kaudu avalikku vestlusrobotisse konfidentsiaalset koodi. Ettevõte polnud tööriista heaks kiitnud.",
-      "u": "Pärast keeldu kolis Elemír vastuvõtust pesukappi. Toateenija kasutab tema abi edasi."
+      "u": "Keelasime vestlusroboti kasutamise. Kas oleme uurinud, kas kolleegid kasutavad seda endiselt oma isiklike kontode kaudu?"
     },
     "agid": {
       "label": "Agendi identiteet",
@@ -908,7 +908,7 @@ window.HOTEL.languages.et = {
       "label": "Agendi eesmärgi kaaperdamine",
       "s": "Elemír läheb roose ostma. Keegi kirjutab ostunimekirja ümber. Nüüd viib ta rõõmsalt härra Rebasele ehteid.",
       "d": "Ründaja paneb agendi algsest ülesandest loobuma ja hoopis ründaja huvides tegutsema. Piisata võib agendi loetavasse teksti peidetud juhisest.",
-      "c": "Agent sortis e-kirju. Üht neist lugenud, hakkas ta võõrale salajasi sõnumeid edastama. Ise teatas endiselt, et sordib posti.",
+      "c": "Agent pidi e-kirju sortima. Selle asemel järgis ta ühte kirja peidetud juhist ja hakkas võõrale konfidentsiaalseid sõnumeid edastama. Mis juhtus agendi algse eesmärgiga?",
       "u": "Kui kahtlustame eesmärgi kaaperdamist, võrdleme agendile antud ülesannet sellega, mida ta päriselt tegi."
     },
     "toolm": {
@@ -929,7 +929,7 @@ window.HOTEL.languages.et = {
       "label": "Ootamatu koodi käivitamine",
       "s": "Elemír leiab kohvrist väikese karbi nupuga „Vajuta mind“. Vajutab. Hotellis paiskuvad kõik uksed valla.",
       "d": "Agent käivitab koodi või käsu, mille täitmist arendajad ei kavandanud. See võib anda ründajale kontrolli arvuti üle, kus agent töötab.",
-      "c": "Pärast võõra faili lugemist käivitas programmeerimisabiline arendaja arvutis käsu, ilma et keegi oleks palunud.",
+      "c": "Programmeerimisabilisel oli luba võõralt saadud faili ainult lugeda. Faili peidetud juhist järgides käivitas ta aga arendaja arvutis loata koodi.",
       "u": "Käitame programmeerimisagenti eraldi keskkonnas, et viga väiksema tõenäosusega muid süsteeme mõjutaks."
     },
     "mempois": {

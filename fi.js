@@ -885,7 +885,7 @@ window.HOTEL.languages.fi = {
       "s": "Kerrossiivoojalla on oma Elemír liinavaatekaapissa. Hänestä on paljon apua. Kukaan muu ei tiedä hänestä.",
       "d": "Tekoälyn käyttö työssä organisaation tietämättä tai ilman sen hyväksyntää.",
       "c": "Kehittäjät liittivät luottamuksellista koodia julkiseen bottiin omilla tileillään. Yritys ei ollut hyväksynyt työkalua.",
-      "u": "Kiellon jälkeen Elemír muutti vastaanotosta liinavaatekaappiin. Siivooja käyttää häntä edelleen."
+      "u": "Kielsimme chatbotin käytön. Tarkistimmeko, käyttävätkö työkaverit sitä yhä henkilökohtaisilla tileillään?"
     },
     "agid": {
       "label": "Agentin oma identiteetti",
@@ -905,7 +905,7 @@ window.HOTEL.languages.fi = {
       "label": "Agentin tavoitteen kaappaus",
       "s": "Elemír lähtee ostamaan ruusuja. Joku kirjoittaa ostoslistan uusiksi. Nyt hän vie iloisena koruja herra Ketulle.",
       "d": "Agentti hylkää alkuperäisen tehtävänsä ja ryhtyy ajamaan hyökkääjän asiaa. Luettavaan aineistoon piilotettu ohje voi riittää.",
-      "c": "Agentti lajitteli postia. Yhden viestin luettuaan se alkoi välittää salaisia viestejä tuntemattomalle. Se raportoi yhä lajittelevansa postia.",
+      "c": "Agentin piti lajitella sähköposteja. Sen sijaan se noudatti yhteen viestiin piilotettua ohjetta ja alkoi välittää luottamuksellisia viestejä tuntemattomalle. Mitä agentin alkuperäiselle tavoitteelle tapahtui?",
       "u": "Verrataan pyytämäämme tehtävää siihen, mitä agentti oikeasti teki."
     },
     "toolm": {
@@ -926,7 +926,7 @@ window.HOTEL.languages.fi = {
       "label": "Odottamaton koodin suoritus",
       "s": "Elemír löytää laukusta rasian. Napissa lukee ”Paina minua”. Hän painaa. Hotellin kaikki ovet aukeavat.",
       "d": "Agentti suorittaa koodia tai komennon, jota suunnittelijat eivät tarkoittaneet sen suoritettavaksi. Hyökkääjä voi saada tietokoneen hallintaansa.",
-      "c": "Luettuaan ulkopuolisen tiedoston ohjelmointiavustaja suoritti kehittäjän tietokoneella komennon pyytämättä.",
+      "c": "Ohjelmointiavustaja sai vain lukea ulkopuoliselta saadun tiedoston. Se kuitenkin noudatti tiedostoon piilotettua ohjetta ja suoritti koodia kehittäjän tietokoneella ilman lupaa.",
       "u": "Ajetaan ohjelmointiagentti erillisessä ympäristössä, jotta virhe ei yhtä helposti vaikuta muihin järjestelmiin."
     },
     "mempois": {

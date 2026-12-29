@@ -885,7 +885,7 @@ window.HOTEL.languages.pt = {
       "s": "A governanta guarda um Elemír só para ela no armário da roupa branca. Dá um jeitão. Mais ninguém sabe que lá está.",
       "d": "Uso de ferramentas de IA no trabalho sem conhecimento ou autorização da organização.",
       "c": "Uns programadores usaram contas pessoais para colar código confidencial num assistente público que a empresa não tinha autorizado.",
-      "u": "Depois da proibição, o Elemír passou da receção para o armário da roupa branca. A governanta continua a usá-lo."
+      "u": "Proibimos o uso daquele chatbot. Já verificámos se algum colega continua a usá-lo com uma conta pessoal?"
     },
     "agid": {
       "label": "Identidade do agente",
@@ -905,7 +905,7 @@ window.HOTEL.languages.pt = {
       "label": "Desvio do objetivo do agente",
       "s": "O Elemír sai para comprar rosas. Alguém altera a lista de compras. Lá vai ele, todo contente, entregar joias ao senhor Raposo.",
       "d": "Alguém desvia o agente da sua tarefa para o pôr ao serviço de outro objetivo. Pode bastar uma instrução escondida num texto que o agente leia.",
-      "c": "Um agente organizava o correio. Depois de ler uma mensagem, começou a encaminhar e-mails confidenciais para um desconhecido. Dizia continuar a organizar o correio.",
+      "c": "Um agente devia organizar os e-mails. Em vez disso, seguiu uma instrução oculta num deles e passou a encaminhar mensagens confidenciais para um desconhecido. O que aconteceu ao objetivo inicial do agente?",
       "u": "Se suspeitamos de um desvio do objetivo, comparemos o que pedimos ao agente com o que ele fez."
     },
     "toolm": {
@@ -926,7 +926,7 @@ window.HOTEL.languages.pt = {
       "label": "Execução imprevista de código",
       "s": "O Elemír encontra numa mala uma caixa com um botão que diz «Carrega aqui». Carrega. Abrem-se todas as portas do hotel.",
       "d": "Um agente executa código ou um comando que os criadores nunca previram que executasse. Um intruso pode até conseguir controlar o computador.",
-      "c": "Depois de ler um ficheiro de terceiros, um assistente de programação executou um comando no computador da programadora sem ela o pedir.",
+      "c": "Um assistente de programação devia apenas analisar um ficheiro recebido de terceiros. Seguiu uma instrução escondida no ficheiro e executou código sem autorização no computador da programadora.",
       "u": "É melhor pôr o agente a trabalhar num ambiente isolado, para limitar os efeitos de um erro nos outros sistemas."
     },
     "mempois": {

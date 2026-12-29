@@ -795,7 +795,7 @@ window.HOTEL.languages.en = {
       "s": "The housekeeper keeps an Elemír of her own in the linen cupboard. He’s a great help. Nobody else knows he’s there.",
       "d": "Using AI tools at work without the organisation’s knowledge or approval.",
       "c": "Developers pasted confidential code into a public chatbot using their personal accounts. The company hadn’t approved the tool.",
-      "u": "After the ban, Elemír moved from reception to the linen cupboard. The housekeeper still uses him."
+      "u": "We banned that chatbot. Have we checked whether staff are still using it through personal accounts?"
     },
     "agid": {
       "s": "Elemír gets his own name badge and key card. At last the hotel manager can have hers back.",
@@ -812,7 +812,7 @@ window.HOTEL.languages.en = {
     "goal": {
       "s": "Elemír sets off to buy roses. Someone rewrites his shopping list. Now he’s cheerfully delivering jewellery to the Fox.",
       "d": "An attacker diverts an agent from its task to pursue the attacker’s goal. An instruction planted in something the agent reads may be enough.",
-      "c": "An agent was sorting emails. After reading one of them, it started forwarding confidential messages to a stranger. It still reported that it was sorting mail.",
+      "c": "An agent was supposed to sort incoming mail. An attacker hid an instruction in an email that led the agent to forward confidential messages to a stranger instead. What happened to the agent’s original goal?",
       "u": "If we suspect someone hijacked the agent’s goal, let’s compare what we asked it to do with what it actually did."
     },
     "toolm": {
@@ -830,7 +830,7 @@ window.HOTEL.languages.en = {
     "uce": {
       "s": "Elemír finds a little box in a suitcase. There’s a button marked “Press me”. He does. Every door in the hotel swings open.",
       "d": "An agent runs code or a command its designers never intended it to run. This could let an attacker take control of the computer the agent runs on.",
-      "c": "After reading a file from someone else, a coding assistant ran a command on a developer’s computer without being asked.",
+      "c": "A coding assistant was only meant to review a file from a supplier. It followed an instruction hidden in the file and ran code on the developer’s computer without permission.",
       "u": "Let’s run the coding agent in a separate environment so a mistake is less likely to affect our other systems."
     },
     "mempois": {
@@ -1117,7 +1117,7 @@ window.HOTEL.languages.en = {
     },
     "high": {
       "s": "One butler checks for duplicate applications. The other picks who gets an interview. Guess which one has the thicker file.",
-      "d": "AI that assesses job applicants is one example. For Annex III uses, check the intended purpose and the exceptions in Article 6(3) of the AI Act. AI can also qualify as a product or safety component if Annex I legislation requires a third-party conformity assessment on health or safety grounds.",
+      "d": "AI systems that assess job applicants are one example. For Annex III uses, check the intended purpose and the exceptions in Article 6(3) of the AI Act. An AI system can also be high-risk if it is itself a product or serves as a safety component of a product and Annex I legislation requires a third party to assess the product’s conformity on health or safety grounds.",
       "c": "A tool rates applicants on their skills and decides who gets an interview. Which risk category does it fall into under the AI Act?",
       "u": "The main rules generally apply from 2 December 2027 for Annex III systems and from 2 August 2028 for products covered by Article 6(1)."
     },

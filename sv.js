@@ -887,7 +887,7 @@ window.HOTEL.languages.sv = {
       "s": "Husfrun har en egen Elemír i linneskåpet. Han är till stor hjälp. Ingen annan vet om honom.",
       "d": "Användning av AI på jobbet utan organisationens vetskap eller godkännande.",
       "c": "Utvecklare klistrade in hemlig kod i en publik chattbot via privata konton. Företaget hade inte godkänt verktyget.",
-      "u": "Efter förbudet flyttade Elemír från receptionen till linneskåpet. Husfrun använder honom fortfarande."
+      "u": "Vi har förbjudit den här chattbotten. Har vi kollat om någon på jobbet fortfarande använder den via ett privat konto?"
     },
     "agid": {
       "label": "Agentidentitet",
@@ -907,7 +907,7 @@ window.HOTEL.languages.sv = {
       "label": "Kapning av agentens mål",
       "s": "Elemír ska köpa rosor. Någon skriver om inköpslistan. Nu levererar han glatt smycken till herr Räv.",
       "d": "En angripare får agenten att arbeta mot angriparens mål. En instruktion i något agenten läser kan räcka.",
-      "c": "Agenten sorterade mejl. Efter att ha läst ett av dem började den vidarebefordra hemliga meddelanden till en främling. Själv påstod den att den fortfarande sorterade mejl.",
+      "c": "En agent skulle sortera mejl. Den följde en dold instruktion i ett mejl och skickade i stället vidare hemliga meddelanden till en främling. Vad hände med agentens ursprungliga mål?",
       "u": "Jämför uppdraget vi gav med det agenten faktiskt gjorde."
     },
     "toolm": {
@@ -928,7 +928,7 @@ window.HOTEL.languages.sv = {
       "label": "Oväntad kodkörning",
       "s": "Elemír hittar en ask i en resväska. På en knapp står det ”Tryck här”. Han trycker. Alla hotellets dörrar flyger upp.",
       "d": "Agenten kör kod eller kommandon som utvecklarna aldrig avsett. En angripare kan då få kontroll över datorn.",
-      "c": "Efter att ha läst en extern fil körde en kodassistent ett kommando på utvecklarens dator utan att någon bett om det.",
+      "c": "En kodassistent skulle bara granska en fil från en utomstående. Den följde en dold instruktion i filen och körde kod på utvecklarens dator utan tillstånd.",
       "u": "Kör kodagenten isolerat så att ett misstag inte lika lätt drabbar våra andra system."
     },
     "mempois": {

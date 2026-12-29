@@ -895,7 +895,7 @@ window.HOTEL.languages.pl = {
       "s": "Gospodyni hotelu trzyma własnego Elemíra w szafie z pościelą. Bardzo jej pomaga. Nikt inny o nim nie wie.",
       "d": "Korzystanie w pracy z narzędzi AI bez wiedzy lub zgody organizacji.",
       "c": "Programiści wklejali poufny kod do publicznego chatbota ze swoich prywatnych kont. Firma nie zatwierdziła tego narzędzia.",
-      "u": "Po zakazie Elemír przeniósł się z recepcji do szafy z pościelą. Gospodyni wciąż korzysta z jego pomocy."
+      "u": "Zakazaliśmy korzystania z tego chatbota. Sprawdziliśmy już, czy ktoś w zespole nadal używa go z prywatnego konta?"
     },
     "agid": {
       "label": "Tożsamość agenta",
@@ -915,7 +915,7 @@ window.HOTEL.languages.pl = {
       "label": "Przejęcie celu agenta",
       "s": "Elemír wychodzi po róże. Ktoś podmienia mu listę zakupów. Teraz z uśmiechem niesie biżuterię panu Lisowi.",
       "d": "Napastnik nakłania agenta, by porzucił swoje zadanie i zaczął działać na jego rzecz. Może wystarczyć polecenie ukryte w tekście, który agent czyta.",
-      "c": "Agent sortował pocztę. Po przeczytaniu jednego e-maila zaczął przekazywać poufne wiadomości obcej osobie. Dalej meldował, że sortuje pocztę.",
+      "c": "Agent miał sortować pocztę. Zamiast tego na polecenie ukryte w jednym z e-maili zaczął przekazywać poufne wiadomości obcej osobie. Co się stało z pierwotnym celem agenta?",
       "u": "Jeśli podejrzewamy przejęcie celu agenta, porównajmy nasze zlecenie z tym, co faktycznie zrobił."
     },
     "toolm": {
@@ -936,7 +936,7 @@ window.HOTEL.languages.pl = {
       "label": "Nieoczekiwane wykonanie kodu",
       "s": "Elemír znajduje w walizce pudełeczko. Na przycisku napis „Naciśnij mnie”. Naciska. Wszystkie drzwi w hotelu stają otworem.",
       "d": "Agent uruchamia kod lub polecenie, których nie przewidzieli jego twórcy. Napastnik może w ten sposób przejąć kontrolę nad komputerem agenta.",
-      "c": "Po przeczytaniu cudzego pliku asystent do programowania wykonał na komputerze programistki komendę, choć nikt go o to nie prosił.",
+      "c": "Asystent do programowania miał tylko sprawdzić plik od osoby spoza firmy. Wykonał jednak ukryte w nim polecenie i bez zgody programistki uruchomił kod na jej komputerze.",
       "u": "Uruchommy agenta do programowania w osobnym środowisku, żeby ograniczyć wpływ ewentualnego błędu na inne systemy."
     },
     "mempois": {

@@ -19,5 +19,6 @@ for lang,t in tracks.items():
  paths.extend('speech/'+h[:20]+'.bin' for h,n in t['packs'])
  keys=['terms.train.s','terms.ft.s','meeting.6.claim','duels.mcp-a2a.rule','ui.intro']+['floors.%s.intro'%n for n in range(1,12)]
  paths.extend('speech/direct/'+lang+'/'+k+'.mp3' for k in keys)
+ paths.extend(f'speech/direct/{lang}/{version}/{k}.mp3' for k,version in t.get('direct',{}).items())
 with cf.ThreadPoolExecutor(4) as pool:list(pool.map(check,paths))
 print('Verified',len(paths),'files from GitHub Pages')
